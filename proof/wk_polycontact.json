@@ -1,0 +1,450 @@
+{
+ "module": "wk_polycontact",
+ "report": "wk_polycontact-1",
+ "ordinary": "portable-wk_polycontact",
+ "source_sha256": "42e4ebdb4d926f63e98b52a3e23e6298660feac4a54959199f82c67a090c9eef",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 7040,
+  "length": 52,
+  "symbol": 104,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 7040,
+  "length": 52,
+  "symbol": 104,
+  "wrong_pdb": 1
+ },
+ "test": "wk_polycontact_suite",
+ "observed": {
+  "cases": 54272,
+  "invocations": 162816,
+  "failures": 0,
+  "roots": 23
+ },
+ "entries": {
+  "0x4219b0": {
+   "body": 213,
+   "span": 224,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "d3110f28c6885d7bc3adacc765d76daab5a7eb70f714f811b51c2dca862289fe",
+   "body_sha256": "332df3005f8809ed2b0037ce5dc0c8e537b35d856f2dc49870b65e85c0ba551a",
+   "symbol": "?f_4219b0@YachieFootprint@@QAEHPBUPoint@@MMM@Z",
+   "pdb_length": 213,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     17,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     32,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     199,
+     "rel32",
+     "0x4d22d0",
+     "?f_4d22d0@@YA_NMMMMHMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x3500",
+     "digest": "4ecb64004ad2efae80679149e2fdf0f0d71390bc9c2ce1813ac2fd35ed2e4b8d",
+     "raw": false
+    },
+    {
+     "rva": "0x3850",
+     "digest": "fd8b1a1036707ad912e037cfe1fd6ab82ead47e125d7e8232189a42e80473d1b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3500",
+     "digest": "2ae62e259d2fe646acd67aa7155989c426a982300deb3dbc1f12a756aec3472d",
+     "raw": false
+    },
+    {
+     "rva": "0x1f50",
+     "digest": "a983da7519888ef1f56c7abedb1dae71039b1dd689fd19ad064ee20962e74833",
+     "raw": false
+    }
+   ],
+   "domain": "Finite binary32 coordinates, axis and vertex limits. Separate angle fields and all observed calls, including the in-place four-corner transform. Read-only queries only."
+  },
+  "0x428160": {
+   "body": 486,
+   "span": 496,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "c7d97ce1d96074f11e1de8a8b5bd4e3fb1478e30e48b73cfd5cd1f938f21e89b",
+   "body_sha256": "811ec6f1aeaa377960d069adeda3a5d134c29fb6ca274674929e476c0690e853",
+   "symbol": "?f_428160@PL14Footprint@@QAEHPBUPoint@@MMM@Z",
+   "pdb_length": 486,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     15,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     34,
+     "abs32",
+     "0x5aa2d4",
+     "__real@40800000",
+     0
+    ],
+    [
+     87,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     164,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     227,
+     "rel32",
+     "0x4d22d0",
+     "?f_4d22d0@@YA_NMMMMHMMMMM@Z",
+     0
+    ],
+    [
+     246,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     254,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     269,
+     "abs32",
+     "0x5aa2d4",
+     "__real@40800000",
+     0
+    ],
+    [
+     318,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     384,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     456,
+     "rel32",
+     "0x4d22d0",
+     "?f_4d22d0@@YA_NMMMMHMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x3310",
+     "digest": "11fe34872599d66f84555f320396eac705506f3ba07cca785e63b6dbd61bdecc",
+     "raw": false
+    },
+    {
+     "rva": "0x3660",
+     "digest": "da7355a24ab3d73d855aecabb3e4e92081b63008d5964a7e8fde6c839452e45f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3310",
+     "digest": "c7e866bee2278328c2f1c81109b42c3ca4add1244ac8c63c818e2c877205f09e",
+     "raw": false
+    },
+    {
+     "rva": "0x1c40",
+     "digest": "2672fa3d57298f628a3f3c355e4dc7e7e83c52b79aa38dc1f2a7e75a5bdabaa1",
+     "raw": false
+    }
+   ],
+   "domain": "Finite binary32 coordinates, axis and vertex limits. Separate angle fields and all observed calls, including the in-place four-corner transform. Read-only queries only."
+  },
+  "0x4d27e0": {
+   "body": 545,
+   "span": 560,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "afaba0adbd69be91b8d3a2633ec70d72b13dd579739d10880b2d4c18103bfb8a",
+   "body_sha256": "c0f578c2d9fe9e4485a903e3668907139d499122af486facd027802ed2acf262",
+   "symbol": "?f_4d27e0@@YA_NMMMMHMMMM@Z",
+   "pdb_length": 545,
+   "fields": [
+    [
+     90,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     98,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     117,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     125,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     150,
+     "rel32",
+     "0x404450",
+     "?wave_sin@@YAMM@Z",
+     0
+    ],
+    [
+     165,
+     "rel32",
+     "0x404420",
+     "?wave_cos@@YAMM@Z",
+     0
+    ],
+    [
+     228,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     284,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     322,
+     "rel32",
+     "0x404450",
+     "?wave_sin@@YAMM@Z",
+     0
+    ],
+    [
+     337,
+     "rel32",
+     "0x404420",
+     "?wave_cos@@YAMM@Z",
+     0
+    ],
+    [
+     509,
+     "rel32",
+     "0x4d3ae0",
+     "?intersects@@YA_NMMMMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x24b0",
+     "digest": "bbcb51bc50d41cc2492c5efc11bac1393a5af33e95d0128d530dc331f3671379",
+     "raw": false
+    },
+    {
+     "rva": "0x2800",
+     "digest": "45d292a407920291e66ae5771d590523cc1d30fe31953cec6b15d6340712b0f7",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x24b0",
+     "digest": "5d8e66dfb8de3783343b222a0c95ca73b6f2e529da67773ed3e362d82182bd6c",
+     "raw": false
+    },
+    {
+     "rva": "0x12d0",
+     "digest": "1c67d33af8281d1e82200c0a5770abea2b4080d971ab2b71b9ac37ea1127ff1a",
+     "raw": false
+    }
+   ],
+   "domain": "Finite binary32 polygon segment and containment. Verified against independent edge events, including empty and wrapped input."
+  },
+  "0x4d2a10": {
+   "body": 541,
+   "span": 544,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "f116a11be1c8dc0e5799f5598d4b8ac3df30f19e83d6c5c38b13520d35b67343",
+   "body_sha256": "b4adccdeb4fa59da256e71fd537f7c48b8f6fb1e92339a0804e686a7ce022971",
+   "symbol": "?f_4d2a10@@YA_NMMMMHMM@Z",
+   "pdb_length": 541,
+   "fields": [
+    [
+     90,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     98,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     117,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     125,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     150,
+     "rel32",
+     "0x404450",
+     "?wave_sin@@YAMM@Z",
+     0
+    ],
+    [
+     165,
+     "rel32",
+     "0x404420",
+     "?wave_cos@@YAMM@Z",
+     0
+    ],
+    [
+     228,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     284,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     322,
+     "rel32",
+     "0x404450",
+     "?wave_sin@@YAMM@Z",
+     0
+    ],
+    [
+     337,
+     "rel32",
+     "0x404420",
+     "?wave_cos@@YAMM@Z",
+     0
+    ],
+    [
+     505,
+     "rel32",
+     "0x4d3ae0",
+     "?intersects@@YA_NMMMMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x26e0",
+     "digest": "acdab08ea3f5b23f656e9a47c33ae102c2e90f04eb687168f03c91e325632070",
+     "raw": false
+    },
+    {
+     "rva": "0x2a30",
+     "digest": "ff83c37636aeae55ffe8e615c95a53f10e438023450837d9243b0cec32b653a0",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x26e0",
+     "digest": "8548a39def615813aecb36349c425d00ce976f0e5a5c31253125ba7d19a9a256",
+     "raw": false
+    },
+    {
+     "rva": "0x2210",
+     "digest": "69d63d85a449e6b2504488f36b2f84b5bc14086e8a406cc97b0f84e508bb7217",
+     "raw": false
+    }
+   ],
+   "domain": "Finite binary32 polygon segment and containment. Verified against independent edge events, including empty and wrapped input."
+  }
+ }
+}
