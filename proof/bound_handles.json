@@ -1,0 +1,132 @@
+{
+ "module": "bound_handles",
+ "report": "bound_handles-1",
+ "ordinary": "portable-bound_handles",
+ "source_sha256": "68daf8c5a85ef79cceb9ef3d96c955765c105a1b27c693f1e14d808136a9bc7f",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 3392,
+  "length": 84,
+  "symbol": 66,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 3392,
+  "length": 84,
+  "symbol": 66,
+  "wrong_pdb": 1
+ },
+ "test": "handles_probe",
+ "observed": {
+  "cases": 45056,
+  "invocations": 135168,
+  "failures": 0,
+  "roots": 22
+ },
+ "entries": {
+  "0x4ca3c0": {
+   "body": 70,
+   "span": 80,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "f3f424dc2f87f2e121aeb35fccccc823a25bef12543393d195a962536d4b53d0",
+   "body_sha256": "c0ead8e33b72d9cb33a482a59514bab7baca3b778d0ed527a34091dd618c2ab7",
+   "symbol": "?f_4ca3c0@Anm@@QAEXXZ",
+   "pdb_length": 70,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x19e0",
+     "digest": "9eacb810d67c328c3d4781e35f3ec004676f4488e06c032a28af8dce91db47be",
+     "raw": false
+    },
+    {
+     "rva": "0x1d30",
+     "digest": "7db7ef6ccef3be4c3d819ee8bde01b91795f14053fb4cf11b9fb0c93f39be449",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x19e0",
+     "digest": "9eacb810d67c328c3d4781e35f3ec004676f4488e06c032a28af8dce91db47be",
+     "raw": false
+    },
+    {
+     "rva": "0x12f0",
+     "digest": "7db7ef6ccef3be4c3d819ee8bde01b91795f14053fb4cf11b9fb0c93f39be449",
+     "raw": false
+    }
+   ]
+  },
+  "0x4cb750": {
+   "body": 71,
+   "span": 80,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "4dd97ac17c2ef73fe87b09cd1a9b551f8101a36aa4ec40c300f3869ce9fcf8d5",
+   "body_sha256": "4c11d1f44b890fd5d5cb610993e6606de79e8fbb85f9b14786e17d8e07eeda96",
+   "symbol": "?f_4cb750@Anm@@QAEXUHandle@@@Z",
+   "pdb_length": 71,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     17,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     53,
+     "rel32",
+     "0x4cb710",
+     "?mark_tree@Anm@@QAEXPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x15f0",
+     "digest": "09f5c88aa9ea0091c9e0c496715a45b1336e232cc4fdf98c37787e484b39bcdd",
+     "raw": false
+    },
+    {
+     "rva": "0x1940",
+     "digest": "b9b7710bb2c86dfea1a0109e51b13c33b615f9fa505ad4c3e3af5953599b8dd8",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x15f0",
+     "digest": "09f5c88aa9ea0091c9e0c496715a45b1336e232cc4fdf98c37787e484b39bcdd",
+     "raw": false
+    },
+    {
+     "rva": "0x1160",
+     "digest": "2f5edfcb99d500457bf202be33ad7bf4ef88072ee73d5f63793d23d57f0d9a64",
+     "raw": false
+    }
+   ]
+  }
+ }
+}

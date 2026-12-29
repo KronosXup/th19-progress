@@ -1,0 +1,503 @@
+{
+ "module": "wide_text",
+ "report": "wide_text-1",
+ "ordinary": "portable-wide_text",
+ "source_sha256": "f16e941e8a3b00f8e37a979ff90e4f1b522daa55c6b10b2bee3cd4c4714f4e7b",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 6688,
+  "length": 160,
+  "symbol": 232,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 6688,
+  "length": 160,
+  "symbol": 232,
+  "wrong_pdb": 1
+ },
+ "test": "wide_root_suite",
+ "observed": {
+  "cases": 92032,
+  "invocations": 276096,
+  "failures": 0,
+  "roots": 55
+ },
+ "entries": {
+  "0x436fb0": {
+   "body": 59,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2e0fc8627fb67d0ee2b51ce0673523071c998826aa215cb954e0ba228c411316",
+   "body_sha256": "37b82fadbc81bfcd463b2f839260a475ffacda8df80756c7e15ab714734d2b2f",
+   "symbol": "?f_436fb0@WideValue@@QAEAAU1@ABU1@@Z",
+   "pdb_length": 59,
+   "fields": [
+    [
+     22,
+     "rel32",
+     "0x437a00",
+     "?f_437a00@WideValue@@QAEXI@Z",
+     0
+    ],
+    [
+     44,
+     "rel32",
+     "0x464df0",
+     "_transfer_bytes",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x2020",
+     "digest": "d9ebff6af8303c7e2e31ea88d479072b4fa4519c2ca29b908bcd8ad8f47dc3f1",
+     "raw": false
+    },
+    {
+     "rva": "0x2370",
+     "digest": "4664c2f1b8cb36d68f5e61541dde9fb3087a9a1b59aa70ba2e15638fea3d2d31",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2020",
+     "digest": "4664c2f1b8cb36d68f5e61541dde9fb3087a9a1b59aa70ba2e15638fea3d2d31",
+     "raw": false
+    },
+    {
+     "rva": "0x1960",
+     "digest": "096db3f64d97b7eea119f7853e4a8d85919e9260281d5e5e138cf0ae385b6b54",
+     "raw": false
+    }
+   ],
+   "domain": "Initialized provider state. Select both sides of threshold directly. Small allocations only, non-overlap and valid ownership. No underlying operating system heap."
+  },
+  "0x437710": {
+   "body": 79,
+   "span": 80,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "d8ec5aeb0ec40018cccd6b67d56e475931dd0cd1e044d25b681f8f2a9d793ce4",
+   "body_sha256": "082451f7041e331a752ea96ddf7432fb770a6f638f86e5efefa8ace3b1008ec0",
+   "symbol": "?f_437710@WideValue@@QBE_NABU1@@Z",
+   "pdb_length": 79,
+   "fields": [],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x2060",
+     "digest": "d8ec5aeb0ec40018cccd6b67d56e475931dd0cd1e044d25b681f8f2a9d793ce4",
+     "raw": true
+    },
+    {
+     "rva": "0x23b0",
+     "digest": "d8ec5aeb0ec40018cccd6b67d56e475931dd0cd1e044d25b681f8f2a9d793ce4",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2060",
+     "digest": "d8ec5aeb0ec40018cccd6b67d56e475931dd0cd1e044d25b681f8f2a9d793ce4",
+     "raw": true
+    },
+    {
+     "rva": "0x16b0",
+     "digest": "d8ec5aeb0ec40018cccd6b67d56e475931dd0cd1e044d25b681f8f2a9d793ce4",
+     "raw": true
+    }
+   ]
+  },
+  "0x437760": {
+   "body": 79,
+   "span": 80,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "05c1ab58f9de5f4f5c249e86762b171743e533a8df28ab4636a8d0ee27ecbb37",
+   "body_sha256": "68fc34ced4bb0a0ca6b2d531e4c30d136f4a02c7bb4628018d335dfc52f3305f",
+   "symbol": "?f_437760@WideValue@@QBE_NABU1@@Z",
+   "pdb_length": 79,
+   "fields": [],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x20b0",
+     "digest": "05c1ab58f9de5f4f5c249e86762b171743e533a8df28ab4636a8d0ee27ecbb37",
+     "raw": true
+    },
+    {
+     "rva": "0x2400",
+     "digest": "05c1ab58f9de5f4f5c249e86762b171743e533a8df28ab4636a8d0ee27ecbb37",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x20b0",
+     "digest": "05c1ab58f9de5f4f5c249e86762b171743e533a8df28ab4636a8d0ee27ecbb37",
+     "raw": true
+    },
+    {
+     "rva": "0x2040",
+     "digest": "05c1ab58f9de5f4f5c249e86762b171743e533a8df28ab4636a8d0ee27ecbb37",
+     "raw": true
+    }
+   ]
+  },
+  "0x437bf0": {
+   "body": 51,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "b431f0f08049317bcf10c56854716ef71da6ee7e70728cc3cdeb90573d955255",
+   "body_sha256": "f0cec96d97a823a6dfd04e8902c8cd4f9bbe95756f6e32854416a6ff60996231",
+   "symbol": "?f_437bf0@WideValue@@QBEHABU1@@Z",
+   "pdb_length": 51,
+   "fields": [
+    [
+     30,
+     "rel32",
+     "0x464851",
+     "_find_sequence",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x2110",
+     "digest": "f0719fa06eb5b6b282da7356be8625ac04ad9acd3b3ae8738dc9a3a656c63abe",
+     "raw": false
+    },
+    {
+     "rva": "0x2460",
+     "digest": "1e4b986aac61257388556ec5cfd34d6fcc63644c3f92558513b63530e7d01f68",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2110",
+     "digest": "1e4b986aac61257388556ec5cfd34d6fcc63644c3f92558513b63530e7d01f68",
+     "raw": false
+    },
+    {
+     "rva": "0x2000",
+     "digest": "38e5c9098526c4bd6b5bbb63d56eb996a22117389b592a04469481483917f14b",
+     "raw": false
+    }
+   ]
+  },
+  "0x437ce0": {
+   "body": 48,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "90e28bccb5d64b7abf7cbed48ff7b547194a8f0f9857183f8d0987e250b714d1",
+   "body_sha256": "90e28bccb5d64b7abf7cbed48ff7b547194a8f0f9857183f8d0987e250b714d1",
+   "symbol": "?f_437ce0@WideValue@@QBEH_W@Z",
+   "pdb_length": 48,
+   "fields": [
+    [
+     27,
+     "rel32",
+     "0x464d4e",
+     "_find_code",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x2150",
+     "digest": "984b61f88de4deff168984d7c3fd3443129464695cf4dd9131977c650c6fe427",
+     "raw": false
+    },
+    {
+     "rva": "0x24a0",
+     "digest": "f78a0748afc255ed1224c1617d0ae96a8b89aaffe2185b34e89ff173fd64b761",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2150",
+     "digest": "f78a0748afc255ed1224c1617d0ae96a8b89aaffe2185b34e89ff173fd64b761",
+     "raw": false
+    },
+    {
+     "rva": "0x15e0",
+     "digest": "daf76c4a5c7dcf46c1662b899bf679167f139ef7b5cb63c3f93f1d50a8729018",
+     "raw": false
+    }
+   ]
+  },
+  "0x437d10": {
+   "body": 54,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "896ab05ae7f474ed3d851b297a89fcb686d575b19f43d527b288bf92a72ee6a9",
+   "body_sha256": "ea9e0e3fdc0af0fa298b4f98c5b36ae25c112cb97f5ed4a0959f45e30297e66d",
+   "symbol": "?f_437d10@WideValue@@QBEH_WI@Z",
+   "pdb_length": 54,
+   "fields": [
+    [
+     25,
+     "rel32",
+     "0x464d4e",
+     "_find_code",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x2180",
+     "digest": "2197e7eafabc5347cf3ab9a0f1452419dc5476d7bd5935bc156b954aa170e6bf",
+     "raw": false
+    },
+    {
+     "rva": "0x24d0",
+     "digest": "85d00ba7c6ee899de01c9bb5b756937280b178a1739f31c1797a03af3de25bb0",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2180",
+     "digest": "85d00ba7c6ee899de01c9bb5b756937280b178a1739f31c1797a03af3de25bb0",
+     "raw": false
+    },
+    {
+     "rva": "0x1fc0",
+     "digest": "633bff97a63a1a84502859c32ee1e8159128d4611de6564025790add55651d44",
+     "raw": false
+    }
+   ]
+  },
+  "0x437e30": {
+   "body": 84,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "b2faf1c5058ccfe36e66ebdf1361b912b51601e5c6eca8e758fbc6a473e86f3c",
+   "body_sha256": "062ad341ae259c77eb53aec404b4440ec6ef6149094e455abb0d086170acf12a",
+   "symbol": "?f_437e30@WideValue@@QBEH_W@Z",
+   "pdb_length": 84,
+   "fields": [
+    [
+     49,
+     "rel32",
+     "0x4647ae",
+     "_find_reverse",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x21c0",
+     "digest": "84990cc7b4d98e7266caff7974d8529fba376edb0b58b1d6cd4be8b32132deb5",
+     "raw": false
+    },
+    {
+     "rva": "0x2510",
+     "digest": "a4ec33d331788c17e3df313fd379159e97d4b701235f13beca8acbb7f942c393",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x21c0",
+     "digest": "a4ec33d331788c17e3df313fd379159e97d4b701235f13beca8acbb7f942c393",
+     "raw": false
+    },
+    {
+     "rva": "0x1580",
+     "digest": "2d46769cf23fec664678849a541be3aef00acd81d43686ff8242884744b6ebd0",
+     "raw": false
+    }
+   ],
+   "domain": "Nonempty search temporarily writes a terminator, restores the saved code unit before returning. Valid buffer capacity required."
+  },
+  "0x437e90": {
+   "body": 4,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "3a60907cce756577e97dd56e812141f31c319f5cafc7acc2d9f6778b716fd8f3",
+   "body_sha256": "2e339cdc5de837ec151dbde90057caeabba18ac3ea32e7c2cffc8f95df41a6ff",
+   "symbol": "?f_437e90@WideValue@@QBEIXZ",
+   "pdb_length": 4,
+   "fields": [],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x2100",
+     "digest": "3a60907cce756577e97dd56e812141f31c319f5cafc7acc2d9f6778b716fd8f3",
+     "raw": true
+    },
+    {
+     "rva": "0x2450",
+     "digest": "3a60907cce756577e97dd56e812141f31c319f5cafc7acc2d9f6778b716fd8f3",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2100",
+     "digest": "3a60907cce756577e97dd56e812141f31c319f5cafc7acc2d9f6778b716fd8f3",
+     "raw": true
+    },
+    {
+     "rva": "0x1fb0",
+     "digest": "3a60907cce756577e97dd56e812141f31c319f5cafc7acc2d9f6778b716fd8f3",
+     "raw": true
+    }
+   ]
+  },
+  "0x43b060": {
+   "body": 5,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "9ce20a5f6ad5fe74ee575dcb73a572310f8e300b9f340ac243cc4364ce6e5652",
+   "body_sha256": "73c79d7405a52b40130291ebf9993d63bc2371cfd14febf4c599c682b7b47314",
+   "symbol": "?f_43b060@@YAXPAX@Z",
+   "pdb_length": 5,
+   "fields": [
+    [
+     1,
+     "rel32",
+     "0x43d710",
+     "?f_43d710@@YAXPAX@Z",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x1ea0",
+     "digest": "b3bb9e4d849c5dc2c7adcb062e27a4228545a9fcd05450beba17fd2255e27c56",
+     "raw": false
+    },
+    {
+     "rva": "0x21f0",
+     "digest": "b3bb9e4d849c5dc2c7adcb062e27a4228545a9fcd05450beba17fd2255e27c56",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1ea0",
+     "digest": "b3bb9e4d849c5dc2c7adcb062e27a4228545a9fcd05450beba17fd2255e27c56",
+     "raw": false
+    },
+    {
+     "rva": "0x1fa0",
+     "digest": "766142e25a68e24fe24fd8ee37f0940ca86bbd6a1664a56bba20b4f84499677b",
+     "raw": false
+    }
+   ],
+   "domain": "Initialized provider state. Select both sides of threshold directly. Small allocations only, non-overlap and valid ownership. No underlying operating system heap."
+  },
+  "0x43b070": {
+   "body": 9,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "9d2a1a849405a2532ff490f04ea19f52fa3e855896ce2a0d556a7122f2b809de",
+   "body_sha256": "8058cf71f3981b0fab894b39bc3d6cd31b37d8fcd4b4b3973128a744c8b1b903",
+   "symbol": "?f_43b070@@YAPAXI@Z",
+   "pdb_length": 9,
+   "fields": [
+    [
+     5,
+     "rel32",
+     "0x43d810",
+     "?f_43d810@@YAPAXI@Z",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x1eb0",
+     "digest": "882270c7ca2d1ddb92bb1860d8759780b3d12fb94fb8929dc39447e8d13dd385",
+     "raw": false
+    },
+    {
+     "rva": "0x2200",
+     "digest": "882270c7ca2d1ddb92bb1860d8759780b3d12fb94fb8929dc39447e8d13dd385",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1eb0",
+     "digest": "882270c7ca2d1ddb92bb1860d8759780b3d12fb94fb8929dc39447e8d13dd385",
+     "raw": false
+    },
+    {
+     "rva": "0x1530",
+     "digest": "b0cfab0c97443a106dfd3d8b3460a995f0bce2441dc94579232cec58b52d042c",
+     "raw": false
+    }
+   ],
+   "domain": "Initialized provider state. Select both sides of threshold directly. Small allocations only, non-overlap and valid ownership. No underlying operating system heap."
+  },
+  "0x43d710": {
+   "body": 24,
+   "span": 32,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "4e6c8d46581dd4f13917ae25444ae7e3dc44a3b63c9cf8094372fac0b3844ce1",
+   "body_sha256": "aa30d3f2e7e15d213dde5488983baf915acfa0108a158658a5374fc9920c4139",
+   "symbol": "?f_43d710@@YAXPAX@Z",
+   "pdb_length": 24,
+   "fields": [],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x1e40",
+     "digest": "4e6c8d46581dd4f13917ae25444ae7e3dc44a3b63c9cf8094372fac0b3844ce1",
+     "raw": true
+    },
+    {
+     "rva": "0x2190",
+     "digest": "4e6c8d46581dd4f13917ae25444ae7e3dc44a3b63c9cf8094372fac0b3844ce1",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e40",
+     "digest": "4e6c8d46581dd4f13917ae25444ae7e3dc44a3b63c9cf8094372fac0b3844ce1",
+     "raw": true
+    },
+    {
+     "rva": "0x1510",
+     "digest": "4e6c8d46581dd4f13917ae25444ae7e3dc44a3b63c9cf8094372fac0b3844ce1",
+     "raw": true
+    }
+   ],
+   "domain": "Initialized provider state. Select both sides of threshold directly. Small allocations only, non-overlap and valid ownership. No underlying operating system heap."
+  }
+ }
+}

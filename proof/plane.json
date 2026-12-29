@@ -1,0 +1,262 @@
+{
+ "module": "plane",
+ "report": "plane-1",
+ "ordinary": "portable-plane",
+ "source_sha256": "6be4c1ff122e930d96b3ca12c57e0646e30059d3df2718ffcc32bd7d4864b688",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 2080,
+  "length": 36,
+  "symbol": 12,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 2080,
+  "length": 36,
+  "symbol": 12,
+  "wrong_pdb": 1
+ },
+ "test": "plane_suite",
+ "observed": {
+  "cases": 57344,
+  "invocations": 172032,
+  "failures": 0,
+  "roots": 11
+ },
+ "entries": {
+  "0x40cb10": {
+   "body": 118,
+   "span": 128,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "0ff1aac006a9550dfc36fe22ca25126a4bf367c0bfa6530a3340f12cd340e598",
+   "body_sha256": "4bb675fb9086fcb60cf8937a229a02e84f2a4fbaa7c012c697cf24bc1b246be1",
+   "symbol": "?f_40cb10@Plane@@QBE?AU1@M@Z",
+   "pdb_length": 118,
+   "fields": [],
+   "cases": 6144,
+   "ordinary": [
+    {
+     "rva": "0x1390",
+     "digest": "0ff1aac006a9550dfc36fe22ca25126a4bf367c0bfa6530a3340f12cd340e598",
+     "raw": true
+    },
+    {
+     "rva": "0x16e0",
+     "digest": "0ff1aac006a9550dfc36fe22ca25126a4bf367c0bfa6530a3340f12cd340e598",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1390",
+     "digest": "0ff1aac006a9550dfc36fe22ca25126a4bf367c0bfa6530a3340f12cd340e598",
+     "raw": true
+    },
+    {
+     "rva": "0x1400",
+     "digest": "0ff1aac006a9550dfc36fe22ca25126a4bf367c0bfa6530a3340f12cd340e598",
+     "raw": true
+    }
+   ],
+   "domain": "Six finite binary32 fields multiplied by a finite scalar, color truncation in signed int range."
+  },
+  "0x40cc20": {
+   "body": 110,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "d0e5eb79080fae2a34cece354042a0e19767dee015ab24b17fe364cc746d544b",
+   "body_sha256": "0b7f365dc4be4544dd7dc2c7cf395f14c37d4291e91056c38d08ab5b5943400f",
+   "symbol": "?f_40cc20@Angle@@QAEPAU1@M@Z",
+   "pdb_length": 110,
+   "fields": [
+    [
+     14,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     32,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     64,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     77,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ]
+   ],
+   "cases": 6144,
+   "ordinary": [
+    {
+     "rva": "0x1500",
+     "digest": "bad2bb9ef6f2965dbdd9ebfd7cd96392c3ed67b9bdc69be8acc3b2f12326695c",
+     "raw": false
+    },
+    {
+     "rva": "0x1850",
+     "digest": "f9691225e6f8a73e2b2906ee44b513fbe7107a68fbf7aa8501bef4c321b868be",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1500",
+     "digest": "bad2bb9ef6f2965dbdd9ebfd7cd96392c3ed67b9bdc69be8acc3b2f12326695c",
+     "raw": false
+    },
+    {
+     "rva": "0x1390",
+     "digest": "f9691225e6f8a73e2b2906ee44b513fbe7107a68fbf7aa8501bef4c321b868be",
+     "raw": false
+    }
+   ],
+   "domain": "Finite inputs, 34-iteration cap inclusive. Values beyond the cap can remain outside the nominal interval."
+  },
+  "0x40cc90": {
+   "body": 184,
+   "span": 192,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "4dc4a7b249e0e05e574da302b35dc8b67f03261d32f31bc30b960dbbe507b5e7",
+   "body_sha256": "57992297cfa214408891ccae374afeceb7294da7fef8e89ea1b7e9a16feb14ab",
+   "symbol": "?f_40cc90@StageView@@QAEXHHABUPlane@@@Z",
+   "pdb_length": 184,
+   "fields": [],
+   "cases": 6144,
+   "ordinary": [
+    {
+     "rva": "0x1610",
+     "digest": "4dc4a7b249e0e05e574da302b35dc8b67f03261d32f31bc30b960dbbe507b5e7",
+     "raw": true
+    },
+    {
+     "rva": "0x1960",
+     "digest": "4dc4a7b249e0e05e574da302b35dc8b67f03261d32f31bc30b960dbbe507b5e7",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1610",
+     "digest": "4dc4a7b249e0e05e574da302b35dc8b67f03261d32f31bc30b960dbbe507b5e7",
+     "raw": true
+    },
+    {
+     "rva": "0x1020",
+     "digest": "4dc4a7b249e0e05e574da302b35dc8b67f03261d32f31bc30b960dbbe507b5e7",
+     "raw": true
+    }
+   ],
+   "domain": "Previous value and last value, pointer aliasing and both timer states. Current value not implicitly cleared."
+  },
+  "0x40cd50": {
+   "body": 88,
+   "span": 96,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "1af4556e930eb33c5d87f9b7282a8beacb91b8b8885208d766ce06834e646f65",
+   "body_sha256": "a0111843739e844049c70658e51703e79700ef2302fc5d5d58c387834eac7691",
+   "symbol": "?f_40cd50@Plane@@QAEPAU1@MMMMMM@Z",
+   "pdb_length": 88,
+   "fields": [],
+   "cases": 6144,
+   "ordinary": [
+    {
+     "rva": "0x14a0",
+     "digest": "1af4556e930eb33c5d87f9b7282a8beacb91b8b8885208d766ce06834e646f65",
+     "raw": true
+    },
+    {
+     "rva": "0x17f0",
+     "digest": "1af4556e930eb33c5d87f9b7282a8beacb91b8b8885208d766ce06834e646f65",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x14a0",
+     "digest": "1af4556e930eb33c5d87f9b7282a8beacb91b8b8885208d766ce06834e646f65",
+     "raw": true
+    },
+    {
+     "rva": "0x1330",
+     "digest": "1af4556e930eb33c5d87f9b7282a8beacb91b8b8885208d766ce06834e646f65",
+     "raw": true
+    }
+   ],
+   "domain": "Finite components and integer-representable byte conversions."
+  },
+  "0x40f470": {
+   "body": 18,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "fe672e3a8acea397fcea3a570f358890c00a2e047bd4b3db741f31682bad1707",
+   "body_sha256": "41bf0991c5822023491c229c481b642509d1ce1db60878205a805f44c8f01d35",
+   "symbol": "?f_40f470@@YGXHHABUPlane@@@Z",
+   "pdb_length": 18,
+   "fields": [
+    [
+     5,
+     "abs32",
+     "0x5d1a3c",
+     "_stage_view",
+     0
+    ],
+    [
+     14,
+     "rel32",
+     "0x40cc90",
+     "?f_40cc90@StageView@@QAEXHHABUPlane@@@Z",
+     0
+    ]
+   ],
+   "cases": 6144,
+   "ordinary": [
+    {
+     "rva": "0x16d0",
+     "digest": "36b8e36a9a109a89b6ede3789e3c1191103a1f759f542a8f4477b5b806fe167f",
+     "raw": false
+    },
+    {
+     "rva": "0x1a20",
+     "digest": "f21985732ae5039a44dd3eaff68642a090ff7780519c5524892d8c0b472f1715",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x16d0",
+     "digest": "36b8e36a9a109a89b6ede3789e3c1191103a1f759f542a8f4477b5b806fe167f",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "54ca807fe74c5424a9d54d915c337d20793fd5c68d8ee22867a93bd7ebbbc597",
+     "raw": false
+    }
+   ],
+   "domain": "Valid global receiver with stage view at +16. No renderer."
+  }
+ }
+}

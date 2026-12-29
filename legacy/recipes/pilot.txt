@@ -1,0 +1,10 @@
+    wine /compiler/cl.exe /nologo /WX /c /O2 /Oy- /Gy /GS- /GR- /Zl /Z7 /Fostandins.obj Z:\\source\\standins.cpp
+    wine /compiler/cl.exe /nologo /WX /c /O2 /Oy- /Gy /GS- /GR- /Zl /Z7 /GL /Ob1 /fp:strict /Fogroup.obj Z:\\source\\group.cpp
+    case "$1" in
+      A) base=0x600000; set -- group.obj standins.obj ;;
+      B) base=0x800000
+         printf "%s\n" clear_bytes enter leave raise_error make_task@4 attach_draw@8 attach_update@8 "?f_402540@Rng@@QAEIXZ" > layout.txt
+         set -- /order:@layout.txt standins.obj group.obj ;;
+    esac
+    wine /compiler/link.exe /nologo /wx /dll /noentry /nodefaultlib /opt:noref,noicf \
+      /incremental:no /ltcg /debug:full /base:"$base" /pdb:group.pdb /map:group.map /out:group.dll "$@"

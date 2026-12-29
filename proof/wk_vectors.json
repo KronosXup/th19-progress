@@ -1,0 +1,104 @@
+{
+ "module": "wk_vectors",
+ "report": "wk_vectors-1",
+ "ordinary": "portable-wk_vectors",
+ "source_sha256": "b04b6abba0b30a46158d170cc19090250f478ae665e86f30b504ce5e9e8593ff",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 4416,
+  "length": 56,
+  "symbol": 58,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 4416,
+  "length": 56,
+  "symbol": 58,
+  "wrong_pdb": 1
+ },
+ "test": "wk_vectors_suite",
+ "observed": {
+  "cases": 69632,
+  "invocations": 208896,
+  "failures": 0,
+  "roots": 19
+ },
+ "entries": {
+  "0x406a20": {
+   "body": 16,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "0dc45eb005beeee23d821213be4ca374524024b2b55a3305f93a52ebc00206f8",
+   "body_sha256": "0dc45eb005beeee23d821213be4ca374524024b2b55a3305f93a52ebc00206f8",
+   "symbol": "?f_406a20@Pair@vec768@@QAEPAU12@XZ",
+   "pdb_length": 16,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x2060",
+     "digest": "0dc45eb005beeee23d821213be4ca374524024b2b55a3305f93a52ebc00206f8",
+     "raw": true
+    },
+    {
+     "rva": "0x23b0",
+     "digest": "0dc45eb005beeee23d821213be4ca374524024b2b55a3305f93a52ebc00206f8",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2060",
+     "digest": "0dc45eb005beeee23d821213be4ca374524024b2b55a3305f93a52ebc00206f8",
+     "raw": true
+    },
+    {
+     "rva": "0x17f0",
+     "digest": "0dc45eb005beeee23d821213be4ca374524024b2b55a3305f93a52ebc00206f8",
+     "raw": true
+    }
+   ],
+   "domain": "Two aligned float fields, positive zero bit pattern, return pointer and store order. No external calls."
+  },
+  "0x407650": {
+   "body": 30,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "8aaeac9e1582c026b4c69441433c3ee45b1b261692190c0de389571e7b2232a9",
+   "body_sha256": "70844698163fc21a11bfa395853263ac95ca8ae05e1238e40c7df2c2c36782e0",
+   "symbol": "?f_407650@Quad@vec768@@QAEPAU12@XZ",
+   "pdb_length": 30,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x2070",
+     "digest": "8aaeac9e1582c026b4c69441433c3ee45b1b261692190c0de389571e7b2232a9",
+     "raw": true
+    },
+    {
+     "rva": "0x23c0",
+     "digest": "8aaeac9e1582c026b4c69441433c3ee45b1b261692190c0de389571e7b2232a9",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2070",
+     "digest": "8aaeac9e1582c026b4c69441433c3ee45b1b261692190c0de389571e7b2232a9",
+     "raw": true
+    },
+    {
+     "rva": "0x1ee0",
+     "digest": "8aaeac9e1582c026b4c69441433c3ee45b1b261692190c0de389571e7b2232a9",
+     "raw": true
+    }
+   ],
+   "domain": "Four aligned float fields, positive zero bit pattern, return pointer and store order. No external calls."
+  }
+ }
+}

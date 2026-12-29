@@ -1,0 +1,555 @@
+{
+ "module": "wk_starts",
+ "report": "wk_starts-1",
+ "ordinary": "portable-wk_starts",
+ "source_sha256": "68b7e7b1f35de28617a239482a243a86ed4718ffcc611cfb98854a9f59d009ad",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 36928,
+  "length": 368,
+  "symbol": 1354,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 36928,
+  "length": 368,
+  "symbol": 1354,
+  "wrong_pdb": 1
+ },
+ "test": "wk_starts_suite",
+ "observed": {
+  "cases": 181568,
+  "invocations": 544704,
+  "failures": 0,
+  "roots": 120
+ },
+ "entries": {
+  "0x417f10": {
+   "body": 626,
+   "span": 640,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2f5ae8b8337d2ca5cbee1c92d11b739ee75937d148171ab386b2bb923fab399b",
+   "body_sha256": "1b7ffce1cecd55d907b6d431d5ae07830484b79524ec399f4b91b8e763b4123d",
+   "symbol": "?f_417f10@SanaeBomb@@QAEHH@Z",
+   "pdb_length": 626,
+   "fields": [
+    [
+     18,
+     "rel32",
+     "0x4ed4a0",
+     "?f_4ed4a0@AreaBomb@@QAEHH@Z",
+     0
+    ],
+    [
+     27,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     32,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     75,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     90,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     131,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     153,
+     "rel32",
+     "0x4ed3d0",
+     "?f_4ed3d0@AreaBomb@@QAEXHHH@Z",
+     0
+    ],
+    [
+     171,
+     "abs32",
+     "0x5aa48c",
+     "__real@451c4000",
+     0
+    ],
+    [
+     275,
+     "abs32",
+     "0x5aa3ec",
+     "__real@43600000",
+     0
+    ],
+    [
+     283,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     485,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     493,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0xfb40",
+     "digest": "a17698166736cf9980cc3d4d7f46b3e49e6aa5acd0fdd6f1a6cf69ab33801dcb",
+     "raw": false
+    },
+    {
+     "rva": "0xfe90",
+     "digest": "39be37db740cd52b2c7ab2e2bc041a6b9f7b82c2d5c960ec77cde5e4e54c89ba",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xfb40",
+     "digest": "a17698166736cf9980cc3d4d7f46b3e49e6aa5acd0fdd6f1a6cf69ab33801dcb",
+     "raw": false
+    },
+    {
+     "rva": "0x8570",
+     "digest": "9795ac5963737f2ea4f558ff9e9a280b7b2fc283b7bbbc35fa6c01a5ffae9cd8",
+     "raw": false
+    }
+   ],
+   "domain": "Role activation, clamped meter, timing and two program allocations with modeled OS thread/lock. Live factory has a separate scoped replay. No visual or audio playback."
+  },
+  "0x418e60": {
+   "body": 412,
+   "span": 416,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "7ddee3b386ccd475436868b26c277da0634fb46c0f15405536eec90def35031e",
+   "body_sha256": "5d8d8f44326857d62d1abbf217d433e69e5b397bcee5f3b53b3325d9b62c31c3",
+   "symbol": "?f_418e60@RanBomb@@QAEHH@Z",
+   "pdb_length": 412,
+   "fields": [
+    [
+     18,
+     "rel32",
+     "0x4ed4a0",
+     "?f_4ed4a0@AreaBomb@@QAEHH@Z",
+     0
+    ],
+    [
+     27,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     32,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     75,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     90,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     131,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     153,
+     "rel32",
+     "0x4ed3d0",
+     "?f_4ed3d0@AreaBomb@@QAEXHHH@Z",
+     0
+    ],
+    [
+     263,
+     "abs32",
+     "0x5aa48c",
+     "__real@451c4000",
+     0
+    ],
+    [
+     271,
+     "abs32",
+     "0x5aa368",
+     "__real@42800000",
+     0
+    ],
+    [
+     279,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0xf340",
+     "digest": "82124a968d08bbae5985dfc1045dd7744dcb0fa4568299be7218b2d37004e174",
+     "raw": false
+    },
+    {
+     "rva": "0xf690",
+     "digest": "aa69a702b26ee06035b1dcb29e5291aa8e6820fc41656f686a9d5bc00e130e5c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xf340",
+     "digest": "82124a968d08bbae5985dfc1045dd7744dcb0fa4568299be7218b2d37004e174",
+     "raw": false
+    },
+    {
+     "rva": "0x3b60",
+     "digest": "47785fe669c85b1bd682613a8ecee888c33f97debf15e51d9bf637af886e0e15",
+     "raw": false
+    }
+   ],
+   "domain": "Role activation, clamped meter, timing and two program allocations with modeled OS thread/lock. Live factory has a separate scoped replay. No visual or audio playback."
+  },
+  "0x41bf70": {
+   "body": 641,
+   "span": 656,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "4d60c2ad64e42b25a5709c36eb450de72eed8fe2c01adbeec508a1b666ab01d3",
+   "body_sha256": "4eec800c21c481ea405b810bacbc8ade61c6ff2964d9683f3e8d67718200d9b0",
+   "symbol": "?f_41bf70@OrinBomb@@QAEHH@Z",
+   "pdb_length": 641,
+   "fields": [
+    [
+     18,
+     "rel32",
+     "0x4ed4a0",
+     "?f_4ed4a0@AreaBomb@@QAEHH@Z",
+     0
+    ],
+    [
+     27,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     32,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     75,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     90,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     131,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     156,
+     "rel32",
+     "0x4ed3d0",
+     "?f_4ed3d0@AreaBomb@@QAEXHHH@Z",
+     0
+    ],
+    [
+     267,
+     "abs32",
+     "0x5aa48c",
+     "__real@451c4000",
+     0
+    ],
+    [
+     275,
+     "abs32",
+     "0x5aa368",
+     "__real@42800000",
+     0
+    ],
+    [
+     283,
+     "abs32",
+     "0x5aa368",
+     "__real@42800000",
+     0
+    ],
+    [
+     349,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     357,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     422,
+     "abs32",
+     "0x5aa4c8",
+     "__real@bdcccccd",
+     0
+    ],
+    [
+     445,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     456,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     468,
+     "abs32",
+     "0x5aa2e8",
+     "__real@40c00000",
+     0
+    ],
+    [
+     489,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     505,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     517,
+     "abs32",
+     "0x5aa2e8",
+     "__real@40c00000",
+     0
+    ],
+    [
+     531,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     583,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0xf8b0",
+     "digest": "821f4245f95425b47a0d0d9bf3de0241b6af8df955a770763ddb20e0dd835ece",
+     "raw": false
+    },
+    {
+     "rva": "0xfc00",
+     "digest": "f54e5819e3d0cee3dc93afc3dcd5e4dcc986bf83147b479728619f2767be3992",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xf8b0",
+     "digest": "821f4245f95425b47a0d0d9bf3de0241b6af8df955a770763ddb20e0dd835ece",
+     "raw": false
+    },
+    {
+     "rva": "0x3860",
+     "digest": "7896a2190826b899ccd4bfd31f0a52ed4e8b3a0c2f6c93782059cce829e0d8e1",
+     "raw": false
+    }
+   ],
+   "domain": "Role activation, clamped meter, timing and two program allocations with modeled OS thread/lock. Live factory has a separate scoped replay. No visual or audio playback. Angles are bounded by the three constant expressions. 61 bytes in the unreachable wrap loops checked statically."
+  },
+  "0x4244f0": {
+   "body": 412,
+   "span": 416,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "6f3585d3512d6d8c525aae448d43b4ab9c0b3ebdd3cc2ffaefcd5e20287e0e30",
+   "body_sha256": "abaac50a8958ff4ccc2ebac88f91d260ad97cb2c4b6efa3008ffb67cfb0e2132",
+   "symbol": "?f_4244f0@ToutetsuBomb@@QAEHH@Z",
+   "pdb_length": 412,
+   "fields": [
+    [
+     18,
+     "rel32",
+     "0x4ed4a0",
+     "?f_4ed4a0@AreaBomb@@QAEHH@Z",
+     0
+    ],
+    [
+     27,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     32,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     75,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     90,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     131,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     153,
+     "rel32",
+     "0x4ed3d0",
+     "?f_4ed3d0@AreaBomb@@QAEXHHH@Z",
+     0
+    ],
+    [
+     263,
+     "abs32",
+     "0x5aa48c",
+     "__real@451c4000",
+     0
+    ],
+    [
+     271,
+     "abs32",
+     "0x5aa350",
+     "__real@42400000",
+     0
+    ],
+    [
+     279,
+     "abs32",
+     "0x5aa438",
+     "__real@43c80000",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0xf4e0",
+     "digest": "ec84d8aab9759edac20232cafe0d49f974e9e8ab7351ea8bc7168952c542775e",
+     "raw": false
+    },
+    {
+     "rva": "0xf830",
+     "digest": "d9362d9ca719466fa8a7fb3ab56ca2bf5dc26152a87781cfcd69d94ee36ec8fa",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xf4e0",
+     "digest": "ec84d8aab9759edac20232cafe0d49f974e9e8ab7351ea8bc7168952c542775e",
+     "raw": false
+    },
+    {
+     "rva": "0x7d10",
+     "digest": "d59ba07b317206815e25e2bbf7c4a2d7c867e5a4ef8f51a96fb4609898642b0e",
+     "raw": false
+    }
+   ],
+   "domain": "Role activation, clamped meter, timing and two program allocations with modeled OS thread/lock. Live factory has a separate scoped replay. No visual or audio playback."
+  }
+ }
+}

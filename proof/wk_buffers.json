@@ -1,0 +1,218 @@
+{
+ "module": "wk_buffers",
+ "report": "wk_buffers-1",
+ "ordinary": "portable-wk_buffers-float",
+ "source_sha256": "2c4a4f706cd5e0a6b599f3c310f35adf74887e131fb54131737d52ee72e85343",
+ "client_float": true,
+ "primary_checks": {
+  "byte": 7584,
+  "length": 80,
+  "symbol": 232,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 7584,
+  "length": 80,
+  "symbol": 232,
+  "wrong_pdb": 1
+ },
+ "test": "wk_buffers_suite",
+ "observed": {
+  "cases": 64512,
+  "invocations": 193536,
+  "failures": 0,
+  "roots": 30
+ },
+ "entries": {
+  "0x4018c0": {
+   "body": 151,
+   "span": 160,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "74b2043a84c8f6de2952e9315441b91ada9081a12ae09f07e4f16260ccfa8670",
+   "body_sha256": "a18cad63074543776fd55edc79ad07e0017610217df9efc66b5257bd93869141",
+   "symbol": "?f_4018c0@Seed31@@QAEIXZ",
+   "pdb_length": 151,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x2c40",
+     "digest": "74b2043a84c8f6de2952e9315441b91ada9081a12ae09f07e4f16260ccfa8670",
+     "raw": true
+    },
+    {
+     "rva": "0x2f90",
+     "digest": "74b2043a84c8f6de2952e9315441b91ada9081a12ae09f07e4f16260ccfa8670",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2c40",
+     "digest": "74b2043a84c8f6de2952e9315441b91ada9081a12ae09f07e4f16260ccfa8670",
+     "raw": true
+    },
+    {
+     "rva": "0x2a10",
+     "digest": "74b2043a84c8f6de2952e9315441b91ada9081a12ae09f07e4f16260ccfa8670",
+     "raw": true
+    }
+   ],
+   "domain": "Unsigned state, four successive advances including zero and uint32 max."
+  },
+  "0x430620": {
+   "body": 238,
+   "span": 240,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "b79dce9d9426ea5e8f8e408e940b1f6cbfa6d696b1a54b47d3af82008d65c8d3",
+   "body_sha256": "5ac2053d58240204a8a5886d57b9f3ee43b40c174357714734ab437da625ca29",
+   "symbol": "?f_430620@RecordHeader@@QBEIH@Z",
+   "pdb_length": 238,
+   "fields": [],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0x2b50",
+     "digest": "b79dce9d9426ea5e8f8e408e940b1f6cbfa6d696b1a54b47d3af82008d65c8d3",
+     "raw": true
+    },
+    {
+     "rva": "0x2ea0",
+     "digest": "b79dce9d9426ea5e8f8e408e940b1f6cbfa6d696b1a54b47d3af82008d65c8d3",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2b50",
+     "digest": "b79dce9d9426ea5e8f8e408e940b1f6cbfa6d696b1a54b47d3af82008d65c8d3",
+     "raw": true
+    },
+    {
+     "rva": "0x1ca0",
+     "digest": "b79dce9d9426ea5e8f8e408e940b1f6cbfa6d696b1a54b47d3af82008d65c8d3",
+     "raw": true
+    }
+   ],
+   "domain": "Payload starts after eight bytes. Typed record sizes and aligned or unaligned guarded arrays. Negative lengths do not read the payload."
+  },
+  "0x43f2b0": {
+   "body": 129,
+   "span": 144,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "9212adabdf7c1a57eb0f5b288ef38cc0a332823549361fa9544bfb9dd1245570",
+   "body_sha256": "dbb656eeae5555ce2b365d5a7a92d20dbb021739ec21b45fb295c6efa34dc1af",
+   "symbol": "?f_43f2b0@IntegerWidth@@QAEIHE@Z",
+   "pdb_length": 129,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x2d20",
+     "digest": "9212adabdf7c1a57eb0f5b288ef38cc0a332823549361fa9544bfb9dd1245570",
+     "raw": true
+    },
+    {
+     "rva": "0x3070",
+     "digest": "9212adabdf7c1a57eb0f5b288ef38cc0a332823549361fa9544bfb9dd1245570",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2d20",
+     "digest": "9212adabdf7c1a57eb0f5b288ef38cc0a332823549361fa9544bfb9dd1245570",
+     "raw": true
+    },
+    {
+     "rva": "0x1a70",
+     "digest": "9212adabdf7c1a57eb0f5b288ef38cc0a332823549361fa9544bfb9dd1245570",
+     "raw": true
+    }
+   ],
+   "domain": "Signed 32-bit integer widths, low byte flag. Real scalar type-dispatch context."
+  },
+  "0x4c92d0": {
+   "body": 163,
+   "span": 176,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "12c28aa481023ee209960352f8f7425874b187a669aa8a4b79d4cdd05a184229",
+   "body_sha256": "bc91081f980fece95576f3c70bfa304ba1fb1ffc9edbb62d42a4e60ddc1ccf08",
+   "symbol": "?f_4c92d0@AnmVertexBuffer@@QAEHPBUStageVertex@@@Z",
+   "pdb_length": 163,
+   "fields": [],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0x2e70",
+     "digest": "12c28aa481023ee209960352f8f7425874b187a669aa8a4b79d4cdd05a184229",
+     "raw": true
+    },
+    {
+     "rva": "0x31c0",
+     "digest": "12c28aa481023ee209960352f8f7425874b187a669aa8a4b79d4cdd05a184229",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2e70",
+     "digest": "12c28aa481023ee209960352f8f7425874b187a669aa8a4b79d4cdd05a184229",
+     "raw": true
+    },
+    {
+     "rva": "0x19c0",
+     "digest": "12c28aa481023ee209960352f8f7425874b187a669aa8a4b79d4cdd05a184229",
+     "raw": true
+    }
+   ],
+   "domain": "Guarded six-vertex insertion. Equal remaining room is rejected."
+  },
+  "0x505940": {
+   "body": 149,
+   "span": 160,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "0d81bf53684104f13bd2b4e7400c86f6edd542b47e25ada47a344cc9e4499104",
+   "body_sha256": "3e5dd397a23285521d7c8e41f904685426aee3d0d8fae548b34a01062fca2b0d",
+   "symbol": "?f_505940@StripGrid@@QAEXXZ",
+   "pdb_length": 149,
+   "fields": [],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0x2f20",
+     "digest": "0d81bf53684104f13bd2b4e7400c86f6edd542b47e25ada47a344cc9e4499104",
+     "raw": true
+    },
+    {
+     "rva": "0x3270",
+     "digest": "0d81bf53684104f13bd2b4e7400c86f6edd542b47e25ada47a344cc9e4499104",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2f20",
+     "digest": "0d81bf53684104f13bd2b4e7400c86f6edd542b47e25ada47a344cc9e4499104",
+     "raw": true
+    },
+    {
+     "rva": "0x26e0",
+     "digest": "0d81bf53684104f13bd2b4e7400c86f6edd542b47e25ada47a344cc9e4499104",
+     "raw": true
+    }
+   ],
+   "domain": "Valid row descriptors, bounded vertex grid, no rendering."
+  }
+ }
+}

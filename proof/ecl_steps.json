@@ -1,0 +1,186 @@
+{
+ "module": "ecl_steps",
+ "report": "ecl_steps-1",
+ "ordinary": "portable-ecl_steps",
+ "source_sha256": "7d9e3ad77f612c1731521d52e388860d239907be37297f5d7dcb9135fac1f36e",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 2784,
+  "length": 48,
+  "symbol": 52,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 2784,
+  "length": 48,
+  "symbol": 52,
+  "wrong_pdb": 1
+ },
+ "test": "ecl_suite",
+ "observed": {
+  "cases": 86128,
+  "invocations": 258384,
+  "failures": 0,
+  "roots": 17
+ },
+ "entries": {
+  "0x56b4e0": {
+   "body": 358,
+   "span": 368,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "1972e4465ad4fd849e3c5b3466296a5a0030ebb3623b00105863fc6493dc31e5",
+   "body_sha256": "89af5650b3ddccee09743f5c8bff66f166a6b266fd9b5d06b23ebef1cbfa841a",
+   "symbol": "?f_56b4e0@Context@@QAEHM@Z",
+   "pdb_length": 359,
+   "fields": [
+    [
+     66,
+     "rel32",
+     "0x5687d0",
+     "?step@Frame@@QAEHM@Z",
+     0
+    ],
+    [
+     88,
+     "rel32",
+     "0x5687d0",
+     "?step@Frame@@QAEHM@Z",
+     0
+    ],
+    [
+     108,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     113,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     130,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     146,
+     "rel32",
+     "0x4633ed",
+     "_free_frame",
+     0
+    ],
+    [
+     154,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     159,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     227,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     239,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     252,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     264,
+     "rel32",
+     "0x4633ed",
+     "_free_frame",
+     0
+    ],
+    [
+     272,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     277,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     338,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     347,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     354,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 12400,
+   "ordinary": [
+    {
+     "rva": "0x2660",
+     "digest": "22d4bf52be5243e6ba646ec174fc31fc0a8e67ca9b62cf15b5b54db8f90734dd",
+     "raw": false
+    },
+    {
+     "rva": "0x29b0",
+     "digest": "d8a3c6097828fd0c923247c7e3a15e9217075fb291121b1349610fafe41eee2e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2660",
+     "digest": "c1b20bfbd92a7946876755edf4d29aa80386b3d2e83725b1b7e7920547642d96",
+     "raw": false
+    },
+    {
+     "rva": "0x1640",
+     "digest": "aa57a2deabc85844610319802b0cc964e4b7896da8253338a5ed26bee4225c81",
+     "raw": false
+    }
+   ],
+   "domain": "One primary frame, up to four children. Numeric operations and rank filtering, normal heap release. No game-specific opcodes or active interpolation."
+  }
+ }
+}

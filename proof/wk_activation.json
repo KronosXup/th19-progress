@@ -1,0 +1,211 @@
+{
+ "module": "wk_activation",
+ "report": "wk_activation-1",
+ "ordinary": "portable-wk_activation",
+ "source_sha256": "804c772bd643eb336d6835bd621aaec2a7f4c904f31546d461603234e26dfa67",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 30240,
+  "length": 428,
+  "symbol": 996,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 30240,
+  "length": 428,
+  "symbol": 996,
+  "wrong_pdb": 1
+ },
+ "test": "wk_activation_suite",
+ "observed": {
+  "cases": 270816,
+  "invocations": 812448,
+  "failures": 0,
+  "roots": 134
+ },
+ "entries": {
+  "0x421f80": {
+   "body": 454,
+   "span": 464,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2d3057c0eb1141eaaaf7d863bf623131dafd57056810aaa9eb958b69099e82e7",
+   "body_sha256": "cebbcf6a4e5ce77b26ae6040e0b5993bbe9273f78aa0a8d3543d4a3440107678",
+   "symbol": "?f_421f80@ActionEffect@@QAEHH@Z",
+   "pdb_length": 454,
+   "fields": [
+    [
+     171,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     197,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     299,
+     "abs32",
+     "0x5aa350",
+     "__real@42400000",
+     0
+    ],
+    [
+     408,
+     "abs32",
+     "0x5aa520",
+     "__real@c2c80000",
+     0
+    ],
+    [
+     416,
+     "abs32",
+     "0x5aa478",
+     "__real@447a0000",
+     0
+    ],
+    [
+     421,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     429,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     441,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ]
+   ],
+   "cases": 240,
+   "ordinary": [
+    {
+     "rva": "0xd120",
+     "digest": "55b3b711abb91b3e842906a0be01a441de0a8f209c139a72254acccdfd819984",
+     "raw": false
+    },
+    {
+     "rva": "0xd470",
+     "digest": "c51938ce9cce2d15221a12abd2a1df168b413f53a8f2db978348403c0038260c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xd120",
+     "digest": "55b3b711abb91b3e842906a0be01a441de0a8f209c139a72254acccdfd819984",
+     "raw": false
+    },
+    {
+     "rva": "0x7020",
+     "digest": "dcb8dba78a3031a78b23f062a5953a1c1cc5d7730318f7a7bd5646d3a1c297f4",
+     "raw": false
+    }
+   ],
+   "domain": "Real 4CB960 with valid free list and numerical commands, existing notifier, no rendering. OS primitives modeled. 4CB960 independently uncredited."
+  },
+  "0x422150": {
+   "body": 378,
+   "span": 384,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "986f2961a450bd2a01429284a6ace85285d2244c7bcad03f1eb8f372328413a7",
+   "body_sha256": "b11f0b3fd1c83b71464ee0eb30c6217268c562609421a15861f0123f51bbbede",
+   "symbol": "?f_422150@ActionEffect@@QAEHXZ",
+   "pdb_length": 378,
+   "fields": [
+    [
+     167,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     325,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     335,
+     "abs32",
+     "0x5aa520",
+     "__real@c2c80000",
+     0
+    ],
+    [
+     343,
+     "abs32",
+     "0x5aa478",
+     "__real@447a0000",
+     0
+    ],
+    [
+     348,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     356,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     368,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ]
+   ],
+   "cases": 240,
+   "ordinary": [
+    {
+     "rva": "0xd2f0",
+     "digest": "c81941bf196835c80fa13f06aabfd434a278104429776dcc713c8db62d3bd577",
+     "raw": false
+    },
+    {
+     "rva": "0xd640",
+     "digest": "d392f01fb00dbda366611b2c2f90cc9b685ee9f9ed0a670aa8448721ae91237a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xd2f0",
+     "digest": "c81941bf196835c80fa13f06aabfd434a278104429776dcc713c8db62d3bd577",
+     "raw": false
+    },
+    {
+     "rva": "0x2ed0",
+     "digest": "3bc73206880a553e48a502d5e782d6cf2a5383c845d3b891365d82f9773cde20",
+     "raw": false
+    }
+   ],
+   "domain": "Real 4CB960 with valid free list and numerical commands, existing notifier, no rendering. OS primitives modeled. 4CB960 independently uncredited."
+  }
+ }
+}

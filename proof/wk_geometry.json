@@ -1,0 +1,95 @@
+{
+ "module": "wk_geometry",
+ "report": "wk_geometry-1",
+ "ordinary": "portable-wk_geometry",
+ "source_sha256": "29a596c4e91eef107d6a4678bbfe9d9270db46da6893aef569dc32b2c54391e6",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 17152,
+  "length": 244,
+  "symbol": 940,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 17152,
+  "length": 244,
+  "symbol": 940,
+  "wrong_pdb": 1
+ },
+ "test": "wk_geometry_suite",
+ "observed": {
+  "cases": 172864,
+  "invocations": 518592,
+  "failures": 0,
+  "roots": 66
+ },
+ "entries": {
+  "0x4076d0": {
+   "body": 224,
+   "span": 224,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "78812c87c9c77b22cce0a4dced09aa42ea4b7e279b2846d2f5db1a0d2d6cc92f",
+   "body_sha256": "78812c87c9c77b22cce0a4dced09aa42ea4b7e279b2846d2f5db1a0d2d6cc92f",
+   "symbol": "?f_4076d0@@YGPAUGeometryResource@@PAX@Z",
+   "pdb_length": 224,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c36d",
+     "__ehhandler$?f_4076d0@@YGPAUGeometryResource@@PAX@Z",
+     0
+    ],
+    [
+     19,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     38,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     60,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x2370",
+     "digest": "aa80041daa3229a2884bf8712ea204e9790fe0898bedd22742f7220354131f22",
+     "raw": false
+    },
+    {
+     "rva": "0x26c0",
+     "digest": "0795449e9e4699feb591bf5e64aaefe8737485c99b0db792a64167c2e5b56ce8",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2370",
+     "digest": "2b04f9f658c79e50ef716f38fc6441eae005feb48ccc255455683400bfcc988e",
+     "raw": false
+    },
+    {
+     "rva": "0x2290",
+     "digest": "a6ee53d1bfd75343612736f6d500cb32b4da99b745e42c41e0b00010d194429b",
+     "raw": false
+    }
+   ],
+   "domain": "Real allocator and clients 4D83E6 and 4D8735. 52-byte gap and write order checked. Valid bounded storage only. Reference heap, OS thread and locks modeled. Split EH candidates are distinct builds."
+  }
+ }
+}

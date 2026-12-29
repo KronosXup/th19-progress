@@ -1,0 +1,66 @@
+{
+ "module": "slot_address",
+ "report": "slot_address-1",
+ "ordinary": "portable-slot_address",
+ "source_sha256": "7ddc303690724aeca424e04a02dc52148dff85399d1de9c8a679bee457d4a89b",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 15488,
+  "length": 220,
+  "symbol": 98,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 15488,
+  "length": 220,
+  "symbol": 98,
+  "wrong_pdb": 1
+ },
+ "test": "slot_address_suite",
+ "observed": {
+  "cases": 129266,
+  "invocations": 387798,
+  "failures": 0,
+  "roots": 66
+ },
+ "entries": {
+  "0x401890": {
+   "body": 18,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "9e76449c8120037e88977bc5cba26bff9aca93121777f2b86b45db9a4d68fa6f",
+   "body_sha256": "06f32ac3988f46475bb09f76d129923d9e5676937339c6d9d7809b2c9593446c",
+   "symbol": "?f_401890@MutexSet@@QAEPAULock@@I@Z",
+   "pdb_length": 18,
+   "fields": [],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x49e0",
+     "digest": "9e76449c8120037e88977bc5cba26bff9aca93121777f2b86b45db9a4d68fa6f",
+     "raw": true
+    },
+    {
+     "rva": "0x4d30",
+     "digest": "9e76449c8120037e88977bc5cba26bff9aca93121777f2b86b45db9a4d68fa6f",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x49e0",
+     "digest": "9e76449c8120037e88977bc5cba26bff9aca93121777f2b86b45db9a4d68fa6f",
+     "raw": true
+    },
+    {
+     "rva": "0x2100",
+     "digest": "9e76449c8120037e88977bc5cba26bff9aca93121777f2b86b45db9a4d68fa6f",
+     "raw": true
+    }
+   ],
+   "domain": "Aligned two-element mutex arrays. Indices 0 and 1 only. No concurrency or actual OS locking."
+  }
+ }
+}

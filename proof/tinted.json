@@ -1,0 +1,169 @@
+{
+ "module": "tinted",
+ "report": "tinted-1",
+ "ordinary": "portable-tinted",
+ "source_sha256": "4dc08c2dc8b0b5b98b1098dc27599dd8361fc26ca4043e4c573e4f2f39f7d1bf",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 20864,
+  "length": 268,
+  "symbol": 1058,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 20864,
+  "length": 268,
+  "symbol": 1058,
+  "wrong_pdb": 1
+ },
+ "test": "tinted_suite",
+ "observed": {
+  "cases": 201536,
+  "invocations": 604608,
+  "failures": 0,
+  "roots": 77
+ },
+ "entries": {
+  "0x4c3f40": {
+   "body": 288,
+   "span": 288,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f0c6bad5c64e44a76eea3821c75b8445156f46fac30cd1b6ebb03d701fc2990a",
+   "body_sha256": "f0c6bad5c64e44a76eea3821c75b8445156f46fac30cd1b6ebb03d701fc2990a",
+   "symbol": "?f_4c3f40@@YGHHPBUPoint@ColorPoint@@0PBI@Z",
+   "pdb_length": 288,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     58,
+     "rel32",
+     "0x4ca360",
+     "?f_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     221,
+     "rel32",
+     "0x4ca0e0",
+     "?apply_stage@Anm@@QAEXE@Z",
+     0
+    ],
+    [
+     226,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     243,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x6580",
+     "digest": "e29668b9598250e2e75f29fcd41bb28494588d185b661f3bc9df5b4056484e0d",
+     "raw": false
+    },
+    {
+     "rva": "0x68d0",
+     "digest": "e449e5757ebc9c104d3eba744393bfd9a4d6e99b863835af4f0d941ebe8022ec",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x6580",
+     "digest": "e29668b9598250e2e75f29fcd41bb28494588d185b661f3bc9df5b4056484e0d",
+     "raw": false
+    },
+    {
+     "rva": "0x4420",
+     "digest": "9f48c763a926a6b383c28f79cd1576c7e975ab13ada5b93c7f21c98eb8723224",
+     "raw": false
+    }
+   ],
+   "domain": "Bounded origin, points and colors. Numeric device model. The last unconsumed slots and exact early stop are checked."
+  },
+  "0x4c42b0": {
+   "body": 194,
+   "span": 208,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "d2f0af4dfa1e7274be1ecf9e979720c4258d8478551488f4e403ce06ad50f8a7",
+   "body_sha256": "34024de79641d9e023d742162d999edd1338d8eb77495c8b432da2d15a957ab4",
+   "symbol": "?f_4c42b0@Anm@@QAEHMMMMMIIHH@Z",
+   "pdb_length": 194,
+   "fields": [
+    [
+     57,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     115,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     125,
+     "rel32",
+     "0x4c4d20",
+     "?f_4c4d20@Anm@@QAEHMMMMMIIHH@Z",
+     0
+    ],
+    [
+     180,
+     "rel32",
+     "0x4c4d20",
+     "?f_4c4d20@Anm@@QAEHMMMMMIIHH@Z",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x5370",
+     "digest": "b835baada79e1bde6535f6b071942505df20ab7ea8c207e1a7a9b3f57298d138",
+     "raw": false
+    },
+    {
+     "rva": "0x56c0",
+     "digest": "2e57bff379e92af76040f881661896105f787821c6d0da229735e749e607c054",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x5370",
+     "digest": "b835baada79e1bde6535f6b071942505df20ab7ea8c207e1a7a9b3f57298d138",
+     "raw": false
+    },
+    {
+     "rva": "0x2110",
+     "digest": "76b13cdef36bd49a53d2f3216314c4b195c503afa1aa61c33289b9440d61a4e1",
+     "raw": false
+    }
+   ],
+   "domain": "Two calls through 4C4D20, whose own bytes differ. Limited to finite inputs, live ring space and cursor limits. Numeric device only. No pixel claim."
+  }
+ }
+}

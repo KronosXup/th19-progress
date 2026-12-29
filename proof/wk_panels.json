@@ -1,0 +1,126 @@
+{
+ "module": "wk_panels",
+ "report": "wk_panels-1",
+ "ordinary": "portable-wk_panels",
+ "source_sha256": "dca0576061314a0f687d59c401c601679a0375c26a58f1a7de823c01b6ff4b47",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 22784,
+  "length": 352,
+  "symbol": 1194,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 22784,
+  "length": 352,
+  "symbol": 1194,
+  "wrong_pdb": 1
+ },
+ "test": "wk_panels_suite",
+ "observed": {
+  "cases": 200768,
+  "invocations": 602304,
+  "failures": 0,
+  "roots": 98
+ },
+ "entries": {
+  "0x409d50": {
+   "body": 15,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "7e28195d50ae6d108b7f254712a252fd2cec3dea5d75f916546ce1ca35aa2eb3",
+   "body_sha256": "8e20d70ac35996cc7a0956237e632f4a82fc62f0af8c9c9215ad45b8d27ed5d5",
+   "symbol": "?f_409d50@Panel@@QAEXXZ",
+   "pdb_length": 15,
+   "fields": [],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x58b0",
+     "digest": "7e28195d50ae6d108b7f254712a252fd2cec3dea5d75f916546ce1ca35aa2eb3",
+     "raw": true
+    },
+    {
+     "rva": "0x5c00",
+     "digest": "7e28195d50ae6d108b7f254712a252fd2cec3dea5d75f916546ce1ca35aa2eb3",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x58b0",
+     "digest": "7e28195d50ae6d108b7f254712a252fd2cec3dea5d75f916546ce1ca35aa2eb3",
+     "raw": true
+    },
+    {
+     "rva": "0x4520",
+     "digest": "7e28195d50ae6d108b7f254712a252fd2cec3dea5d75f916546ce1ca35aa2eb3",
+     "raw": true
+    }
+   ],
+   "domain": "Two task pointers from each table. Includes shared and separate task addresses."
+  },
+  "0x40a700": {
+   "body": 102,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "77ba0b8e4ab4c73d1197dbab4c5778ad2644804edf5346063b496859b71fef02",
+   "body_sha256": "60d09b44be8b55ffdd4a4194baf3664d5f8a0f7c843edfc97e1effc31331c29a",
+   "symbol": "?f_40a700@Selection@@QAEPAU1@XZ",
+   "pdb_length": 102,
+   "fields": [
+    [
+     32,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ],
+    [
+     45,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ],
+    [
+     71,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x5840",
+     "digest": "06178e116d1948a17f74cbde86f307f615178e57c9d16f703c9ec934644ab5e4",
+     "raw": false
+    },
+    {
+     "rva": "0x5b90",
+     "digest": "e52b4b53975c7a75a9d1fe1e56f2bf801905ae57a9b435a76690053ba7e4c093",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x5840",
+     "digest": "e52b4b53975c7a75a9d1fe1e56f2bf801905ae57a9b435a76690053ba7e4c093",
+     "raw": false
+    },
+    {
+     "rva": "0x44b0",
+     "digest": "29b1715ed6b0bb3aaa6ddc2fd8ea5df4cc6080905d55b3b381fcc6d06c64d76d",
+     "raw": false
+    }
+   ],
+   "domain": "Actual memory fill and initial state, including both saved arrays and exclusions."
+  }
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "module": "range_exit",
+ "report": "range_exit-1",
+ "ordinary": "portable-range_exit",
+ "source_sha256": "2efb09fb0392b796041161b518f8d44948d4bb32336346f984d4c05048152ab8",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 2976,
+  "length": 124,
+  "symbol": 60,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 2976,
+  "length": 124,
+  "symbol": 60,
+  "wrong_pdb": 1
+ },
+ "test": "range_exit_suite",
+ "observed": {
+  "cases": 103424,
+  "invocations": 310272,
+  "failures": 0,
+  "roots": 32
+ },
+ "entries": {
+  "0x4027a0": {
+   "body": 10,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "57cfe714369088092e9808ab1b623d1177ae424bc66cbc225d06e7c873449874",
+   "body_sha256": "354b69d7b4d2b3e147f910f67f2735d1cd7e5a3d36444b722d45c52d57180f47",
+   "symbol": "?f_4027a0@@YAXXZ",
+   "pdb_length": 11,
+   "fields": [
+    [
+     1,
+     "abs32",
+     "0x5a72c4",
+     "_range_message",
+     0
+    ],
+    [
+     6,
+     "rel32",
+     "0x462a12",
+     "_range_failure",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x12c0",
+     "digest": "593b6a86b537948e23b72156d34da138ee736b3e67efcfa73e0fc11b590651dd",
+     "raw": false
+    },
+    {
+     "rva": "0x1610",
+     "digest": "cfa65af62bfc6d787d008f84c9214daf47deea11a673531779b4fab1ecb52e1e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x12c0",
+     "digest": "c532716797b9ff0db4b7731357fb1bc6509cfcc51b292beef42be4729b8a8212",
+     "raw": false
+    },
+    {
+     "rva": "0x1660",
+     "digest": "21fd288443f0758bcea75684d49659dc5e4264302f9ceba9b7511c5d7a77a34e",
+     "raw": false
+    }
+   ],
+   "domain": "Stops at the actual C++ runtime entry. Checked diagnostic pointer, bytes, argument and return stack, five callers and rejection paths. No unwinding."
+  }
+ }
+}

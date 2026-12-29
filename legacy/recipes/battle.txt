@@ -1,0 +1,9 @@
+    wine /compiler/cl.exe /nologo /WX /c /std:c11 /DNDEBUG /MT /O2 /Oy- /Gy /GS /Zl /Z7 /Fogs_cookie.obj Z:\\source\\gs_cookie.c
+    wine /compiler/cl.exe /nologo /WX /c /std:c++20 /DNDEBUG /MT /Zc:inline /IZ:\\inc /IZ:\\ucrt /O2 /Oy- /Gy /GS /GR /EHsc /Zl /Z7 /Foservices.obj Z:\\source\\services.cpp
+    wine /compiler/cl.exe /nologo /WX /c /std:c++20 /DNDEBUG /MT /Zc:inline /IZ:\\inc /IZ:\\ucrt /O2 /Oy- /Gy /GS /GR /EHsc /Zl /Z7 /GL /Ob1 /fp:strict /FAcs /Fabattle.asm /Fobattle.obj Z:\\source\\battle.cpp
+    case "$1" in
+        A) base=0x600000;set -- battle.obj services.obj ;;
+        B) base=0x800000;set -- /order:@Z:\\source\\order.txt services.obj battle.obj ;;
+    esac
+    wine /compiler/link.exe /nologo /wx /dll /noentry /nodefaultlib /opt:noref,noicf \
+      /incremental:no /ltcg /debug:full /base:"$base" /pdb:group.pdb /map:group.map /out:group.dll "$@" gs_cookie.obj Z:\\source\\sin.obj Z:\\source\\cos.obj Z:\\source\\sin_pentium4.obj Z:\\source\\cos_pentium4.obj Z:\\source\\fp_flags.obj Z:\\source\\common.obj Z:\\source\\genexcep.obj Z:\\source\\cos_sin_ctable.obj Z:\\source\\87disp.obj

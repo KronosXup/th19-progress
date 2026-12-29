@@ -1,0 +1,764 @@
+{
+ "module": "wk_thunks",
+ "report": "wk_thunks-1",
+ "ordinary": "portable-wk_thunks",
+ "source_sha256": "fba1db6aca9452d2706c990311e69c4af2e11848c7294838608600bea089d0b9",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 17216,
+  "length": 304,
+  "symbol": 964,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 17216,
+  "length": 304,
+  "symbol": 964,
+  "wrong_pdb": 1
+ },
+ "test": "wk_thunks_suite",
+ "observed": {
+  "cases": 191808,
+  "invocations": 575424,
+  "failures": 0,
+  "roots": 83
+ },
+ "entries": {
+  "0x4e0500": {
+   "body": 12,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "6a6bff60d5ea89bfd4eb7836988e1d62299d844ac800031743fb9e071c189678",
+   "body_sha256": "bf89d9939c3f3053ee4dfe5940307d854057d4f3a733088618527de868e23527",
+   "symbol": "?f_4e0500@task768@@YAHPAX@Z",
+   "pdb_length": 12,
+   "fields": [
+    [
+     8,
+     "rel32",
+     "0x4e0520",
+     "?service_4e0520@Owner_A@task768@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x4850",
+     "digest": "47671194142e0daff61b1fabfb7fac72c9fa3dcef8574e103e35b85f0aa5c37d",
+     "raw": false
+    },
+    {
+     "rva": "0x4ba0",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4850",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    },
+    {
+     "rva": "0x18d0",
+     "digest": "8c278688b69fb10b1d1990848a50631e08b69426afa02b105d9baf82d42183d1",
+     "raw": false
+    }
+   ],
+   "domain": "Cdecl owner and dispatch through 0x4e0520. Member return, reference allocator, heap and native locks modeled. Synthetic owner input. No internal member or real-time queue claim."
+  },
+  "0x4e0510": {
+   "body": 12,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "b76ab8fc245e0c9c59d50fb6e6e45fd0533657599fcd32dff369f71f46dff590",
+   "body_sha256": "345bf3cf32ebbe363cfebf2a4c79e02ff815906db82c489e31cbfe9c71cb3fb0",
+   "symbol": "?f_4e0510@task768@@YAHPAX@Z",
+   "pdb_length": 12,
+   "fields": [
+    [
+     8,
+     "rel32",
+     "0x4e0f60",
+     "?service_4e0f60@Owner_A@task768@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x4860",
+     "digest": "47671194142e0daff61b1fabfb7fac72c9fa3dcef8574e103e35b85f0aa5c37d",
+     "raw": false
+    },
+    {
+     "rva": "0x4bb0",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4860",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    },
+    {
+     "rva": "0x2a10",
+     "digest": "065935bab4da13b3afb6d5c7a9f7857dce9b61d3dba9b7c307416cccecb54957",
+     "raw": false
+    }
+   ],
+   "domain": "Cdecl owner and dispatch through 0x4e0f60. Member return, reference allocator, heap and native locks modeled. Synthetic owner input. No internal member or real-time queue claim."
+  },
+  "0x4ec1c0": {
+   "body": 12,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "12b248a69422f7e9e954c0b2f4a6bdc4704728126524db36f1dce7fd6a994132",
+   "body_sha256": "6b713831f5b0b4709baf7e093056b71f97c50911560d1c8daea2d2a3cfb36c22",
+   "symbol": "?f_4ec1c0@task768@@YAHPAX@Z",
+   "pdb_length": 12,
+   "fields": [
+    [
+     8,
+     "rel32",
+     "0x4ec550",
+     "?service_4ec550@Owner_B@task768@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x4890",
+     "digest": "47671194142e0daff61b1fabfb7fac72c9fa3dcef8574e103e35b85f0aa5c37d",
+     "raw": false
+    },
+    {
+     "rva": "0x4be0",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4890",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    },
+    {
+     "rva": "0x2720",
+     "digest": "471168cabf76a3f699bf86ff4ad912f660933be36d8870411f444b831cc89ea2",
+     "raw": false
+    }
+   ],
+   "domain": "Cdecl owner and dispatch through 0x4ec550. Member return, reference allocator, heap and native locks modeled. Synthetic owner input. No internal member or real-time queue claim."
+  },
+  "0x4ec1d0": {
+   "body": 12,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "480871027ef4550731f50eb213e7a3c2bd5de321dfe80d22af67c9b342dae346",
+   "body_sha256": "58fc2c6e6f86a4306af7b64478c56dc74927ed442b7b44493829573797252777",
+   "symbol": "?f_4ec1d0@task768@@YAHPAX@Z",
+   "pdb_length": 12,
+   "fields": [
+    [
+     8,
+     "rel32",
+     "0x4ec920",
+     "?service_4ec920@Owner_B@task768@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x48a0",
+     "digest": "47671194142e0daff61b1fabfb7fac72c9fa3dcef8574e103e35b85f0aa5c37d",
+     "raw": false
+    },
+    {
+     "rva": "0x4bf0",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x48a0",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    },
+    {
+     "rva": "0x1520",
+     "digest": "d60ed75265958ac4a607fabcb5ade93ce31d733c4bc4b6a9d7831a4abd715734",
+     "raw": false
+    }
+   ],
+   "domain": "Cdecl owner and dispatch through 0x4ec920. Member return, reference allocator, heap and native locks modeled. Synthetic owner input. No internal member or real-time queue claim."
+  },
+  "0x5129f0": {
+   "body": 12,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "d7c7fa76565d418e880bc6737462db19bf9b1b122c140682f15146a1789f93eb",
+   "body_sha256": "7058d94a380ab5a2ef14e3cde915f3b15294e62a791c880ea9ce1da9bfa1cd3f",
+   "symbol": "?f_5129f0@task768@@YAHPAX@Z",
+   "pdb_length": 12,
+   "fields": [
+    [
+     8,
+     "rel32",
+     "0x512d20",
+     "?service_512d20@Owner_5129f0@task768@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x48b0",
+     "digest": "47671194142e0daff61b1fabfb7fac72c9fa3dcef8574e103e35b85f0aa5c37d",
+     "raw": false
+    },
+    {
+     "rva": "0x4c00",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x48b0",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    },
+    {
+     "rva": "0x25d0",
+     "digest": "3e8dd22e57e94efbc7d42e4819ec724cfd28fd2dd482796facb4984deb52294a",
+     "raw": false
+    }
+   ],
+   "domain": "Cdecl owner and dispatch through 0x512d20. Member return, reference allocator, heap and native locks modeled. Synthetic owner input. No internal member or real-time queue claim."
+  },
+  "0x519760": {
+   "body": 12,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "19b48244e92e85b71f21f8f1507a64f66fa7ee5a67216c9cd1c70b739811095a",
+   "body_sha256": "1d4046441a444d2abbc1220161da5abead0ac55702f3a370fbc7dc41730f36d7",
+   "symbol": "?f_519760@task768@@YAHPAX@Z",
+   "pdb_length": 12,
+   "fields": [
+    [
+     8,
+     "rel32",
+     "0x519a60",
+     "?service_519a60@Owner_519760@task768@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x48c0",
+     "digest": "47671194142e0daff61b1fabfb7fac72c9fa3dcef8574e103e35b85f0aa5c37d",
+     "raw": false
+    },
+    {
+     "rva": "0x4c10",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x48c0",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    },
+    {
+     "rva": "0x25c0",
+     "digest": "4c3f2e64376e9dfa7850d794dfaab361964fc79a9ab99928da0e55bfc7318540",
+     "raw": false
+    }
+   ],
+   "domain": "Cdecl owner and dispatch through 0x519a60. Member return, reference allocator, heap and native locks modeled. Synthetic owner input. No internal member or real-time queue claim."
+  },
+  "0x536a20": {
+   "body": 12,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "6a6bff60d5ea89bfd4eb7836988e1d62299d844ac800031743fb9e071c189678",
+   "body_sha256": "bf89d9939c3f3053ee4dfe5940307d854057d4f3a733088618527de868e23527",
+   "symbol": "?f_536a20@task768@@YAHPAX@Z",
+   "pdb_length": 12,
+   "fields": [
+    [
+     8,
+     "rel32",
+     "0x536a40",
+     "?service_536a40@Owner_C@task768@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x48d0",
+     "digest": "47671194142e0daff61b1fabfb7fac72c9fa3dcef8574e103e35b85f0aa5c37d",
+     "raw": false
+    },
+    {
+     "rva": "0x4c20",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x48d0",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    },
+    {
+     "rva": "0x23e0",
+     "digest": "5444351905b465bce554270b89b55629c6a419b96ae886b34aaba652f9373ae8",
+     "raw": false
+    }
+   ],
+   "domain": "Cdecl owner and dispatch through 0x536a40. Member return, reference allocator, heap and native locks modeled. Synthetic owner input. No internal member or real-time queue claim."
+  },
+  "0x536a30": {
+   "body": 12,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "d7c7fa76565d418e880bc6737462db19bf9b1b122c140682f15146a1789f93eb",
+   "body_sha256": "7058d94a380ab5a2ef14e3cde915f3b15294e62a791c880ea9ce1da9bfa1cd3f",
+   "symbol": "?f_536a30@task768@@YAHPAX@Z",
+   "pdb_length": 12,
+   "fields": [
+    [
+     8,
+     "rel32",
+     "0x536d60",
+     "?service_536d60@Owner_C@task768@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x48e0",
+     "digest": "47671194142e0daff61b1fabfb7fac72c9fa3dcef8574e103e35b85f0aa5c37d",
+     "raw": false
+    },
+    {
+     "rva": "0x4c30",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x48e0",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    },
+    {
+     "rva": "0x1130",
+     "digest": "f48d4283850be07f7c2f7cc85d4cdc3c12625cde494e2a61a306349961a06024",
+     "raw": false
+    }
+   ],
+   "domain": "Cdecl owner and dispatch through 0x536d60. Member return, reference allocator, heap and native locks modeled. Synthetic owner input. No internal member or real-time queue claim."
+  },
+  "0x5398c0": {
+   "body": 12,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "ed3bbcece6ffa46f491d1a04f7ef3c108794885ff14ed18eeadd14a3e936e588",
+   "body_sha256": "7ef5e43853b7f6c0eb9e76fa77d6a318e6f6d4cbfc4f1f5047237392909ec055",
+   "symbol": "?f_5398c0@task768@@YAHPAX@Z",
+   "pdb_length": 12,
+   "fields": [
+    [
+     8,
+     "rel32",
+     "0x5398d0",
+     "?service_5398d0@Owner_D@task768@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x48f0",
+     "digest": "47671194142e0daff61b1fabfb7fac72c9fa3dcef8574e103e35b85f0aa5c37d",
+     "raw": false
+    },
+    {
+     "rva": "0x4c40",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x48f0",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    },
+    {
+     "rva": "0x1120",
+     "digest": "75d78e8fa6b533b35e0dc72d7561805e8608f78d30139e7cd4ed5fc3c45bf722",
+     "raw": false
+    }
+   ],
+   "domain": "Cdecl owner and dispatch through 0x5398d0. Member return, reference allocator, heap and native locks modeled. Synthetic owner input. No internal member or real-time queue claim."
+  },
+  "0x53a1c0": {
+   "body": 12,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "ed3bbcece6ffa46f491d1a04f7ef3c108794885ff14ed18eeadd14a3e936e588",
+   "body_sha256": "7ef5e43853b7f6c0eb9e76fa77d6a318e6f6d4cbfc4f1f5047237392909ec055",
+   "symbol": "?f_53a1c0@task768@@YAHPAX@Z",
+   "pdb_length": 12,
+   "fields": [
+    [
+     8,
+     "rel32",
+     "0x53a1d0",
+     "?service_53a1d0@Owner_D@task768@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x4900",
+     "digest": "47671194142e0daff61b1fabfb7fac72c9fa3dcef8574e103e35b85f0aa5c37d",
+     "raw": false
+    },
+    {
+     "rva": "0x4c50",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4900",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    },
+    {
+     "rva": "0x2370",
+     "digest": "3a7e5b4562c00e582689a74af5f4d0568a2e4f1ad36135f1013feb57eb4e68c7",
+     "raw": false
+    }
+   ],
+   "domain": "Cdecl owner and dispatch through 0x53a1d0. Member return, reference allocator, heap and native locks modeled. Synthetic owner input. No internal member or real-time queue claim."
+  },
+  "0x546070": {
+   "body": 12,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "9279b538a277c7433946681acf76e804557a1f7ed04c17be12d21827ed44840d",
+   "body_sha256": "75bb98c12f214196635f9737e225b37632113707bead9c47c5895235e86b08fa",
+   "symbol": "?f_546070@task768@@YAHPAX@Z",
+   "pdb_length": 12,
+   "fields": [
+    [
+     8,
+     "rel32",
+     "0x546320",
+     "?service_546320@Owner_E@task768@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x4920",
+     "digest": "47671194142e0daff61b1fabfb7fac72c9fa3dcef8574e103e35b85f0aa5c37d",
+     "raw": false
+    },
+    {
+     "rva": "0x4c70",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4920",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    },
+    {
+     "rva": "0x2360",
+     "digest": "03144518db20890906850eaeeef5ae8d40c54986015a1fee12d0173c130732a0",
+     "raw": false
+    }
+   ],
+   "domain": "Cdecl owner and dispatch through 0x546320. Member return, reference allocator, heap and native locks modeled. Synthetic owner input. No internal member or real-time queue claim."
+  },
+  "0x552a10": {
+   "body": 12,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "6a6bff60d5ea89bfd4eb7836988e1d62299d844ac800031743fb9e071c189678",
+   "body_sha256": "bf89d9939c3f3053ee4dfe5940307d854057d4f3a733088618527de868e23527",
+   "symbol": "?f_552a10@task768@@YAHPAX@Z",
+   "pdb_length": 12,
+   "fields": [
+    [
+     8,
+     "rel32",
+     "0x552a30",
+     "?service_552a30@Owner_F@task768@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x4930",
+     "digest": "47671194142e0daff61b1fabfb7fac72c9fa3dcef8574e103e35b85f0aa5c37d",
+     "raw": false
+    },
+    {
+     "rva": "0x4c80",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4930",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    },
+    {
+     "rva": "0x1100",
+     "digest": "98c4331f2844a9c31ca7ddf845addeec026e56e8d63871a7fbf9f43b1314b86f",
+     "raw": false
+    }
+   ],
+   "domain": "Cdecl owner and dispatch through 0x552a30. Member return, reference allocator, heap and native locks modeled. Synthetic owner input. No internal member or real-time queue claim."
+  },
+  "0x552a20": {
+   "body": 12,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "3894fa936d4a07e6f91f5704ffc6517a400c560f5ce0b2c2d531e664f5774e79",
+   "body_sha256": "f75ccd155eaa1e7421aa22187d6f16849bfd7f741f0c0957683c919666e4891f",
+   "symbol": "?f_552a20@task768@@YAHPAX@Z",
+   "pdb_length": 12,
+   "fields": [
+    [
+     8,
+     "rel32",
+     "0x553000",
+     "?service_553000@Owner_F@task768@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x4940",
+     "digest": "47671194142e0daff61b1fabfb7fac72c9fa3dcef8574e103e35b85f0aa5c37d",
+     "raw": false
+    },
+    {
+     "rva": "0x4c90",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4940",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    },
+    {
+     "rva": "0x2350",
+     "digest": "1ccdee59f1b27d9633cc0d26b616c02f48ea839a25e376c94370a1307cbf61a8",
+     "raw": false
+    }
+   ],
+   "domain": "Cdecl owner and dispatch through 0x553000. Member return, reference allocator, heap and native locks modeled. Synthetic owner input. No internal member or real-time queue claim."
+  },
+  "0x553780": {
+   "body": 12,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "6a6bff60d5ea89bfd4eb7836988e1d62299d844ac800031743fb9e071c189678",
+   "body_sha256": "bf89d9939c3f3053ee4dfe5940307d854057d4f3a733088618527de868e23527",
+   "symbol": "?f_553780@task768@@YAHPAX@Z",
+   "pdb_length": 12,
+   "fields": [
+    [
+     8,
+     "rel32",
+     "0x5537a0",
+     "?service_5537a0@Owner_G@task768@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x4950",
+     "digest": "47671194142e0daff61b1fabfb7fac72c9fa3dcef8574e103e35b85f0aa5c37d",
+     "raw": false
+    },
+    {
+     "rva": "0x4ca0",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4950",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    },
+    {
+     "rva": "0x2340",
+     "digest": "38f3fbd9308ed11d20e2e4872c80ac37fa3dc09941ec2ce670100b7a3df6e74d",
+     "raw": false
+    }
+   ],
+   "domain": "Cdecl owner and dispatch through 0x5537a0. Member return, reference allocator, heap and native locks modeled. Synthetic owner input. No internal member or real-time queue claim."
+  },
+  "0x553790": {
+   "body": 12,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "60ae90bec667405a99fbe9e265727c9131838fc0357ae82bd634647bf6c02fb1",
+   "body_sha256": "54c2d3085f89e9445aff9e88ee991b16a903c9cba93b1ac5137c443e07b086db",
+   "symbol": "?f_553790@task768@@YAHPAX@Z",
+   "pdb_length": 12,
+   "fields": [
+    [
+     8,
+     "rel32",
+     "0x5539c0",
+     "?service_5539c0@Owner_G@task768@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x4960",
+     "digest": "47671194142e0daff61b1fabfb7fac72c9fa3dcef8574e103e35b85f0aa5c37d",
+     "raw": false
+    },
+    {
+     "rva": "0x4cb0",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4960",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    },
+    {
+     "rva": "0x1070",
+     "digest": "245c473ed01a670954961b83e9d8d49013e14d6c45608d4e2bfc52c1fac916ac",
+     "raw": false
+    }
+   ],
+   "domain": "Cdecl owner and dispatch through 0x5539c0. Member return, reference allocator, heap and native locks modeled. Synthetic owner input. No internal member or real-time queue claim."
+  },
+  "0x55aa60": {
+   "body": 12,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "29e778854804c146e0e5ed25089827fb243d68d7e348a74a1520bbca159d5474",
+   "body_sha256": "943df27b824da26be6d55ac889d0da5b0c59fff1392c464237829930b6dc3dba",
+   "symbol": "?f_55aa60@task768@@YAHPAX@Z",
+   "pdb_length": 12,
+   "fields": [
+    [
+     8,
+     "rel32",
+     "0x55ac60",
+     "?service_55ac60@Owner_55aa60@task768@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x4970",
+     "digest": "47671194142e0daff61b1fabfb7fac72c9fa3dcef8574e103e35b85f0aa5c37d",
+     "raw": false
+    },
+    {
+     "rva": "0x4cc0",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4970",
+     "digest": "149ed299163b163f7c6b42a1f65fded449da84436e0fc13f355bd51ecc4a6429",
+     "raw": false
+    },
+    {
+     "rva": "0x1060",
+     "digest": "fc3bec6c467fec6ad62118c4d598ea622792e0d9fbe6e18c816468454df0c103",
+     "raw": false
+    }
+   ],
+   "domain": "Cdecl owner and dispatch through 0x55ac60. Member return, reference allocator, heap and native locks modeled. Synthetic owner input. No internal member or real-time queue claim."
+  }
+ }
+}

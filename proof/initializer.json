@@ -1,0 +1,206 @@
+{
+ "module": "initializer",
+ "report": "initializer-1",
+ "ordinary": "portable-initializer",
+ "source_sha256": "8f59ff65039b3ffa3cca5351a6f835cc7c6fb1fcff5da60915ca2b169293cd9a",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 9536,
+  "length": 92,
+  "symbol": 40,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 9536,
+  "length": 92,
+  "symbol": 40,
+  "wrong_pdb": 1
+ },
+ "test": "initializer_suite",
+ "observed": {
+  "cases": 53248,
+  "invocations": 159744,
+  "failures": 0,
+  "roots": 24
+ },
+ "entries": {
+  "0x4069a0": {
+   "body": 121,
+   "span": 128,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "af7e54a3f7892a7d5f2ff50f6932a5110a88dff7778fb7660456416cb696c64b",
+   "body_sha256": "f5bd7c46ced6d2e5c27b832a0a070706184ceb9f16789aed116bdb1d7047baba",
+   "symbol": "?f_4069a0@Tween2@@QAEPAU1@XZ",
+   "pdb_length": 121,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x1f60",
+     "digest": "af7e54a3f7892a7d5f2ff50f6932a5110a88dff7778fb7660456416cb696c64b",
+     "raw": true
+    },
+    {
+     "rva": "0x22b0",
+     "digest": "af7e54a3f7892a7d5f2ff50f6932a5110a88dff7778fb7660456416cb696c64b",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1f60",
+     "digest": "af7e54a3f7892a7d5f2ff50f6932a5110a88dff7778fb7660456416cb696c64b",
+     "raw": true
+    },
+    {
+     "rva": "0x1580",
+     "digest": "af7e54a3f7892a7d5f2ff50f6932a5110a88dff7778fb7660456416cb696c64b",
+     "raw": true
+    }
+   ],
+   "domain": "Two-channel initial state. All 68 bytes verified including timer, duration and mode."
+  },
+  "0x406a30": {
+   "body": 1273,
+   "span": 1280,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "07c6c36ad24d9de40206346bbf286727f7aae5936e645f392ec54fa38447664a",
+   "body_sha256": "0fe3b7324eee4866784c3f4178ec512f250db0c1e699f64c5ce7308cd760964f",
+   "symbol": "?f_406a30@Initial@@QAEPAU1@XZ",
+   "pdb_length": 1273,
+   "fields": [
+    [
+     273,
+     "rel32",
+     "0x405100",
+     "?f_405100@Curve@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     284,
+     "rel32",
+     "0x405100",
+     "?f_405100@Curve@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     415,
+     "rel32",
+     "0x405100",
+     "?f_405100@Curve@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     546,
+     "rel32",
+     "0x4069a0",
+     "?f_4069a0@Tween2@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     557,
+     "rel32",
+     "0x4069a0",
+     "?f_4069a0@Tween2@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     568,
+     "rel32",
+     "0x4069a0",
+     "?f_4069a0@Tween2@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     579,
+     "rel32",
+     "0x405100",
+     "?f_405100@Curve@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     1055,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ],
+    [
+     1071,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ]
+   ],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x1fe0",
+     "digest": "9507d4f90fc87e0bad249013f01a860135487a69cfb11a501d00035637a2618f",
+     "raw": false
+    },
+    {
+     "rva": "0x2330",
+     "digest": "46661eabf2400926fa8a5a369e7eb57929239765ea2f50bc7d836e5057c6bf18",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1fe0",
+     "digest": "46661eabf2400926fa8a5a369e7eb57929239765ea2f50bc7d836e5057c6bf18",
+     "raw": false
+    },
+    {
+     "rva": "0x1bb0",
+     "digest": "7e0cd31a9164b6686b2f0dc2c3989bc9db503b5296b1b5766e8f4f80601f1ac2",
+     "raw": false
+    }
+   ],
+   "domain": "Cold object fields. Includes four vector transitions, three two-channel transitions and two real memory clears. Two padding bytes retained."
+  },
+  "0x40c480": {
+   "body": 358,
+   "span": 368,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "65f9d80f1e3a024e1b84eca59ef804f18d0ebbced803487a4254aee8efcf60d3",
+   "body_sha256": "408ebcc7875f28f5cdf55f3defcbec24732b57b7922684aee3c1dca224eaeeac",
+   "symbol": "?f_40c480@Viewport@@QAEPAU1@XZ",
+   "pdb_length": 358,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x2bc0",
+     "digest": "65f9d80f1e3a024e1b84eca59ef804f18d0ebbced803487a4254aee8efcf60d3",
+     "raw": true
+    },
+    {
+     "rva": "0x2f10",
+     "digest": "65f9d80f1e3a024e1b84eca59ef804f18d0ebbced803487a4254aee8efcf60d3",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2bc0",
+     "digest": "65f9d80f1e3a024e1b84eca59ef804f18d0ebbced803487a4254aee8efcf60d3",
+     "raw": true
+    },
+    {
+     "rva": "0x1100",
+     "digest": "65f9d80f1e3a024e1b84eca59ef804f18d0ebbced803487a4254aee8efcf60d3",
+     "raw": true
+    }
+   ],
+   "domain": "Constructor defaults. Retains the two 64-byte matrices for later setup."
+  }
+ }
+}

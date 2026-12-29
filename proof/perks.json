@@ -1,0 +1,543 @@
+{
+ "module": "perks",
+ "report": "perks-1",
+ "ordinary": "portable-perks",
+ "source_sha256": "41c585eddd67eeb07328fdbe105a5da9e5226c4a9f94ecea87fdc87b84dd54db",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 6592,
+  "length": 144,
+  "symbol": 54,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 6592,
+  "length": 144,
+  "symbol": 54,
+  "wrong_pdb": 1
+ },
+ "test": "perks_suite",
+ "observed": {
+  "cases": 147456,
+  "invocations": 442368,
+  "failures": 0,
+  "roots": 36
+ },
+ "entries": {
+  "0x401f20": {
+   "body": 3,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "9aa0858555b2f0dcfb2e62c18e238df28fbaf81f25346fcc428385196cd18139",
+   "body_sha256": "01cb47d078b4841b8408ec4fe278efa83115c6f6e101972987507d2b2b57dcf0",
+   "symbol": "?f_401f20@SideClock@@QAE_NXZ",
+   "pdb_length": 3,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1990",
+     "digest": "9aa0858555b2f0dcfb2e62c18e238df28fbaf81f25346fcc428385196cd18139",
+     "raw": true
+    },
+    {
+     "rva": "0x1ce0",
+     "digest": "9aa0858555b2f0dcfb2e62c18e238df28fbaf81f25346fcc428385196cd18139",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1990",
+     "digest": "9aa0858555b2f0dcfb2e62c18e238df28fbaf81f25346fcc428385196cd18139",
+     "raw": true
+    },
+    {
+     "rva": "0x1cd0",
+     "digest": "9aa0858555b2f0dcfb2e62c18e238df28fbaf81f25346fcc428385196cd18139",
+     "raw": true
+    }
+   ],
+   "domain": "Boolean return in AL only."
+  },
+  "0x417090": {
+   "body": 39,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "d9760097546e3b4d6a1517accc67d64ef3c3f72611dc924fe24fd90cc0a27d54",
+   "body_sha256": "b96f16ba78275f73cd9d41a550fdeb607dc2796e9cea1fc9760b3b8e898e3642",
+   "symbol": "?f_417090@ClockExtension160@@QAEPAU1@I@Z",
+   "pdb_length": 39,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5a8b20",
+     "_clock_ops",
+     0
+    ],
+    [
+     25,
+     "rel32",
+     "0x46338c",
+     "_release_sized",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1a80",
+     "digest": "d108c3c77be98df5d2f2ce1d0b5aa0645fa2f8ab1534ffef08d390f6f85091d2",
+     "raw": false
+    },
+    {
+     "rva": "0x1dd0",
+     "digest": "80687a38515b47c733db22568ec50904f7f44709988990179d816a89052cd507",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1a80",
+     "digest": "b3e5299927c12ec968391a3b842d63952611a8716834bf93f21f39888d7d98bf",
+     "raw": false
+    },
+    {
+     "rva": "0x1ac0",
+     "digest": "d2de1126f1ec9a3ab56dc7192333b4e985747fd8c99d008c0c5c24f00a466b99",
+     "raw": false
+    }
+   ],
+   "domain": "Returns the object pointer and restores the base method table. Ordinary and release paths. The external sized delete is observed and checked using a guest release ticket. Host storage is never freed."
+  },
+  "0x4174f0": {
+   "body": 36,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "1fdf8c28a977ae470c0facefacf2f84493dca8daf8d05b4e3e0c403fec9bf7e8",
+   "body_sha256": "b5530ab6d0d4ccdfe494a1b9b17064254fa51c320ac7cfc906707c1a3c9be803",
+   "symbol": "?f_4174f0@SideClock@@QAEPAU1@I@Z",
+   "pdb_length": 36,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5a8b20",
+     "_clock_ops",
+     0
+    ],
+    [
+     22,
+     "rel32",
+     "0x46338c",
+     "_release_sized",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1a50",
+     "digest": "2768987864b901348032a975ea3fb291354c5ca4dce5c314e557d05d394f3c00",
+     "raw": false
+    },
+    {
+     "rva": "0x1da0",
+     "digest": "80da745d117f6f3d741d4943a760614add7b90fb9da29a36378d83988c135465",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1a50",
+     "digest": "82092c417ef5c131958674d90b136f64c043bc7adeb4755d2c40c44dbdc11564",
+     "raw": false
+    },
+    {
+     "rva": "0x1430",
+     "digest": "92a931b89d57538c40aa650d9fddc4a7eca309cd9037363392f048d39be42c11",
+     "raw": false
+    }
+   ],
+   "domain": "Returns the object pointer and restores the base method table. Ordinary and release paths. The external sized delete is observed and checked using a guest release ticket. Host storage is never freed."
+  },
+  "0x41aa90": {
+   "body": 39,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "9c5eb61165ab509c667ad701539f225de865e1b515179264ed6ba9f56024c9ce",
+   "body_sha256": "9389389ce39f923ac76511ed24438bef8df2ed904dd9c67354c16e91da6f5bad",
+   "symbol": "?f_41aa90@ClockExtension212@@QAEPAU1@I@Z",
+   "pdb_length": 39,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5a8b20",
+     "_clock_ops",
+     0
+    ],
+    [
+     25,
+     "rel32",
+     "0x46338c",
+     "_release_sized",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1ab0",
+     "digest": "38519b92b5711103c14067047d91bc91f01d6f12c2ee62d0e7a3f64d754ab60a",
+     "raw": false
+    },
+    {
+     "rva": "0x1e00",
+     "digest": "6167a22707cf7b38bf062dd228830ceea64ee94c8a70cc17ebb3fff5c309a82f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1ab0",
+     "digest": "31797a97a9743f2353d2de7bc449dbef5851354e7c581f27532143cdc98779c9",
+     "raw": false
+    },
+    {
+     "rva": "0x1960",
+     "digest": "d3623142ca14f486a33498d3582db6965f4592be1f74b8359263cf110c63bf92",
+     "raw": false
+    }
+   ],
+   "domain": "Returns the object pointer and restores the base method table. Ordinary and release paths. The external sized delete is observed and checked using a guest release ticket. Host storage is never freed."
+  },
+  "0x41d620": {
+   "body": 39,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "dc30eb8fed9681bd3e74444f7012beee1e95759aa2248a7227860531a5e878d7",
+   "body_sha256": "87e062289635f2e67ab3411028647ad12bc569ae371447acff59b598713503f5",
+   "symbol": "?f_41d620@ClockExtension292@@QAEPAU1@I@Z",
+   "pdb_length": 39,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5a8b20",
+     "_clock_ops",
+     0
+    ],
+    [
+     25,
+     "rel32",
+     "0x46338c",
+     "_release_sized",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1ae0",
+     "digest": "fa020eb0bea5bc67ba59c24566a39014e2dd5c994288d8df93b3d8dcc0b5862a",
+     "raw": false
+    },
+    {
+     "rva": "0x1e30",
+     "digest": "04649d00cda85f33c0f9248fbfa99514c02daecafb299fdfbd4db904e53ef5fc",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1ae0",
+     "digest": "5c8bbf23ddfccca8e6aadc475396c67439eb084c70c94b0001caf39f949c68c6",
+     "raw": false
+    },
+    {
+     "rva": "0x12c0",
+     "digest": "e5e03c4584963f98b55c4db0a5216cc9dbd1fe3eba12a5ddeb492c701f90aa1d",
+     "raw": false
+    }
+   ],
+   "domain": "Returns the object pointer and restores the base method table. Ordinary and release paths. The external sized delete is observed and checked using a guest release ticket. Host storage is never freed."
+  },
+  "0x41ecd0": {
+   "body": 39,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "68fe00b16f4e0f3aa2904204b1d8262a2cd714394e17e81c9285054cfc75c91c",
+   "body_sha256": "8926fd6b9e61be32eabe5580532a1ab1971695c4821551d9eef4755da4d5fff0",
+   "symbol": "?f_41ecd0@ClockExtension168@@QAEPAU1@I@Z",
+   "pdb_length": 39,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5a8b20",
+     "_clock_ops",
+     0
+    ],
+    [
+     25,
+     "rel32",
+     "0x46338c",
+     "_release_sized",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1b10",
+     "digest": "00d3ff118e2a951ca0867b5540f48a626251026798a4bd142a58934301737b10",
+     "raw": false
+    },
+    {
+     "rva": "0x1e60",
+     "digest": "676073f22ecfdaca3e2c72b09ad257a69e650d0d998d661e3ed2f5824f2235dd",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1b10",
+     "digest": "7b072609dd26f0a6042983f3ffcc41d875ea02a45c220b1ec769604ec5839af2",
+     "raw": false
+    },
+    {
+     "rva": "0x1930",
+     "digest": "8204f54ceb359f5f11b3e676f6a99249c3d6b2a2adfb30d8e29f4b981949dc57",
+     "raw": false
+    }
+   ],
+   "domain": "Returns the object pointer and restores the base method table. Ordinary and release paths. The external sized delete is observed and checked using a guest release ticket. Host storage is never freed."
+  },
+  "0x424490": {
+   "body": 39,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "afe13e8b280162d8e0a51dc971e9d5689ba4d412198505e55895ba07cd50396a",
+   "body_sha256": "8fa0b0c12d5c34d57cf101438589c0293d1cec86aac157c47bd8a00739eb18c8",
+   "symbol": "?f_424490@ClockExtension220@@QAEPAU1@I@Z",
+   "pdb_length": 39,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5a8b20",
+     "_clock_ops",
+     0
+    ],
+    [
+     25,
+     "rel32",
+     "0x46338c",
+     "_release_sized",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1b40",
+     "digest": "08e810c17c38cbf3825848c2398870cc29152bf3a34dd07df723960258691b1b",
+     "raw": false
+    },
+    {
+     "rva": "0x1e90",
+     "digest": "800d02047918bf55b0b9b07f87bf4b0dbc93e6e1fe924fe53b66cfb8ae0a2484",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1b40",
+     "digest": "3f678ce5ab86ab36ea55fe224b4ffee16aab9c4c9ef38fd28cf49ea0aa6a6d63",
+     "raw": false
+    },
+    {
+     "rva": "0x1900",
+     "digest": "1d6248d5417a0cdd731391819e607421a51b99e1b4a9bbad1ae72f445bc1f5f9",
+     "raw": false
+    }
+   ],
+   "domain": "Returns the object pointer and restores the base method table. Ordinary and release paths. The external sized delete is observed and checked using a guest release ticket. Host storage is never freed."
+  },
+  "0x426ff0": {
+   "body": 39,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "29a8e7b8e96504e1d3ab560816a36a9c0d3e7b3ff3321baf82b57bba00f27c1b",
+   "body_sha256": "fca31edc8f7506073842ea400795601c81a375efc75e033846ce6e2a3bcad08c",
+   "symbol": "?f_426ff0@ClockExtension196@@QAEPAU1@I@Z",
+   "pdb_length": 39,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5a8b20",
+     "_clock_ops",
+     0
+    ],
+    [
+     25,
+     "rel32",
+     "0x46338c",
+     "_release_sized",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1b70",
+     "digest": "b07bfc5226a44d2d39e8c8f8311c5f9948d74137be21693542abfbe136849207",
+     "raw": false
+    },
+    {
+     "rva": "0x1ec0",
+     "digest": "be2a33afdb7e04f6543995c51409d0e791a99a511873a9d82791fd40929b9b9c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1b70",
+     "digest": "48fc8d69da3abeda6b000120e3e98606a74892b5f2d53ff66f0557fc0ada12df",
+     "raw": false
+    },
+    {
+     "rva": "0x1210",
+     "digest": "ab3fe2ec795b5c38f19c2a6c98ed95c86784833e201c92405e139131910f866b",
+     "raw": false
+    }
+   ],
+   "domain": "Returns the object pointer and restores the base method table. Ordinary and release paths. The external sized delete is observed and checked using a guest release ticket. Host storage is never freed."
+  },
+  "0x428d00": {
+   "body": 39,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "9a9dba0a9a3e225b39fdab62f50aa8b2f0299d59e5e5cd4601e0f0c3a7f55a85",
+   "body_sha256": "66a0a2fd343c7628b7ca1d7157c89697332114c7b2ad8665af651e0842101e95",
+   "symbol": "?f_428d00@ClockExtension172@@QAEPAU1@I@Z",
+   "pdb_length": 39,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5a8b20",
+     "_clock_ops",
+     0
+    ],
+    [
+     25,
+     "rel32",
+     "0x46338c",
+     "_release_sized",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1ba0",
+     "digest": "fcb0a2716ad74990c3caf7ee697e8ba6974f6da845b3caaf8a768a54aa0d5750",
+     "raw": false
+    },
+    {
+     "rva": "0x1ef0",
+     "digest": "2b82e3a496a18b16ae3585219de3489951f3e885a1d5db20bf494ea9340b7f12",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1ba0",
+     "digest": "e1ef0b98c4275c9a317f1ff6a9f8d350fa52bb736a2b9d1a75510f749f61765c",
+     "raw": false
+    },
+    {
+     "rva": "0x18d0",
+     "digest": "707012d756dfdcd356639f7dd3237a4c60fc36e8aa32d1adfc62e282233f74bb",
+     "raw": false
+    }
+   ],
+   "domain": "Returns the object pointer and restores the base method table. Ordinary and release paths. The external sized delete is observed and checked using a guest release ticket. Host storage is never freed."
+  },
+  "0x42a8b0": {
+   "body": 39,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "659513931ae8d012940520901f3dfaaa2956678b1bcd64f21d839fce2d650de1",
+   "body_sha256": "d0f4a21e1cc449ea097850087eb65e859ba30f0c82fa3cf57612756b38d33773",
+   "symbol": "?f_42a8b0@ClockExtension200@@QAEPAU1@I@Z",
+   "pdb_length": 39,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5a8b20",
+     "_clock_ops",
+     0
+    ],
+    [
+     25,
+     "rel32",
+     "0x46338c",
+     "_release_sized",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1bd0",
+     "digest": "e3bb60133dbc879e72d5f57628b828bf16d15acffc588f72090439f655fa9100",
+     "raw": false
+    },
+    {
+     "rva": "0x1f20",
+     "digest": "28c8a2a111b0d21303a730ea9cc4e4ea409798d5022c820a143aa2aa9c627f4f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1bd0",
+     "digest": "6dd8042b216a16c79599b759832e8f923826e510b43cc01ead5d9eab43a3273c",
+     "raw": false
+    },
+    {
+     "rva": "0x11e0",
+     "digest": "401f9745e8a3544aec618ef03614aafc05df3c485e32dcf00c7911f84cce2e83",
+     "raw": false
+    }
+   ],
+   "domain": "Returns the object pointer and restores the base method table. Ordinary and release paths. The external sized delete is observed and checked using a guest release ticket. Host storage is never freed."
+  }
+ }
+}

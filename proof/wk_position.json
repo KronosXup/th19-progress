@@ -1,0 +1,148 @@
+{
+ "module": "wk_position",
+ "report": "wk_position-1",
+ "ordinary": "portable-wk_position",
+ "source_sha256": "983c6aec95ba2a747299ac87e0fccfc947dd949f73c2e3c06a00475bc32b0a3a",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 28960,
+  "length": 260,
+  "symbol": 944,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 28960,
+  "length": 260,
+  "symbol": 944,
+  "wrong_pdb": 1
+ },
+ "test": "wk_position_suite",
+ "observed": {
+  "cases": 155520,
+  "invocations": 466560,
+  "failures": 0,
+  "roots": 85
+ },
+ "entries": {
+  "0x41e5e0": {
+   "body": 362,
+   "span": 368,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e7b4c0e6b3e3e5727f24011986defd2fbbcc60ff54143f6e419e187f84582c79",
+   "body_sha256": "c7ab26e63dba8965c5c370db3f81e1e7df13751a4ba8fb891a44626206f121bb",
+   "symbol": "?f_41e5e0@TwinCast@@QAEHXZ",
+   "pdb_length": 362,
+   "fields": [
+    [
+     71,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     91,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     130,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x1670",
+     "digest": "dad93497634e32b29af6493459ac5d0281de54a51b567fac08152429a178a688",
+     "raw": false
+    },
+    {
+     "rva": "0x19c0",
+     "digest": "dad93497634e32b29af6493459ac5d0281de54a51b567fac08152429a178a688",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1670",
+     "digest": "dad93497634e32b29af6493459ac5d0281de54a51b567fac08152429a178a688",
+     "raw": false
+    },
+    {
+     "rva": "0x63b0",
+     "digest": "d4c39e5d5da12b746ee7ca364b3646c7244d18de77ec9a5e9809560a8c5d54f4",
+     "raw": false
+    }
+   ],
+   "domain": "Valid pool slots, real creation, position and script transitions. OS thread and lock boundary. No rendering or fallback allocation."
+  },
+  "0x42e6c0": {
+   "body": 399,
+   "span": 400,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f99d863eea9fdb38bb0dde28d90271d3bd22868de5f9262d7406aec784ad311a",
+   "body_sha256": "0d064742f02f2d3c6b0bbbfd2ab51c1b3e8d474a1df8c9e782b086fbabbde118",
+   "symbol": "?f_42e6c0@LateCharge@@QAEHXZ",
+   "pdb_length": 399,
+   "fields": [
+    [
+     148,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     158,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     170,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0xbcd0",
+     "digest": "642c03a6b877b60090d3a457261afd0dd91d079f3e28c7af5ab7c612f4045106",
+     "raw": false
+    },
+    {
+     "rva": "0xc020",
+     "digest": "6b2b710cf4984d3ad3bfe16d7f4e0c1409e22b4b7b1761865d82ce4920a92632",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xbcd0",
+     "digest": "642c03a6b877b60090d3a457261afd0dd91d079f3e28c7af5ab7c612f4045106",
+     "raw": false
+    },
+    {
+     "rva": "0x2fe0",
+     "digest": "399a4153258b96e1d7a06f7ba16bf3dd4a044fd32855681e38ae82b76c458f8b",
+     "raw": false
+    }
+   ],
+   "domain": "Valid pool slots, real creation, position and script transitions. OS thread and lock boundary. No rendering or fallback allocation."
+  }
+ }
+}

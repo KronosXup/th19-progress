@@ -1,0 +1,363 @@
+{
+ "module": "bloom",
+ "report": "bloom-1",
+ "ordinary": "portable-bloom",
+ "source_sha256": "9196276fd96989e7ce2329014bb6fbd90d495a1969d9eccc0c6573829c039633",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 35104,
+  "length": 468,
+  "symbol": 976,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 35104,
+  "length": 468,
+  "symbol": 976,
+  "wrong_pdb": 1
+ },
+ "test": "bloom_suite",
+ "observed": {
+  "cases": 378880,
+  "invocations": 1136640,
+  "failures": 0,
+  "roots": 146
+ },
+ "entries": {
+  "0x416d50": {
+   "body": 293,
+   "span": 304,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "19818c42838e28b3f3984db270c765b62c2bbf546495f72271eaf1194244231c",
+   "body_sha256": "f02ae441f3ad1b2f73cc289a4d1e83edef325ea3539d8f501330073774a15697",
+   "symbol": "?f_416d50@ClockExtension160@@QAEHXZ",
+   "pdb_length": 293,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     160,
+     "abs32",
+     "0x5aa368",
+     "__real@42800000",
+     0
+    ],
+    [
+     168,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xd910",
+     "digest": "7fd34036381968d5da9353bcbdbd76c78c5d98986598a52eb5d234ebc224910b",
+     "raw": false
+    },
+    {
+     "rva": "0xdc60",
+     "digest": "e1d1431460dd3cd7962b95c39a426ac766cba27b68950fbf8766d5563b5ab262",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xd910",
+     "digest": "7fd34036381968d5da9353bcbdbd76c78c5d98986598a52eb5d234ebc224910b",
+     "raw": false
+    },
+    {
+     "rva": "0x3940",
+     "digest": "78440eb4a7bfd172d2d76dd7b7ae83656621322c131dea2063772963d131c57b",
+     "raw": false
+    }
+   ],
+   "domain": "Old effect and descendants, fresh pooled allocation, numeric script and live update. Uses reference terminal thread and lock operations. Pool exhaustion and full game activation scheduling outside scope."
+  },
+  "0x417840": {
+   "body": 310,
+   "span": 320,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "96a4cba89562ab67760dcc13b884dc4d719e64eb74ec7c9b1cd48ee7a72f0c97",
+   "body_sha256": "7969f250aec1af19178371a31a00a1f9e9c049a393c2ee065ef649401c59b1a7",
+   "symbol": "?f_417840@ClockExtension160@@QAEHXZ",
+   "pdb_length": 310,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     160,
+     "abs32",
+     "0x5aa304",
+     "__real@41600000",
+     0
+    ],
+    [
+     168,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xda40",
+     "digest": "ab92f97ed76616e2234e173141cc60dd3778a3adca9515f84ae4404d5349d4f8",
+     "raw": false
+    },
+    {
+     "rva": "0xdd90",
+     "digest": "3614ff37c0994c0e5d142628f346a7a94a8cdd32f130d4bb4466a4818701ea28",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xda40",
+     "digest": "ab92f97ed76616e2234e173141cc60dd3778a3adca9515f84ae4404d5349d4f8",
+     "raw": false
+    },
+    {
+     "rva": "0x7660",
+     "digest": "9e74990b3483222aba70e4e3b78221478a0c5cf4b9375c298feb41cede3b6e53",
+     "raw": false
+    }
+   ],
+   "domain": "Old effect and descendants, fresh pooled allocation, numeric script and live update. Uses reference terminal thread and lock operations. Pool exhaustion and full game activation scheduling outside scope."
+  },
+  "0x4184a0": {
+   "body": 349,
+   "span": 352,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "c8df516ffd613c9e91a5125ed3714aed5b0a5bda6b45b6ffc8abf727f5931324",
+   "body_sha256": "ac311ce39c57bc64e86d94f54223ad509986531b0b4ea44626521ffe4733e804",
+   "symbol": "?f_4184a0@ClockExtension160@@QAEHXZ",
+   "pdb_length": 349,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     160,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     168,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xdb80",
+     "digest": "87c81efbc98e916cd7124a2a80d1835d169d263c263ba1291de533832b624d07",
+     "raw": false
+    },
+    {
+     "rva": "0xded0",
+     "digest": "93c04a20570ca98c901fdea9388390281f5342ed1aa8cbc5a2d46ecabafcb39e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xdb80",
+     "digest": "87c81efbc98e916cd7124a2a80d1835d169d263c263ba1291de533832b624d07",
+     "raw": false
+    },
+    {
+     "rva": "0x35f0",
+     "digest": "c33627fe7f401f52bcfa8bdaf5624feb5e4a73702e942e7bcf608969e716b1a8",
+     "raw": false
+    }
+   ],
+   "domain": "Old effect and descendants, fresh pooled allocation, numeric script and live update. Uses reference terminal thread and lock operations. Pool exhaustion and full game activation scheduling outside scope."
+  },
+  "0x419360": {
+   "body": 356,
+   "span": 368,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "22aa2a431eb43a28f67463022a47828f14e38982c6981118a0dc039113f873cf",
+   "body_sha256": "33ef6e7f44c69530660f6f8139e469686cee46df4c3c673de0d2363dbf0b70ae",
+   "symbol": "?f_419360@ClockExtension160@@QAEHXZ",
+   "pdb_length": 356,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     167,
+     "abs32",
+     "0x5aa32c",
+     "__real@41f00000",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xdce0",
+     "digest": "b0d62dd1313cd54d542fa8169dd3c08d461cf8bf3287dbd590623b0195c4b5ba",
+     "raw": false
+    },
+    {
+     "rva": "0xe030",
+     "digest": "a8ea39e56168ca97a402fddfdccdd22b1bba504026477c988172554378768b60",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xdce0",
+     "digest": "b0d62dd1313cd54d542fa8169dd3c08d461cf8bf3287dbd590623b0195c4b5ba",
+     "raw": false
+    },
+    {
+     "rva": "0x3480",
+     "digest": "31a529538c187f4b6377faa673a3f8142ff6cfc04a71c5b732ad562c4b622e99",
+     "raw": false
+    }
+   ],
+   "domain": "Old effect and descendants, fresh pooled allocation, numeric script and live update. Uses reference terminal thread and lock operations. Pool exhaustion and full game activation scheduling outside scope."
+  },
+  "0x41b920": {
+   "body": 349,
+   "span": 352,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "c018b8f998e48211ff196c82a38ccdf4eba53207f564eeee04b36f0d46a6c01d",
+   "body_sha256": "9f28bc8b8bb211b2a13b07710a0a0d31ab3e99c73c6ba6c46fc0400d6a55fab9",
+   "symbol": "?f_41b920@ClockExtension160@@QAEHXZ",
+   "pdb_length": 349,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     160,
+     "abs32",
+     "0x5aa350",
+     "__real@42400000",
+     0
+    ],
+    [
+     168,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xde50",
+     "digest": "193627d6b37a07a0309f37ed2bd0bbfbecc7ced30824a981d4f4e6af1dd7e0ed",
+     "raw": false
+    },
+    {
+     "rva": "0xe1a0",
+     "digest": "5269896e2a4373e3ddd61d33fa7b20ee2137a6046de748b36d5f83985cef491b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xde50",
+     "digest": "193627d6b37a07a0309f37ed2bd0bbfbecc7ced30824a981d4f4e6af1dd7e0ed",
+     "raw": false
+    },
+    {
+     "rva": "0x7370",
+     "digest": "80a1266e5356a5b11c7abef6fbc8ee1caf981e26dee30d94960b662d1eb0dddc",
+     "raw": false
+    }
+   ],
+   "domain": "Old effect and descendants, fresh pooled allocation, numeric script and live update. Uses reference terminal thread and lock operations. Pool exhaustion and full game activation scheduling outside scope."
+  }
+ }
+}

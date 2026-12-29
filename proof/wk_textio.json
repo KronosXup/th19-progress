@@ -1,0 +1,142 @@
+{
+ "module": "wk_textio",
+ "report": "wk_textio-1",
+ "ordinary": "portable-wk_textio",
+ "source_sha256": "10c94c8dd134499445f582f02ff129dbbe81b1e0724fd857287e0878db4652cb",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 7776,
+  "length": 192,
+  "symbol": 236,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 7776,
+  "length": 192,
+  "symbol": 236,
+  "wrong_pdb": 1
+ },
+ "test": "wk_textio_suite",
+ "observed": {
+  "cases": 114560,
+  "invocations": 343680,
+  "failures": 0,
+  "roots": 66
+ },
+ "entries": {
+  "0x4409c0": {
+   "body": 71,
+   "span": 80,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "a3d47f8693b9bbc775073038fa68f7d666970926af1b1c1121a9f4bb5e5e2e95",
+   "body_sha256": "96c0163a637da52e761db6f0f068bbda38f41b9e229b0db0e3bae8592848d6d7",
+   "symbol": "?f_4409c0@Writer@serialize807@@QAE_NE_N@Z",
+   "pdb_length": 71,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x2bc0",
+     "digest": "a3d47f8693b9bbc775073038fa68f7d666970926af1b1c1121a9f4bb5e5e2e95",
+     "raw": true
+    },
+    {
+     "rva": "0x2f10",
+     "digest": "a3d47f8693b9bbc775073038fa68f7d666970926af1b1c1121a9f4bb5e5e2e95",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2bc0",
+     "digest": "a3d47f8693b9bbc775073038fa68f7d666970926af1b1c1121a9f4bb5e5e2e95",
+     "raw": true
+    },
+    {
+     "rva": "0x1570",
+     "digest": "a3d47f8693b9bbc775073038fa68f7d666970926af1b1c1121a9f4bb5e5e2e95",
+     "raw": true
+    }
+   ],
+   "domain": "Capacity sufficient. Low byte of marker, recursive prefix, low return byte."
+  },
+  "0x441d10": {
+   "body": 93,
+   "span": 96,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "99a999f937a7031bbb372007b01cb2a36672ff774bcbb4435b851da1de5e66c5",
+   "body_sha256": "af428601ae6470296753765904b2c49794dd6ac6fab232c535621deceb6b69df",
+   "symbol": "?f_441d10@@YAIPBDI@Z",
+   "pdb_length": 93,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x27b0",
+     "digest": "99a999f937a7031bbb372007b01cb2a36672ff774bcbb4435b851da1de5e66c5",
+     "raw": true
+    },
+    {
+     "rva": "0x2b00",
+     "digest": "99a999f937a7031bbb372007b01cb2a36672ff774bcbb4435b851da1de5e66c5",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x27b0",
+     "digest": "99a999f937a7031bbb372007b01cb2a36672ff774bcbb4435b851da1de5e66c5",
+     "raw": true
+    },
+    {
+     "rva": "0x1510",
+     "digest": "99a999f937a7031bbb372007b01cb2a36672ff774bcbb4435b851da1de5e66c5",
+     "raw": true
+    }
+   ],
+   "domain": "Explicit byte length. Includes NUL. Stops before an invalid lead. Counts 3- and 4-byte prefixes as two units, without continuation validation."
+  },
+  "0x441d70": {
+   "body": 90,
+   "span": 96,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "cff631d7af90c4d94c4894de4ba1072b4413f7c4542299f9cd872eaa1cafd56b",
+   "body_sha256": "7adda48992718fc57d9040617b6feaa662d77a7fd9e08d5bd10d4d787778ae3b",
+   "symbol": "?f_441d70@@YAIPBDI@Z",
+   "pdb_length": 90,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x2810",
+     "digest": "cff631d7af90c4d94c4894de4ba1072b4413f7c4542299f9cd872eaa1cafd56b",
+     "raw": true
+    },
+    {
+     "rva": "0x2b60",
+     "digest": "cff631d7af90c4d94c4894de4ba1072b4413f7c4542299f9cd872eaa1cafd56b",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2810",
+     "digest": "cff631d7af90c4d94c4894de4ba1072b4413f7c4542299f9cd872eaa1cafd56b",
+     "raw": true
+    },
+    {
+     "rva": "0x2060",
+     "digest": "cff631d7af90c4d94c4894de4ba1072b4413f7c4542299f9cd872eaa1cafd56b",
+     "raw": true
+    }
+   ],
+   "domain": "Explicit byte length. Includes NUL, counts the final iteration even for a bad lead."
+  }
+ }
+}

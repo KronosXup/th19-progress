@@ -1,0 +1,116 @@
+{
+ "module": "graze",
+ "report": "graze-1",
+ "ordinary": "portable-graze",
+ "source_sha256": "c39782b64442e014287f4a97d27506435f41b4591ccacaaa17f729015c52e2b6",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 13728,
+  "length": 108,
+  "symbol": 566,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 13728,
+  "length": 108,
+  "symbol": 566,
+  "wrong_pdb": 1
+ },
+ "test": "feedback_suite",
+ "observed": {
+  "cases": 131072,
+  "invocations": 393216,
+  "failures": 0,
+  "roots": 32
+ },
+ "entries": {
+  "0x549fb0": {
+   "body": 259,
+   "span": 272,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "34a56d9f76c92c87c071e9558f44a25d2096507214cc006e7824bb02681d1762",
+   "body_sha256": "0b1c2764ac1f1d29587ccd4988f91187483abb9a4bbeb735d481c099847bd503",
+   "symbol": "?f_549fb0@Player@@QAEXPBUVec@@I@Z",
+   "pdb_length": 259,
+   "fields": [
+    [
+     76,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     127,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     210,
+     "rel32",
+     "0x521c60",
+     "?f_521c60@RewardPool@@QAEXPBUVec@@@Z",
+     0
+    ],
+    [
+     219,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     227,
+     "abs32",
+     "0x5aa478",
+     "__real@447a0000",
+     0
+    ],
+    [
+     235,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     247,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x4a50",
+     "digest": "17e796a70495fe696649722956b00dd9e57b16d53d62042ec0aa66485910c213",
+     "raw": false
+    },
+    {
+     "rva": "0x4da0",
+     "digest": "1fa56663d649fbb0878c279d8356e4e6047f76a6891d5cedcb4599075f10b13e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4a50",
+     "digest": "17e796a70495fe696649722956b00dd9e57b16d53d62042ec0aa66485910c213",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "d5ebbfd740eb40e34fe9739af71ca1d9c307121f2c8a0d70c0f9dea058227385",
+     "raw": false
+    }
+   ],
+   "domain": "valid effect queue, bounded score, no available special-item slot when triggered; no multithreaded tests"
+  }
+ }
+}

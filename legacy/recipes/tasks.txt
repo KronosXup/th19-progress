@@ -1,0 +1,71 @@
+    wine /compiler/cl.exe /nologo /WX /c /std:c11 /DNDEBUG /MT /O2 /Oy- /Gy /GS /Zl /Z7 /Fogs_cookie.obj Z:\\source\\gs_cookie.c
+    wine /compiler/cl.exe /nologo /WX /c /std:c++20 /DNDEBUG /MT /Zc:inline /IZ:\\inc /IZ:\\ucrt /O2 /Oy- /Gy /GS /GR /EHsc /Zl /Z7 /Fostandins.obj Z:\\source\\standins.cpp
+    wine /compiler/cl.exe /nologo /WX /c /std:c++20 /DNDEBUG /MT /Zc:inline /IZ:\\inc /IZ:\\ucrt /O2 /Oy- /Gy /GS /GR /EHsc /Zl /Z7 /Folink.obj Z:\\source\\link.cpp
+    wine /compiler/cl.exe /nologo /WX /c /std:c++20 /DNDEBUG /MT /Zc:inline /IZ:\\inc /IZ:\\ucrt /O2 /Oy- /Gy /GS /GR /EHsc /Zl /Z7 /GL /Ob1 /FAcs /Fagroup.asm /fp:strict /Fogroup.obj Z:\\source\\group.cpp
+    case "$1" in
+      A) base=0x600000; set -- group.obj link.obj standins.obj ;;
+      B) base=0x800000
+         printf "%s\n" enter leave raise_error _ltod3 "??3@YAXPAX@Z" "??2@YAPAXI@Z" "??3@YAXPAXI@Z" \
+           "?prepare@Service@@QAEXXZ" "?finish@Service@@QAEXXZ" \
+           "?f_4d73e0@Manager@@QAEXXZ" "?reset@Neighbor@@QAEXXZ" \
+           "?f_4d6a50@Manager@@QAEXPAUTask@@@Z" "?f_4d5b00@Manager@@QAEXPAUTask@@@Z" \
+           "?f_4d5960@Chain@@YAPAUTask@@HP6AHPAX@Z0@Z" "?f_4d5930@Chain@@YAPAUTask@@HP6AHPAX@Z0@Z" \
+           "?unlink@ChainLink@@QAEXXZ" "?do_allocate@debug_memory_resource@@UAEPAXII@Z" \
+           "?f_4d71a0@Chain@@YAHXZ" "?f_4d6a20@Chain@@YAPAUTask@@HP6AHPAX@Z0@Z" \
+           "?f_4d7000@Manager@@QAEHXZ" "?f_4d69f0@Chain@@YAPAUTask@@HP6AHPAX@Z0@Z" \
+           "?f_4d5c70@Chain@@YGHPAUTask@@H@Z" "?f_4d5bb0@Chain@@YGHPAUTask@@H@Z" \
+           "?f_4d5a60@Chain@@YGPAUTask@@P6AHPAX@Z@Z" "?f_4d5990@Manager@@QAEXPAUTask@@@Z" > layout.txt
+         set -- /order:@layout.txt standins.obj link.obj group.obj ;;
+    esac
+    if test -f /source/stdframe.cpp; then
+        wine /compiler/cl.exe /nologo /WX /c /std:c++20 /DNDEBUG /MT /Zc:inline /IZ:\\inc /IZ:\\ucrt /O2 /Oy- /Gy /GS /GR /EHsc /Zl /Z7 /GL /Ob3 /FAcs /Fastdframe.asm /fp:strict /Fostdframe.obj Z:\\source\\stdframe.cpp
+        wine /compiler/cl.exe /nologo /WX /c /std:c++20 /DNDEBUG /MT /Zc:inline /IZ:\\inc /IZ:\\ucrt /O2 /Oy- /Gy /GS /GR /EHsc /Zl /Z7 /Fostdstub.obj Z:\\source\\stdstub.cpp
+        case "$base" in
+          0x600000) set -- "$@" stdframe.obj stdstub.obj ;;
+          0x800000) set -- "$@" stdstub.obj stdframe.obj ;;
+        esac
+    fi
+    printf "%s\n" "LIBRARY KERNEL32.dll" "EXPORTS" "QueryPerformanceCounter@4" "CloseHandle@4" "GetCurrentThreadId@0" "WaitForSingleObjectEx@12" > clock-kernel.def
+    if test -f /source/devices.cpp; then
+        wine /compiler/cl.exe /nologo /WX /c /std:c++20 /DNDEBUG /MT /Zc:inline /IZ:\\inc /IZ:\\ucrt /O2 /Oy- /Gy /GS /GR /EHsc /Zl /Z7 /GL /Ob1 /fp:strict /FAcs /Fadevices.asm /Fodevices.obj Z:\\source\\devices.cpp
+        printf "%s\n" "LIBRARY winmm.dll" "EXPORTS" "timeGetTime@0" "joyGetPosEx@8" "joyGetDevCapsW@12" >winmm.def
+        /usr/bin/llvm-dlltool -m i386 -k -d winmm.def -l winmm.lib
+        printf "%s\n" "LIBRARY user32.dll" "EXPORTS" "SetKeyboardState@4" "GetKeyboardState@4" >user32.def
+        /usr/bin/llvm-dlltool -m i386 -k -d user32.def -l user32.lib
+        printf "%s\n" "LIBRARY ole32.dll" "EXPORTS" "CoInitialize@4" "CoCreateInstance@20" "CoUninitialize@0" "CoSetProxyBlanket@32" >ole32.def
+        /usr/bin/llvm-dlltool -m i386 -k -d ole32.def -l ole32.lib
+        printf "%s\n" "LIBRARY oleaut32.dll" "EXPORTS" "SysAllocString@4" "SysFreeString@4" "VariantInit@4" >oleaut32.def
+        /usr/bin/llvm-dlltool -m i386 -k -d oleaut32.def -l oleaut32.lib
+        printf "%s\n" "LIBRARY dinput8.dll" "EXPORTS" "DirectInput8Create@20" >dinput8.def
+        /usr/bin/llvm-dlltool -m i386 -k -d dinput8.def -l dinput8.lib
+        printf "%s\n" "LIBRARY xinput1_4.dll" "EXPORTS" "XInputGetState@8 @2 NONAME" >xinput1_4.def
+        /usr/bin/llvm-dlltool -m i386 -k -d xinput1_4.def -l xinput1_4.lib
+        case "$base" in
+          0x600000) set -- "$@" devices.obj user32.lib ole32.lib oleaut32.lib dinput8.lib xinput1_4.lib ;;
+          0x800000)
+            printf "%s\n" "?menu_buttons@Platform@@YAIXZ" "?poll@Platform@@YIIH@Z" "?update@Input@@QAEXXZ" >> layout.txt
+            printf "%s\n" \
+              "?clear_keys@@YAXXZ" "?probe_joysticks@@YAHXZ" "?is_xinput_device@@YIHPBUGuid@@@Z" \
+              "?init_direct_input@@YIHPAUController@@@Z" "?configure_joystick@Slot@@QAEXHH@Z" "?attach_device@@YGHPBUDeviceInstance@@PAX@Z" \
+              "?set_axis_range@@YGHPBUAxisInfo@@PAX@Z" "?enumerate_pads@@YIHPAUController@@@Z" "?start_manager@@YIHPAUController@@@Z" \
+              "??1Controller@@UAE@XZ" "?create_manager@@YAPAUController@@XZ" "?destroy_manager@@YAXXZ" \
+              "?refresh_devices@@YIHPAUController@@@Z" "?release_devices@@YIHPAUController@@@Z" "?sample_frame@@YAHXZ" \
+              "?task_callback@@YAHPAX@Z" "?key_name@@YIPBDHH@Z" "?map_key@@YAIPAIFIPBC@Z" \
+              "?poll_slot@@YIIPAUSlot@@@Z" "?map_button@@YAXPAIEII@Z" "?use_live@@YAXXZ" \
+              "?use_backup@@YAXH@Z" "?submit_pair@PairStep@@QAEXII@Z" "?reset@Input@@QAEPAU1@XZ" \
+              "??_GController@@UAEPAXI@Z" "??0Controller@@QAE@XZ" >> layout.txt
+            printf "%s\n" \
+              "?repeatKeyboard@TextEntry@InputTools@@QAEXXZ" "?capture@InputTools@@YAHXZ" "?repeatB@InputTools@@YIHPAXI@Z" \
+              "?edgeB@InputTools@@YIIPAXI@Z" "?readKeyboard@InputTools@@YAHXZ" "?record@Clip@InputTools@@QAEHXZ" \
+              "?play@Clip@InputTools@@QAEHXZ" "?recordCallback@InputTools@@YAHPAUClip@1@@Z" "?playCallback@InputTools@@YAHPAUClip@1@@Z" \
+              "?bind@KeyEditor@InputTools@@QAEXHH@Z" "?copyBindings@InputTools@@YIXPAUBindings@@PBU2@@Z" "?arrange@InputTools@@YAXXZ" \
+              "?repeatA@InputTools@@YIHPAXI@Z" "?edgeA@InputTools@@YIIPAXI@Z" "?updateLow@InputTools@@YIXPAUInput@@@Z" >> layout.txt
+            set -- "$@" devices.obj user32.lib ole32.lib oleaut32.lib dinput8.lib xinput1_4.lib ;;
+        esac
+    else
+        printf "%s\n" "LIBRARY WINMM.dll" "EXPORTS" "timeGetTime@0" > clock-mm.def
+    fi
+    /usr/bin/llvm-dlltool -m i386 -k -d clock-kernel.def -l kernel32.lib
+    if ! test -f winmm.lib; then /usr/bin/llvm-dlltool -m i386 -k -d clock-mm.def -l winmm.lib; fi
+    wine /compiler/link.exe /nologo /wx /dll /noentry /nodefaultlib /opt:noref,noicf \
+      /incremental:no /ltcg /debug:full /base:"$base" /pdb:group.pdb /map:group.map /out:group.dll "$@" gs_cookie.obj kernel32.lib winmm.lib Z:\\source\\ftol3.obj

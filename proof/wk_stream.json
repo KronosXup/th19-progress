@@ -1,0 +1,234 @@
+{
+ "module": "wk_stream",
+ "report": "wk_stream-1",
+ "ordinary": "portable-wk_stream",
+ "source_sha256": "3647ec161305b0079d60df94d9419bf114bbcd320d033c42e9503053454da64c",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 3712,
+  "length": 196,
+  "symbol": 34,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 3712,
+  "length": 196,
+  "symbol": 34,
+  "wrong_pdb": 1
+ },
+ "test": "wk_stream_suite",
+ "observed": {
+  "cases": 192512,
+  "invocations": 577536,
+  "failures": 0,
+  "roots": 50
+ },
+ "entries": {
+  "0x43e9b0": {
+   "body": 26,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "6178c453762d16a028d986c770d424890ee164a402e201eef6c02d3c96528f8c",
+   "body_sha256": "382980200c78d7b752d0a9a64266fed856454ea8601d664a09c5ed979040c5d1",
+   "symbol": "?f_43e9b0@Writer@serialize807@@QAE_NEH@Z",
+   "pdb_length": 26,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x18d0",
+     "digest": "6178c453762d16a028d986c770d424890ee164a402e201eef6c02d3c96528f8c",
+     "raw": true
+    },
+    {
+     "rva": "0x1c20",
+     "digest": "6178c453762d16a028d986c770d424890ee164a402e201eef6c02d3c96528f8c",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x18d0",
+     "digest": "6178c453762d16a028d986c770d424890ee164a402e201eef6c02d3c96528f8c",
+     "raw": true
+    },
+    {
+     "rva": "0x1380",
+     "digest": "6178c453762d16a028d986c770d424890ee164a402e201eef6c02d3c96528f8c",
+     "raw": true
+    }
+   ],
+   "domain": "Valid writer with reserved capacity. Checked two call sites in 49CC70. No allocation or full file output."
+  },
+  "0x43f240": {
+   "body": 49,
+   "span": 64,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "b872f33a9771a35c00e324eafbc50b19a1177da5e4316bb1b414086df33152a2",
+   "body_sha256": "bb291a92c690c012291d9cb3e68500db04308cc575cbf6f908c30651ebbfae0c",
+   "symbol": "?f_43f240@Writer@serialize807@@QAEIEE@Z",
+   "pdb_length": 49,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x17e0",
+     "digest": "b872f33a9771a35c00e324eafbc50b19a1177da5e4316bb1b414086df33152a2",
+     "raw": true
+    },
+    {
+     "rva": "0x1b30",
+     "digest": "b872f33a9771a35c00e324eafbc50b19a1177da5e4316bb1b414086df33152a2",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x17e0",
+     "digest": "b872f33a9771a35c00e324eafbc50b19a1177da5e4316bb1b414086df33152a2",
+     "raw": true
+    },
+    {
+     "rva": "0x1340",
+     "digest": "b872f33a9771a35c00e324eafbc50b19a1177da5e4316bb1b414086df33152a2",
+     "raw": true
+    }
+   ],
+   "domain": "All 256 marker bytes, zero values and primitive payloads. 43FA10 uses rank zero and inline or external storage. No array dispatch."
+  },
+  "0x43f280": {
+   "body": 39,
+   "span": 48,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "2b89be587f0b61244f9ac0d31cfb1f8d918a1bef27cce191a50da197b515724f",
+   "body_sha256": "00c12a1d106a501995ddd0d02e659c570970a9428aa59e24069994c107e9c74b",
+   "symbol": "?f_43f280@Writer@serialize807@@QAEIGE@Z",
+   "pdb_length": 39,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x1820",
+     "digest": "2b89be587f0b61244f9ac0d31cfb1f8d918a1bef27cce191a50da197b515724f",
+     "raw": true
+    },
+    {
+     "rva": "0x1b70",
+     "digest": "2b89be587f0b61244f9ac0d31cfb1f8d918a1bef27cce191a50da197b515724f",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1820",
+     "digest": "2b89be587f0b61244f9ac0d31cfb1f8d918a1bef27cce191a50da197b515724f",
+     "raw": true
+    },
+    {
+     "rva": "0x1040",
+     "digest": "2b89be587f0b61244f9ac0d31cfb1f8d918a1bef27cce191a50da197b515724f",
+     "raw": true
+    }
+   ],
+   "domain": "All 256 marker bytes, zero values and primitive payloads. 43FA10 uses rank zero and inline or external storage. No array dispatch."
+  },
+  "0x43f340": {
+   "body": 50,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "8c4374ff97f0ba4371ea4ca510db08409473f03f008a7ba6e0905dfa00ec5781",
+   "body_sha256": "6caf2bb278629ce48a750155e4b4dddc412317c396be29fc52ae4b3b6c5021a6",
+   "symbol": "?f_43f340@Writer@serialize807@@QAEIME@Z",
+   "pdb_length": 50,
+   "fields": [
+    [
+     11,
+     "abs32",
+     "0x5aa1c0",
+     "_serializer_zero_float",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x1850",
+     "digest": "1c6d1139d4e31c76141360937e2d6333161759c88161c87baa0272401eabd342",
+     "raw": false
+    },
+    {
+     "rva": "0x1ba0",
+     "digest": "912ff133d4ce213af613bd166a8e6e35003224fa146e1b6ab596baf55a128aa8",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1850",
+     "digest": "1c6d1139d4e31c76141360937e2d6333161759c88161c87baa0272401eabd342",
+     "raw": false
+    },
+    {
+     "rva": "0x1300",
+     "digest": "912ff133d4ce213af613bd166a8e6e35003224fa146e1b6ab596baf55a128aa8",
+     "raw": false
+    }
+   ],
+   "domain": "All 256 marker bytes, zero values and primitive payloads. 43FA10 uses rank zero and inline or external storage. No array dispatch."
+  },
+  "0x43f380": {
+   "body": 51,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "1eef04d1c20ac207bc5397d23fb86cd96d1de34dc8c3177cac36568df05e989f",
+   "body_sha256": "30fcb661d3bd3ccd34e37219f0433b6b9abf241d06928e5fbe57d924bb0a89b3",
+   "symbol": "?f_43f380@Writer@serialize807@@QAEINE@Z",
+   "pdb_length": 51,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5aa1c8",
+     "_serializer_zero_double",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x1890",
+     "digest": "90a4c94a72b26d4d969124c74e491c0d2a778c621812ffd6a02f6ea74fc24fe3",
+     "raw": false
+    },
+    {
+     "rva": "0x1be0",
+     "digest": "49ba900791758beee3ab69cebb9f86cad3365cae04d974811f856ee26778f7d0",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1890",
+     "digest": "90a4c94a72b26d4d969124c74e491c0d2a778c621812ffd6a02f6ea74fc24fe3",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "49ba900791758beee3ab69cebb9f86cad3365cae04d974811f856ee26778f7d0",
+     "raw": false
+    }
+   ],
+   "domain": "All 256 marker bytes, zero values and primitive payloads. 43FA10 uses rank zero and inline or external storage. No array dispatch."
+  }
+ }
+}

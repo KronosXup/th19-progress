@@ -1,0 +1,463 @@
+{
+ "module": "awards",
+ "report": "awards-1",
+ "ordinary": "portable-awards",
+ "source_sha256": "e854a260ee9550011dc73d0722d50fe19f39dcbfc0280cd301bfb2e7da0d6227",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 4768,
+  "length": 144,
+  "symbol": 114,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 4768,
+  "length": 144,
+  "symbol": 114,
+  "wrong_pdb": 1
+ },
+ "test": "awards_suite",
+ "observed": {
+  "cases": 126976,
+  "invocations": 380928,
+  "failures": 0,
+  "roots": 37
+ },
+ "entries": {
+  "0x42fb80": {
+   "body": 195,
+   "span": 208,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "9ebb108293444eab2c1cc59a19c8512921f6110a5eb3cbefd439a27d88d44103",
+   "body_sha256": "08aa799b07e5b49b52ffc410048788473439e9d3e4112c5741eebcd0b716e7a6",
+   "symbol": "?f_42fb80@MatchScore@@QAEMXZ",
+   "pdb_length": 195,
+   "fields": [
+    [
+     61,
+     "abs32",
+     "0x5a7320",
+     "__real@3f000000",
+     0
+    ],
+    [
+     117,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     173,
+     "abs32",
+     "0x5aa258",
+     "__real@3f99999a",
+     0
+    ],
+    [
+     186,
+     "abs32",
+     "0x5aa268",
+     "__real@3fc00000",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1970",
+     "digest": "4b2203d6ba03aa3a6b8abe046052cb23dada30dd6813f755e7bf448a805a70b7",
+     "raw": false
+    },
+    {
+     "rva": "0x1cc0",
+     "digest": "a808e84ff450ab5d08320d5ebd3ea618e70bc9f28150213a76c88b80a6cf1c58",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1970",
+     "digest": "976dd09073e9a1c4f4390f28bbe2d0211c3bc00f65c43cb837a89cd657259dbf",
+     "raw": false
+    },
+    {
+     "rva": "0x1690",
+     "digest": "d7b93e5d019663b5e19f7a99db8c69b41e8010682be17eaf577115b32d4561b9",
+     "raw": false
+    }
+   ],
+   "domain": "Global and separate receiver with clamped levels 0..99999. Return in XMM0."
+  },
+  "0x42fc50": {
+   "body": 30,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "ae1e08624d543638af20c0357288f1ce33f7cf2fba37ccdf181d2231e96b9688",
+   "body_sha256": "e3ddc051ab8c50d75b8640a72e99118edaa4e9ebce0f0f6a93c399579dfb0674",
+   "symbol": "?f_42fc50@Enemy@@QAEHXZ",
+   "pdb_length": 30,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1270",
+     "digest": "ae1e08624d543638af20c0357288f1ce33f7cf2fba37ccdf181d2231e96b9688",
+     "raw": true
+    },
+    {
+     "rva": "0x15c0",
+     "digest": "ae1e08624d543638af20c0357288f1ce33f7cf2fba37ccdf181d2231e96b9688",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1270",
+     "digest": "ae1e08624d543638af20c0357288f1ce33f7cf2fba37ccdf181d2231e96b9688",
+     "raw": true
+    },
+    {
+     "rva": "0x12b0",
+     "digest": "ae1e08624d543638af20c0357288f1ce33f7cf2fba37ccdf181d2231e96b9688",
+     "raw": true
+    }
+   ],
+   "domain": "Policy and status flags of the complete enemy descriptor."
+  },
+  "0x42fc70": {
+   "body": 103,
+   "span": 112,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "295c5ca081241e04c832764a008efa4edd0aaa919773807bc73c7f57095cd6b5",
+   "body_sha256": "2a9cbde3d7c6e2acb0e54be94523aa59821afa2875e5f07cfd05b9667f538642",
+   "symbol": "?f_42fc70@Power@@QAEHXZ",
+   "pdb_length": 103,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1aa0",
+     "digest": "295c5ca081241e04c832764a008efa4edd0aaa919773807bc73c7f57095cd6b5",
+     "raw": true
+    },
+    {
+     "rva": "0x1df0",
+     "digest": "295c5ca081241e04c832764a008efa4edd0aaa919773807bc73c7f57095cd6b5",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1aa0",
+     "digest": "295c5ca081241e04c832764a008efa4edd0aaa919773807bc73c7f57095cd6b5",
+     "raw": true
+    },
+    {
+     "rva": "0x1620",
+     "digest": "295c5ca081241e04c832764a008efa4edd0aaa919773807bc73c7f57095cd6b5",
+     "raw": true
+    }
+   ],
+   "domain": "Clamp power and step in place, then signed division with step 100..400."
+  },
+  "0x548bc0": {
+   "body": 148,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "10de00ea16439170e215d5099aeaa88e08eae4c3a7730e7194e20ed8ebb795b7",
+   "body_sha256": "89fe66faa0798bb4c15e920cd60c333a6c906a774ecbaaa0b31a573c1dbbc1e0",
+   "symbol": "?f_548bc0@AwardGauge@@QAEXHPBUVec@@@Z",
+   "pdb_length": 148,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x62b0c0",
+     "_score",
+     0
+    ],
+    [
+     12,
+     "rel32",
+     "0x42fb80",
+     "?f_42fb80@MatchScore@@QAEMXZ",
+     0
+    ],
+    [
+     90,
+     "abs32",
+     "0x62b254",
+     "_score",
+     404
+    ],
+    [
+     96,
+     "abs32",
+     "0x62b254",
+     "_score",
+     404
+    ],
+    [
+     117,
+     "abs32",
+     "0x62b254",
+     "_score",
+     404
+    ],
+    [
+     132,
+     "abs32",
+     "0x5d1ad0",
+     "_sides",
+     112
+    ],
+    [
+     139,
+     "rel32",
+     "0x40b500",
+     "?f_40b500@SideState@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1b40",
+     "digest": "4d8e25f6a8746f233e3befc96afc2d473a1cac718dba3c6a0a4e6500cc741c03",
+     "raw": false
+    },
+    {
+     "rva": "0x1e90",
+     "digest": "d060293ece852d974cadb33df8603c61c6127faacb1a1f002a5838d1f158e067",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1b40",
+     "digest": "b3628038588e3f7a512e2ab32cb68e3805507f84dc414e039be609e841fee068",
+     "raw": false
+    },
+    {
+     "rva": "0x10f0",
+     "digest": "b5159f07b585ea27d0e629b2b281c54f002567aacebe84290489185515205741",
+     "raw": false
+    }
+   ],
+   "domain": "Original multiplier, cap and both side lookups. Inputs from the numeric test domain, signed intermediate product wraps to 32 bits, conversion to int has finite range."
+  },
+  "0x548c60": {
+   "body": 148,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "8b0a6b422ab895551d336a3b0aaf9b53f771088e474200708257e23326b002ab",
+   "body_sha256": "123ad4d318de05b62a2637c1c4eddf13afc4d8a130c9e42b2157a3e05da21965",
+   "symbol": "?f_548c60@AwardGauge@@QAEXHPBUVec@@@Z",
+   "pdb_length": 148,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x62b0c0",
+     "_score",
+     0
+    ],
+    [
+     12,
+     "rel32",
+     "0x42fb80",
+     "?f_42fb80@MatchScore@@QAEMXZ",
+     0
+    ],
+    [
+     90,
+     "abs32",
+     "0x62b254",
+     "_score",
+     404
+    ],
+    [
+     96,
+     "abs32",
+     "0x62b254",
+     "_score",
+     404
+    ],
+    [
+     117,
+     "abs32",
+     "0x62b254",
+     "_score",
+     404
+    ],
+    [
+     132,
+     "abs32",
+     "0x5d1ad0",
+     "_sides",
+     112
+    ],
+    [
+     139,
+     "rel32",
+     "0x40b500",
+     "?f_40b500@SideState@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1be0",
+     "digest": "b52a03089b1dca9f7780df56416eaf4f3393fba85e212c77c837708466802bac",
+     "raw": false
+    },
+    {
+     "rva": "0x1f30",
+     "digest": "3719f1a10466d60523bbf9cdd292959866857284dc7b69e025c7a0fa23bc412e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1be0",
+     "digest": "874a437094f9843a36e3dad4e9961270b19d10951371be9edf090577f082e6a0",
+     "raw": false
+    },
+    {
+     "rva": "0x1470",
+     "digest": "bd0ae68348aae12bf88b26569ceeab89f1f7bfb73dc09307eb13a92c8e378cfc",
+     "raw": false
+    }
+   ],
+   "domain": "Original multiplier, cap and both side lookups. Inputs from the numeric test domain, signed intermediate product wraps to 32 bits, conversion to int has finite range."
+  },
+  "0x548d00": {
+   "body": 226,
+   "span": 240,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "d345841b9073811d473e4e94c68d9db97dabd34c9a043603f3e822a20641966e",
+   "body_sha256": "4aa02561b68586ea57bed1181215d96e3503940a0f9a891fd44ab08859d459e6",
+   "symbol": "?f_548d00@AwardGauge@@QAEXHPBUVec@@@Z",
+   "pdb_length": 226,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x62b260",
+     "_score",
+     416
+    ],
+    [
+     13,
+     "abs32",
+     "0x62b260",
+     "_score",
+     416
+    ],
+    [
+     31,
+     "abs32",
+     "0x62b268",
+     "_score",
+     424
+    ],
+    [
+     52,
+     "abs32",
+     "0x62b0c0",
+     "_score",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x62b260",
+     "_score",
+     416
+    ],
+    [
+     68,
+     "rel32",
+     "0x42fb80",
+     "?f_42fb80@MatchScore@@QAEMXZ",
+     0
+    ],
+    [
+     161,
+     "abs32",
+     "0x62b254",
+     "_score",
+     404
+    ],
+    [
+     167,
+     "abs32",
+     "0x62b254",
+     "_score",
+     404
+    ],
+    [
+     191,
+     "abs32",
+     "0x62b254",
+     "_score",
+     404
+    ],
+    [
+     206,
+     "abs32",
+     "0x5d1ad0",
+     "_sides",
+     112
+    ],
+    [
+     213,
+     "rel32",
+     "0x40b500",
+     "?f_40b500@SideState@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1c80",
+     "digest": "4deb20b8146dd09b9c7fb6efe2b7547fa8a37cec8a0b445106703ddb43af5b92",
+     "raw": false
+    },
+    {
+     "rva": "0x1fd0",
+     "digest": "47fddec046b4dfbf643340a1b52c7bc4cffa4aeca9734c6816363ed3a236a998",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1c80",
+     "digest": "e089b8685fe7589fc6aa4e8bc7db312f9396ab108d2870e662edd9d8030379fb",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "5f368354ef2efeb404007975f9778a9a4407817f2f18d9e6d28ca12cf71a669d",
+     "raw": false
+    }
+   ],
+   "domain": "Original multiplier, cap and both side lookups. Inputs from the numeric test domain, signed intermediate product wraps to 32 bits, conversion to int has finite range."
+  }
+ }
+}

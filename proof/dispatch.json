@@ -1,0 +1,215 @@
+{
+ "module": "dispatch",
+ "report": "dispatch-1",
+ "ordinary": "portable-dispatch",
+ "source_sha256": "da6cd96f1f3611dd245f2c5dfbeae958eb8fc78e62f5450d492cbd6bd16b0165",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 704,
+  "length": 12,
+  "symbol": 20,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 704,
+  "length": 12,
+  "symbol": 20,
+  "wrong_pdb": 1
+ },
+ "test": "dispatch_probe",
+ "observed": {
+  "cases": 24576,
+  "invocations": 73728,
+  "failures": 0,
+  "roots": 6
+ },
+ "entries": {
+  "0x403fa0": {
+   "body": 60,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "1a646022f552efd1caee7fabe1e7d653c1ad1fc78b0052c0d6f5050ac033bc32",
+   "body_sha256": "b6438ae8fa0406bc432d7d4af16ad5f271b0221a9021f0185babc86ab6660a5f",
+   "symbol": "?f_403fa0@Object@@QAEXH@Z",
+   "pdb_length": 60,
+   "fields": [
+    [
+     19,
+     "abs32",
+     "0x596420",
+     "_actions",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1540",
+     "digest": "9cf89ccf4bb8f23368e39c304bf14b1af61ce6cec6582f0bdb645b6880c203dd",
+     "raw": false
+    },
+    {
+     "rva": "0x1890",
+     "digest": "c20bba8856062003833694ddd60141ab7d54bb2e6eab8ce6cb5d670e6a02b78b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1540",
+     "digest": "9cf89ccf4bb8f23368e39c304bf14b1af61ce6cec6582f0bdb645b6880c203dd",
+     "raw": false
+    },
+    {
+     "rva": "0x1200",
+     "digest": "c20bba8856062003833694ddd60141ab7d54bb2e6eab8ce6cb5d670e6a02b78b",
+     "raw": false
+    }
+   ],
+   "domain": "valid callback vector, inactive object script, no secondary update"
+  },
+  "0x4cb830": {
+   "body": 115,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "8a1e8c232160c7f0286f9719c00831f2705f51abc605b3f078d387b62cfa0ab1",
+   "body_sha256": "0c8a9d9794854bc62445978805e7afc4d9cbac3f56dd392380a668928d60525f",
+   "symbol": "?f_4cb830@Anm@@QAEXUHandle@@H@Z",
+   "pdb_length": 115,
+   "fields": [
+    [
+     5,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     14,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     41,
+     "abs32",
+     "0x596420",
+     "_actions",
+     0
+    ],
+    [
+     84,
+     "abs32",
+     "0x596420",
+     "_actions",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1630",
+     "digest": "f810b6f33a3f69690bdb8fede52e9967252ef7c93f0d6ebed94d19b8f4e34f89",
+     "raw": false
+    },
+    {
+     "rva": "0x1980",
+     "digest": "44e3f6d45c6cc473a1fde4491832fa464f256671e506469534ec482c57ea3c02",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1630",
+     "digest": "f810b6f33a3f69690bdb8fede52e9967252ef7c93f0d6ebed94d19b8f4e34f89",
+     "raw": false
+    },
+    {
+     "rva": "0x1180",
+     "digest": "1d5b4d99fa772ce7198ba5ee91a06a937fad9daa970cbf809c810ee0e25e6e98",
+     "raw": false
+    }
+   ],
+   "domain": "valid callback vector, inactive object script, no secondary update"
+  },
+  "0x4da890": {
+   "body": 149,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "5bb25e59112095ee5f05e060fc402315efa20b6b194d4e636f612db5e682ddc4",
+   "body_sha256": "146af0ca505b601187b8dcdf3f85269bcb10963df883618b5524a6ce936d364f",
+   "symbol": "?f_4da890@@YAHPAUObject@@H@Z",
+   "pdb_length": 149,
+   "fields": [
+    [
+     48,
+     "abs32",
+     "0x596da0",
+     "_speed_slots",
+     0
+    ],
+    [
+     68,
+     "abs32",
+     "0x5aa22c",
+     "__real@3f7d70a4",
+     0
+    ],
+    [
+     78,
+     "abs32",
+     "0x5aa234",
+     "__real@3f8147ae",
+     0
+    ],
+    [
+     95,
+     "abs32",
+     "0x5aa408",
+     "__real@43960000",
+     0
+    ],
+    [
+     129,
+     "abs32",
+     "0x5aa408",
+     "__real@43960000",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1740",
+     "digest": "584cb73c67e27c19f239c262a8573b3af11d3a6611c1edc4b3e77992a27a244b",
+     "raw": false
+    },
+    {
+     "rva": "0x1a90",
+     "digest": "2321946f37c31fd3a4b3a08f5c507c2212d4941972ad3b134bb1512635b51c8b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1740",
+     "digest": "903a27eef66f51858a2e0ef27ce0651511d646fdf02ccce2a186b44f711c93fe",
+     "raw": false
+    },
+    {
+     "rva": "0x1240",
+     "digest": "686ff4c3aa6b416c8d51efb7f19fefa1ad0cb799109f9cea908e65049c4b1c84",
+     "raw": false
+    }
+   ],
+   "domain": "valid panel object and finite timer arithmetic"
+  }
+ }
+}

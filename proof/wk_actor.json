@@ -1,0 +1,419 @@
+{
+ "module": "wk_actor",
+ "report": "wk_actor-1",
+ "ordinary": "portable-wk_actor",
+ "source_sha256": "6c4a886e891e917408e74e6c1a77ed138e5d7193924e0b4866c340aa9e199cee",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 22208,
+  "length": 248,
+  "symbol": 838,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 22208,
+  "length": 248,
+  "symbol": 838,
+  "wrong_pdb": 1
+ },
+ "test": "wk_actor_suite",
+ "observed": {
+  "cases": 157440,
+  "invocations": 472320,
+  "failures": 0,
+  "roots": 80
+ },
+ "entries": {
+  "0x54c7c0": {
+   "body": 103,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "b704c777943171214e7451f96c340294f8efbacd64617b663383099bdfe5d114",
+   "body_sha256": "33fd2103b13818c75a9c6b06d8c19e7d74798f0a548d000a633df96f4d925324",
+   "symbol": "?f_54c7c0@ActorEvent@@QAEHHHHH@Z",
+   "pdb_length": 103,
+   "fields": [
+    [
+     28,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     74,
+     "abs32",
+     "0x5d1a90",
+     "_drop_sides",
+     48
+    ],
+    [
+     79,
+     "rel32",
+     "0x520240",
+     "?lookup@ActorPool@@QAEPAUActorRecord@@I@Z",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0xaf00",
+     "digest": "b6d10e9a0b70ab39c43dca0dc8dac4794ea9ed44b7e3afefc71ba9709b335014",
+     "raw": false
+    },
+    {
+     "rva": "0xb250",
+     "digest": "03ec9382847fc3c63fcebdf3318418113568c5a1e52ebd865ce80f4c32143f11",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xaf00",
+     "digest": "284f32e395fa0e8e06d6141b26bf333dde4e5245bad821a2ec5f5c0a66376737",
+     "raw": false
+    },
+    {
+     "rva": "0x1140",
+     "digest": "69877c2f507c13ec9ff295a8ac88f4ca96695aede84a2b1bed803731ec6b8a9c",
+     "raw": false
+    }
+   ],
+   "domain": "Real one-shot broadcast, invalid animations, children and frame gate. Valid actor-or-miss lookup."
+  },
+  "0x54ccf0": {
+   "body": 127,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "d82dfeb7bba883bd343ae8486b04ec1e114430248842fcc9a3d6582c94e37b8e",
+   "body_sha256": "309dd304db6d38a33fadb517799540665ce2affbd0a94e893400dd3a9f0be9c1",
+   "symbol": "?f_54ccf0@ActorEvent@@QAEHH@Z",
+   "pdb_length": 127,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     39,
+     "abs32",
+     "0x5aa478",
+     "__real@447a0000",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     59,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     87,
+     "abs32",
+     "0x5d1a90",
+     "_drop_sides",
+     48
+    ],
+    [
+     92,
+     "rel32",
+     "0x520240",
+     "?lookup@ActorPool@@QAEPAUActorRecord@@I@Z",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0xab90",
+     "digest": "fed829ee66383f98b4c1f6293fdba358238ec5c72603f0aac9cdfbda05915af7",
+     "raw": false
+    },
+    {
+     "rva": "0xaee0",
+     "digest": "dbc99750105d7d68117707801d293c7c4a9ed38f8feca17c0640c134c7049ade",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xab90",
+     "digest": "b05e1faf18af3c69069386e4db9614931c9cf48879532a416d22a070ea6b8cd3",
+     "raw": false
+    },
+    {
+     "rva": "0x3590",
+     "digest": "f64ef10145a1e3f5c3b553535bd984ab807a64fa4f6aff7f5c9e672b164f705a",
+     "raw": false
+    }
+   ],
+   "domain": "Two live actor lists, actual coordinate and notice queue, ordered cursor stores and nested scan limits."
+  },
+  "0x54d960": {
+   "body": 127,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "9bd4d80ec55a5989e8c36c7354139eec658e27bb7dd88afe4b13be3a126534eb",
+   "body_sha256": "5e04252ade6b5822c077a8a46dfe70c7f5165cbf95763e1f2c962e96a3a82c6d",
+   "symbol": "?f_54d960@ActorEvent@@QAEHH@Z",
+   "pdb_length": 127,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     39,
+     "abs32",
+     "0x5aa478",
+     "__real@447a0000",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     59,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     87,
+     "abs32",
+     "0x5d1a90",
+     "_drop_sides",
+     48
+    ],
+    [
+     92,
+     "rel32",
+     "0x520240",
+     "?lookup@ActorPool@@QAEPAUActorRecord@@I@Z",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0xac10",
+     "digest": "baf5268b99056f6965ac1f5e9e0109b74d6e19f5344e345f6e9334124bdc0832",
+     "raw": false
+    },
+    {
+     "rva": "0xaf60",
+     "digest": "cc2f61ca212383fc9a87528ba7caf29a6e4b34db0772adc3e02a897824c6bff6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xac10",
+     "digest": "b1f16b1da3665e50966c06d4f766162ace62afb9f715fc08e771d95940cf6083",
+     "raw": false
+    },
+    {
+     "rva": "0x10c0",
+     "digest": "cb8aa5199b94a39aeff838f83c12372bf7c5909cab18c7be3dbdd9d31b3bfdfd",
+     "raw": false
+    }
+   ],
+   "domain": "Two live actor lists, actual coordinate and notice queue, ordered cursor stores and nested scan limits."
+  },
+  "0x54d9e0": {
+   "body": 127,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "04ba5e120e88d5d50792a3ec75ccb0a34bd26adb795f7389644036c54e39d410",
+   "body_sha256": "94ebf251c16d94dd466a81cd671fc4d175e16c29bcba5ca6adc59f87bd596103",
+   "symbol": "?f_54d9e0@ActorEvent@@QAEHH@Z",
+   "pdb_length": 127,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     39,
+     "abs32",
+     "0x5aa478",
+     "__real@447a0000",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     59,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     87,
+     "abs32",
+     "0x5d1a90",
+     "_drop_sides",
+     48
+    ],
+    [
+     92,
+     "rel32",
+     "0x520240",
+     "?lookup@ActorPool@@QAEPAUActorRecord@@I@Z",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0xac90",
+     "digest": "c5c03b1d38946259de33d3fd36c603ce58e7f500f6ac1c5364e6d6a1e1028c1e",
+     "raw": false
+    },
+    {
+     "rva": "0xafe0",
+     "digest": "c67d08969e9fa12ba7beea0fc963da8611e237197b898578cb6753963a6aba62",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xac90",
+     "digest": "b60269219bffc703263c8df4a29ccfcdf6457f95577e9b577b965299a2fa2f35",
+     "raw": false
+    },
+    {
+     "rva": "0x3510",
+     "digest": "436d0cf3b9fb93cf4484269d64b6d7ab80d7bb858350297876c7b9272d6d01d2",
+     "raw": false
+    }
+   ],
+   "domain": "Two live actor lists, actual coordinate and notice queue, ordered cursor stores and nested scan limits."
+  },
+  "0x54fba0": {
+   "body": 191,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "3732eef3ea1660274ba07c0e69c5c9a0e0a5e851bc95b45759a99819287e5ca1",
+   "body_sha256": "4dd5087621c23da55a3e0da661be11911b2cf32f090791a6ded2dd79b958e697",
+   "symbol": "?f_54fba0@ActorEvent@@QAEHXZ",
+   "pdb_length": 191,
+   "fields": [
+    [
+     18,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     27,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     60,
+     "abs32",
+     "0x596420",
+     "_actions",
+     0
+    ],
+    [
+     91,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     156,
+     "abs32",
+     "0x5d1a90",
+     "_drop_sides",
+     48
+    ],
+    [
+     161,
+     "rel32",
+     "0x520240",
+     "?lookup@ActorPool@@QAEPAUActorRecord@@I@Z",
+     0
+    ],
+    [
+     168,
+     "rel32",
+     "0x520320",
+     "?release_live@ActorRecord@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0xae40",
+     "digest": "04af558007077994e8e61f77217e908097fbd711cba673f2fbc25c34ae4c5f86",
+     "raw": false
+    },
+    {
+     "rva": "0xb190",
+     "digest": "235758faff9ef1299f3181fdacd0c7530ddfaa61fe92b0966f66eca34ccd43c1",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xae40",
+     "digest": "15069a128253407f6815f0757867402db455884ef96ad69cb7da14038b1e94d7",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "1cb93b1a7e86e42b69317faa274d84f484f1bd1adc4f4d4a9be6a11bb3340508",
+     "raw": false
+    }
+   ],
+   "domain": "Requires a live actor and valid animation on the active branch. Inactive path, real callback and recycle. Reference OS and free modeled. Three null-fallback bytes static only."
+  }
+ }
+}

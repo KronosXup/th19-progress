@@ -1,0 +1,81 @@
+struct Node {
+    void *object;
+    Node *next, *previous;
+    void *owner;
+};
+// Intrusive link owners and the shared twenty-byte timer follow the live projectile layout.
+struct Laser {
+    virtual void reserved0() = 0;
+    virtual void reserved1() = 0;
+    virtual void reserved2() = 0;
+    virtual void reserved3() = 0;
+    virtual void reserved4() = 0;
+    virtual int initialize(void *params) = 0;
+    virtual void reserved6() = 0;
+    virtual void reserved7() = 0;
+    virtual void reserved8() = 0;
+    virtual void reserved9() = 0;
+    virtual void reserved10() = 0;
+    virtual int contact11(const Vec *, const Vec *, float, int, int) = 0;
+    virtual int contact(const Vec *pt, float radius, int mode, int arg) = 0;
+    virtual int contact13(const Vec *, float, float, int, int, int) = 0;
+    virtual void reserved14() = 0;
+    virtual int contact15(const Vec *, float, float, float, int, int) = 0;
+    virtual int contact16(const Vec *, float, float, float, int, int, int) = 0;
+    virtual void cancel(int mode, int option) = 0;
+    unsigned category;
+    Node link;
+    int field, state;
+};
+struct Chain {
+    Node root;
+    Node *last;
+    Node *next[4];
+    int depth;
+    inline Node *begin() {
+        if (next[depth] && ++depth >= 4)
+            depth = 3;
+        int index = depth;
+        Node *first = root.next;
+        if (first)
+            next[index] = first->next;
+        else
+            next[index] = nullptr;
+        return first;
+    }
+    inline Node *advance() {
+        int index = depth;
+        Node *p = next[index];
+        if (p)
+            next[index] = p->next;
+        return p;
+    }
+    inline void finish() {
+        next[depth] = nullptr;
+        if (depth > 0)
+            --depth;
+    }
+};
+struct LaserController {
+    u8 prefix[16];
+    Chain active;
+    int count, serial;
+    Vec position, dimensions;
+    __declspec(noinline) int rectangle(const Vec *point, const Vec *size, float angle, int mode, int arg) {
+        Node *node = active.begin();
+        int total = 0;
+        position = *point;
+        dimensions = *size;
+        while (node) {
+            auto *laser = static_cast<Laser *>(node->object);
+            if (laser->state != 1 && (laser->field & 1))
+                total += laser->contact11(point, size, angle, mode, arg);
+            node = active.advance();
+        }
+        active.finish();
+        return total;
+    }
+};
+extern "C" __declspec(dllexport) int laser_rectangle(LaserController *list, const Vec *p, const Vec *size, float angle) {
+    return list->rectangle(p, size, angle, 0, 1);
+}

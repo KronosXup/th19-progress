@@ -1,0 +1,91 @@
+struct ClockOps;
+struct SideClock {
+    const ClockOps *ops;
+    __declspec(dllexport) SideClock *f_4174f0(unsigned);
+    __declspec(dllexport) bool f_401f20() { return false; }
+    __declspec(noinline) int idle() { return 0; }
+    __declspec(noinline) int idle_pair(int, int) { return 0; }
+    __declspec(noinline) int idle_quad(int, int, int, int) { return 0; }
+    __declspec(noinline) int dispose_effect() {
+        effect.dispose();
+        return 0;
+    }
+    Timer age;
+    Byte ignored[0x60 - 0x18];
+    Handle effect;
+    Identity binding;
+    __declspec(dllexport) int f_4177d0(int side) {
+        assign_time(age, 0);
+        effect.v = 0;
+        binding.attach(side);
+        return 0;
+    }
+};
+
+static_assert(sizeof(SideClock) == 0x6c && __builtin_offsetof(SideClock, effect) == 0x60);
+struct ClockOps {
+    SideClock *(SideClock::*release)(unsigned);
+    int (SideClock::*bind)(int);
+    int (SideClock::*unused[5])();
+    int (SideClock::*pair)(int, int);
+    int (SideClock::*quad)(int, int, int, int);
+    bool (SideClock::*check)();
+    int (SideClock::*clear)();
+};
+static_assert(sizeof(ClockOps) == 44);
+extern "C" const ClockOps clock_ops = {
+    &SideClock::f_4174f0,
+    &SideClock::f_4177d0,
+    {&SideClock::idle, &SideClock::idle, &SideClock::idle, &SideClock::idle, &SideClock::idle},
+    &SideClock::idle_pair,
+    &SideClock::idle_quad,
+    &SideClock::f_401f20,
+    &SideClock::dispose_effect};
+extern "C" void __cdecl release_sized(void *, unsigned) noexcept;
+template <class T> __forceinline T *release_clock(T *self, unsigned flags) {
+    self->ops = &clock_ops;
+    if (flags & 1)
+        release_sized(self, sizeof(T));
+    return self;
+}
+SideClock *SideClock::f_4174f0(unsigned flags) { return release_clock(this, flags); }
+struct ClockExtension160 : SideClock {
+    Byte state[0xa0 - sizeof(SideClock)];
+    __declspec(dllexport) ClockExtension160 *f_417090(unsigned flags) { return release_clock(this, flags); }
+};
+static_assert(sizeof(ClockExtension160) == 0xa0);
+struct ClockExtension212 : SideClock {
+    Byte state[0xd4 - sizeof(SideClock)];
+    __declspec(dllexport) ClockExtension212 *f_41aa90(unsigned flags) { return release_clock(this, flags); }
+};
+static_assert(sizeof(ClockExtension212) == 0xd4);
+struct ClockExtension292 : SideClock {
+    Byte state[0x124 - sizeof(SideClock)];
+    __declspec(dllexport) ClockExtension292 *f_41d620(unsigned flags) { return release_clock(this, flags); }
+};
+static_assert(sizeof(ClockExtension292) == 0x124);
+struct ClockExtension168 : SideClock {
+    Byte state[0xa8 - sizeof(SideClock)];
+    __declspec(dllexport) ClockExtension168 *f_41ecd0(unsigned flags) { return release_clock(this, flags); }
+};
+static_assert(sizeof(ClockExtension168) == 0xa8);
+struct ClockExtension220 : SideClock {
+    Byte state[0xdc - sizeof(SideClock)];
+    __declspec(dllexport) ClockExtension220 *f_424490(unsigned flags) { return release_clock(this, flags); }
+};
+static_assert(sizeof(ClockExtension220) == 0xdc);
+struct ClockExtension196 : SideClock {
+    Byte state[0xc4 - sizeof(SideClock)];
+    __declspec(dllexport) ClockExtension196 *f_426ff0(unsigned flags) { return release_clock(this, flags); }
+};
+static_assert(sizeof(ClockExtension196) == 0xc4);
+struct ClockExtension172 : SideClock {
+    Byte state[0xac - sizeof(SideClock)];
+    __declspec(dllexport) ClockExtension172 *f_428d00(unsigned flags) { return release_clock(this, flags); }
+};
+static_assert(sizeof(ClockExtension172) == 0xac);
+struct ClockExtension200 : SideClock {
+    Byte state[0xc8 - sizeof(SideClock)];
+    __declspec(dllexport) ClockExtension200 *f_42a8b0(unsigned flags) { return release_clock(this, flags); }
+};
+static_assert(sizeof(ClockExtension200) == 0xc8);

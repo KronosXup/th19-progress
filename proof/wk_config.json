@@ -1,0 +1,214 @@
+{
+ "module": "wk_config",
+ "report": "wk_config-1",
+ "ordinary": "portable-wk_config-float",
+ "source_sha256": "6f16d8313de329cdf494facd1c0d5661e412ba462f2fbcd98cc20e61df6b5ca5",
+ "client_float": true,
+ "primary_checks": {
+  "byte": 6656,
+  "length": 64,
+  "symbol": 274,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 6656,
+  "length": 64,
+  "symbol": 274,
+  "wrong_pdb": 1
+ },
+ "test": "wk_config_suite",
+ "observed": {
+  "cases": 54784,
+  "invocations": 164352,
+  "failures": 0,
+  "roots": 26
+ },
+ "entries": {
+  "0x412fd0": {
+   "body": 415,
+   "span": 416,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "4f704cdb8e55438c7450e90d0ad07dbff441aca5f5a3955e5e7422ca39d15a48",
+   "body_sha256": "1da9ea3157f8c8ce7bfbddb7086ac4f55c2aed770773725e613e9ed8d6529df3",
+   "symbol": "?f_412fd0@InputConfig@@QAEXXZ",
+   "pdb_length": 415,
+   "fields": [
+    [
+     12,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ],
+    [
+     74,
+     "abs32",
+     "0x5c6548",
+     "_default_bindings",
+     0
+    ],
+    [
+     85,
+     "abs32",
+     "0x5c6558",
+     "_default_bindings",
+     16
+    ],
+    [
+     96,
+     "abs32",
+     "0x5c655a",
+     "_default_bindings",
+     18
+    ],
+    [
+     107,
+     "abs32",
+     "0x5c656a",
+     "_default_bindings",
+     34
+    ],
+    [
+     118,
+     "abs32",
+     "0x5c656c",
+     "_default_bindings",
+     36
+    ],
+    [
+     129,
+     "abs32",
+     "0x5c657c",
+     "_default_bindings",
+     52
+    ],
+    [
+     140,
+     "abs32",
+     "0x5c657e",
+     "_default_bindings",
+     54
+    ],
+    [
+     151,
+     "abs32",
+     "0x5c658e",
+     "_default_bindings",
+     70
+    ],
+    [
+     162,
+     "abs32",
+     "0x5c6590",
+     "_default_bindings",
+     72
+    ],
+    [
+     173,
+     "abs32",
+     "0x5c65a0",
+     "_default_bindings",
+     88
+    ],
+    [
+     184,
+     "abs32",
+     "0x5c6548",
+     "_default_bindings",
+     0
+    ],
+    [
+     195,
+     "abs32",
+     "0x5c6558",
+     "_default_bindings",
+     16
+    ],
+    [
+     206,
+     "abs32",
+     "0x5c655a",
+     "_default_bindings",
+     18
+    ],
+    [
+     217,
+     "abs32",
+     "0x5c656a",
+     "_default_bindings",
+     34
+    ],
+    [
+     231,
+     "abs32",
+     "0x5c656c",
+     "_default_bindings",
+     36
+    ],
+    [
+     245,
+     "abs32",
+     "0x5c657c",
+     "_default_bindings",
+     52
+    ],
+    [
+     259,
+     "abs32",
+     "0x5c657e",
+     "_default_bindings",
+     54
+    ],
+    [
+     273,
+     "abs32",
+     "0x5c658e",
+     "_default_bindings",
+     70
+    ],
+    [
+     287,
+     "abs32",
+     "0x5c6590",
+     "_default_bindings",
+     72
+    ],
+    [
+     301,
+     "abs32",
+     "0x5c65a0",
+     "_default_bindings",
+     88
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x2c20",
+     "digest": "9cdc891bd0374276ee6b33711d4a18681159d0cf956f1aeda6771bcfdd0c583d",
+     "raw": false
+    },
+    {
+     "rva": "0x2f70",
+     "digest": "2c1abb641e849e1b59751f069e4aad28da0269a16074b1735aae9fe56ca2d2ee",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2c20",
+     "digest": "60e0b75dff95f0619535e3f67802461be7e5050776adcd74d663fb64da5376f2",
+     "raw": false
+    },
+    {
+     "rva": "0x27a0",
+     "digest": "99207e5ba00fd8379f68a9f9ee4ffd9fb800e224a54d678a47dd42be1a55c617",
+     "raw": false
+    }
+   ],
+   "domain": "Complete 256-byte configuration reset. Both sets of five 9-short binding records read from the original or varied table, genuine memory clear. No user devices."
+  }
+ }
+}

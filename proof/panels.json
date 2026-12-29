@@ -1,0 +1,246 @@
+{
+ "module": "panels",
+ "report": "panels-1",
+ "ordinary": "portable-panels",
+ "source_sha256": "5dd25437e72d75415429542b7ca2304e41f07258a3d4a1c730f3365281eabc05",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 3200,
+  "length": 40,
+  "symbol": 104,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 3200,
+  "length": 40,
+  "symbol": 104,
+  "wrong_pdb": 1
+ },
+ "test": "panels_suite",
+ "observed": {
+  "cases": 47212,
+  "invocations": 141636,
+  "failures": 0,
+  "roots": 15
+ },
+ "entries": {
+  "0x4e4160": {
+   "body": 55,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "26a76a183b049e1fee7b7126637051f404f95657cd20fc4108ca085b19009982",
+   "body_sha256": "2275fff66da66e84ef5c8f17ce65d43582ba432108acb62e01a98b8713c2a039",
+   "symbol": "?f_4e4160@Selector@@QAEXHH@Z",
+   "pdb_length": 55,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     13,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     41,
+     "rel32",
+     "0x4cb420",
+     "?f_4cb420@Object@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x1640",
+     "digest": "2e114eeeccc202dfe989ba488f66774ceed6582f29ed306a60ac1efc69192523",
+     "raw": false
+    },
+    {
+     "rva": "0x1990",
+     "digest": "f2cfc7aa42d7a8d1608d196f887b0add43228d3815bf25f8cc8cb668dafb8a0c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1640",
+     "digest": "2e3b0ae2e434ef0764e645665ac900d616eb8039398145219963722fd7f79afd",
+     "raw": false
+    },
+    {
+     "rva": "0x11d0",
+     "digest": "a836cd78c25af70f5e382d189e6bac06319e5f15331e2845ab2dbc434aab24cd",
+     "raw": false
+    }
+   ],
+   "domain": "Hide overlay, with two unused values on the stack. State only."
+  },
+  "0x50fac0": {
+   "body": 453,
+   "span": 464,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "b20bc8c5cb7b746f4c21e3023f5ee6d650f5135be1eb93aed8f64956f747d2d4",
+   "body_sha256": "a4f2c7261b68dde6d13cdbdb5b0450d992106681cc2f0057ae33ad599d318226",
+   "symbol": "?f_50fac0@Panel@@QAEXXZ",
+   "pdb_length": 453,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     38,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     67,
+     "rel32",
+     "0x4cb450",
+     "?f_4cb450@Object@@QAEXXZ",
+     0
+    ],
+    [
+     83,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     115,
+     "rel32",
+     "0x4cb450",
+     "?f_4cb450@Object@@QAEXXZ",
+     0
+    ],
+    [
+     143,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     171,
+     "rel32",
+     "0x4cb450",
+     "?f_4cb450@Object@@QAEXXZ",
+     0
+    ],
+    [
+     198,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     227,
+     "rel32",
+     "0x4cb450",
+     "?f_4cb450@Object@@QAEXXZ",
+     0
+    ],
+    [
+     243,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     275,
+     "rel32",
+     "0x4cb450",
+     "?f_4cb450@Object@@QAEXXZ",
+     0
+    ],
+    [
+     306,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     339,
+     "rel32",
+     "0x4cb450",
+     "?f_4cb450@Object@@QAEXXZ",
+     0
+    ],
+    [
+     359,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     387,
+     "rel32",
+     "0x4cb450",
+     "?f_4cb450@Object@@QAEXXZ",
+     0
+    ],
+    [
+     407,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     438,
+     "rel32",
+     "0x4cb450",
+     "?f_4cb450@Object@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x1ad0",
+     "digest": "ab14b3900cb2233d8df7335bec76bb7dcced4a60892e3f5f9de08bb1f6375a96",
+     "raw": false
+    },
+    {
+     "rva": "0x1e20",
+     "digest": "dd92c78430a205498bf5e51e7e8dbfc8e003d163578b7cbf5f6921551f1086c0",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1ad0",
+     "digest": "8cba7d0c5b39080bd8c2ae49536cec066e6053c1cbf5cf13a55bcfef93b4f92a",
+     "raw": false
+    },
+    {
+     "rva": "0x1560",
+     "digest": "13e8ad72f92f52a4483ca9ad8f9a23c67c64f406bc18f07bea61d7acc1316c80",
+     "raw": false
+    }
+   ],
+   "domain": "Recursive show of the previous twenty-handle panel, finite trees with duplicates, stale and indirect entries. State only."
+  }
+ }
+}

@@ -1,0 +1,1475 @@
+{
+ "module": "compass",
+ "report": "compass-1",
+ "ordinary": "portable-compass",
+ "source_sha256": "aa4905ba1ab47b130d98447e80eb3ed47d59afc615a059c9a05d585cb3e835f3",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 71008,
+  "length": 564,
+  "symbol": 2248,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 71008,
+  "length": 564,
+  "symbol": 2248,
+  "wrong_pdb": 1
+ },
+ "test": "compass_suite",
+ "observed": {
+  "cases": 436224,
+  "invocations": 1308672,
+  "failures": 0,
+  "roots": 174
+ },
+ "entries": {
+  "0x41a280": {
+   "body": 546,
+   "span": 560,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2dd42efca951ed9c864cf347919f5d348e8c351dc502e051b0a1c6dbae87a058",
+   "body_sha256": "4495891dd930825b80e0d9947f4df567152bbd726e7dd47d488d92447aedeaae",
+   "symbol": "?f_41a280@ClockExtension212@@QAEHXZ",
+   "pdb_length": 546,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     104,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     112,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x119f0",
+     "digest": "a084c0f078a088d5550e9be7b4db9dcc15c3d958c17091f4fd7b6a084fb2389c",
+     "raw": false
+    },
+    {
+     "rva": "0x11d40",
+     "digest": "2ee9dd83495704a5d8b4060a111b15b7b9ed82f63fe8eea921e48bb872bc270f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x119f0",
+     "digest": "a084c0f078a088d5550e9be7b4db9dcc15c3d958c17091f4fd7b6a084fb2389c",
+     "raw": false
+    },
+    {
+     "rva": "0x5dc0",
+     "digest": "d95b9d7984ea71026f1b33c42300352d4336f959fd508e61e883287290290902",
+     "raw": false
+    }
+   ],
+   "domain": "Owner slots for binding, activation, retirement and release. Numeric overlay with a usable pool slot. Reference thread, lock and auxiliary sized-release terminals modeled. No complete frame update, rendering, or battle claim."
+  },
+  "0x41c530": {
+   "body": 576,
+   "span": 576,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "665ce126d80f91720665e859b81c156b82a492327f2a1544d560a88bd8f9bcbb",
+   "body_sha256": "665ce126d80f91720665e859b81c156b82a492327f2a1544d560a88bd8f9bcbb",
+   "symbol": "?f_41c530@ClockExtension292@@QAEHXZ",
+   "pdb_length": 576,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     167,
+     "abs32",
+     "0x5aa354",
+     "__real@42480000",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     238,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     246,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     309,
+     "abs32",
+     "0x5aa4c8",
+     "__real@bdcccccd",
+     0
+    ],
+    [
+     332,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     343,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     355,
+     "abs32",
+     "0x5aa2e8",
+     "__real@40c00000",
+     0
+    ],
+    [
+     376,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     392,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     404,
+     "abs32",
+     "0x5aa2e8",
+     "__real@40c00000",
+     0
+    ],
+    [
+     418,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     463,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x11c20",
+     "digest": "59ae7edac9d1f490925a3f8bba42b6d1fdb3ae0b88dc170f850f628fdd424043",
+     "raw": false
+    },
+    {
+     "rva": "0x11f70",
+     "digest": "3977563c98c9da76ee2f0d6761e03d7d50951a8c07c8eaccfc4057f4644684c9",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x11c20",
+     "digest": "59ae7edac9d1f490925a3f8bba42b6d1fdb3ae0b88dc170f850f628fdd424043",
+     "raw": false
+    },
+    {
+     "rva": "0xbbd0",
+     "digest": "6cb5186a63864ea427fcbdada6a022ae5bd88623bd87e7292d946ebb8d0d93ec",
+     "raw": false
+    }
+   ],
+   "domain": "Owner slots for binding, activation, retirement and release. Numeric overlay with a usable pool slot. Reference thread, lock and auxiliary sized-release terminals modeled. No complete frame update, rendering, or battle claim."
+  },
+  "0x41dba0": {
+   "body": 640,
+   "span": 640,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "de1304b97030cbbfebf078897f48b4b49d49a4b902e22c1dba29c1514282fbc2",
+   "body_sha256": "de1304b97030cbbfebf078897f48b4b49d49a4b902e22c1dba29c1514282fbc2",
+   "symbol": "?f_41dba0@ClockExtension168@@QAEHXZ",
+   "pdb_length": 640,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     167,
+     "abs32",
+     "0x5aa354",
+     "__real@42480000",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     238,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     301,
+     "abs32",
+     "0x5aa4c8",
+     "__real@bdcccccd",
+     0
+    ],
+    [
+     327,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     334,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     342,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     359,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     372,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     380,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     403,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     430,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     448,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     494,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     521,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     534,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x11e60",
+     "digest": "50603f8a0e5fdf1baba9d463548681a9b0af1eb7635de2cc2e967712d2642bdf",
+     "raw": false
+    },
+    {
+     "rva": "0x121b0",
+     "digest": "d471f5843e08e5449114df5b666b9b97306cb4293f07ce952af96131fddb3f53",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x11e60",
+     "digest": "50603f8a0e5fdf1baba9d463548681a9b0af1eb7635de2cc2e967712d2642bdf",
+     "raw": false
+    },
+    {
+     "rva": "0x53a0",
+     "digest": "abaee91f8ac946af3a8c5fd8a485fceff7a1ecbe5f4ba3b21c70c137a9e5eb3b",
+     "raw": false
+    }
+   ],
+   "domain": "Owner slots for binding, activation, retirement and release. Numeric overlay with a usable pool slot. Reference thread, lock and auxiliary sized-release terminals modeled. No complete frame update, rendering, or battle claim."
+  },
+  "0x421210": {
+   "body": 640,
+   "span": 640,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "728df2cb2d4841020ce305ee341219e61611c7a9d7cf77ce84317687076474a1",
+   "body_sha256": "728df2cb2d4841020ce305ee341219e61611c7a9d7cf77ce84317687076474a1",
+   "symbol": "?f_421210@ClockExtension168@@QAEHXZ",
+   "pdb_length": 640,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     167,
+     "abs32",
+     "0x5aa380",
+     "__real@42b00000",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     238,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     301,
+     "abs32",
+     "0x5aa4c8",
+     "__real@bdcccccd",
+     0
+    ],
+    [
+     327,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     334,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     342,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     359,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     372,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     380,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     403,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     430,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     448,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     494,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     521,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     534,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x120e0",
+     "digest": "db8ead5e62437451062fa70ec5f8ebabd088b0e4e8ba24fed55cedf875536cba",
+     "raw": false
+    },
+    {
+     "rva": "0x12430",
+     "digest": "a7f4686dae58fb330f26afca12557cb2fa365f2c4cf91247d0fcd8663644ec43",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x120e0",
+     "digest": "db8ead5e62437451062fa70ec5f8ebabd088b0e4e8ba24fed55cedf875536cba",
+     "raw": false
+    },
+    {
+     "rva": "0x4de0",
+     "digest": "a2d1219e3f26c4ebddca48cb9859ae65849dbcc1d517e61d86751ac002a32acc",
+     "raw": false
+    }
+   ],
+   "domain": "Owner slots for binding, activation, retirement and release. Numeric overlay with a usable pool slot. Reference thread, lock and auxiliary sized-release terminals modeled. No complete frame update, rendering, or battle claim."
+  },
+  "0x4231f0": {
+   "body": 848,
+   "span": 848,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "7efe3921355717541fb39d8425dac9599578297c3ced35b2027315e5423b36cf",
+   "body_sha256": "7efe3921355717541fb39d8425dac9599578297c3ced35b2027315e5423b36cf",
+   "symbol": "?f_4231f0@ClockExtension220@@QAEHXZ",
+   "pdb_length": 848,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     77,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     181,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     378,
+     "abs32",
+     "0x5aa38c",
+     "__real@42c00000",
+     0
+    ],
+    [
+     445,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     508,
+     "abs32",
+     "0x5aa4c8",
+     "__real@bdcccccd",
+     0
+    ],
+    [
+     534,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     541,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     549,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     566,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     579,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     587,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     610,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     637,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     655,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     701,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     728,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     741,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x12360",
+     "digest": "e60d0b073601aa4f64244aab9edfdbddbc3a264a21bc9843e8e32506de6753ab",
+     "raw": false
+    },
+    {
+     "rva": "0x126b0",
+     "digest": "6096fe95e98603f42711fa7de5cddfc7da5d1e966483e2b6435e48658dfb998d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x12360",
+     "digest": "e60d0b073601aa4f64244aab9edfdbddbc3a264a21bc9843e8e32506de6753ab",
+     "raw": false
+    },
+    {
+     "rva": "0x4a90",
+     "digest": "e28f1ee87299f41bbf47b501b5a300d63fc6d967dbae923b846205f56f18cc97",
+     "raw": false
+    }
+   ],
+   "domain": "Owner slots for binding, activation, retirement and release. Numeric overlay with a usable pool slot. Reference thread, lock and auxiliary sized-release terminals modeled. No complete frame update, rendering, or battle claim."
+  },
+  "0x424930": {
+   "body": 640,
+   "span": 640,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "33b97768e5cf8189ef8af866f3ae9448e5d0bd05015f630c06fe312a304a7fcf",
+   "body_sha256": "33b97768e5cf8189ef8af866f3ae9448e5d0bd05015f630c06fe312a304a7fcf",
+   "symbol": "?f_424930@ClockExtension168@@QAEHXZ",
+   "pdb_length": 640,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     167,
+     "abs32",
+     "0x5aa460",
+     "__real@44160000",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     238,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     301,
+     "abs32",
+     "0x5aa4c8",
+     "__real@bdcccccd",
+     0
+    ],
+    [
+     327,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     334,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     342,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     359,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     372,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     380,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     403,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     430,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     448,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     494,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     521,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     534,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x126b0",
+     "digest": "58325539607706c3cf68258cae8c9f54468e70874866eb03eadb3a8604e23f9f",
+     "raw": false
+    },
+    {
+     "rva": "0x12a00",
+     "digest": "561a9d76bd9593381eb409d416f8afa4ee8cf07a208434948982f6336a10cabf",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x126b0",
+     "digest": "58325539607706c3cf68258cae8c9f54468e70874866eb03eadb3a8604e23f9f",
+     "raw": false
+    },
+    {
+     "rva": "0xb1f0",
+     "digest": "d5fdeec665a5ddaaa80873b748dc6c4b6527512c114c5cf0853aa01109aeff94",
+     "raw": false
+    }
+   ],
+   "domain": "Owner slots for binding, activation, retirement and release. Numeric overlay with a usable pool slot. Reference thread, lock and auxiliary sized-release terminals modeled. No complete frame update, rendering, or battle claim."
+  },
+  "0x4276c0": {
+   "body": 640,
+   "span": 640,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "68069d67100c10f00e5b87e7190abf1352086656a55f634d84b27ddc6183251a",
+   "body_sha256": "68069d67100c10f00e5b87e7190abf1352086656a55f634d84b27ddc6183251a",
+   "symbol": "?f_4276c0@ClockExtension172@@QAEHXZ",
+   "pdb_length": 640,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     167,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     238,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     301,
+     "abs32",
+     "0x5aa4c8",
+     "__real@bdcccccd",
+     0
+    ],
+    [
+     327,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     334,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     342,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     359,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     372,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     380,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     403,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     430,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     448,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     494,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     521,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     534,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x12930",
+     "digest": "756482536648df5718782e8347e85886e7743016e378317d59f2fb596c466d47",
+     "raw": false
+    },
+    {
+     "rva": "0x12c80",
+     "digest": "53142a40b85ecacd0d85a6b9a0aeb8f2a776bbe2a072e350c9a1f8f1f4d05f04",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x12930",
+     "digest": "756482536648df5718782e8347e85886e7743016e378317d59f2fb596c466d47",
+     "raw": false
+    },
+    {
+     "rva": "0x44a0",
+     "digest": "a5f802091270c34e79b96888d3f31692b2d59fb1add9648b23e48b0a4dab02f4",
+     "raw": false
+    }
+   ],
+   "domain": "Owner slots for binding, activation, retirement and release. Numeric overlay with a usable pool slot. Reference thread, lock and auxiliary sized-release terminals modeled. No complete frame update, rendering, or battle claim."
+  },
+  "0x42b0f0": {
+   "body": 363,
+   "span": 368,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "817a3de720456d54e47925b9b3ded074bdb283136619a6574b7a56063811bb0d",
+   "body_sha256": "df2e327f3864e434e64f049e2f4adf01283df3fb09caebc413622d68b8b05933",
+   "symbol": "?f_42b0f0@ClockExtension160@@QAEHXZ",
+   "pdb_length": 363,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     167,
+     "abs32",
+     "0x5aa35c",
+     "__real@42600000",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x12bb0",
+     "digest": "6760968e603f92721b561ea67a5cd6443b5db9bc4f36333376441856550be5d8",
+     "raw": false
+    },
+    {
+     "rva": "0x12f00",
+     "digest": "c1ec242eb180633dc292438f8c2205078e87864e539fb607990f4948ab14a33c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x12bb0",
+     "digest": "6760968e603f92721b561ea67a5cd6443b5db9bc4f36333376441856550be5d8",
+     "raw": false
+    },
+    {
+     "rva": "0x4300",
+     "digest": "e7a1c76905bd36c2a08d39f8859ba2ac560a55fd9b1455da8ed2ff3b2d4b2fb8",
+     "raw": false
+    }
+   ],
+   "domain": "Owner slots for binding, activation, retirement and release. Numeric overlay with a usable pool slot. Reference thread, lock and auxiliary sized-release terminals modeled. No complete frame update, rendering, or battle claim."
+  },
+  "0x42c530": {
+   "body": 640,
+   "span": 640,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "1ec2f6297e48b4a705e356dd7c953946d76c633e2484e4f49682b6c003ef9ae3",
+   "body_sha256": "1ec2f6297e48b4a705e356dd7c953946d76c633e2484e4f49682b6c003ef9ae3",
+   "symbol": "?f_42c530@ClockExtension168@@QAEHXZ",
+   "pdb_length": 640,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     167,
+     "abs32",
+     "0x5aa39c",
+     "__real@42f00000",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     238,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     301,
+     "abs32",
+     "0x5aa4c8",
+     "__real@bdcccccd",
+     0
+    ],
+    [
+     327,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     334,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     342,
+     "abs32",
+     "0x5aa304",
+     "__real@41600000",
+     0
+    ],
+    [
+     359,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     372,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     380,
+     "abs32",
+     "0x5aa304",
+     "__real@41600000",
+     0
+    ],
+    [
+     403,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     430,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     448,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     494,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     521,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     534,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x12d20",
+     "digest": "e7d4a5895644e28769ce3b8e37837212774b0cdadbe76ac6e478dd82cbdae088",
+     "raw": false
+    },
+    {
+     "rva": "0x13070",
+     "digest": "ac18a84f04736abf56a9c6343f669ef807dade98e66bf402fcc23b006485d2f1",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x12d20",
+     "digest": "e7d4a5895644e28769ce3b8e37837212774b0cdadbe76ac6e478dd82cbdae088",
+     "raw": false
+    },
+    {
+     "rva": "0x4080",
+     "digest": "d6131865e4805e91ebf0fa11b87c9c9ff0ea3593b72c01f372827ac998c46fff",
+     "raw": false
+    }
+   ],
+   "domain": "Owner slots for binding, activation, retirement and release. Numeric overlay with a usable pool slot. Reference thread, lock and auxiliary sized-release terminals modeled. No complete frame update, rendering, or battle claim."
+  },
+  "0x42dc80": {
+   "body": 848,
+   "span": 848,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f6995588e3a9d2919bc43daf5117899cbe41ea157a12a43ed17316a5e8396507",
+   "body_sha256": "f6995588e3a9d2919bc43daf5117899cbe41ea157a12a43ed17316a5e8396507",
+   "symbol": "?f_42dc80@ClockExtension220@@QAEHXZ",
+   "pdb_length": 848,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     77,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     375,
+     "abs32",
+     "0x5aa368",
+     "__real@42800000",
+     0
+    ],
+    [
+     445,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     508,
+     "abs32",
+     "0x5aa4c8",
+     "__real@bdcccccd",
+     0
+    ],
+    [
+     534,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     541,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     549,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     566,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     579,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     587,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     610,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     637,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     655,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     701,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     728,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     741,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x12fa0",
+     "digest": "84b34b6447cf300c11d068f580f4f4d6bd0c0d28f7668c6b6ed4a2a5830def10",
+     "raw": false
+    },
+    {
+     "rva": "0x132f0",
+     "digest": "86bc643bc5e8e93d048638e5aca51cff5eb681aa1242f7d63694e79060fdcce0",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x12fa0",
+     "digest": "84b34b6447cf300c11d068f580f4f4d6bd0c0d28f7668c6b6ed4a2a5830def10",
+     "raw": false
+    },
+    {
+     "rva": "0xa7c0",
+     "digest": "5fb4590b2b88139c1254f14b641e4f4aa59faa9e1a0636b36e31f11da3975148",
+     "raw": false
+    }
+   ],
+   "domain": "Owner slots for binding, activation, retirement and release. Numeric overlay with a usable pool slot. Reference thread, lock and auxiliary sized-release terminals modeled. No complete frame update, rendering, or battle claim."
+  }
+ }
+}

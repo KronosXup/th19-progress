@@ -1,0 +1,541 @@
+{
+ "module": "wk_turn",
+ "report": "wk_turn-1",
+ "ordinary": "portable-wk_turn",
+ "source_sha256": "93d538000e2d97131776b4d394c9db7da0bcf972c6e5005bbde89e34f5101c50",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 9760,
+  "length": 88,
+  "symbol": 414,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 9760,
+  "length": 88,
+  "symbol": 414,
+  "wrong_pdb": 1
+ },
+ "test": "wk_turn_suite",
+ "observed": {
+  "cases": 60416,
+  "invocations": 181248,
+  "failures": 0,
+  "roots": 33
+ },
+ "entries": {
+  "0x54aa00": {
+   "body": 214,
+   "span": 224,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "af25dae4ff14a66ea75cc01581c70b7dcf33745b5f917211229e98182445756b",
+   "body_sha256": "41566099f030f34db086e687c24685043946088db31345a3f85a5e856d974f7b",
+   "symbol": "?f_54aa00@RandomHeading@@QAEHH@Z",
+   "pdb_length": 214,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     9,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     20,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     28,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     44,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     72,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     114,
+     "abs32",
+     "0x5aa200",
+     "__real@3e800000",
+     0
+    ],
+    [
+     168,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x36e0",
+     "digest": "0ec8799f8ea9a58ccd115bf8d8b886c215975b212228a4fa5a68407dac26b807",
+     "raw": false
+    },
+    {
+     "rva": "0x3a40",
+     "digest": "84689cc47122fe2989a3d549d25cb920f7022e64dd844d1768481c157572473c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x36e0",
+     "digest": "0ec8799f8ea9a58ccd115bf8d8b886c215975b212228a4fa5a68407dac26b807",
+     "raw": false
+    },
+    {
+     "rva": "0x1d20",
+     "digest": "e16c1c4192c6c9285b04246b5006c369728618ed398e0ef9299c7f3734431e4e",
+     "raw": false
+    }
+   ],
+   "domain": "Actual RNG1 and movement updates. Three named retail lock primitives use a single-thread model. Nonzero ranges, excluding 2 for the symmetric pulse. Finite fields. No thread contention."
+  },
+  "0x54b0c0": {
+   "body": 432,
+   "span": 432,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "14eb29a269ff755e184e9cb2e2471dda141611408aaa6dcdfc6f45c492337a77",
+   "body_sha256": "14eb29a269ff755e184e9cb2e2471dda141611408aaa6dcdfc6f45c492337a77",
+   "symbol": "?f_54b0c0@RandomHeading@@QAEHXZ",
+   "pdb_length": 432,
+   "fields": [
+    [
+     11,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     24,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     44,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     49,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     57,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     73,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     78,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     101,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     113,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     121,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     133,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     141,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     149,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     166,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     177,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     193,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     198,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     221,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     237,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     249,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     257,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     265,
+     "abs32",
+     "0x5aa1f4",
+     "__real@3e4ccccd",
+     0
+    ],
+    [
+     327,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     400,
+     "abs32",
+     "0x5aa1c0",
+     "__real@00000000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x39e0",
+     "digest": "d80ac2aab410cb4416ae49a05c4e58bd6b62e60bad6a2c0458786f77db21d92c",
+     "raw": false
+    },
+    {
+     "rva": "0x3d40",
+     "digest": "3a1961d087d11c9effa7a6e8f0a0bb62a5e94e638be7435e9985b734c6ac3d8f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x39e0",
+     "digest": "d80ac2aab410cb4416ae49a05c4e58bd6b62e60bad6a2c0458786f77db21d92c",
+     "raw": false
+    },
+    {
+     "rva": "0x2b00",
+     "digest": "b26c34904b4da7df43f6440131e13e671751cf5f69a4d76c2c5a1e666a1ca688",
+     "raw": false
+    }
+   ],
+   "domain": "Actual RNG1 and movement updates. Three named retail lock primitives use a single-thread model. Nonzero ranges, excluding 2 for the symmetric pulse. Finite fields. No thread contention."
+  },
+  "0x54ba40": {
+   "body": 214,
+   "span": 224,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "4f1eecdde64bfedb10510eb2c81bad2540dd8f1f6bba5a77c5d453e3a2345077",
+   "body_sha256": "3c00bb9f851070c545ba8cfaf0d800a985c6d2dd95f60119f12f52b787624a9e",
+   "symbol": "?f_54ba40@RandomHeading@@QAEHH@Z",
+   "pdb_length": 214,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     9,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     20,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     28,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     44,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     72,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     114,
+     "abs32",
+     "0x5aa1f4",
+     "__real@3e4ccccd",
+     0
+    ],
+    [
+     168,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x37c0",
+     "digest": "a2cb0a2b85f3a4e5e7fd903e6ecc3cb5a85fc0bcec6244e84599b41ad9f1367e",
+     "raw": false
+    },
+    {
+     "rva": "0x3b20",
+     "digest": "69df48940fba8864393e693f5807d1ff69526a22066aeb1da5daa1f279ae3a05",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x37c0",
+     "digest": "a2cb0a2b85f3a4e5e7fd903e6ecc3cb5a85fc0bcec6244e84599b41ad9f1367e",
+     "raw": false
+    },
+    {
+     "rva": "0x1c40",
+     "digest": "492109d4aa564b031334d4c395d7e0bfa4c6400956d8d1f21caddc8f3b4d7c12",
+     "raw": false
+    }
+   ],
+   "domain": "Actual RNG1 and movement updates. Three named retail lock primitives use a single-thread model. Nonzero ranges, excluding 2 for the symmetric pulse. Finite fields. No thread contention."
+  },
+  "0x54bb20": {
+   "body": 214,
+   "span": 224,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "6136d9b6a7abd9898643316c7117ab1f5a34e48dbd7659585942336a812edfbb",
+   "body_sha256": "30b7acef92dac25850f577070ebbac29ce9a0faba83d778e685c3bde4ff26af7",
+   "symbol": "?f_54bb20@RandomHeading@@QAEHH@Z",
+   "pdb_length": 214,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     9,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     20,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     28,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     44,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     72,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     114,
+     "abs32",
+     "0x5a7320",
+     "__real@3f000000",
+     0
+    ],
+    [
+     168,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x38a0",
+     "digest": "25bd9348ea9e8f43493c14585f8ce1b63caca366b836da696c8d36ea1212d5c1",
+     "raw": false
+    },
+    {
+     "rva": "0x3c00",
+     "digest": "c1e420c0c81cfc64f670f1f0ef4f77509b19ae47fcb8d9dab1c50d42d5954927",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x38a0",
+     "digest": "25bd9348ea9e8f43493c14585f8ce1b63caca366b836da696c8d36ea1212d5c1",
+     "raw": false
+    },
+    {
+     "rva": "0x2a20",
+     "digest": "bb1e1f43543577a3296a154584fd940c7f2be8feaf15bb79f9cb11582183f5f6",
+     "raw": false
+    }
+   ],
+   "domain": "Actual RNG1 and movement updates. Three named retail lock primitives use a single-thread model. Nonzero ranges, excluding 2 for the symmetric pulse. Finite fields. No thread contention."
+  }
+ }
+}

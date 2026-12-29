@@ -1,0 +1,65 @@
+{
+ "module": "ownership",
+ "report": "ownership-1",
+ "ordinary": "portable-ownership",
+ "source_sha256": "f040911cedef3a82619b1466de8b4c2fe32f14a4881bfd1cd59b932692cdc53c",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 1984,
+  "length": 20,
+  "symbol": 106,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 1984,
+  "length": 20,
+  "symbol": 106,
+  "wrong_pdb": 1
+ },
+ "test": "phase_probe",
+ "observed": {
+  "cases": 57344,
+  "invocations": 172032,
+  "failures": 0,
+  "roots": 7
+ },
+ "entries": {
+  "0x4ccaf0": {
+   "body": 273,
+   "span": 288,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "ad1b3a3fe1a1155cd022ec751b17cc5abd9d20c58c24031f5feebc66ee67bebe",
+   "body_sha256": "80067942de02883a811c1f2a1a1e3e5521e657fa5a4b8d3d2e1be48fa5308c36",
+   "symbol": "?f_4ccaf0@Manager@@QAEXPAUObject@@PAU?$Hook@UObject@@@@@Z",
+   "pdb_length": 273,
+   "fields": [],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x1150",
+     "digest": "ad1b3a3fe1a1155cd022ec751b17cc5abd9d20c58c24031f5feebc66ee67bebe",
+     "raw": true
+    },
+    {
+     "rva": "0x14a0",
+     "digest": "ad1b3a3fe1a1155cd022ec751b17cc5abd9d20c58c24031f5feebc66ee67bebe",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1150",
+     "digest": "ad1b3a3fe1a1155cd022ec751b17cc5abd9d20c58c24031f5feebc66ee67bebe",
+     "raw": true
+    },
+    {
+     "rva": "0x1120",
+     "digest": "ad1b3a3fe1a1155cd022ec751b17cc5abd9d20c58c24031f5feebc66ee67bebe",
+     "raw": true
+    }
+   ]
+  }
+ }
+}

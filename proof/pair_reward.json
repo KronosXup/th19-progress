@@ -1,0 +1,207 @@
+{
+ "module": "pair_reward",
+ "report": "pair_reward-1",
+ "ordinary": "portable-pair_reward",
+ "source_sha256": "a293ceabaaf8898b9748f85e5c31ac0bb4a6a3172e203ffbe22d115a076b9980",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 7552,
+  "length": 72,
+  "symbol": 312,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 7552,
+  "length": 72,
+  "symbol": 312,
+  "wrong_pdb": 1
+ },
+ "test": "reward_suite",
+ "observed": {
+  "cases": 53760,
+  "invocations": 161280,
+  "failures": 0,
+  "roots": 29
+ },
+ "entries": {
+  "0x563600": {
+   "body": 330,
+   "span": 336,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "768b49459abc7c11c0269acb994e850099b68ed9cfeeee637546056cbb39d005",
+   "body_sha256": "bdb7df4bc9ea60d99dea32864cef396077deec6fe100e61819458a4ed6ce1faf",
+   "symbol": "?f_563600@PairLink@@QAEXXZ",
+   "pdb_length": 330,
+   "fields": [
+    [
+     29,
+     "abs32",
+     "0x5c6604",
+     "_first_rng",
+     20
+    ],
+    [
+     37,
+     "abs32",
+     "0x5c65f8",
+     "_first_rng",
+     8
+    ],
+    [
+     51,
+     "abs32",
+     "0x5c65fc",
+     "_first_rng",
+     12
+    ],
+    [
+     70,
+     "abs32",
+     "0x5c6600",
+     "_first_rng",
+     16
+    ],
+    [
+     90,
+     "abs32",
+     "0x5c65f4",
+     "_first_rng",
+     4
+    ],
+    [
+     108,
+     "abs32",
+     "0x5c661c",
+     "_second_rng",
+     20
+    ],
+    [
+     116,
+     "abs32",
+     "0x5c6610",
+     "_second_rng",
+     8
+    ],
+    [
+     130,
+     "abs32",
+     "0x5c6614",
+     "_second_rng",
+     12
+    ],
+    [
+     149,
+     "abs32",
+     "0x5c6618",
+     "_second_rng",
+     16
+    ],
+    [
+     169,
+     "abs32",
+     "0x5c660c",
+     "_second_rng",
+     4
+    ],
+    [
+     187,
+     "abs32",
+     "0x5c6634",
+     "_rng1",
+     20
+    ],
+    [
+     195,
+     "abs32",
+     "0x5c6628",
+     "_rng1",
+     8
+    ],
+    [
+     209,
+     "abs32",
+     "0x5c662c",
+     "_rng1",
+     12
+    ],
+    [
+     228,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     248,
+     "abs32",
+     "0x5c6624",
+     "_rng1",
+     4
+    ],
+    [
+     266,
+     "abs32",
+     "0x5c664c",
+     "_rng4",
+     20
+    ],
+    [
+     274,
+     "abs32",
+     "0x5c6640",
+     "_rng4",
+     8
+    ],
+    [
+     288,
+     "abs32",
+     "0x5c6644",
+     "_rng4",
+     12
+    ],
+    [
+     309,
+     "abs32",
+     "0x5c6648",
+     "_rng4",
+     16
+    ],
+    [
+     324,
+     "abs32",
+     "0x5c663c",
+     "_rng4",
+     4
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x2dd0",
+     "digest": "f43c822874c1341df47fbbd4381d0b144c06b6715f7962da21991fc918ebaebe",
+     "raw": false
+    },
+    {
+     "rva": "0x3130",
+     "digest": "383c5683bfb4b4da1af1fc4ba790a3f71077fa1800d880e0984b797c1f8f43a7",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2dd0",
+     "digest": "f43c822874c1341df47fbbd4381d0b144c06b6715f7962da21991fc918ebaebe",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "383c5683bfb4b4da1af1fc4ba790a3f71077fa1800d880e0984b797c1f8f43a7",
+     "raw": false
+    }
+   ],
+   "domain": "Reads two 32-bit frame values. All four stream objects and the exact 20-store sequence are checked, including zero remainder and values above 0x7fffffff."
+  }
+ }
+}

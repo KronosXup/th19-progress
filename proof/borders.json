@@ -1,0 +1,471 @@
+{
+ "module": "borders",
+ "report": "borders-1",
+ "ordinary": "portable-borders",
+ "source_sha256": "06abff878c20151e8c72d1bc39eed4ab2eca69c84c1a239e08a160e9d4b83146",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 20800,
+  "length": 216,
+  "symbol": 310,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 20800,
+  "length": 216,
+  "symbol": 310,
+  "wrong_pdb": 1
+ },
+ "test": "borders_suite",
+ "observed": {
+  "cases": 153858,
+  "invocations": 461574,
+  "failures": 0,
+  "roots": 63
+ },
+ "entries": {
+  "0x4f0350": {
+   "body": 300,
+   "span": 304,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "edbec96137df7314ac670adfd7fff9471b21c6de72063d63afdcb0960f52fb3a",
+   "body_sha256": "80a3c912c968e522f9abd78d54d296989b498f9720608ff5afd01c57860f4b9d",
+   "symbol": "?f_4f0350@Projectile@@QAEHXZ",
+   "pdb_length": 300,
+   "fields": [
+    [
+     34,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     54,
+     "abs32",
+     "0x5aa440",
+     "__real@43e00000",
+     0
+    ],
+    [
+     62,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     75,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     109,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     139,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     147,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     165,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     199,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     212,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     253,
+     "abs32",
+     "0x5aa440",
+     "__real@43e00000",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x53c0",
+     "digest": "2f7beb7e891639b884311eff447f99a9c980878b5bdd31cd4cbe666e412f39f4",
+     "raw": false
+    },
+    {
+     "rva": "0x5710",
+     "digest": "d91a16e201e030289037a189c8a47ce32f8d0de5de6650d1184f2b825f8203c7",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x53c0",
+     "digest": "ced0e7948b51e3895ffad38f7756c69ca87f9fd541eea91fe9491cbd62d8735c",
+     "raw": false
+    },
+    {
+     "rva": "0x16b0",
+     "digest": "3f477d4671d00a9ae3c4c37206dfd8a4ded6c4a98128ce3cb8d0ad5c482c9edb",
+     "raw": false
+    }
+   ],
+   "domain": "Finite coordinates and angles. Width or height read from a valid owner, fallback to the fifth 80-byte action record. Actual selector executed, its bytes still differ."
+  },
+  "0x4f0480": {
+   "body": 284,
+   "span": 288,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "ddbd24adcaa867d33414d0c34fd46964bf410d4b29afb398f57ad1723e4c7958",
+   "body_sha256": "a1b0d67a69b8fca8908f826ede59094797056c80609af5e3ece1c833f742a689",
+   "symbol": "?f_4f0480@Projectile@@QAEHXZ",
+   "pdb_length": 284,
+   "fields": [
+    [
+     34,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     54,
+     "abs32",
+     "0x5aa440",
+     "__real@43e00000",
+     0
+    ],
+    [
+     62,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     75,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     105,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     135,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     143,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     161,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     188,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     201,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     232,
+     "abs32",
+     "0x5aa440",
+     "__real@43e00000",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x54f0",
+     "digest": "b07108764d842e047b297a8654f0801218de42d3ea109669413dbc7ef90669b7",
+     "raw": false
+    },
+    {
+     "rva": "0x5840",
+     "digest": "63fb638f704526010a18d537b28b2a14bb57bb76cd89500bad25fe76b1ed4bfd",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x54f0",
+     "digest": "02656d7506c55729063058fcd41c7befe710a7c04e5684558e7eec38d05e3b4f",
+     "raw": false
+    },
+    {
+     "rva": "0x2f30",
+     "digest": "45e7a3ca2232fc296f020c643cdfb6254373f15e93eeb112c81bcaa98e33a258",
+     "raw": false
+    }
+   ],
+   "domain": "Finite coordinates and angles. Width or height read from a valid owner, fallback to the fifth 80-byte action record. Actual selector executed, its bytes still differ."
+  },
+  "0x4f05a0": {
+   "body": 378,
+   "span": 384,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "896b952113ffee7c5df705c7c287b33a6e1260276bf99c41526c4068d586fbbd",
+   "body_sha256": "79059a7552b99d990abc6045b826c52ada666c02e2d70eb04a2e6ac76828d605",
+   "symbol": "?f_4f05a0@Projectile@@QAEHXZ",
+   "pdb_length": 378,
+   "fields": [
+    [
+     34,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     59,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     89,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     120,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     127,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     135,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     183,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     248,
+     "rel32",
+     "0x404320",
+     "?add_angle@@YAMMM@Z",
+     0
+    ],
+    [
+     295,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x5610",
+     "digest": "f0d3fe46d0419465cb1750557c20ae1c522d094af31aba3a559e1bc67b5c0ba1",
+     "raw": false
+    },
+    {
+     "rva": "0x5960",
+     "digest": "6da27d24543d5dd6a9916c012a8a572a3c306aa507bddf7fdcee1edad62d3106",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x5610",
+     "digest": "15569d3f061f695398761c6b1185cd43bad8bf3940072da586aa761cdc3cd4be",
+     "raw": false
+    },
+    {
+     "rva": "0x1530",
+     "digest": "d9a17b2cf31eb030b6d53dcb88394fb5c46bafe589fbcd8af2a589ca1e97bcca",
+     "raw": false
+    }
+   ],
+   "domain": "Finite coordinates and angles. Width or height read from a valid owner, fallback to the fifth 80-byte action record. Actual selector executed, its bytes still differ."
+  },
+  "0x4f0720": {
+   "body": 381,
+   "span": 384,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "aae980efa4b58c1b47255cd101adaab3c081a53770b27aca0c8952f6a5a88f4c",
+   "body_sha256": "488095ef1bb9fe81456f6770b87bac5ab8ccf2fbbeb60c2ea740d9d566ef633c",
+   "symbol": "?f_4f0720@Projectile@@QAEHXZ",
+   "pdb_length": 381,
+   "fields": [
+    [
+     34,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     58,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     66,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     92,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     123,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     131,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     142,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     187,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     248,
+     "rel32",
+     "0x404320",
+     "?add_angle@@YAMMM@Z",
+     0
+    ],
+    [
+     295,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x5790",
+     "digest": "fd8e2e214e5436b6cfce15937788bc3eb1ff7f8d80be2d2160cad48456e11dff",
+     "raw": false
+    },
+    {
+     "rva": "0x5ae0",
+     "digest": "d33a4eddee4a8fa3080691e40513ebfb72327e21b5347ec88d9da402a4161af7",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x5790",
+     "digest": "75dbb2b9eb28ecbb0abe846a290232c2dafd7d2b1771686d0081fe48d805836d",
+     "raw": false
+    },
+    {
+     "rva": "0x2db0",
+     "digest": "3b793078476038349f9160aee9026fdc03608a4cdf826c62f7143bbe4b93dab3",
+     "raw": false
+    }
+   ],
+   "domain": "Finite coordinates and angles. Width or height read from a valid owner, fallback to the fifth 80-byte action record. Actual selector executed, its bytes still differ."
+  }
+ }
+}

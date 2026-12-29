@@ -1,0 +1,88 @@
+{
+ "module": "feedback",
+ "report": "feedback-1",
+ "ordinary": "portable-feedback",
+ "source_sha256": "7db8c57adddfac39ea0f78b232485639a8e4b9a45551b1057fac6dcb646fb2f8",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 13184,
+  "length": 104,
+  "symbol": 552,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 13088,
+  "length": 102,
+  "symbol": 552,
+  "wrong_pdb": 1
+ },
+ "test": "feedback_suite",
+ "observed": {
+  "cases": 65536,
+  "invocations": 196608,
+  "failures": 3512,
+  "roots": 32
+ },
+ "entries": {
+  "0x505da0": {
+   "body": 147,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f483e452365b84fa559177851002b99a3cefc755fcedc93691cc0072e147459c",
+   "body_sha256": "245f289eeac539a68237703d8cf8ad2b2fde5112a4c3cc7f9ddea3e19f9c561e",
+   "symbol": "?f_505da0@CreditQueue@@QAEHXZ",
+   "pdb_length": 147,
+   "fields": [
+    [
+     15,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     43,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     108,
+     "rel32",
+     "0x506940",
+     "?instantiate@CreditQueue@@QAEPAUHandle@@PAU2@HPBUCredit@@PAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x4da0",
+     "digest": "e5d86e837af800b56216eb7e1fbafd13ffaf6a14a69d9964488fd1a5df6d5b77",
+     "raw": false
+    },
+    {
+     "rva": "0x5100",
+     "digest": "52965ff24e012819262a4d8c260ebe7318c5193eae70d8a841353563bc941d7c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4da0",
+     "digest": "e5d86e837af800b56216eb7e1fbafd13ffaf6a14a69d9964488fd1a5df6d5b77",
+     "raw": false
+    },
+    {
+     "rva": "0x1f50",
+     "digest": "18076a9b84ab6484b2d223fff88c671e9aa825464ad14bb6034a7ada9e3f4029",
+     "raw": false
+    }
+   ],
+   "domain": "IDs 1..6 with initialized normal pool, valid templates and nonrotating coordinates. One ready allocation at a time. No dynamic fallback or full game."
+  }
+ }
+}

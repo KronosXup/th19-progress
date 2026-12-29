@@ -1,0 +1,137 @@
+{
+ "module": "activation",
+ "report": "activation-1",
+ "ordinary": "portable-activation",
+ "source_sha256": "1056ae6c70bc347d1c85a48a91765d0c9d796a209251e1d4b1560ff00970362f",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 82976,
+  "length": 636,
+  "symbol": 2590,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 82976,
+  "length": 636,
+  "symbol": 2590,
+  "wrong_pdb": 1
+ },
+ "test": "activation_suite",
+ "observed": {
+  "cases": 538624,
+  "invocations": 1615872,
+  "failures": 0,
+  "roots": 224
+ },
+ "entries": {
+  "0x53dc50": {
+   "body": 634,
+   "span": 640,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "0bfdc842124faa3892fdfc00aa204e46439acfaa705620549770753a348e0115",
+   "body_sha256": "8d3d2e228462ed97aa6f50c8487c0215bd606298f5c4b46741ab2e5c6f69f55a",
+   "symbol": "?f_53dc50@SideEffect252@@QAEHH@Z",
+   "pdb_length": 634,
+   "fields": [
+    [
+     24,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     31,
+     "abs32",
+     "0x5d1a60",
+     "_drop_sides",
+     0
+    ],
+    [
+     86,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     197,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     212,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     253,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     278,
+     "rel32",
+     "0x4ed3d0",
+     "?set_amount@SideAttack@@QAEXHHH@Z",
+     0
+    ],
+    [
+     460,
+     "abs32",
+     "0x5aa368",
+     "__real@42800000",
+     0
+    ],
+    [
+     468,
+     "abs32",
+     "0x5aa494",
+     "__real@457a0000",
+     0
+    ],
+    [
+     476,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x16900",
+     "digest": "94f713f15e9b0e526646ffe3866d73df94cd5ca162fd777ba2ecf37014878866",
+     "raw": false
+    },
+    {
+     "rva": "0x16c70",
+     "digest": "2a8651295180dc8e44b66623f6709c496d3e7bc9695de79732581fb24f0e85c6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x16900",
+     "digest": "94f713f15e9b0e526646ffe3866d73df94cd5ca162fd777ba2ecf37014878866",
+     "raw": false
+    },
+    {
+     "rva": "0x1d70",
+     "digest": "0c1d7ab8199e206c9a652d34a7b4e9de9f347779d28c1bdc091957bac11305c8",
+     "raw": false
+    }
+   ],
+   "domain": "The actual owner slot, base and full dispatch table. A functioning numeric animation bank with storage available and pending notification queue. Original OS imports and heap boundaries modeled. No update frames or complete battle claim."
+  }
+ }
+}

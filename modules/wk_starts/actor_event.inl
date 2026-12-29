@@ -1,0 +1,203 @@
+
+#include "notices.h"
+struct ActorMotion {
+    Vec position;
+    u8 before_scale[0x18-sizeof(Vec)];
+    float fade, heading;
+    u8 rest[0x48-0x20];
+};
+struct ActorRecord;
+struct DropSide;
+using ActorNode=Hook<ActorRecord>;
+struct ActorRecord {
+    ActorRecord() {
+        clear_bytes(this,0,sizeof(*this));
+        allocation = 1u << 24;
+    }
+    unsigned allocation;
+    ActorNode node;
+    unsigned flags;
+    float radius, inner, growth, rotation, spin;
+    union { int count; float width; };
+    float height;
+    ActorMotion motion;
+    Clock time;
+    unsigned token, shot;
+    int value, extra, limit, state, damage, cooldown, total, reserved, special, segments;
+    int index;
+    DropSide *side;
+    __declspec(dllexport) void release_live();
+};
+static_assert(__builtin_offsetof(ActorRecord,token)==0x90 && __builtin_offsetof(ActorRecord,side)==0xc4);
+struct ActorList : HookQueue<ActorRecord> {
+    ActorNode *scan[4];
+    int depth;
+    inline ActorNode *first() {
+        if(scan[depth]) {
+            ++depth;
+            if(depth>=4)depth=3;
+        }
+        ActorNode *node=head.edges.next;
+        if(node)scan[depth]=node->edges.next; else scan[depth]=nullptr;
+        return node;
+    }
+    inline ActorNode *next() {
+        ActorNode *node=scan[depth];
+        if(node)scan[depth]=node->edges.next;
+        return node;
+    }
+    inline void end() {
+        scan[depth]=nullptr;
+        if(depth>0)--depth;
+    }
+};
+struct ActorPool {
+    u8 prefix[0x6410];
+    unsigned serial;
+    ActorList live;
+    HookQueue<ActorRecord> spare;
+    u8 reserve_state[0x647c-0x6450];
+    int index;
+    inline void advance_serial() {
+        unsigned next=(serial+1u)&65535u;
+        if (!next) next=1;
+        serial=(unsigned(index)<<16)|next;
+    }
+    __declspec(noinline) ActorRecord *acquire_region();
+    __declspec(noinline) unsigned *create_circle(unsigned *,const Vec *,float,float,int,int);
+    __declspec(noinline) unsigned *rectangle(unsigned *,const Vec *,float,float,float,int,int);
+    __declspec(dllexport) ActorRecord *lookup(unsigned token);
+};
+static_assert(sizeof(ActorList)==40 && __builtin_offsetof(ActorPool,live)==0x6414);
+ActorRecord *ActorPool::lookup(unsigned token) {
+    if(!token)return nullptr;
+    for(auto *node=live.first();node;node=live.next()) {
+        if(node->object->token==token) {
+            live.end();
+            return node->object;
+        }
+    }
+    live.end();
+    return nullptr;
+}
+struct ActorPlayer {
+    u8 prefix[0x44];
+    Bank *bank;
+    Bank *effects;
+    u8 to_position[0x68c-0x4c];
+    Vec position;
+};
+static_assert(sizeof(DropSide)==60 && __builtin_offsetof(DropSide,player)==4 &&
+              __builtin_offsetof(DropSide,actors)==48);
+struct ActorEvent {
+    u8 prefix[0x14];
+    Handle animation_handle;
+    int previous,frame;
+    u8 to_flags[0x40-0x20];
+    unsigned flags;
+    u8 to_position[0x54-0x44];
+    ActorMotion motion;
+    int mode;
+    u8 to_state[4];
+    int state,once,result,timer;
+    u8 token_prefix[0xd8-0xb4];
+    int config_index;
+    unsigned token;
+    u8 to_finished[0x114-0xe0];
+    bool finished;
+    u8 side_prefix[0x124-0x115];
+    DropSide *side;
+    __declspec(dllexport) int f_54c2f0(int,int,int,int);
+    __declspec(dllexport) int f_54b9a0(int);
+    __declspec(dllexport) int f_54b830(int);
+    __declspec(dllexport) int f_54ccf0(int);
+    __declspec(dllexport) int f_54d960(int);
+    __declspec(dllexport) int f_54d9e0(int);
+    __declspec(dllexport) int f_54bf50(int,int,int,int);
+    __declspec(dllexport) int f_54bd90(int,int,int,int);
+    __declspec(dllexport) int f_54da60(int,int,int,int);
+    __declspec(dllexport) int f_54fba0();
+    __declspec(dllexport) int f_54c7c0(int,int,int,int);
+};
+static_assert(__builtin_offsetof(ActorEvent,motion)==0x54 && __builtin_offsetof(ActorEvent,timer)==0xb0 && __builtin_offsetof(ActorEvent,finished)==0x114);
+static_assert(__builtin_offsetof(ActorEvent,side)==0x124);
+int ActorEvent::f_54ccf0(int) {
+    timer=0;
+    notice.enqueue(20,int(side->player->position.x*1000.f/192.f));
+    if(auto *p=drop_sides[(token&0xf0000)!=0].actors->lookup(token)) {
+        p->state=1;
+        p->count=0;
+    }
+    flags&=~1u;
+    return 0;
+}
+int ActorEvent::f_54d960(int) {
+    timer=0;
+    notice.enqueue(20,int(side->player->position.x*1000.f/192.f));
+    if(auto *p=drop_sides[(token&0xf0000)!=0].actors->lookup(token)) {
+        p->state=4;
+        p->count=0;
+    }
+    flags&=~1u;
+    return 0;
+}
+int ActorEvent::f_54d9e0(int) {
+    timer=0;
+    notice.enqueue(20,int(side->player->position.x*1000.f/192.f));
+    if(auto *p=drop_sides[(token&0xf0000)!=0].actors->lookup(token)) {
+        p->state=1;
+        p->count=0;
+    }
+    flags&=~1u;
+    return 0;
+}
+
+extern "C" {
+extern StorageLock allocation_guard;
+void __cdecl release_actor_record(void*) noexcept;
+}
+void ActorRecord::release_live() {
+    unsigned old_token=token;
+    if(!old_token)return;
+    ActorPool *pool=side->actors;
+    node.detach();
+    if(!(allocation&token))pool->spare.prepend(&node);
+    flags&=~1u;
+    token=0;
+    if(allocation&old_token) {
+        if(enter(&allocation_guard))raise_error(5);
+        if(allocation_guard.depth==0x7fffffff) {
+            --allocation_guard.depth;
+            raise_error(6);
+        }
+        release_actor_record(this);
+        leave(&allocation_guard);
+    }
+}
+int ActorEvent::f_54fba0() {
+    if(!finished) {
+        Object *o=animation->lookup(animation_handle);
+        if(!o)animation_handle.v=0;
+        motion.position.z=.1f;
+        o->signal(1);
+        motion.fade/=8.f;
+        mode=2;
+        o->world=motion.position;
+        drop_sides[(token&0xf0000)!=0].actors->lookup(token)->release_live();
+        token=0;
+    }
+    return result;
+}
+int ActorEvent::f_54c7c0(int,int,int,int) {
+    state=1;
+    if(!once) {
+        animation->f_4cb830(animation_handle,2);
+        once=1;
+    }
+    if(frame!=previous)
+        if(auto *p=drop_sides[(token&0xf0000)!=0].actors->lookup(token))
+            return p->value;
+    return 0;
+}
+
+static_assert(__builtin_offsetof(ActorEvent,motion)+__builtin_offsetof(ActorMotion,heading)==0x70);

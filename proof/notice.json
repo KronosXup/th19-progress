@@ -1,0 +1,884 @@
+{
+ "module": "notice",
+ "report": "notice-1",
+ "ordinary": "portable-notice",
+ "source_sha256": "83182ecd8c87299a23dd69568c1663633e84b8616c03ee26a8fc8bf86dea9ae1",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 4192,
+  "length": 76,
+  "symbol": 164,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 4192,
+  "length": 76,
+  "symbol": 164,
+  "wrong_pdb": 1
+ },
+ "test": "notice_suite",
+ "observed": {
+  "cases": 47424,
+  "invocations": 142272,
+  "failures": 0,
+  "roots": 21
+ },
+ "entries": {
+  "0x401ae0": {
+   "body": 182,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "d5ef00d56873683f9395b4d4867bd51e54c55a67febd60f0ff7095769b16348f",
+   "body_sha256": "48a5cb05749eac3aa8d9de3aada95bede26201238f81b0cec50abc1d46d8534b",
+   "symbol": "?f_401ae0@Graphics@@QAEXH@Z",
+   "pdb_length": 182,
+   "fields": [
+    [
+     36,
+     "rel32",
+     "0x535ac0",
+     "_project_view@8",
+     0
+    ],
+    [
+     47,
+     "rel32",
+     "0x535a50",
+     "?f_535a50@@YGXPBUTransforms@@@Z",
+     0
+    ],
+    [
+     83,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x13e0",
+     "digest": "faf5b3428f0bd29bb9e6f038d7926238bde09fc29dc46ee56c878b6144a1ff1e",
+     "raw": false
+    },
+    {
+     "rva": "0x1730",
+     "digest": "f77bddf8eb1e1f0aa6f6c72655f71f944623dbcef7e37b7cfbd8c832a61a8cbd",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x13e0",
+     "digest": "624bdb7f3ac8a2dc5f93cdf5c6211f5f80e8d8c547a51a3d73d3bcbb450b7bdd",
+     "raw": false
+    },
+    {
+     "rva": "0x1440",
+     "digest": "f6ceb163a34b2f1e92241bc8893fbaacbe8d35fe8de268386dceb9a9d8dcf63f",
+     "raw": false
+    }
+   ],
+   "domain": "Four tested camera indices (0..3). No matrix construction or physical renderer."
+  },
+  "0x4d0b90": {
+   "body": 68,
+   "span": 80,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "8f1db64d49f8c1852ee509266552b9696f5f658da7b8964fa3843327b9d83514",
+   "body_sha256": "1e1bb52223710b6fcc54bf663390d6ee4830afdcd9322bc7b19a2c9e0aa30153",
+   "symbol": "?f_4d0b90@@YGHPAUSurface@@II@Z",
+   "pdb_length": 68,
+   "fields": [
+    [
+     17,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     43,
+     "abs32",
+     "0x62bc2c",
+     "_graphics",
+     236
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x12b0",
+     "digest": "c0325e21148dd1bb98084b488d9ad60a7eb2e944e06d0f058164be4ad6621fa1",
+     "raw": false
+    },
+    {
+     "rva": "0x1600",
+     "digest": "6fc2e9865a2d847ed27ccfa5192deac1cb52b850c72db1ab2817eddd87a91a33",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x12b0",
+     "digest": "c0325e21148dd1bb98084b488d9ad60a7eb2e944e06d0f058164be4ad6621fa1",
+     "raw": false
+    },
+    {
+     "rva": "0x1860",
+     "digest": "6fc2e9865a2d847ed27ccfa5192deac1cb52b850c72db1ab2817eddd87a91a33",
+     "raw": false
+    }
+   ]
+  },
+  "0x4e5640": {
+   "body": 258,
+   "span": 272,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "47423f2beb5574eba1c6af621792825833f007e904bc900cd3ee42e9843633e5",
+   "body_sha256": "1633e0f9333a5a4ed386d33c0eac1feb7c62fb54083f5b7292177b05af1d4b3c",
+   "symbol": "?f_4e5640@@YAXPAUMessagePoint@@HPBUChoice@@HH@Z",
+   "pdb_length": 258,
+   "fields": [
+    [
+     60,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ],
+    [
+     77,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ],
+    [
+     122,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ],
+    [
+     182,
+     "abs32",
+     "0x5a8358",
+     "_displacement",
+     0
+    ],
+    [
+     193,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     203,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     229,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x14a0",
+     "digest": "ea117fc7f9b5687505cce95f657f100333a70e4b2d8fb8a0ad4a4065cc70e419",
+     "raw": false
+    },
+    {
+     "rva": "0x17f0",
+     "digest": "9fd799931208867d213de8d4ceeed67e84c6c3a11f3c08b4b345d7fdda74c3ef",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x14a0",
+     "digest": "a135b62146b91abb598fccfc807fd187cca6b8baac1ada0fe32fb41964267c7a",
+     "raw": false
+    },
+    {
+     "rva": "0x12d0",
+     "digest": "ad17ea0da6c86998cf5395bbaa246a75a510d9b137ae33c864773a13c83557cc",
+     "raw": false
+    }
+   ],
+   "domain": "At most 17 choices. Positive displacements 1..9. Nonpositive offset skips adjustment. Finite coordinates."
+  },
+  "0x4e5800": {
+   "body": 79,
+   "span": 80,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "122e7f220feb6ef782e21b2dd4c1c60d0b395a7af022051b1223975d35b8c2b8",
+   "body_sha256": "877271401dd76382616ea81f4f3c3934b0d9c3eabc5ca771617b767f8c241978",
+   "symbol": "?f_4e5800@Notifications@@QAEHXZ",
+   "pdb_length": 79,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     11,
+     "rel32",
+     "0x401ae0",
+     "?f_401ae0@Graphics@@QAEXH@Z",
+     0
+    ],
+    [
+     17,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     22,
+     "rel32",
+     "0x4ca360",
+     "?f_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     38,
+     "rel32",
+     "0x4e6b60",
+     "?f_4e6b60@Notifications@@QAEHH@Z",
+     0
+    ],
+    [
+     44,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     56,
+     "rel32",
+     "0x4ca360",
+     "?f_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     68,
+     "rel32",
+     "0x401ae0",
+     "?f_401ae0@Graphics@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x18a0",
+     "digest": "6a45c66b391c41796ba0c52a076d5a772f59be20def4d899a613f70cdd90cf9e",
+     "raw": false
+    },
+    {
+     "rva": "0x1bf0",
+     "digest": "249ec20912ca9e927e9a042a35eaf636da2bd46a5bf0d06e2ceab27a96b7e1b2",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x18a0",
+     "digest": "6a45c66b391c41796ba0c52a076d5a772f59be20def4d899a613f70cdd90cf9e",
+     "raw": false
+    },
+    {
+     "rva": "0x1280",
+     "digest": "4fff08e2a3e27911973b4a8edcd536c37b2d93761ddf77d802fbd87d339dcb7d",
+     "raw": false
+    }
+   ]
+  },
+  "0x4e6c30": {
+   "body": 289,
+   "span": 304,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "cc1025e5fdbb92a28c8822956a9a26f23fc5a0fc113e13c81306e2ea0f1bb19b",
+   "body_sha256": "cfb99db2697c12813cfeb5098d902ed970213175ce86e86072c9be9605e54a73",
+   "symbol": "?f_4e6c30@Notifications@@QAEXPBUMessagePoint@@PBD@Z",
+   "pdb_length": 289,
+   "fields": [
+    [
+     58,
+     "rel32",
+     "0x46d433",
+     "_text_copy",
+     0
+    ],
+    [
+     93,
+     "abs32",
+     "0x62eeb0",
+     "_text_scale",
+     0
+    ]
+   ],
+   "cases": 448,
+   "ordinary": [
+    {
+     "rva": "0x1650",
+     "digest": "3fe85f226e174b1acfdd86a4d0433a3d1fd3501cff922bae18d19ae37130b693",
+     "raw": false
+    },
+    {
+     "rva": "0x19a0",
+     "digest": "c7753ba79ed783b30cbfd6845910b40393d35075045d0b57d3543b1ed4691fc9",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1650",
+     "digest": "69a71273c29b8134e455e2e1546e82d2c930716f4997fb9a19bd80b72789443a",
+     "raw": false
+    },
+    {
+     "rva": "0x1150",
+     "digest": "0cf6ca6c872d913523fd9f28d0f9363566e362cbfde595ff9aa6af5f93b7d663",
+     "raw": false
+    }
+   ],
+   "domain": "Storage for 320 messages. Nonnegative count and distinct, terminated test strings of 0..255 bytes. Real copy helpers, no invalid parameter path."
+  },
+  "0x4e6d60": {
+   "body": 27,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "47329bfc0c1c42a85349d374e1d1154b7bdf02b4840cbd5099061a34c44539f2",
+   "body_sha256": "18f90213c21e43e5ba59307ced19d996ed0d165ca3fdf7d76e2a6b0bbd60381e",
+   "symbol": "?f_4e6d60@@YAHPAUNotifications@@@Z",
+   "pdb_length": 27,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     11,
+     "rel32",
+     "0x401ae0",
+     "?f_401ae0@Graphics@@QAEXH@Z",
+     0
+    ],
+    [
+     21,
+     "rel32",
+     "0x4e6b60",
+     "?f_4e6b60@Notifications@@QAEHH@Z",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x18f0",
+     "digest": "539b00bea06a9c34b94407dbe7641f69f4536926b18ccbcf09048cb9a3fb615f",
+     "raw": false
+    },
+    {
+     "rva": "0x1c40",
+     "digest": "7aafa2761f976b9bed8cbbefb33407d3935b938e69d7643867694b78e85b1592",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x18f0",
+     "digest": "539b00bea06a9c34b94407dbe7641f69f4536926b18ccbcf09048cb9a3fb615f",
+     "raw": false
+    },
+    {
+     "rva": "0x16f0",
+     "digest": "1aa71fdb09a1f38533e661630b323d89427e1c8b6c0ed74b4d6ef7990f41832b",
+     "raw": false
+    }
+   ]
+  },
+  "0x4e6d80": {
+   "body": 27,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "dd422066fd8856f5e4fab5f4b1489eb5e97bf839247b4af4568aa75dfe5f8687",
+   "body_sha256": "70fbc4017cb015c1ce3ae75dd7a5be548ef5193da2803b280470e3d868a10355",
+   "symbol": "?f_4e6d80@@YAHPAUNotifications@@@Z",
+   "pdb_length": 27,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     11,
+     "rel32",
+     "0x401ae0",
+     "?f_401ae0@Graphics@@QAEXH@Z",
+     0
+    ],
+    [
+     21,
+     "rel32",
+     "0x4e6b60",
+     "?f_4e6b60@Notifications@@QAEHH@Z",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x1910",
+     "digest": "b18bbe994d5d7f3060dc73d60f5420ebdc173086c0b14da89b0228d71768f784",
+     "raw": false
+    },
+    {
+     "rva": "0x1c60",
+     "digest": "fb15f9b0bb7eabb8aa269e53f70bc6f8dbac49783df7d84cc72ad1bbf8ac9388",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1910",
+     "digest": "b18bbe994d5d7f3060dc73d60f5420ebdc173086c0b14da89b0228d71768f784",
+     "raw": false
+    },
+    {
+     "rva": "0x1130",
+     "digest": "4ebed4cac74058dcbf827bc6646f9b3e64def5fe40c21a743ad05e6db40e0db8",
+     "raw": false
+    }
+   ]
+  },
+  "0x4e6da0": {
+   "body": 229,
+   "span": 240,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "428e2de29b932e0e31ac971488c242bf924d330b9e195873744b474242e3c696",
+   "body_sha256": "90642742bf384708d9f68d76d9f60df58aeb3d2af41508bf5cc9eca33405cd1f",
+   "symbol": "?f_4e6da0@@YAHPAUNotifications@@@Z",
+   "pdb_length": 229,
+   "fields": [
+    [
+     5,
+     "abs32",
+     "0x62c248",
+     "_graphics",
+     1800
+    ],
+    [
+     10,
+     "abs32",
+     "0x62c12c",
+     "_graphics",
+     1516
+    ],
+    [
+     16,
+     "abs32",
+     "0x62c444",
+     "_graphics",
+     2308
+    ],
+    [
+     20,
+     "abs32",
+     "0x62c12c",
+     "_graphics",
+     1516
+    ],
+    [
+     25,
+     "rel32",
+     "0x535ac0",
+     "_project_view@8",
+     0
+    ],
+    [
+     31,
+     "abs32",
+     "0x62c444",
+     "_graphics",
+     2308
+    ],
+    [
+     36,
+     "rel32",
+     "0x535a50",
+     "?f_535a50@@YGXPBUTransforms@@@Z",
+     0
+    ],
+    [
+     42,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     47,
+     "abs32",
+     "0x62c444",
+     "_graphics",
+     2308
+    ],
+    [
+     70,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     78,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     83,
+     "abs32",
+     "0x62c444",
+     "_graphics",
+     2308
+    ],
+    [
+     89,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     107,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     118,
+     "abs32",
+     "0x5aa414",
+     "__real@43a00000",
+     0
+    ],
+    [
+     135,
+     "abs32",
+     "0x62c444",
+     "_graphics",
+     2308
+    ],
+    [
+     159,
+     "abs32",
+     "0x62c444",
+     "_graphics",
+     2308
+    ],
+    [
+     176,
+     "abs32",
+     "0x62c444",
+     "_graphics",
+     2308
+    ],
+    [
+     197,
+     "abs32",
+     "0x62c448",
+     "_graphics",
+     2312
+    ],
+    [
+     206,
+     "rel32",
+     "0x4e6b60",
+     "?f_4e6b60@Notifications@@QAEHH@Z",
+     0
+    ],
+    [
+     213,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     220,
+     "rel32",
+     "0x401ae0",
+     "?f_401ae0@Graphics@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x1930",
+     "digest": "61cfc30b046dc7e8425d02933e09ad7ad26877010a52c264529f67a00028bf2e",
+     "raw": false
+    },
+    {
+     "rva": "0x1c80",
+     "digest": "cae8d05e06d56945ded38dc38a93ad40de564884ebdeb5bdef8f46a6fc954b94",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1930",
+     "digest": "b709b86a046a0d63dd36dffc49b6d407d123c8bc1b6a61162e42ed883e9c7c5e",
+     "raw": false
+    },
+    {
+     "rva": "0x1600",
+     "digest": "b985c3a2129bbfa3e33ee5ed2c151c20d35372613cc80e46f29659c853bf9f59",
+     "raw": false
+    }
+   ]
+  },
+  "0x4e6e90": {
+   "body": 84,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "1eeaba21c5a933f7fe8b32d3de87de770c85a5c615c21c5b5afe2be4c86863ab",
+   "body_sha256": "03d6056835e875ff4d3d47ae8e11e86483789c210ec6955c6178682bdb121d2f",
+   "symbol": "?f_4e6e90@@YAHPAUNotifications@@@Z",
+   "pdb_length": 84,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     12,
+     "rel32",
+     "0x401ae0",
+     "?f_401ae0@Graphics@@QAEXH@Z",
+     0
+    ],
+    [
+     18,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     23,
+     "rel32",
+     "0x4ca360",
+     "?f_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     42,
+     "rel32",
+     "0x4e6b60",
+     "?f_4e6b60@Notifications@@QAEHH@Z",
+     0
+    ],
+    [
+     48,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     60,
+     "rel32",
+     "0x4ca360",
+     "?f_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     67,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     72,
+     "rel32",
+     "0x401ae0",
+     "?f_401ae0@Graphics@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x1a20",
+     "digest": "5cde90e83e02796f46320f4534406c26d6af2fcd4cf130ea07fdee1efaed4e1d",
+     "raw": false
+    },
+    {
+     "rva": "0x1d70",
+     "digest": "e3fb9810ef834a0f2574f56058cd1ebbd735d78ee0a1b4cc73e2dd18baf26c6a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1a20",
+     "digest": "5cde90e83e02796f46320f4534406c26d6af2fcd4cf130ea07fdee1efaed4e1d",
+     "raw": false
+    },
+    {
+     "rva": "0x10d0",
+     "digest": "773d5db37a5bbdc4bdd29ae88358042ce5cb3f48ecce421b328ac7e97e97118f",
+     "raw": false
+    }
+   ]
+  },
+  "0x4e6ef0": {
+   "body": 15,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "8f1fd49603d73ab5cce3c6b307c8eecb93dc28e5c788a0790fbc8799df21140e",
+   "body_sha256": "fb4e46b1bb262dcdae97fb78315637424dfb7f7f3ac701e7ab8603f2916930b3",
+   "symbol": "?f_4e6ef0@@YAHPAUNotifications@@@Z",
+   "pdb_length": 15,
+   "fields": [
+    [
+     9,
+     "rel32",
+     "0x4e6b60",
+     "?f_4e6b60@Notifications@@QAEHH@Z",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x1a80",
+     "digest": "e8e9c7c2f17a3a2b19c8753b665cd7794b212accad09f54c14d0fee62fcc002d",
+     "raw": false
+    },
+    {
+     "rva": "0x1dd0",
+     "digest": "e8e9c7c2f17a3a2b19c8753b665cd7794b212accad09f54c14d0fee62fcc002d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1a80",
+     "digest": "e8e9c7c2f17a3a2b19c8753b665cd7794b212accad09f54c14d0fee62fcc002d",
+     "raw": false
+    },
+    {
+     "rva": "0x15f0",
+     "digest": "479a361825398123a47a3903f8d833bb6a6ecbd46b0f05c5e232b60c60a8ce5b",
+     "raw": false
+    }
+   ]
+  },
+  "0x4e6f00": {
+   "body": 28,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "34535ea4f2964731369969bbc67c8bfed1e4640395e04db37d4a7b769bd0c6d8",
+   "body_sha256": "de87751aae5bd22ff3c6996314d067312ca658420b37504c94fff888f9fb7011",
+   "symbol": "?f_4e6f00@@YAHPAUNotifications@@@Z",
+   "pdb_length": 28,
+   "fields": [
+    [
+     10,
+     "rel32",
+     "0x4e5750",
+     "?f_4e5750@Notifications@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 448,
+   "ordinary": [
+    {
+     "rva": "0x1a90",
+     "digest": "b84dc8e8d3a4b521cf4d59e512ed181cad7ceff4e3309898049a7871e60109bc",
+     "raw": false
+    },
+    {
+     "rva": "0x1de0",
+     "digest": "b84dc8e8d3a4b521cf4d59e512ed181cad7ceff4e3309898049a7871e60109bc",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1a90",
+     "digest": "b84dc8e8d3a4b521cf4d59e512ed181cad7ceff4e3309898049a7871e60109bc",
+     "raw": false
+    },
+    {
+     "rva": "0x10b0",
+     "digest": "331ec085de8fb1d523aee3567cb858bbbfc5f84db173372fda55708fd3903ad0",
+     "raw": false
+    }
+   ],
+   "domain": "Nonnegative message count, lifetimes above INT_MIN, 32-bit epoch including wrap."
+  }
+ }
+}

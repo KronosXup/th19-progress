@@ -1,0 +1,232 @@
+{
+ "module": "wk_menus",
+ "report": "wk_menus-1",
+ "ordinary": "portable-wk_menus",
+ "source_sha256": "153f6414a4b051aa907d2c68bd2f13df3bca6df30d862ab9aff7ef86bb286fb6",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 21728,
+  "length": 340,
+  "symbol": 1088,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 21728,
+  "length": 340,
+  "symbol": 1088,
+  "wrong_pdb": 1
+ },
+ "test": "wk_menus_suite",
+ "observed": {
+  "cases": 199488,
+  "invocations": 598464,
+  "failures": 0,
+  "roots": 93
+ },
+ "entries": {
+  "0x51aaf0": {
+   "body": 499,
+   "span": 512,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "c5f91dd511538e530b6a27438e7e9b5212eb9b6e368193d41d48a210d007697f",
+   "body_sha256": "ada32b4f0608a5f514f26bd88ab42263a4241971c48ebfe144fb433a908b7017",
+   "symbol": "?f_51aaf0@MenuLarge@@QAEHPBUMenuPos@@@Z",
+   "pdb_length": 499,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x577584",
+     "__ehhandler$?f_51aaf0@MenuLarge@@QAEHPBUMenuPos@@@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x519760",
+     "?f_519760@task768@@YAHPAX@Z",
+     0
+    ],
+    [
+     45,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     62,
+     "rel32",
+     "0x4d5c70",
+     "?insert_update@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     72,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     91,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     144,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     158,
+     "abs32",
+     "0x519750",
+     "_menu_passive_draw",
+     0
+    ],
+    [
+     180,
+     "rel32",
+     "0x4d5bb0",
+     "?insert_draw@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     200,
+     "rel32",
+     "0x40a670",
+     "?f_40a670@Selection@@QAEHH@Z",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x5490",
+     "digest": "15eeaed915b4e2cc66fbcf852fcff706ccf0c70c4ef66f576e7ef99a2fbfd2d5",
+     "raw": false
+    },
+    {
+     "rva": "0x57e0",
+     "digest": "24ad8047511202b4901ffb101acdb69b404ad36b5a58651fde7dcf573559d63b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x5490",
+     "digest": "7d7f6c41291371c4d0eece9852531006db8250311259afd703bde13b4dfcef34",
+     "raw": false
+    },
+    {
+     "rva": "0x2c20",
+     "digest": "ac17ed9654828001ce452dd504953a9a884585ac1cfc30028f1ab052030b2076",
+     "raw": false
+    }
+   ],
+   "domain": "Real menu, typed task creation and choice filter. Caller-supplied enable operation, bounded OS/heap and callback target models."
+  },
+  "0x537580": {
+   "body": 366,
+   "span": 368,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "62d15a750350a66c27bb2f91796bb677929972ea48058b41621517c514de569d",
+   "body_sha256": "fb1108c83790d2ece75d005665015b365605672a1e0e320e584375cac3d3484a",
+   "symbol": "?f_537580@MenuSmall@@QAEHPBUMenuPos@@@Z",
+   "pdb_length": 366,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x536a30",
+     "?f_536a30@task768@@YAHPAX@Z",
+     0
+    ],
+    [
+     13,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     30,
+     "rel32",
+     "0x4d5c70",
+     "?insert_update@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     35,
+     "abs32",
+     "0x536a20",
+     "?f_536a20@task768@@YAHPAX@Z",
+     0
+    ],
+    [
+     43,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     60,
+     "rel32",
+     "0x4d5bb0",
+     "?insert_draw@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     80,
+     "rel32",
+     "0x40a670",
+     "?f_40a670@Selection@@QAEHH@Z",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x5310",
+     "digest": "6e6e77d524dfbb3a113653c9516519c105024d74983bba8dd47dd1b5c9072fd9",
+     "raw": false
+    },
+    {
+     "rva": "0x5660",
+     "digest": "4ad11639c7dc2a9f90570860a7e4e0ab42926593ec179ea7f7a2b33e6f775d10",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x5310",
+     "digest": "6e6e77d524dfbb3a113653c9516519c105024d74983bba8dd47dd1b5c9072fd9",
+     "raw": false
+    },
+    {
+     "rva": "0x1200",
+     "digest": "f58de31387334ad4717b6ac1001a6262b5559395b27268ae154965059ebbf483",
+     "raw": false
+    }
+   ],
+   "domain": "Real menu, typed task creation and choice filter. Caller-supplied enable operation, bounded OS/heap and callback target models."
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "module": "beams",
+ "report": "beams-1",
+ "ordinary": "portable-beams",
+ "source_sha256": "14c9a9a917fabc85d6d23471ddf8692f025087150955fa29227b9165c7f3b25c",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 21312,
+  "length": 232,
+  "symbol": 782,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 21312,
+  "length": 232,
+  "symbol": 782,
+  "wrong_pdb": 1
+ },
+ "test": "beam_suite",
+ "observed": {
+  "cases": 163840,
+  "invocations": 491520,
+  "failures": 0,
+  "roots": 80
+ },
+ "entries": {
+  "0x4cd7b0": {
+   "body": 226,
+   "span": 240,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "0d25f5213808b6772c84b8ad50795f07c48383f2e728bc5f06e1fc6d272c9316",
+   "body_sha256": "d052488189d206c072731270c13d5f531a4a81af69762df3415107be22965e45",
+   "symbol": "?f_4cd7b0@Bank@@QAEXHPBUEntry@@@Z",
+   "pdb_length": 226,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xaa30",
+     "digest": "0d25f5213808b6772c84b8ad50795f07c48383f2e728bc5f06e1fc6d272c9316",
+     "raw": true
+    },
+    {
+     "rva": "0xad80",
+     "digest": "0d25f5213808b6772c84b8ad50795f07c48383f2e728bc5f06e1fc6d272c9316",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xaa30",
+     "digest": "0d25f5213808b6772c84b8ad50795f07c48383f2e728bc5f06e1fc6d272c9316",
+     "raw": true
+    },
+    {
+     "rva": "0x2510",
+     "digest": "0d25f5213808b6772c84b8ad50795f07c48383f2e728bc5f06e1fc6d272c9316",
+     "raw": true
+    }
+   ],
+   "domain": "Normalized descriptors, finite bounds, positive dimensions and scale factors, source identical to or disjoint from selected entry."
+  }
+ }
+}

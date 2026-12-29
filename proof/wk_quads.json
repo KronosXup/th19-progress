@@ -1,0 +1,486 @@
+{
+ "module": "wk_quads",
+ "report": "wk_quads-1",
+ "ordinary": "portable-wk_quads",
+ "source_sha256": "3626d83b11e71b230f376bdf3fbb095c0d67bbe1dddead9bb9cf5e735662865d",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 21984,
+  "length": 296,
+  "symbol": 1122,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 21984,
+  "length": 296,
+  "symbol": 1122,
+  "wrong_pdb": 1
+ },
+ "test": "wk_quads_suite",
+ "observed": {
+  "cases": 207680,
+  "invocations": 623040,
+  "failures": 0,
+  "roots": 85
+ },
+ "entries": {
+  "0x4c7410": {
+   "body": 71,
+   "span": 80,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "78b68e37b7b04cc12e77f58932912d8c6c62d57bb31609a6ad6dcbbbc83c5ed1",
+   "body_sha256": "1105caef5251eee6d496df6e5eac2d6f9007cec341edf314e9d652f4a7f295cc",
+   "symbol": "?f_4c7410@Anm@@QAEHPAUDrawItem@@@Z",
+   "pdb_length": 71,
+   "fields": [
+    [
+     10,
+     "rel32",
+     "0x4c7460",
+     "?prepareMatrix@Anm@@QAEXPAUDrawItem@@@Z",
+     0
+    ],
+    [
+     22,
+     "rel32",
+     "0x4c9380",
+     "?submit@Anm@@QAEHPAUDrawItem@@H@Z",
+     0
+    ],
+    [
+     28,
+     "abs32",
+     "0x5c5570",
+     "_quad_vertices",
+     96
+    ],
+    [
+     38,
+     "abs32",
+     "0x5c5554",
+     "_quad_vertices",
+     68
+    ],
+    [
+     48,
+     "abs32",
+     "0x5c5538",
+     "_quad_vertices",
+     40
+    ],
+    [
+     58,
+     "abs32",
+     "0x5c551c",
+     "_quad_vertices",
+     12
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x67a0",
+     "digest": "3def01a2f645eaf9f9ededfe3cd6ce159fc2270273bd7072b64386d99596a466",
+     "raw": false
+    },
+    {
+     "rva": "0x6af0",
+     "digest": "7328cfefda99a04f2c5ccdc083b6839c56fc97ab4d5cced06f0c2958b1f492bf",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x67a0",
+     "digest": "74bff20a7976f8aec8aee43f8699dae9f03bc03a31a1c0776ccac82f436b4bee",
+     "raw": false
+    },
+    {
+     "rva": "0x41e0",
+     "digest": "5f4924342cd890f2f1a7791e8efffed9cb58d4e1e57daef0ac52c6004fe477f3",
+     "raw": false
+    }
+   ],
+   "domain": "Finite, initialized vertices. External device and status-return controls. Corner or matrix preparation modeled."
+  },
+  "0x4c81e0": {
+   "body": 43,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "457727394221c1c7a85a26c2212f6f8ad9acbd9845355fee5293b548f96aff9d",
+   "body_sha256": "b6a4a979197feb00ce671d4cf22634ac156642e75810b4757dc4c69d103535a3",
+   "symbol": "?f_4c81e0@Anm@@QAEHPAUDrawItem@@@Z",
+   "pdb_length": 43,
+   "fields": [
+    [
+     10,
+     "rel32",
+     "0x4c8210",
+     "?prepareChecked@Anm@@SGHPAUDrawItem@@@Z",
+     0
+    ],
+    [
+     34,
+     "rel32",
+     "0x4c9380",
+     "?submit@Anm@@QAEHPAUDrawItem@@H@Z",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x67f0",
+     "digest": "6af532efb8857b283b4fb09bdb3e19cae808bb50a81fae61819d81207fc0d966",
+     "raw": false
+    },
+    {
+     "rva": "0x6b40",
+     "digest": "42a15d0f582febb5a4015f60d8496d19ec86d660ed9f32c371aee5cb95ea45c6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x67f0",
+     "digest": "42a15d0f582febb5a4015f60d8496d19ec86d660ed9f32c371aee5cb95ea45c6",
+     "raw": false
+    },
+    {
+     "rva": "0x19a0",
+     "digest": "668edbb3dad7d485bcb76fed033d094dabb8d043eb8fe3d3813f2bd087700596",
+     "raw": false
+    }
+   ],
+   "domain": "Finite, initialized vertices. External device and status-return controls. Corner or matrix preparation modeled."
+  },
+  "0x4c8700": {
+   "body": 51,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "dc89d86fc2d48d98fce663bb7f86cd3eca9d7239ab0eb012e187ab673b8f0a65",
+   "body_sha256": "f9221da333302bf8a4103f1a7e61bed7eef18a7c10185dcd4f1dba8b96365f10",
+   "symbol": "?f_4c8700@Anm@@QAEHPAUDrawItem@@@Z",
+   "pdb_length": 51,
+   "fields": [
+    [
+     5,
+     "abs32",
+     "0x5c5564",
+     "_quad_vertices",
+     84
+    ],
+    [
+     10,
+     "abs32",
+     "0x5c5548",
+     "_quad_vertices",
+     56
+    ],
+    [
+     15,
+     "abs32",
+     "0x5c552c",
+     "_quad_vertices",
+     28
+    ],
+    [
+     20,
+     "abs32",
+     "0x5c5510",
+     "_quad_vertices",
+     0
+    ],
+    [
+     30,
+     "rel32",
+     "0x4c8780",
+     "?prepareA@Anm@@QAEXPAUDrawItem@@PAUStageVertex@@111@Z",
+     0
+    ],
+    [
+     42,
+     "rel32",
+     "0x4c9380",
+     "?submit@Anm@@QAEHPAUDrawItem@@H@Z",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x66a0",
+     "digest": "ebe6945b294decae0f5eee534a8f757c1c3861f7f6719b99d033158851865999",
+     "raw": false
+    },
+    {
+     "rva": "0x69f0",
+     "digest": "7984bf5a85e0d61110fb06c96c34af8cf7f17f2fa7d5493f7620a247963b303b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x66a0",
+     "digest": "cb2e1fdf98947f2828a22720eb70976ae91708757cb584985f85db2433de486b",
+     "raw": false
+    },
+    {
+     "rva": "0x41a0",
+     "digest": "2be5d53c89ed9c94f51bde4e159c89c6704d2587bc8cbe302c7a50f7ddb744fc",
+     "raw": false
+    }
+   ],
+   "domain": "Finite, initialized vertices. External device and status-return controls. Corner or matrix preparation modeled."
+  },
+  "0x4c8740": {
+   "body": 51,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "6c02d6864f3e61d479ae5e05b0317802a1378c0f073079f72b3caf7af2f3c140",
+   "body_sha256": "0c44bb4d3a387081247cfeccb6221a3b52de33525351737f55c241f8c31bd6ae",
+   "symbol": "?f_4c8740@Anm@@QAEHPAUDrawItem@@@Z",
+   "pdb_length": 51,
+   "fields": [
+    [
+     5,
+     "abs32",
+     "0x5c5564",
+     "_quad_vertices",
+     84
+    ],
+    [
+     10,
+     "abs32",
+     "0x5c5548",
+     "_quad_vertices",
+     56
+    ],
+    [
+     15,
+     "abs32",
+     "0x5c552c",
+     "_quad_vertices",
+     28
+    ],
+    [
+     20,
+     "abs32",
+     "0x5c5510",
+     "_quad_vertices",
+     0
+    ],
+    [
+     30,
+     "rel32",
+     "0x4c8780",
+     "?prepareA@Anm@@QAEXPAUDrawItem@@PAUStageVertex@@111@Z",
+     0
+    ],
+    [
+     42,
+     "rel32",
+     "0x4c9380",
+     "?submit@Anm@@QAEHPAUDrawItem@@H@Z",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x66e0",
+     "digest": "f7dec22cc92c087456096e309f434b9bec5d4fa98ac89e1bad74b28bdbfae1cb",
+     "raw": false
+    },
+    {
+     "rva": "0x6a30",
+     "digest": "2186da012abdab5afb5a2ec2d4161430d40f881f904641ac946a8ee90b487f4e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x66e0",
+     "digest": "76d9a223f6a164edca4308b70dd9cd2bbf9b21d639a2b213d38cfd1ed6dc988c",
+     "raw": false
+    },
+    {
+     "rva": "0x1960",
+     "digest": "3e6747c85f99777a0ab52f643ad48acc2023265083374cd8d4078951aea82a28",
+     "raw": false
+    }
+   ],
+   "domain": "Finite, initialized vertices. External device and status-return controls. Corner or matrix preparation modeled."
+  },
+  "0x4c8cb0": {
+   "body": 51,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "76eb5de2ded8316f8cd5a77e33627d86dc1123c49fd785331348773cebdcde1c",
+   "body_sha256": "6acc7cb030afe44114a3b23a7493953a9d324fb83c0e9757c78ac14def3d1652",
+   "symbol": "?f_4c8cb0@Anm@@QAEHPAUDrawItem@@@Z",
+   "pdb_length": 51,
+   "fields": [
+    [
+     5,
+     "abs32",
+     "0x5c5564",
+     "_quad_vertices",
+     84
+    ],
+    [
+     10,
+     "abs32",
+     "0x5c5548",
+     "_quad_vertices",
+     56
+    ],
+    [
+     15,
+     "abs32",
+     "0x5c552c",
+     "_quad_vertices",
+     28
+    ],
+    [
+     20,
+     "abs32",
+     "0x5c5510",
+     "_quad_vertices",
+     0
+    ],
+    [
+     30,
+     "rel32",
+     "0x4c8d30",
+     "?f_4c8d30@Anm@@QAEXPAUDrawItem@@PAUStageVertex@@111@Z",
+     0
+    ],
+    [
+     42,
+     "rel32",
+     "0x4c9380",
+     "?submit@Anm@@QAEHPAUDrawItem@@H@Z",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x6720",
+     "digest": "ae09c8a25a5c0ed894fac2295bec1974b92b14066dc1be4b3f280b65945bd5ec",
+     "raw": false
+    },
+    {
+     "rva": "0x6a70",
+     "digest": "113c86b9a1deb2d8049c19fa27c9c0c3257dea20de800b0705aeb9e30f006d56",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x6720",
+     "digest": "ae09c8a25a5c0ed894fac2295bec1974b92b14066dc1be4b3f280b65945bd5ec",
+     "raw": false
+    },
+    {
+     "rva": "0x4160",
+     "digest": "fb14641c5bbdd7de0c12245bf735cc6f7c2d84aa83026723955fc7c92b154a27",
+     "raw": false
+    }
+   ],
+   "domain": "Finite, initialized vertices. External device and status-return controls. Real aligned preparation."
+  },
+  "0x4c8cf0": {
+   "body": 51,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "9b6073b3f5202f1a682a6b59bd72d48450916877b147cb71d29cc19367a3074e",
+   "body_sha256": "19a6408e5eb280ed685d31d390b7a98794a85e16eda7e794505652bfa4976f1d",
+   "symbol": "?f_4c8cf0@Anm@@QAEHPAUDrawItem@@@Z",
+   "pdb_length": 51,
+   "fields": [
+    [
+     5,
+     "abs32",
+     "0x5c5564",
+     "_quad_vertices",
+     84
+    ],
+    [
+     10,
+     "abs32",
+     "0x5c5548",
+     "_quad_vertices",
+     56
+    ],
+    [
+     15,
+     "abs32",
+     "0x5c552c",
+     "_quad_vertices",
+     28
+    ],
+    [
+     20,
+     "abs32",
+     "0x5c5510",
+     "_quad_vertices",
+     0
+    ],
+    [
+     30,
+     "rel32",
+     "0x4c8d30",
+     "?f_4c8d30@Anm@@QAEXPAUDrawItem@@PAUStageVertex@@111@Z",
+     0
+    ],
+    [
+     42,
+     "rel32",
+     "0x4c9380",
+     "?submit@Anm@@QAEHPAUDrawItem@@H@Z",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x6760",
+     "digest": "c0a9e98fbf7c6beb66049196275d0ee049f69c93f9e83a9c43062e76dfda018a",
+     "raw": false
+    },
+    {
+     "rva": "0x6ab0",
+     "digest": "fbbe8c29a60dbef0b46244cccde6556cc04e94e39454fc07eba4ce0de8e6bce4",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x6760",
+     "digest": "c0a9e98fbf7c6beb66049196275d0ee049f69c93f9e83a9c43062e76dfda018a",
+     "raw": false
+    },
+    {
+     "rva": "0x1920",
+     "digest": "bf7596ed6c4eabcb4e880550cb0bcf087eeba8773b3340f1f5d735e9b5aabe29",
+     "raw": false
+    }
+   ],
+   "domain": "Finite, initialized vertices. External device and status-return controls. Real aligned preparation."
+  }
+ }
+}

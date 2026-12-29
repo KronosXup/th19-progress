@@ -1,0 +1,102 @@
+{
+ "module": "beam_contact",
+ "report": "beam_contact-1",
+ "ordinary": "portable-beam_contact",
+ "source_sha256": "4f4b00d3046e2b5c492e40b8a7c77f1669dcc16f7dfb15667005b2662a8d71f9",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 21792,
+  "length": 236,
+  "symbol": 792,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 21792,
+  "length": 236,
+  "symbol": 792,
+  "wrong_pdb": 1
+ },
+ "test": "beam_suite",
+ "observed": {
+  "cases": 163840,
+  "invocations": 491520,
+  "failures": 0,
+  "roots": 80
+ },
+ "entries": {
+  "0x529070": {
+   "body": 234,
+   "span": 240,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "51a83c90d82a10e2f1b39b8d04b45cd69e40f675f795926cf9b6efd3fe25bd58",
+   "body_sha256": "10052ea581d6ad343bd1f2873c8b85d2aa61fee90702bcc2d72e6a030512d252",
+   "symbol": "?f_529070@LaserState@@QAEHPBUVec@@M@Z",
+   "pdb_length": 234,
+   "fields": [
+    [
+     49,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     59,
+     "rel32",
+     "0x404450",
+     "?wave_sin@@YAMM@Z",
+     0
+    ],
+    [
+     74,
+     "rel32",
+     "0x404420",
+     "?wave_cos@@YAMM@Z",
+     0
+    ],
+    [
+     165,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     199,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xab90",
+     "digest": "7af40795e8d44c0294aa2e0a6dc650430c21f7d65bfeddae653dfa2da2e5e6b5",
+     "raw": false
+    },
+    {
+     "rva": "0xaee0",
+     "digest": "c1f4d693e82587db6715b5dbb41a1917c734850d0c341c2889a10ca711330931",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xab90",
+     "digest": "7af40795e8d44c0294aa2e0a6dc650430c21f7d65bfeddae653dfa2da2e5e6b5",
+     "raw": false
+    },
+    {
+     "rva": "0x3f30",
+     "digest": "2c4a2221bd6b765ec66a53eb66e1dc9ca170518e60519c452e58c909e21fc569",
+     "raw": false
+    }
+   ],
+   "domain": "Finite single-precision points, bounded orientations, nonnegative beam lengths, widths and radii. Includes edge contact and just-outside cases."
+  }
+ }
+}

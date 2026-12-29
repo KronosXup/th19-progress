@@ -1,0 +1,359 @@
+{
+ "module": "wk_excast",
+ "report": "wk_excast-1",
+ "ordinary": "portable-wk_excast",
+ "source_sha256": "5df4e9ef6ca33cdc996c1494a2d63e6d501fc7530f6c53c9fb6a8d65622094ac",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 47936,
+  "length": 412,
+  "symbol": 1530,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 47936,
+  "length": 412,
+  "symbol": 1530,
+  "wrong_pdb": 1
+ },
+ "test": "wk_excast_suite",
+ "observed": {
+  "cases": 187072,
+  "invocations": 561216,
+  "failures": 0,
+  "roots": 142
+ },
+ "entries": {
+  "0x417ad0": {
+   "body": 51,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "b9ce44834cd143cad13123e555c18493e12ab76709b9afc78c2463cb5fe0ccbc",
+   "body_sha256": "770dc4ed8a7d66bf5fdaad380e4f37f4bdd168578a7a72f94d530cfdbe79e22a",
+   "symbol": "?f_417ad0@MarisaEX@@QAEHH@Z",
+   "pdb_length": 51,
+   "fields": [
+    [
+     10,
+     "rel32",
+     "0x417650",
+     "?f_417650@EXOwner@@QAEHH@Z",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x12cc0",
+     "digest": "135fe43a390aada0db4de1dbb0baed80fb6113705268fd6f6dbbbc378158a801",
+     "raw": false
+    },
+    {
+     "rva": "0x13020",
+     "digest": "135fe43a390aada0db4de1dbb0baed80fb6113705268fd6f6dbbbc378158a801",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x12cc0",
+     "digest": "135fe43a390aada0db4de1dbb0baed80fb6113705268fd6f6dbbbc378158a801",
+     "raw": false
+    },
+    {
+     "rva": "0x5660",
+     "digest": "25b0579f91b19a67a71284bc4642e9bfafb18c189808e7b5bd78c0f3b1780b9a",
+     "raw": false
+    }
+   ],
+   "domain": "Full Marisa EX owner state and timer transition, both sides. No services observed."
+  },
+  "0x419ae0": {
+   "body": 286,
+   "span": 288,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "9d67ff2f17bee42399ecface47fe52ff192089f93dd73512904bbbef3dfdb1cf",
+   "body_sha256": "402c8d49175cc2ebf38e7ae27eeb985b45b5a3d7e2256752d7ac938c7576c7bb",
+   "symbol": "?f_419ae0@RanEX@@QAEHXZ",
+   "pdb_length": 286,
+   "fields": [
+    [
+     68,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     98,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     138,
+     "rel32",
+     "0x5483d0",
+     "?refresh_power@ActorPlayer@@QAEXH@Z",
+     0
+    ],
+    [
+     155,
+     "abs32",
+     "0x5aa520",
+     "__real@c2c80000",
+     0
+    ],
+    [
+     165,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     173,
+     "abs32",
+     "0x5aa478",
+     "__real@447a0000",
+     0
+    ],
+    [
+     178,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     186,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     198,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x12d00",
+     "digest": "4d707023ec5997af4be1383551ccbaf456df15f3d15847754c797e9fe5f8ea70",
+     "raw": false
+    },
+    {
+     "rva": "0x13060",
+     "digest": "6480accc2b89b650515632659c114fb0815d0bf2fc54cc0fe5fb4c8a10ee209d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x12d00",
+     "digest": "4d707023ec5997af4be1383551ccbaf456df15f3d15847754c797e9fe5f8ea70",
+     "raw": false
+    },
+    {
+     "rva": "0x53a0",
+     "digest": "058d3734c5ca391614cc4282e5b7d2ffe0555f22ebca434591c904896f8d6f3b",
+     "raw": false
+    }
+   ],
+   "domain": "Fixed position, profile and timer. Check request at 5483D0 only. Valid sound indices."
+  },
+  "0x420380": {
+   "body": 356,
+   "span": 368,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "956cf3aa852ed499c405a4a1a150be0319e73463393ec14d57f011f4b26f7058",
+   "body_sha256": "f217e28d8b5bd5710605f971352ecf2614d236f9b6f01f9d2046c23f4f95559d",
+   "symbol": "?f_420380@MamizouEX@@QAEHXZ",
+   "pdb_length": 356,
+   "fields": [
+    [
+     136,
+     "rel32",
+     "0x537b90",
+     "?f_537b90@Profile@@QAEXH@Z",
+     0
+    ],
+    [
+     181,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     229,
+     "rel32",
+     "0x4ee770",
+     "?erase_at@DropView@@QAEPAUFieldShot@@PBUVec@@MHHH@Z",
+     0
+    ],
+    [
+     243,
+     "abs32",
+     "0x5aa344",
+     "__real@42200000",
+     0
+    ],
+    [
+     263,
+     "rel32",
+     "0x530c60",
+     "?f_530c60@LaserController@@QAEHPBUVec@@MHH@Z",
+     0
+    ],
+    [
+     277,
+     "abs32",
+     "0x5aa344",
+     "__real@42200000",
+     0
+    ],
+    [
+     310,
+     "rel32",
+     "0x5200f0",
+     "?create_circle@ActorPool@@QAEPAIPAIPBUVec@@MMHH@Z",
+     0
+    ],
+    [
+     334,
+     "abs32",
+     "0x5d1a90",
+     "_drop_sides",
+     48
+    ],
+    [
+     339,
+     "rel32",
+     "0x520240",
+     "?lookup@ActorPool@@QAEPAUActorRecord@@I@Z",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x12e20",
+     "digest": "b98652b8676ba38cf6c6ec3a594d848f7488fab6ff1cb06c57aed474a8faffe6",
+     "raw": false
+    },
+    {
+     "rva": "0x13180",
+     "digest": "1d1902f9819842d7f20061e5945f7de88f86bda3405503b0e99a68aaaad370a1",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x12e20",
+     "digest": "01d570bc42a0cfb404a849eddb5ce41af3f11c7d4891d53d0d6db4b77615329a",
+     "raw": false
+    },
+    {
+     "rva": "0x4bd0",
+     "digest": "e9301bea8bfad524341f101109675a0f35023d0d73ab1077322cb57e4400f43a",
+     "raw": false
+    }
+   ],
+   "domain": "Active counts, controlled UI programs, live circle, reference cancellation and modeled laser callback. No claim of complete attack simulation."
+  },
+  "0x42b6b0": {
+   "body": 283,
+   "span": 288,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "3edf8a8806c7bd4d9e4915d00b9c1fa1bf2e045bf1d263d6b8433b47649a265c",
+   "body_sha256": "326fc1d7d2271cc23c6a1f819b0b2e46d45bdb7d96f7146df9b82ee5cbb8f65e",
+   "symbol": "?f_42b6b0@SkillEX@@QAEHXZ",
+   "pdb_length": 283,
+   "fields": [
+    [
+     36,
+     "rel32",
+     "0x40b300",
+     "?reset_request@AttackSpec@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     41,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     87,
+     "abs32",
+     "0x5d1aa4",
+     "_drop_sides",
+     68
+    ],
+    [
+     118,
+     "abs32",
+     "0x5a96c8",
+     "_skill_attack",
+     0
+    ],
+    [
+     125,
+     "rel32",
+     "0x50d410",
+     "?post@FocusGate@@QAEXPBDPBUAttackSpec@@@Z",
+     0
+    ],
+    [
+     255,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x12f90",
+     "digest": "7596f0daf07a641087df50f02e11899ebc0d422c5cc4f27e2841dd6d581fc415",
+     "raw": false
+    },
+    {
+     "rva": "0x132f0",
+     "digest": "1dc20336895e3acc2cb032b2deb222dc2d881ca43198f9219ef6d7878c89ec5b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x12f90",
+     "digest": "9440e5b17cb033dd7af6c43f2f52febee26f3a1d927026851a4335b86ac02369",
+     "raw": false
+    },
+    {
+     "rva": "0x9d20",
+     "digest": "525dbe8d9c90036bc0a0ec31c85a1afeba13f8f4b1a8436831e45582b1a9bb12",
+     "raw": false
+    }
+   ],
+   "domain": "Live numeric animation and complete SkillAttack request to 50D410. No downstream enemy execution. Modeled OS services."
+  }
+ }
+}

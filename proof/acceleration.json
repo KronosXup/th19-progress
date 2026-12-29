@@ -1,0 +1,748 @@
+{
+ "module": "acceleration",
+ "report": "acceleration-1",
+ "ordinary": "portable-acceleration",
+ "source_sha256": "0c10fef3e59f974bcc6a9d4ecc62f617dd15aed2b8996e4b638417044f7833e3",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 18080,
+  "length": 200,
+  "symbol": 228,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 18080,
+  "length": 200,
+  "symbol": 228,
+  "wrong_pdb": 1
+ },
+ "test": "acceleration_suite",
+ "observed": {
+  "cases": 133378,
+  "invocations": 400134,
+  "failures": 0,
+  "roots": 58
+ },
+ "entries": {
+  "0x4f0c80": {
+   "body": 547,
+   "span": 560,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "9e71dbee62896264ce792742c1eadf2f442e7dbe43b52817291636035ee96df8",
+   "body_sha256": "7e853391b3c580a861a3d934a1534d8fc5623c5217d121508ffcf2eaeb261d07",
+   "symbol": "?f_4f0c80@Projectile@@QAEHXZ",
+   "pdb_length": 547,
+   "fields": [
+    [
+     23,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     38,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     88,
+     "abs32",
+     "0x5c6418",
+     "_game_speed",
+     0
+    ],
+    [
+     107,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     147,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     155,
+     "abs32",
+     "0x5c6418",
+     "_game_speed",
+     0
+    ],
+    [
+     248,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     268,
+     "abs32",
+     "0x5aa1d0",
+     "__real@38d1b717",
+     0
+    ],
+    [
+     294,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     314,
+     "abs32",
+     "0x5aa1d0",
+     "__real@38d1b717",
+     0
+    ],
+    [
+     361,
+     "rel32",
+     "0x47a500",
+     "_runtime_atan2",
+     0
+    ],
+    [
+     369,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     400,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     427,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     440,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     505,
+     "rel32",
+     "0x405000",
+     "?length_root@@YAMM@Z",
+     0
+    ],
+    [
+     526,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     534,
+     "rel32",
+     "0x4026c0",
+     "??ETimer@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x4ad0",
+     "digest": "3d67353277d2002d74426fc160abe3a5947ea2ab137239d9d7a9e603b621b5f1",
+     "raw": false
+    },
+    {
+     "rva": "0x4e20",
+     "digest": "e5ee60a535f181ed32b926b24d500841aebce3b8ce608e0824b8521d09d4b452",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4ad0",
+     "digest": "3c1dfa69a6c6e4ab093b8287c23bb6b3cd3996e56ac0f85301cd2fad626136a2",
+     "raw": false
+    },
+    {
+     "rva": "0x1300",
+     "digest": "b0200b402e0b8eca74dece858c83bd157312de2e7d9295a273ca7dd4666fb821",
+     "raw": false
+    }
+   ],
+   "domain": "Finite two- and three-dimensional inputs, two selected motion indices and ten game speeds. Real 80-byte slot indexing, uncredited accessor differs at +3. Numeric runtime only checked over tested arguments. No whole-frame scheduler claim."
+  },
+  "0x4f0eb0": {
+   "body": 547,
+   "span": 560,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "c6a5b4fd7a967851515d5b9288130b23ad18a6fba7d2783e36c34aaf77243e9e",
+   "body_sha256": "1da7879c11be71f3384da5b28ee90d29ebee2c4e49904f22636f4e56382cbdba",
+   "symbol": "?f_4f0eb0@Projectile@@QAEHXZ",
+   "pdb_length": 547,
+   "fields": [
+    [
+     23,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     38,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     85,
+     "abs32",
+     "0x5c6418",
+     "_game_speed",
+     0
+    ],
+    [
+     104,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     144,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     152,
+     "abs32",
+     "0x5c6418",
+     "_game_speed",
+     0
+    ],
+    [
+     245,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     265,
+     "abs32",
+     "0x5aa1d0",
+     "__real@38d1b717",
+     0
+    ],
+    [
+     291,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     311,
+     "abs32",
+     "0x5aa1d0",
+     "__real@38d1b717",
+     0
+    ],
+    [
+     358,
+     "rel32",
+     "0x47a500",
+     "_runtime_atan2",
+     0
+    ],
+    [
+     366,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     397,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     424,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     437,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     505,
+     "rel32",
+     "0x405000",
+     "?length_root@@YAMM@Z",
+     0
+    ],
+    [
+     526,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     534,
+     "rel32",
+     "0x4026c0",
+     "??ETimer@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x4d00",
+     "digest": "86fe3cc19baf9d474de0149e08d9fff10a335536abe96d4f77068778f5d4f0a7",
+     "raw": false
+    },
+    {
+     "rva": "0x5050",
+     "digest": "4db425d9e9c2a9d25713bc92acacd9cd4365a5da5240fdadb4a89169e54e3c18",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4d00",
+     "digest": "30d890f5d7a8c963b7e86e397bb8c88738d077e45f575be02acbf4e55704eecd",
+     "raw": false
+    },
+    {
+     "rva": "0x2930",
+     "digest": "63e934fe02a5487e8f9bcc7462bbdc488f0afdef52a3b12b1c831a96e2a26735",
+     "raw": false
+    }
+   ],
+   "domain": "Finite two- and three-dimensional inputs, two selected motion indices and ten game speeds. Real 80-byte slot indexing, uncredited accessor differs at +3. Numeric runtime only checked over tested arguments. No whole-frame scheduler claim."
+  },
+  "0x525900": {
+   "body": 379,
+   "span": 384,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "5ab2e9875cceb791acc02b99c636f2793e02eab9c5d0555c99b8b09ae317cbb8",
+   "body_sha256": "f4f01961d6795c7fc124880d5c32d12c575be66e8a5a24f723cb4369dba5b9f1",
+   "symbol": "?f_525900@EffectPath@@QAEHXZ",
+   "pdb_length": 379,
+   "fields": [
+    [
+     23,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     38,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     85,
+     "abs32",
+     "0x5c6418",
+     "_game_speed",
+     0
+    ],
+    [
+     104,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     144,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     152,
+     "abs32",
+     "0x5c6418",
+     "_game_speed",
+     0
+    ],
+    [
+     227,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     247,
+     "abs32",
+     "0x5aa1d0",
+     "__real@38d1b717",
+     0
+    ],
+    [
+     270,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     290,
+     "abs32",
+     "0x5aa1d0",
+     "__real@38d1b717",
+     0
+    ],
+    [
+     327,
+     "rel32",
+     "0x47a500",
+     "_runtime_atan2",
+     0
+    ],
+    [
+     358,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     366,
+     "rel32",
+     "0x4026c0",
+     "??ETimer@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x4650",
+     "digest": "0cf6962a6efa6e2a117969ff3aa91baf074ed3281ffded6e712877c1a60758fa",
+     "raw": false
+    },
+    {
+     "rva": "0x49a0",
+     "digest": "bb558cc6e384254e57d4930dbed18f665a04f3a62d6cbe82d4d4315f88e72a8d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4650",
+     "digest": "82842e8ea77681bc4bdaf56d3c0797edf8fe0b2a0a807b04860e6a4ff13b7a38",
+     "raw": false
+    },
+    {
+     "rva": "0x1180",
+     "digest": "67619a9fbc744e3954de28815bd57df421a798a04601bd6101b29b81450b762a",
+     "raw": false
+    }
+   ],
+   "domain": "Finite two- and three-dimensional inputs, two selected motion indices and ten game speeds. Real 80-byte slot indexing, uncredited accessor differs at +3. Numeric runtime only checked over tested arguments. No whole-frame scheduler claim."
+  },
+  "0x52e540": {
+   "body": 382,
+   "span": 384,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "480dc4c26847bf48478c2701f00bef2e66e49645760b80d26fb17c2abbce8cc4",
+   "body_sha256": "37acff01c07ee769055b2b83e70ac0269492e232342921aaf31d47c7d3a4efdf",
+   "symbol": "?f_52e540@EffectPath@@QAEHXZ",
+   "pdb_length": 382,
+   "fields": [
+    [
+     23,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     38,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     88,
+     "abs32",
+     "0x5c6418",
+     "_game_speed",
+     0
+    ],
+    [
+     107,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     147,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     155,
+     "abs32",
+     "0x5c6418",
+     "_game_speed",
+     0
+    ],
+    [
+     230,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     250,
+     "abs32",
+     "0x5aa1d0",
+     "__real@38d1b717",
+     0
+    ],
+    [
+     273,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     293,
+     "abs32",
+     "0x5aa1d0",
+     "__real@38d1b717",
+     0
+    ],
+    [
+     330,
+     "rel32",
+     "0x47a500",
+     "_runtime_atan2",
+     0
+    ],
+    [
+     361,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     369,
+     "rel32",
+     "0x4026c0",
+     "??ETimer@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x47d0",
+     "digest": "d48311ef2ce8e8f349e2bf5c77c3cd3b6a14b231ee68893f80bf994b5641e664",
+     "raw": false
+    },
+    {
+     "rva": "0x4b20",
+     "digest": "d517f964791b37b10c4c44b62c5c4dcaa7dc19cf73be900ebb6f9b89ce21515d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x47d0",
+     "digest": "21cb8ca5505ef3c8f553a6028e25cb233c7ad56d9721762f7993dfe88add3818",
+     "raw": false
+    },
+    {
+     "rva": "0x27b0",
+     "digest": "4e066ac33b7cce9adaffa7bb12460350d0b996f63cf63621b1d4cf7fd09e76ab",
+     "raw": false
+    }
+   ],
+   "domain": "Finite two- and three-dimensional inputs, two selected motion indices and ten game speeds. Real 80-byte slot indexing, uncredited accessor differs at +3. Numeric runtime only checked over tested arguments. No whole-frame scheduler claim."
+  },
+  "0x52e6c0": {
+   "body": 379,
+   "span": 384,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "bd69a18ffa70c56b8eed4879f06928d58acc94e5dd8cb8f7013c2317d70a0cd5",
+   "body_sha256": "ad02ed9abb81841118fae26360033f64db1b5b4fef78df54456ac36fa804c0ce",
+   "symbol": "?f_52e6c0@EffectPath@@QAEHXZ",
+   "pdb_length": 379,
+   "fields": [
+    [
+     23,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     38,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     85,
+     "abs32",
+     "0x5c6418",
+     "_game_speed",
+     0
+    ],
+    [
+     104,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     144,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     152,
+     "abs32",
+     "0x5c6418",
+     "_game_speed",
+     0
+    ],
+    [
+     227,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     247,
+     "abs32",
+     "0x5aa1d0",
+     "__real@38d1b717",
+     0
+    ],
+    [
+     270,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     290,
+     "abs32",
+     "0x5aa1d0",
+     "__real@38d1b717",
+     0
+    ],
+    [
+     327,
+     "rel32",
+     "0x47a500",
+     "_runtime_atan2",
+     0
+    ],
+    [
+     358,
+     "rel32",
+     "0x40d270",
+     "?select@Effects@@QAEPAUMovementAction@@H@Z",
+     0
+    ],
+    [
+     366,
+     "rel32",
+     "0x4026c0",
+     "??ETimer@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x4950",
+     "digest": "b39d1eee606b51213a87ba0de4027953768981a6c9e4ed7e6b679f970b642ce6",
+     "raw": false
+    },
+    {
+     "rva": "0x4ca0",
+     "digest": "fd0a9763e11f3483b46463b118245ce3a74f5cb3b333645df7cdbd0ebccd0a3f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4950",
+     "digest": "ca3c6a5b25c7e2b5c570a58d9c5802b101bd9ec06288a0a562ed34400b344a01",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "efab7131253358d121373234b7afee262572daea85754b5276cadf14b47b5d16",
+     "raw": false
+    }
+   ],
+   "domain": "Finite two- and three-dimensional inputs, two selected motion indices and ten game speeds. Real 80-byte slot indexing, uncredited accessor differs at +3. Numeric runtime only checked over tested arguments. No whole-frame scheduler claim."
+  }
+ }
+}

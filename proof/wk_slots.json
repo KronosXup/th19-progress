@@ -1,0 +1,206 @@
+{
+ "module": "wk_slots",
+ "report": "wk_slots-1",
+ "ordinary": "portable-wk_slots",
+ "source_sha256": "720293326473fb623b72d62bb6dc7208f2849c87b8625f8990a23e2ec4d47d2f",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 9856,
+  "length": 180,
+  "symbol": 142,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 9856,
+  "length": 180,
+  "symbol": 142,
+  "wrong_pdb": 1
+ },
+ "test": "wk_slots_suite",
+ "observed": {
+  "cases": 184832,
+  "invocations": 554496,
+  "failures": 0,
+  "roots": 61
+ },
+ "entries": {
+  "0x41e550": {
+   "body": 134,
+   "span": 144,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "c936c50148ef46138871f79955fd8daf70651989dc707230a492057dce3a992e",
+   "body_sha256": "7c4f56570120d077e898854a783fc8af07b5b57d2bce46acd8f8e4dfad8e5ff3",
+   "symbol": "?f_41e550@TriggerA@@QAEHPBUVec3@@@Z",
+   "pdb_length": 134,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x42c0",
+     "digest": "c936c50148ef46138871f79955fd8daf70651989dc707230a492057dce3a992e",
+     "raw": true
+    },
+    {
+     "rva": "0x4610",
+     "digest": "c936c50148ef46138871f79955fd8daf70651989dc707230a492057dce3a992e",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x42c0",
+     "digest": "c936c50148ef46138871f79955fd8daf70651989dc707230a492057dce3a992e",
+     "raw": true
+    },
+    {
+     "rva": "0x2c70",
+     "digest": "c936c50148ef46138871f79955fd8daf70651989dc707230a492057dce3a992e",
+     "raw": true
+    }
+   ],
+   "domain": "Inactive trigger only, real timer and 12-byte target copy, self-alias permitted."
+  },
+  "0x42e630": {
+   "body": 143,
+   "span": 144,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "180032c082c6bdd562544ef1ac31a2a7f4c1500caa3d5da9b2f48e7ba3eef328",
+   "body_sha256": "a80a7167258c78c619caf8aa9a0e7d976f56888c3fd9a9e7be3533c9b84092c7",
+   "symbol": "?f_42e630@TriggerB@@QAEHPBUVec3@@@Z",
+   "pdb_length": 143,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x4350",
+     "digest": "180032c082c6bdd562544ef1ac31a2a7f4c1500caa3d5da9b2f48e7ba3eef328",
+     "raw": true
+    },
+    {
+     "rva": "0x46a0",
+     "digest": "180032c082c6bdd562544ef1ac31a2a7f4c1500caa3d5da9b2f48e7ba3eef328",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x4350",
+     "digest": "180032c082c6bdd562544ef1ac31a2a7f4c1500caa3d5da9b2f48e7ba3eef328",
+     "raw": true
+    },
+    {
+     "rva": "0x18c0",
+     "digest": "180032c082c6bdd562544ef1ac31a2a7f4c1500caa3d5da9b2f48e7ba3eef328",
+     "raw": true
+    }
+   ],
+   "domain": "Inactive and negative timer only, no reads from input on refused paths."
+  },
+  "0x513e10": {
+   "body": 342,
+   "span": 352,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "9fbbc83871bf72757c0af2201244732c770d3dec477728cfdd0ee196eb38cdeb",
+   "body_sha256": "5927d0a694a5f161dc904c9d3f07595a22ff03ec0008b87f506671d5c2e0b227",
+   "symbol": "?f_513e10@SpriteEffects@@QAEXXZ",
+   "pdb_length": 342,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     37,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     70,
+     "rel32",
+     "0x4cb710",
+     "?mark@Anm@@QAEXPAUObject@@@Z",
+     0
+    ],
+    [
+     117,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     150,
+     "rel32",
+     "0x4cb710",
+     "?mark@Anm@@QAEXPAUObject@@@Z",
+     0
+    ],
+    [
+     197,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     230,
+     "rel32",
+     "0x4cb710",
+     "?mark@Anm@@QAEXPAUObject@@@Z",
+     0
+    ],
+    [
+     277,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     310,
+     "rel32",
+     "0x4cb710",
+     "?mark@Anm@@QAEXPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0x3de0",
+     "digest": "82485f8c1e0bc3e2ca0b1511dc5650ec09d5b4f1a03c41841360cc53181c11f7",
+     "raw": false
+    },
+    {
+     "rva": "0x4130",
+     "digest": "dfdf28f620061daf8518db2462af1ed6189c3f385366566acbee30c848b6b8f7",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3de0",
+     "digest": "82485f8c1e0bc3e2ca0b1511dc5650ec09d5b4f1a03c41841360cc53181c11f7",
+     "raw": false
+    },
+    {
+     "rva": "0x2870",
+     "digest": "3c9af53546868fe99d41ae8f260a53ec34d6f50008b0219dabaccad388409879",
+     "raw": false
+    }
+   ],
+   "domain": "Four real handle groups. Acyclic child graph, fixed valid slot and list range, null children and stale handles."
+  }
+ }
+}

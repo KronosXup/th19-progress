@@ -1,0 +1,440 @@
+{
+ "module": "sprout",
+ "report": "sprout-1",
+ "ordinary": "portable-sprout",
+ "source_sha256": "415656246445c327896e7e783f386349d84a684e3dfe9b2e1792a63b252341e0",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 8032,
+  "length": 164,
+  "symbol": 116,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 8032,
+  "length": 164,
+  "symbol": 116,
+  "wrong_pdb": 1
+ },
+ "test": "sprout_suite",
+ "observed": {
+  "cases": 172032,
+  "invocations": 516096,
+  "failures": 0,
+  "roots": 48
+ },
+ "entries": {
+  "0x416e80": {
+   "body": 131,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "df8eaebbbb8442f3313c7cd75b8e62a220a1aeb77420a59458b4a49792abeca0",
+   "body_sha256": "172e62765e7cb22d04fe065a7c92b7deb96cc7581a4154c3433eea359eab4a0f",
+   "symbol": "?f_416e80@ClockExtension160@@QAEHXZ",
+   "pdb_length": 131,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x402c30",
+     "?f_402c30@FloatLine@@QAEMXZ",
+     0
+    ],
+    [
+     16,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     24,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     80,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     123,
+     "rel32",
+     "0x4026c0",
+     "??ETimer@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x3150",
+     "digest": "1a48a964f1cfc43d187b7344eab40ab789984679bf503ea31a12086c5fa065c4",
+     "raw": false
+    },
+    {
+     "rva": "0x34a0",
+     "digest": "62e2d8b40e94cd5b8963490bc35c23e349875b15580a385378c98a896eeb098e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3150",
+     "digest": "1a48a964f1cfc43d187b7344eab40ab789984679bf503ea31a12086c5fa065c4",
+     "raw": false
+    },
+    {
+     "rva": "0x2180",
+     "digest": "325b0a06cd8e7d93d19dd3766e5be7cb4ebbab130fbf38637190b84b58e09a9d",
+     "raw": false
+    }
+   ],
+   "domain": "Real scalar progression, lookup twice, actor position, timer, both side records. Partial dispatch tables. No activation, attack range or damage claim for slots 2, 7 or 8."
+  },
+  "0x417980": {
+   "body": 140,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "8edf962460670228ace9d01a7d7bf6bef60f7b5de7bff1be3e317dea752d4a27",
+   "body_sha256": "cae463f67a56414ef56662b10a6142947df2c0544aa16c8d0679e88199f6b6cc",
+   "symbol": "?f_417980@ClockExtension160@@QAEHXZ",
+   "pdb_length": 140,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x402c30",
+     "?f_402c30@FloatLine@@QAEMXZ",
+     0
+    ],
+    [
+     16,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     24,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     89,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     132,
+     "rel32",
+     "0x4026c0",
+     "??ETimer@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x3320",
+     "digest": "7cf2d3316755c8ce57a4287fca40120d9802a93d0ab703a27aaa4e3d454548e0",
+     "raw": false
+    },
+    {
+     "rva": "0x3670",
+     "digest": "a1333ee64416a4de9b03153bbaffe460f43a9e2316b7285aeaa2725d0c41f1a5",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3320",
+     "digest": "7cf2d3316755c8ce57a4287fca40120d9802a93d0ab703a27aaa4e3d454548e0",
+     "raw": false
+    },
+    {
+     "rva": "0x2000",
+     "digest": "872ca40d5422b1cd5865e40bdc5090598d00d8841d1d33a8555716f036136c10",
+     "raw": false
+    }
+   ],
+   "domain": "Real scalar progression, lookup twice, actor position, timer, both side records. Partial dispatch tables. No activation, attack range or damage claim for slots 2, 7 or 8."
+  },
+  "0x418600": {
+   "body": 130,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "9c4e9d5b5752ed51eae7d16fafe44fafb02463fecfe3da478a92fa3cff964b86",
+   "body_sha256": "8caa3e7ebe68d339128ad55e1828dbec7818d7660b003184f4965d166763ae1f",
+   "symbol": "?f_418600@ClockExtension160@@QAEHXZ",
+   "pdb_length": 130,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x402c30",
+     "?f_402c30@FloatLine@@QAEMXZ",
+     0
+    ],
+    [
+     16,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     21,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     46,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     87,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     122,
+     "rel32",
+     "0x4026c0",
+     "??ETimer@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x34f0",
+     "digest": "c7faf853d109ed10b19588e4b4d5e5ce3b12cd20effd94bc78c5f8bf6b7d92d0",
+     "raw": false
+    },
+    {
+     "rva": "0x3840",
+     "digest": "d42b45fea5f6e9e8e7243163eeafa7199fe432bceba18eed1d5db09679ad28a2",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x34f0",
+     "digest": "c7faf853d109ed10b19588e4b4d5e5ce3b12cd20effd94bc78c5f8bf6b7d92d0",
+     "raw": false
+    },
+    {
+     "rva": "0x1f70",
+     "digest": "44209652c6b90f8a8cbdd3220168116ad7606cff72b84f9f67de222c10e364c4",
+     "raw": false
+    }
+   ],
+   "domain": "Real scalar progression, lookup twice, actor position, timer, both side records. Partial dispatch tables. No activation, attack range or damage claim for slots 2, 7 or 8."
+  },
+  "0x4194d0": {
+   "body": 128,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "77bd2f6b21a94dce620bb319142ba4867b25ba8300bf7e03d67927d3ef998669",
+   "body_sha256": "77bd2f6b21a94dce620bb319142ba4867b25ba8300bf7e03d67927d3ef998669",
+   "symbol": "?f_4194d0@ClockExtension160@@QAEHXZ",
+   "pdb_length": 128,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x402c30",
+     "?f_402c30@FloatLine@@QAEMXZ",
+     0
+    ],
+    [
+     16,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     21,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     44,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     120,
+     "rel32",
+     "0x4026c0",
+     "??ETimer@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x36c0",
+     "digest": "e9b39b4bf6bfcefe7a2ae654ef835269c28799b3ad93e43c87834c6c1154a0d1",
+     "raw": false
+    },
+    {
+     "rva": "0x3a10",
+     "digest": "b5c7190ad5d711085c6fcde52163ff35038884876ab3d63b506bfb11f4414818",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x36c0",
+     "digest": "e9b39b4bf6bfcefe7a2ae654ef835269c28799b3ad93e43c87834c6c1154a0d1",
+     "raw": false
+    },
+    {
+     "rva": "0x2be0",
+     "digest": "7a378e224fe2ada20b5c139ac52432aed718cb3f92b77a9f2d4b932be11131cb",
+     "raw": false
+    }
+   ],
+   "domain": "Real scalar progression, lookup twice, actor position, timer, both side records. Partial dispatch tables. No activation, attack range or damage claim for slots 2, 7 or 8."
+  },
+  "0x41ba80": {
+   "body": 148,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "7a75f3af4ecfefaf679723d5288abf980e851bb81bad3751c302627e826392a9",
+   "body_sha256": "a5643ae91211999ed428b112f36874b446e1fcae52903b2cee967a736b4c9eef",
+   "symbol": "?f_41ba80@ClockExtension160@@QAEHXZ",
+   "pdb_length": 148,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x402c30",
+     "?f_402c30@FloatLine@@QAEMXZ",
+     0
+    ],
+    [
+     16,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     21,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     46,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     92,
+     "abs32",
+     "0x5aa3c8",
+     "__real@43200000",
+     0
+    ],
+    [
+     105,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     140,
+     "rel32",
+     "0x4026c0",
+     "??ETimer@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x3880",
+     "digest": "d076fc732e5ec3813a54e7ffcbb666f2d64ab24129bab6e56b997431c4124059",
+     "raw": false
+    },
+    {
+     "rva": "0x3bd0",
+     "digest": "f6d10d742597f4f525cfd502740da1a4218a22b7eda5151c830c2e832527aba6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3880",
+     "digest": "d076fc732e5ec3813a54e7ffcbb666f2d64ab24129bab6e56b997431c4124059",
+     "raw": false
+    },
+    {
+     "rva": "0x2b40",
+     "digest": "892ab65ffb78ea48bd87139a1115a62de12f15ebb013c681f53ffd345319f554",
+     "raw": false
+    }
+   ],
+   "domain": "Real scalar progression, lookup twice, actor position, timer, both side records. Partial dispatch tables. No activation, attack range or damage claim for slots 2, 7 or 8."
+  }
+ }
+}

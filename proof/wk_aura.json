@@ -1,0 +1,281 @@
+{
+ "module": "wk_aura",
+ "report": "wk_aura-1",
+ "ordinary": "portable-wk_aura",
+ "source_sha256": "be34bde0e06f25957e3825e2745e9e753705c5e86206fbb41e38348953f7f935",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 50208,
+  "length": 424,
+  "symbol": 1588,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 50208,
+  "length": 424,
+  "symbol": 1588,
+  "wrong_pdb": 1
+ },
+ "test": "wk_aura_suite",
+ "observed": {
+  "cases": 188032,
+  "invocations": 564096,
+  "failures": 0,
+  "roots": 145
+ },
+ "entries": {
+  "0x4e95c0": {
+   "body": 382,
+   "span": 384,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "fbd0d4152cb0e6f3e80f8bf1eb743e6654f06ffde2bd30fcee0219ae5d60acac",
+   "body_sha256": "5f26bb870eb20c0e8b361e2f60bbb681fda54ddd02e122df4a6b367c0f93b0c6",
+   "symbol": "?f_4e95c0@AuraController@@QAEXHHPAH@Z",
+   "pdb_length": 382,
+   "fields": [
+    [
+     27,
+     "rel32",
+     "0x4caed0",
+     "?f_4caed0@Handle@@QAEPAUObject@@HH@Z",
+     0
+    ],
+    [
+     42,
+     "rel32",
+     "0x4caed0",
+     "?f_4caed0@Handle@@QAEPAUObject@@HH@Z",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x5aa3ec",
+     "__real@43600000",
+     0
+    ],
+    [
+     69,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     91,
+     "abs32",
+     "0x5aa48c",
+     "__real@451c4000",
+     0
+    ],
+    [
+     122,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     130,
+     "abs32",
+     "0x5aa48c",
+     "__real@451c4000",
+     0
+    ],
+    [
+     182,
+     "abs32",
+     "0x596420",
+     "_actions",
+     0
+    ],
+    [
+     217,
+     "abs32",
+     "0x596420",
+     "_actions",
+     0
+    ],
+    [
+     282,
+     "abs32",
+     "0x596420",
+     "_actions",
+     0
+    ],
+    [
+     317,
+     "abs32",
+     "0x596420",
+     "_actions",
+     0
+    ],
+    [
+     362,
+     "rel32",
+     "0x40b7e0",
+     "?f_40b7e0@Object@@QAEXXZ",
+     0
+    ],
+    [
+     369,
+     "rel32",
+     "0x40b7e0",
+     "?f_40b7e0@Object@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x13460",
+     "digest": "d582a67578835903758d7824a5fa9638459f432e875017ba00513f39465e353a",
+     "raw": false
+    },
+    {
+     "rva": "0x137c0",
+     "digest": "8fe321512249c50f924627a26f0e215e6937f424b1202d99699e787626661e71",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x13460",
+     "digest": "d582a67578835903758d7824a5fa9638459f432e875017ba00513f39465e353a",
+     "raw": false
+    },
+    {
+     "rva": "0x2de0",
+     "digest": "835ed34b756381c5f6d61e62b9981774f575bb9dd9e39e93ef7b4d124a772c2f",
+     "raw": false
+    }
+   ],
+   "domain": "Paired indicator lookup, numeric positions and threshold transitions. Both children present, valid numeric signal handlers. No OS observed."
+  },
+  "0x4e9740": {
+   "body": 529,
+   "span": 544,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "206c457ae0dc3b8852ec465dde8aaae3672363affee79f8151258e0fdfc38b76",
+   "body_sha256": "530dd9f7ce53057f5bdb2139b4c83ca8c70c3ff9d154b281e045a7d945cd2046",
+   "symbol": "?f_4e9740@AuraController@@QAEXXZ",
+   "pdb_length": 529,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     362,
+     "abs32",
+     "0x5a0280",
+     "_aura_factories",
+     0
+    ],
+    [
+     383,
+     "abs32",
+     "0x5987c4",
+     "_aura_init_failed",
+     0
+    ],
+    [
+     388,
+     "abs32",
+     "0x62b06c",
+     "_aura_log_state",
+     0
+    ],
+    [
+     393,
+     "rel32",
+     "0x4d6be0",
+     "_aura_log_error",
+     0
+    ],
+    [
+     411,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     419,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     429,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     439,
+     "abs32",
+     "0x5aa418",
+     "__real@43a40000",
+     0
+    ],
+    [
+     491,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     507,
+     "rel32",
+     "0x4e8a20",
+     "?refresh@AuraController@@QAEXXZ",
+     0
+    ],
+    [
+     520,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x135e0",
+     "digest": "a5cb815c781f076046d177fee1d97803495b2efaa3e14b872bab2513db4760c9",
+     "raw": false
+    },
+    {
+     "rva": "0x13940",
+     "digest": "fb19f4f41ecd1381cd8852ef90438d30dc47e1e44514aac945a1537986c445d4",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x135e0",
+     "digest": "ada67e5fb939a9c2acd6bc5befb408758a7ea9a846329b4fbd3e17adb1e4cd17",
+     "raw": false
+    },
+    {
+     "rva": "0x87e0",
+     "digest": "f4d2935c98c89ca7858cfafce4c06f27ee126f54132fc5381c57f6767c3d4682",
+     "raw": false
+    }
+   ],
+   "domain": "Four clocks, two scheduled tasks, table clamp, 19 role entries, logger and display-update boundary. Controlled allocation and refresh. Separate check with the retail factories and a separate retail refresh caller."
+  }
+ }
+}

@@ -1,0 +1,8 @@
+#include "vars.h"
+#include "rng.h"
+#include "stream.inl"
+#include "numeric.inl"
+#include "operands.inl"
+#include "reward.inl"
+#include "notices.inl"
+#include "credits.inl"

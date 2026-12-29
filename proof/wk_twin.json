@@ -1,0 +1,562 @@
+{
+ "module": "wk_twin",
+ "report": "wk_twin-1",
+ "ordinary": "portable-wk_twin",
+ "source_sha256": "ba35b51d00197197a94b16202fc3f2ea21d4bb34c27205ccf733e5514f646f93",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 43552,
+  "length": 384,
+  "symbol": 1462,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 43552,
+  "length": 384,
+  "symbol": 1462,
+  "wrong_pdb": 1
+ },
+ "test": "wk_twin_suite",
+ "observed": {
+  "cases": 183104,
+  "invocations": 549312,
+  "failures": 0,
+  "roots": 126
+ },
+ "entries": {
+  "0x41b5c0": {
+   "body": 850,
+   "span": 864,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2bd48afb67866d72968a75e3722aef0a9ed154230bfba1810957a8c722d4a746",
+   "body_sha256": "35dc879fbd9759209db887b5abd89f6375baf73fc16368ddbf8fedd9951bded6",
+   "symbol": "?f_41b5c0@SeiranBomb@@QAEHH@Z",
+   "pdb_length": 850,
+   "fields": [
+    [
+     31,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x5d1a60",
+     "_drop_sides",
+     0
+    ],
+    [
+     90,
+     "abs32",
+     "0x5aa3c8",
+     "__real@43200000",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     217,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     232,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     269,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     291,
+     "rel32",
+     "0x4ed3d0",
+     "?f_4ed3d0@AreaBomb@@QAEXHHH@Z",
+     0
+    ],
+    [
+     456,
+     "abs32",
+     "0x5aa494",
+     "__real@457a0000",
+     0
+    ],
+    [
+     473,
+     "abs32",
+     "0x5aa37c",
+     "__real@42a00000",
+     0
+    ],
+    [
+     485,
+     "abs32",
+     "0x5aa37c",
+     "__real@42a00000",
+     0
+    ],
+    [
+     679,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     691,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x10180",
+     "digest": "27058b6e7a6cc1c077c6c25fb899d44f0e98dd56175a8d88189c31e13696fb56",
+     "raw": false
+    },
+    {
+     "rva": "0x104c0",
+     "digest": "6e43dcdb2498ce979ce080f38e9bd31af23d23020b7d8d0453a589aea682ca9d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x10180",
+     "digest": "27058b6e7a6cc1c077c6c25fb899d44f0e98dd56175a8d88189c31e13696fb56",
+     "raw": false
+    },
+    {
+     "rva": "0x4b50",
+     "digest": "58ec8d667d82fcf368cb58c2c3354232a138d15571d4830d1bade8d7221a8891",
+     "raw": false
+    }
+   ],
+   "domain": "Two numeric programs, both interpolation channels, duration and count, actual selector. Modeled thread and uncontended locks; original selection and construction."
+  },
+  "0x41ed00": {
+   "body": 660,
+   "span": 672,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "8719c8aa9b0160aae9de2297d9ca8c2ab77f48b4212d7de0de7ef68cddd0a735",
+   "body_sha256": "b34e81fa5a2b5bea0df9686f192ae2087a25c34fa67c02c36e5258416504264e",
+   "symbol": "?f_41ed00@MamizouBomb@@QAEHH@Z",
+   "pdb_length": 660,
+   "fields": [
+    [
+     18,
+     "rel32",
+     "0x4ed4a0",
+     "?f_4ed4a0@AreaBomb@@QAEHH@Z",
+     0
+    ],
+    [
+     27,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     32,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     75,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     90,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     131,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     149,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     190,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     211,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     252,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     280,
+     "rel32",
+     "0x4ed3d0",
+     "?f_4ed3d0@AreaBomb@@QAEXHHH@Z",
+     0
+    ],
+    [
+     390,
+     "abs32",
+     "0x5aa48c",
+     "__real@451c4000",
+     0
+    ],
+    [
+     398,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     406,
+     "abs32",
+     "0x5aa350",
+     "__real@42400000",
+     0
+    ],
+    [
+     472,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     480,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     542,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x10c60",
+     "digest": "6dff8187f06b763efb3f76101f3ddd7b42b130224a554721d5acd7c2647b98b1",
+     "raw": false
+    },
+    {
+     "rva": "0x10fa0",
+     "digest": "ed36de9287b49004d4b6cc835cd0def433f6a5165e40e357ba4736a4c63047d7",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x10c60",
+     "digest": "6dff8187f06b763efb3f76101f3ddd7b42b130224a554721d5acd7c2647b98b1",
+     "raw": false
+    },
+    {
+     "rva": "0x8f40",
+     "digest": "9e9c7339871f4c3b17f98528ff6cad142681bcdf93e9740169edab90172eb716",
+     "raw": false
+    }
+   ],
+   "domain": "Four real allocations and follower handles. Constant -pi/2 limits execution; 75 bytes of wrap and associated return code remain static. OS thread and lock boundaries."
+  },
+  "0x53c7d0": {
+   "body": 878,
+   "span": 880,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "de1818240b84067f53fbc5063bbe7f1d0e614cff3c1a1cefb9c73c9354bc723c",
+   "body_sha256": "5a5f076734c497226f0f8ba403dc8fdde8cb6e19e68b286c2f40554d9412b031",
+   "symbol": "?f_53c7d0@ReimuBomb@@QAEHH@Z",
+   "pdb_length": 878,
+   "fields": [
+    [
+     31,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x5d1a60",
+     "_drop_sides",
+     0
+    ],
+    [
+     82,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     214,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     229,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     266,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     288,
+     "rel32",
+     "0x4ed3d0",
+     "?f_4ed3d0@AreaBomb@@QAEXHHH@Z",
+     0
+    ],
+    [
+     453,
+     "abs32",
+     "0x5aa494",
+     "__real@457a0000",
+     0
+    ],
+    [
+     470,
+     "abs32",
+     "0x5aa3ec",
+     "__real@43600000",
+     0
+    ],
+    [
+     482,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     707,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     719,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0xfe10",
+     "digest": "ec7a3991375dd623d8f91c15b5d3656a9369f3c7d280435c5bbbf609aacb5c66",
+     "raw": false
+    },
+    {
+     "rva": "0x10150",
+     "digest": "ffdbda39e9fad33b90a1fa518ef3e5c0cd1092b10137edc260b5f9091efa0e3e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xfe10",
+     "digest": "ec7a3991375dd623d8f91c15b5d3656a9369f3c7d280435c5bbbf609aacb5c66",
+     "raw": false
+    },
+    {
+     "rva": "0x6970",
+     "digest": "0a2549206db279b093366e9c5d1c1d47911083972d3c5b1d68f36a4b4939997b",
+     "raw": false
+    }
+   ],
+   "domain": "Two numeric programs, both interpolation channels, duration and count, actual selector. Modeled thread and uncontended locks; original selection and construction."
+  },
+  "0x540f00": {
+   "body": 881,
+   "span": 896,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "0b028e2d93692d3aca5d4181e79cfc0936ef4b67b93f60c76b60ea3c428b3f97",
+   "body_sha256": "eddfcbf0cfed4dbff1d2db9b48cf69dae8b266b8dcc0153d48df62d6ed76e624",
+   "symbol": "?f_540f00@NazrinBomb@@QAEHH@Z",
+   "pdb_length": 881,
+   "fields": [
+    [
+     31,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x5d1a60",
+     "_drop_sides",
+     0
+    ],
+    [
+     82,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     214,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     229,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     266,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     291,
+     "rel32",
+     "0x4ed3d0",
+     "?f_4ed3d0@AreaBomb@@QAEXHHH@Z",
+     0
+    ],
+    [
+     456,
+     "abs32",
+     "0x5aa494",
+     "__real@457a0000",
+     0
+    ],
+    [
+     473,
+     "abs32",
+     "0x5aa37c",
+     "__real@42a00000",
+     0
+    ],
+    [
+     485,
+     "abs32",
+     "0x5aa37c",
+     "__real@42a00000",
+     0
+    ],
+    [
+     710,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     722,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x104e0",
+     "digest": "3923ca061b7638d596bca16a8fb10e1e15f7f28e235a0cd74f0ef27e9d470a73",
+     "raw": false
+    },
+    {
+     "rva": "0x10820",
+     "digest": "128d8974f0980aa797f95bfbf64611d22b7ed6c3ea5bc87d3e751b9c7b6e431c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x104e0",
+     "digest": "3923ca061b7638d596bca16a8fb10e1e15f7f28e235a0cd74f0ef27e9d470a73",
+     "raw": false
+    },
+    {
+     "rva": "0x1630",
+     "digest": "1616345bc9956c6ddfd337fc9d4cc07b034ef7671f48b1669859d001181d5c29",
+     "raw": false
+    }
+   ],
+   "domain": "Two numeric programs, both interpolation channels, duration and count, actual selector. Modeled thread and uncontended locks; original selection and construction."
+  }
+ }
+}

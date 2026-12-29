@@ -1,0 +1,256 @@
+{
+ "module": "traverse",
+ "report": "traverse-1",
+ "ordinary": "portable-traverse",
+ "source_sha256": "480723111b6771968c3a9c14f4ca65694e0c87a6e023383b5d257fe3840f3995",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 5184,
+  "length": 72,
+  "symbol": 58,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 5184,
+  "length": 72,
+  "symbol": 58,
+  "wrong_pdb": 1
+ },
+ "test": "traverse_suite",
+ "observed": {
+  "cases": 73728,
+  "invocations": 221184,
+  "failures": 0,
+  "roots": 23
+ },
+ "entries": {
+  "0x40e070": {
+   "body": 35,
+   "span": 48,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "bd4a0cd84145c24f563250ff6d6457ac7b6f03aca31e0809f89098223894a6fb",
+   "body_sha256": "df78acba17777df3495f2bd833ae7aff1b6c50ec4be9491769b116e95655a203",
+   "symbol": "?f_40e070@ProjectileManager@@QAEXXZ",
+   "pdb_length": 35,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x2060",
+     "digest": "bd4a0cd84145c24f563250ff6d6457ac7b6f03aca31e0809f89098223894a6fb",
+     "raw": true
+    },
+    {
+     "rva": "0x23b0",
+     "digest": "bd4a0cd84145c24f563250ff6d6457ac7b6f03aca31e0809f89098223894a6fb",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2060",
+     "digest": "bd4a0cd84145c24f563250ff6d6457ac7b6f03aca31e0809f89098223894a6fb",
+     "raw": true
+    },
+    {
+     "rva": "0x18b0",
+     "digest": "bd4a0cd84145c24f563250ff6d6457ac7b6f03aca31e0809f89098223894a6fb",
+     "raw": true
+    }
+   ],
+   "domain": "Valid acyclic linked lists with one of four cursor levels and attached or detached neighboring nodes."
+  },
+  "0x40e0a0": {
+   "body": 34,
+   "span": 48,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "59cc05862f5131f407456604bc5f92a4781d8e82e698c876c699f5a5b92c2e3c",
+   "body_sha256": "f459b81ba88bb6d17fd5f5c48c45a6141341151625b7ff704ca54cb42ef5ba5c",
+   "symbol": "?f_40e0a0@ProjectileManager@@QAEPAUProjectile@@XZ",
+   "pdb_length": 34,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x2090",
+     "digest": "59cc05862f5131f407456604bc5f92a4781d8e82e698c876c699f5a5b92c2e3c",
+     "raw": true
+    },
+    {
+     "rva": "0x23e0",
+     "digest": "59cc05862f5131f407456604bc5f92a4781d8e82e698c876c699f5a5b92c2e3c",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2090",
+     "digest": "59cc05862f5131f407456604bc5f92a4781d8e82e698c876c699f5a5b92c2e3c",
+     "raw": true
+    },
+    {
+     "rva": "0x2050",
+     "digest": "59cc05862f5131f407456604bc5f92a4781d8e82e698c876c699f5a5b92c2e3c",
+     "raw": true
+    }
+   ],
+   "domain": "Valid acyclic linked lists with one of four cursor levels and attached or detached neighboring nodes."
+  },
+  "0x40e0d0": {
+   "body": 81,
+   "span": 96,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "480eb45c46c69ba630dc17ecf9da27dea974c11b3ee54029f163c3b961fe194d",
+   "body_sha256": "9042cb32af05dc6afea6f9ba7657ff9c0a58096921b9049a2f1aeba5b20fafa0",
+   "symbol": "?f_40e0d0@ProjectileManager@@QAEPAUProjectile@@XZ",
+   "pdb_length": 81,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x20c0",
+     "digest": "480eb45c46c69ba630dc17ecf9da27dea974c11b3ee54029f163c3b961fe194d",
+     "raw": true
+    },
+    {
+     "rva": "0x2410",
+     "digest": "480eb45c46c69ba630dc17ecf9da27dea974c11b3ee54029f163c3b961fe194d",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x20c0",
+     "digest": "480eb45c46c69ba630dc17ecf9da27dea974c11b3ee54029f163c3b961fe194d",
+     "raw": true
+    },
+    {
+     "rva": "0x1850",
+     "digest": "480eb45c46c69ba630dc17ecf9da27dea974c11b3ee54029f163c3b961fe194d",
+     "raw": true
+    }
+   ],
+   "domain": "Valid acyclic linked lists with one of four cursor levels and attached or detached neighboring nodes."
+  },
+  "0x40ea60": {
+   "body": 35,
+   "span": 48,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "b9d186a30660f515cfad78bc39858a4afccdaaa79e0b44caf07d2d811d32930a",
+   "body_sha256": "633140f699692c800e9c102f6e658ceea3ac2da3b453803d259a8480762d3714",
+   "symbol": "?f_40ea60@EnemyManager@@QAEXXZ",
+   "pdb_length": 35,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x2120",
+     "digest": "b9d186a30660f515cfad78bc39858a4afccdaaa79e0b44caf07d2d811d32930a",
+     "raw": true
+    },
+    {
+     "rva": "0x2470",
+     "digest": "b9d186a30660f515cfad78bc39858a4afccdaaa79e0b44caf07d2d811d32930a",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2120",
+     "digest": "b9d186a30660f515cfad78bc39858a4afccdaaa79e0b44caf07d2d811d32930a",
+     "raw": true
+    },
+    {
+     "rva": "0x2020",
+     "digest": "b9d186a30660f515cfad78bc39858a4afccdaaa79e0b44caf07d2d811d32930a",
+     "raw": true
+    }
+   ],
+   "domain": "Valid acyclic linked lists with one of four cursor levels and attached or detached neighboring nodes."
+  },
+  "0x40eab0": {
+   "body": 81,
+   "span": 96,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "a61b3e32e5b95437915f6f3e010fa4bcd14859f7ea65f67b0b24115a77057fe3",
+   "body_sha256": "41d48d90656e074dbade604edbf0d991bb0dba647e0a106c1896418e6afd278e",
+   "symbol": "?f_40eab0@EnemyManager@@QAEPAUEnemy@@XZ",
+   "pdb_length": 81,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x2150",
+     "digest": "a61b3e32e5b95437915f6f3e010fa4bcd14859f7ea65f67b0b24115a77057fe3",
+     "raw": true
+    },
+    {
+     "rva": "0x24a0",
+     "digest": "a61b3e32e5b95437915f6f3e010fa4bcd14859f7ea65f67b0b24115a77057fe3",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2150",
+     "digest": "a61b3e32e5b95437915f6f3e010fa4bcd14859f7ea65f67b0b24115a77057fe3",
+     "raw": true
+    },
+    {
+     "rva": "0x17f0",
+     "digest": "a61b3e32e5b95437915f6f3e010fa4bcd14859f7ea65f67b0b24115a77057fe3",
+     "raw": true
+    }
+   ],
+   "domain": "Valid acyclic linked lists with one of four cursor levels and attached or detached neighboring nodes."
+  },
+  "0x40eb10": {
+   "body": 96,
+   "span": 96,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "897961c505ccdffa693154fe51e2740b3fa6a29c5bac2c36425447f32aa9f145",
+   "body_sha256": "897961c505ccdffa693154fe51e2740b3fa6a29c5bac2c36425447f32aa9f145",
+   "symbol": "?f_40eb10@SubtaskStore@@QAEXPAUSubtask@@@Z",
+   "pdb_length": 96,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x21b0",
+     "digest": "897961c505ccdffa693154fe51e2740b3fa6a29c5bac2c36425447f32aa9f145",
+     "raw": true
+    },
+    {
+     "rva": "0x2500",
+     "digest": "897961c505ccdffa693154fe51e2740b3fa6a29c5bac2c36425447f32aa9f145",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x21b0",
+     "digest": "897961c505ccdffa693154fe51e2740b3fa6a29c5bac2c36425447f32aa9f145",
+     "raw": true
+    },
+    {
+     "rva": "0x1fc0",
+     "digest": "897961c505ccdffa693154fe51e2740b3fa6a29c5bac2c36425447f32aa9f145",
+     "raw": true
+    }
+   ],
+   "domain": "Valid acyclic linked lists with one of four cursor levels and attached or detached neighboring nodes."
+  }
+ }
+}

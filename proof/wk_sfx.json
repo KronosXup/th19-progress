@@ -1,0 +1,372 @@
+{
+ "module": "wk_sfx",
+ "report": "wk_sfx-1",
+ "ordinary": "portable-wk_sfx",
+ "source_sha256": "64decde702cdc8cd4bc801db796601ab0abcf398c1106a6a5436cc0cef59d981",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 6560,
+  "length": 124,
+  "symbol": 292,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 6560,
+  "length": 124,
+  "symbol": 292,
+  "wrong_pdb": 1
+ },
+ "test": "wk_sfx_suite",
+ "observed": {
+  "cases": 71552,
+  "invocations": 214656,
+  "failures": 0,
+  "roots": 35
+ },
+ "entries": {
+  "0x552530": {
+   "body": 248,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "52807ab8123b6e5ef1b363b50200310b6149df44241d4fb71fe3c01aac08901c",
+   "body_sha256": "6c26a68c4731bd9d57998b0b57826b714c4082d30d05be63dbe1b757d2420838",
+   "symbol": "?f_552530@@YAHPAUSoundMenu@@@Z",
+   "pdb_length": 248,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x5a0e6c",
+     "_sound_title",
+     0
+    ],
+    [
+     25,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ],
+    [
+     44,
+     "rel32",
+     "0x4e75a0",
+     "?f_4e75a0@@YAXPAUNotifications@@PBUMessagePoint@@PBDZZ",
+     0
+    ],
+    [
+     79,
+     "abs32",
+     "0x5a0e78",
+     "_sound_item",
+     0
+    ],
+    [
+     86,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ],
+    [
+     105,
+     "rel32",
+     "0x4e75a0",
+     "?f_4e75a0@@YAXPAUNotifications@@PBUMessagePoint@@PBDZZ",
+     0
+    ],
+    [
+     113,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     124,
+     "abs32",
+     "0x5aa2f8",
+     "__real@41200000",
+     0
+    ],
+    [
+     129,
+     "abs32",
+     "0x5a0e80",
+     "_sound_quit",
+     0
+    ],
+    [
+     136,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ],
+    [
+     146,
+     "rel32",
+     "0x4e75a0",
+     "?f_4e75a0@@YAXPAUNotifications@@PBUMessagePoint@@PBDZZ",
+     0
+    ],
+    [
+     154,
+     "abs32",
+     "0x5aa348",
+     "__real@42280000",
+     0
+    ],
+    [
+     165,
+     "abs32",
+     "0x5aa2f8",
+     "__real@41200000",
+     0
+    ],
+    [
+     170,
+     "abs32",
+     "0x5a0e88",
+     "_sound_cursor",
+     0
+    ],
+    [
+     177,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ],
+    [
+     198,
+     "abs32",
+     "0x5aa2f8",
+     "__real@41200000",
+     0
+    ],
+    [
+     206,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     216,
+     "rel32",
+     "0x4e75a0",
+     "?f_4e75a0@@YAXPAUNotifications@@PBUMessagePoint@@PBDZZ",
+     0
+    ],
+    [
+     221,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x1100",
+     "digest": "11acd9fdee2af36bce882cc83ef11b7560c9576d46d4e783b42847ccd4625207",
+     "raw": false
+    },
+    {
+     "rva": "0x1450",
+     "digest": "d23358a52bb1ba7142c61ccade4d0ab0990731df7cc794fb0b10c513a8e31fd5",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1100",
+     "digest": "6229c075e56b5978680025ba6a52720ff38182c0a2c8a808b22be584eeb10b78",
+     "raw": false
+    },
+    {
+     "rva": "0x17b0",
+     "digest": "2e30510442d5c2e5e3096d72d0a35616cc1f46070eb20d3039ba0c13b7aaee49",
+     "raw": false
+    }
+   ],
+   "domain": "Text queue only, state 1 and inactive states. Actual variadic label path with bounded CRT formatting modeled from the received arguments. No device rendering."
+  },
+  "0x552640": {
+   "body": 247,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "18d4123eef5f3cb4e989d9f07279086edcb0661a7a2a0af395986d4aeca74be8",
+   "body_sha256": "974f609dc5bf7a18dc11476c16a1054b9a412852d33004af52808fc008db1201",
+   "symbol": "?f_552640@SoundMenu@@QAEHXZ",
+   "pdb_length": 247,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x5a0e6c",
+     "_sound_title",
+     0
+    ],
+    [
+     25,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ],
+    [
+     46,
+     "rel32",
+     "0x4e75a0",
+     "?f_4e75a0@@YAXPAUNotifications@@PBUMessagePoint@@PBDZZ",
+     0
+    ],
+    [
+     78,
+     "abs32",
+     "0x5a0e78",
+     "_sound_item",
+     0
+    ],
+    [
+     85,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ],
+    [
+     104,
+     "rel32",
+     "0x4e75a0",
+     "?f_4e75a0@@YAXPAUNotifications@@PBUMessagePoint@@PBDZZ",
+     0
+    ],
+    [
+     112,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     123,
+     "abs32",
+     "0x5aa2f8",
+     "__real@41200000",
+     0
+    ],
+    [
+     128,
+     "abs32",
+     "0x5a0e80",
+     "_sound_quit",
+     0
+    ],
+    [
+     135,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ],
+    [
+     145,
+     "rel32",
+     "0x4e75a0",
+     "?f_4e75a0@@YAXPAUNotifications@@PBUMessagePoint@@PBDZZ",
+     0
+    ],
+    [
+     153,
+     "abs32",
+     "0x5aa348",
+     "__real@42280000",
+     0
+    ],
+    [
+     164,
+     "abs32",
+     "0x5aa2f8",
+     "__real@41200000",
+     0
+    ],
+    [
+     169,
+     "abs32",
+     "0x5a0e88",
+     "_sound_cursor",
+     0
+    ],
+    [
+     176,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ],
+    [
+     197,
+     "abs32",
+     "0x5aa2f8",
+     "__real@41200000",
+     0
+    ],
+    [
+     205,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     215,
+     "rel32",
+     "0x4e75a0",
+     "?f_4e75a0@@YAXPAUNotifications@@PBUMessagePoint@@PBDZZ",
+     0
+    ],
+    [
+     220,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x1200",
+     "digest": "2a4528bc9c57669a52c8f002d7ef67c7f23ac6ae581e1f18307e5f364d80afc1",
+     "raw": false
+    },
+    {
+     "rva": "0x1550",
+     "digest": "c6a75dc243c020140c4b30111e14912e2eb5e9b8acc398226b086a60ea6c32c6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1200",
+     "digest": "dbb92eda6e246798888c7743b3e7177b263a64e99253668b33a061ecfaf2011d",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "4ade35609f480869959159eed213791514f83e4133f1a931b4c606866505f057",
+     "raw": false
+    }
+   ],
+   "domain": "Text queue only, state 1 and inactive states. Actual variadic label path with bounded CRT formatting modeled from the received arguments. No device rendering."
+  }
+ }
+}

@@ -1,0 +1,368 @@
+{
+ "module": "duals",
+ "report": "duals-1",
+ "ordinary": "portable-duals",
+ "source_sha256": "7554680f0ae7a9c880ce1dafc4eccb5c5427e60027374e775292f2544edbec1b",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 1248,
+  "length": 24,
+  "symbol": 32,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 1248,
+  "length": 24,
+  "symbol": 32,
+  "wrong_pdb": 1
+ },
+ "test": "dual_measured",
+ "observed": {
+  "cases": 57344,
+  "invocations": 172032,
+  "failures": 0,
+  "roots": 7
+ },
+ "entries": {
+  "0x40b3e0": {
+   "body": 59,
+   "span": 64,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "ccb575b3473f9be7a35f2a525b58cf52e2588fb119f329e05714e31d354ce0f8",
+   "body_sha256": "953fd63b11d2d72b29b563a664a1e98f6b56d92c12a6db426e984db881680ee1",
+   "symbol": "?f_40b3e0@Statistics@@QAEHH@Z",
+   "pdb_length": 59,
+   "fields": [],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x1180",
+     "digest": "ccb575b3473f9be7a35f2a525b58cf52e2588fb119f329e05714e31d354ce0f8",
+     "raw": true
+    },
+    {
+     "rva": "0x14d0",
+     "digest": "ccb575b3473f9be7a35f2a525b58cf52e2588fb119f329e05714e31d354ce0f8",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1180",
+     "digest": "ccb575b3473f9be7a35f2a525b58cf52e2588fb119f329e05714e31d354ce0f8",
+     "raw": true
+    },
+    {
+     "rva": "0x1110",
+     "digest": "ccb575b3473f9be7a35f2a525b58cf52e2588fb119f329e05714e31d354ce0f8",
+     "raw": true
+    }
+   ]
+  },
+  "0x40b420": {
+   "body": 137,
+   "span": 144,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "39906574e77db1b1c4581ce7cfefc54b30912e22bb911a493f6c806dc006668c",
+   "body_sha256": "3115de44ffd1491102ae14723ae1b976319b84a1865bb19e36d5398f062d6cac",
+   "symbol": "?f_40b420@Transition@@QAEXXZ",
+   "pdb_length": 137,
+   "fields": [],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x11c0",
+     "digest": "39906574e77db1b1c4581ce7cfefc54b30912e22bb911a493f6c806dc006668c",
+     "raw": true
+    },
+    {
+     "rva": "0x1510",
+     "digest": "39906574e77db1b1c4581ce7cfefc54b30912e22bb911a493f6c806dc006668c",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x11c0",
+     "digest": "39906574e77db1b1c4581ce7cfefc54b30912e22bb911a493f6c806dc006668c",
+     "raw": true
+    },
+    {
+     "rva": "0x1230",
+     "digest": "39906574e77db1b1c4581ce7cfefc54b30912e22bb911a493f6c806dc006668c",
+     "raw": true
+    }
+   ]
+  },
+  "0x40b4b0": {
+   "body": 67,
+   "span": 80,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "6d0dbf53192b331fe70e3f4bdb0768f14d8427b6c4df680df8aabd9eebbaabe4",
+   "body_sha256": "e2a9458a74e3d502940fde63c0c5a4b934df21a6ccc871bbf21ec54cc226901e",
+   "symbol": "?f_40b4b0@Table@@QAEPAUEnemy@@I@Z",
+   "pdb_length": 68,
+   "fields": [
+    [
+     17,
+     "abs32",
+     "0x5d1a68",
+     "_sides",
+     8
+    ],
+    [
+     31,
+     "rel32",
+     "0x40fb70",
+     "?lookup@EnemyManager@@QAEPAUEnemy@@I@Z",
+     0
+    ],
+    [
+     41,
+     "abs32",
+     "0x5d1aa4",
+     "_sides",
+     68
+    ],
+    [
+     53,
+     "rel32",
+     "0x40fb70",
+     "?lookup@EnemyManager@@QAEPAUEnemy@@I@Z",
+     0
+    ],
+    [
+     63,
+     "rel32",
+     "0x4027a0",
+     "_out_of_range",
+     0
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x12b0",
+     "digest": "1361a45ff8e6f9b62d0f385c3767a6b0a1cfea30e92c8c905d2f85e919a2275f",
+     "raw": false
+    },
+    {
+     "rva": "0x1600",
+     "digest": "f6f2ea61bca0a0c7e7439d39f0ff17b5c7b7ee8e0667c0811cc5e329ab7c0f8c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x12b0",
+     "digest": "dfde195b6a50abbaeb85dd4443dd46cab4863710667555a771aa6dd7e44820ef",
+     "raw": false
+    },
+    {
+     "rva": "0x10c0",
+     "digest": "2c0b835aa7b5be0286d6050f26e89bc71ffd4263e08d7b133ac0f57f6ca64b82",
+     "raw": false
+    }
+   ],
+   "domain": "IDs at indices 0 through 15. Seven invalid index probes stop at the nonreturning runtime error, not beyond it."
+  },
+  "0x40b500": {
+   "body": 136,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "89c4fc452bc54df65a116bcd7da03d96bdf7109e2fa5a017070858a23dddbded",
+   "body_sha256": "051364a7772612c1e148b0eaab393968b398d367c2596f8a1ff968d2360b4c4f",
+   "symbol": "?f_40b500@SideState@@QAEXH@Z",
+   "pdb_length": 136,
+   "fields": [
+    [
+     17,
+     "abs32",
+     "0x5d1aa4",
+     "_sides",
+     68
+    ],
+    [
+     23,
+     "abs32",
+     "0x5d1a68",
+     "_sides",
+     8
+    ],
+    [
+     49,
+     "rel32",
+     "0x40fb70",
+     "?lookup@EnemyManager@@QAEPAUEnemy@@I@Z",
+     0
+    ],
+    [
+     59,
+     "abs32",
+     "0x5d1aa4",
+     "_sides",
+     68
+    ],
+    [
+     71,
+     "rel32",
+     "0x40fb70",
+     "?lookup@EnemyManager@@QAEPAUEnemy@@I@Z",
+     0
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x1300",
+     "digest": "86b7321da229ae0c8f155de88b1c19034d9ba1ce47e39b6b1f4f627902708cc6",
+     "raw": false
+    },
+    {
+     "rva": "0x1650",
+     "digest": "810e1031011ac425f3262cb627d62645bd59825d482484a81591e39167e459ce",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1300",
+     "digest": "86b7321da229ae0c8f155de88b1c19034d9ba1ce47e39b6b1f4f627902708cc6",
+     "raw": false
+    },
+    {
+     "rva": "0x11a0",
+     "digest": "69e2713b6a5caa31c4fee4235cb752eb8075f9a17b3506fc3a65909628d43d88",
+     "raw": false
+    }
+   ],
+   "domain": "The other side and its manager must exist when the meter is present."
+  },
+  "0x50d3e0": {
+   "body": 45,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "a698d918b9264c81ada1241a1f75ea1657c0e4623e34c92c48fb44517fe39827",
+   "body_sha256": "3d10aee2a03085daf90531de6f208ae6d871cbd2dfa5d98d04a624b3847d386f",
+   "symbol": "?f_50d3e0@Ref@@QAEPAUEnemy@@XZ",
+   "pdb_length": 45,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5d1a68",
+     "_sides",
+     8
+    ],
+    [
+     18,
+     "rel32",
+     "0x40fb70",
+     "?lookup@EnemyManager@@QAEPAUEnemy@@I@Z",
+     0
+    ],
+    [
+     28,
+     "abs32",
+     "0x5d1aa4",
+     "_sides",
+     68
+    ],
+    [
+     39,
+     "rel32",
+     "0x40fb70",
+     "?lookup@EnemyManager@@QAEPAUEnemy@@I@Z",
+     0
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x1280",
+     "digest": "4b294667ba0bb1705d774d22ee06e07d069b0aca8dbb594cd68927d6491de96c",
+     "raw": false
+    },
+    {
+     "rva": "0x15d0",
+     "digest": "f2db7ee494ab074acac1eaeefe4569418571ae07da844bf06c3c672b75e55e60",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1280",
+     "digest": "4b294667ba0bb1705d774d22ee06e07d069b0aca8dbb594cd68927d6491de96c",
+     "raw": false
+    },
+    {
+     "rva": "0x1090",
+     "digest": "30658f7de17d8e8138a90745f69f59d473b89a230da0b84952ada5c40935956c",
+     "raw": false
+    }
+   ]
+  },
+  "0x50e740": {
+   "body": 135,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "c00c15d7616de7abf6dfb7cff8bd6b33c099fb032f0519b3d9ff6bbc838aa4de",
+   "body_sha256": "927a70d32f8c85437bd74a7c5ede44577d71fcf38549eb6c43751d008503ce2b",
+   "symbol": "?f_50e740@Source@@QAEHH@Z",
+   "pdb_length": 135,
+   "fields": [
+    [
+     66,
+     "abs32",
+     "0x5d1a54",
+     "_world",
+     0
+    ],
+    [
+     102,
+     "abs32",
+     "0x5d1aa4",
+     "_sides",
+     68
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x1420",
+     "digest": "b4294cb00864f8b6d56f0c9a1783110fd3913eb8750cdef9549b38fd5565d1b0",
+     "raw": false
+    },
+    {
+     "rva": "0x1770",
+     "digest": "c57b291073a3caa32162a32bce6ef8b56995d464582dfb468e429819ae97231f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1420",
+     "digest": "b4294cb00864f8b6d56f0c9a1783110fd3913eb8750cdef9549b38fd5565d1b0",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "c57b291073a3caa32162a32bce6ef8b56995d464582dfb468e429819ae97231f",
+     "raw": false
+    }
+   ]
+  }
+ }
+}

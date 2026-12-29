@@ -1,0 +1,95 @@
+{
+ "module": "wk_empty",
+ "report": "wk_empty-1",
+ "ordinary": "portable-wk_empty",
+ "source_sha256": "b07fc01db7f3d74ba3bd9c395adea0c8220293ffdd70a36b11f661af78a6da48",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 16928,
+  "length": 244,
+  "symbol": 940,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 16928,
+  "length": 244,
+  "symbol": 940,
+  "wrong_pdb": 1
+ },
+ "test": "wk_empty_suite",
+ "observed": {
+  "cases": 172608,
+  "invocations": 517824,
+  "failures": 0,
+  "roots": 65
+ },
+ "entries": {
+  "0x433420": {
+   "body": 105,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "d5f08984cb7857f65eca94568a870fdfae2e06537c6fe5d559b3b39926686cc6",
+   "body_sha256": "a67756a530d5f68534be9e0dfa81b80ab92fbe79a815178ae8e4789a0a1da0a4",
+   "symbol": "?f_433420@@YGPAUSmallResource@@PAX@Z",
+   "pdb_length": 105,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c36d",
+     "__ehhandler$?f_433420@@YGPAUSmallResource@@PAX@Z",
+     0
+    ],
+    [
+     19,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     38,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     57,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x22d0",
+     "digest": "e51e5268a5d26f0fa8cfaef525948a475e226645896ee5cd3d365fe3422f1f59",
+     "raw": false
+    },
+    {
+     "rva": "0x2620",
+     "digest": "72e31961141c825baece1b73dac17442419ecec0c018518e78a856ccbb0aee92",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x22d0",
+     "digest": "1d11712f379af8f9b5ec66fd9bd0319f525371ff931e608393eb62f789a1ab63",
+     "raw": false
+    },
+    {
+     "rva": "0x2170",
+     "digest": "dd86ed264c8c40a533f69960acc4bdcf8c872879b1cb228d384368afc35affe4",
+     "raw": false
+    }
+   ],
+   "domain": "Real allocator and clients 561069 and 560AAA. Real four-word consumer. Valid bounded storage only. Reference heap, OS thread and locks modeled. Split EH candidates are distinct builds."
+  }
+ }
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.exe
+*.dll
+*.pdb
+*.map
+*.obj
+*.lib
+*.asm
+*.rep
+*.dat
+*.zip

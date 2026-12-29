@@ -1,0 +1,162 @@
+{
+ "module": "list_pair",
+ "report": "list_pair-1",
+ "ordinary": "portable-list_pair",
+ "source_sha256": "abe201ecee08eff116834feabb4c8e886d61caa3d44b1f08b7e71cdc78b3d35c",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 2624,
+  "length": 28,
+  "symbol": 122,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 2624,
+  "length": 28,
+  "symbol": 122,
+  "wrong_pdb": 1
+ },
+ "test": "phase_probe",
+ "observed": {
+  "cases": 57344,
+  "invocations": 172032,
+  "failures": 0,
+  "roots": 7
+ },
+ "entries": {
+  "0x4cccc0": {
+   "body": 152,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "c2013aa8c97c0e182e66416fa7dea519d2554888731ac0d2f930f7c7e8ba80ca",
+   "body_sha256": "e69e3066b60338fd3b98e31f593c6c6690c3dc73f10702f9ff7736cc7056600b",
+   "symbol": "?f_4cccc0@Group@@QAEXXZ",
+   "pdb_length": 152,
+   "fields": [
+    [
+     91,
+     "rel32",
+     "0x4bd660",
+     "?advance@Object@@QAEHXZ",
+     0
+    ],
+    [
+     101,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     112,
+     "rel32",
+     "0x4ccaf0",
+     "?f_4ccaf0@Manager@@QAEXPAUObject@@PAU?$Hook@UObject@@@@@Z",
+     0
+    ],
+    [
+     136,
+     "rel32",
+     "0x4cbbd0",
+     "?return_slot@@YGHPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x14a0",
+     "digest": "368821fc776dfe77cbbf0493ffa0b7ac82af7bd72f92ae51c8dd5583a53ad72e",
+     "raw": false
+    },
+    {
+     "rva": "0x17f0",
+     "digest": "8ee82309acdc278e601573a688bcbe2ecc3bf144c687d9f8570247e9c2bbe826",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x14a0",
+     "digest": "368821fc776dfe77cbbf0493ffa0b7ac82af7bd72f92ae51c8dd5583a53ad72e",
+     "raw": false
+    },
+    {
+     "rva": "0x10a0",
+     "digest": "2372e5bbbae3bfbd5d7ddfbd9e2e854feec52c2034c2ab9367be804a6fd47588",
+     "raw": false
+    }
+   ],
+   "domain": "Disabled or finished scripts only, normal pool slots. The active joint build is recorded separately."
+  },
+  "0x4cce00": {
+   "body": 152,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "669b2bd32908f2e90959a79d99244388a8e10dc472a7e693afa9180329cd1d84",
+   "body_sha256": "3c41136ce8bc3734c09d19070ebdaf90adb57e99a36175164a041fbcd07f4eb2",
+   "symbol": "?f_4cce00@Group@@QAEXXZ",
+   "pdb_length": 152,
+   "fields": [
+    [
+     91,
+     "rel32",
+     "0x4bd660",
+     "?advance@Object@@QAEHXZ",
+     0
+    ],
+    [
+     101,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     112,
+     "rel32",
+     "0x4ccaf0",
+     "?f_4ccaf0@Manager@@QAEXPAUObject@@PAU?$Hook@UObject@@@@@Z",
+     0
+    ],
+    [
+     136,
+     "rel32",
+     "0x4cbbd0",
+     "?return_slot@@YGHPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x1540",
+     "digest": "0412cfc63b82b284db7d238d3a3f785f0da4957b190d650356f73398ee2fd870",
+     "raw": false
+    },
+    {
+     "rva": "0x1890",
+     "digest": "900f17db9275707e8ad3e11174b8c966f5a5e17d526b131607f246a4912c30f6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1540",
+     "digest": "0412cfc63b82b284db7d238d3a3f785f0da4957b190d650356f73398ee2fd870",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "ba1b6ba3b1a719636f0207533e58a8b0ccc94e671675ab741cd7e8272932d199",
+     "raw": false
+    }
+   ],
+   "domain": "Disabled or finished scripts only, normal pool slots. The active joint build is recorded separately."
+  }
+ }
+}

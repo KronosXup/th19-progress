@@ -1,0 +1,81 @@
+{
+ "module": "template",
+ "report": "template-1",
+ "ordinary": "portable-template",
+ "source_sha256": "3b1a2621e8f6459c5fc9d7e1bd2ce19852319d0195b1910add17db8bc3782341",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 2592,
+  "length": 12,
+  "symbol": 12,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 2592,
+  "length": 12,
+  "symbol": 12,
+  "wrong_pdb": 1
+ },
+ "test": "template_probe",
+ "observed": {
+  "cases": 24576,
+  "invocations": 73728,
+  "failures": 0,
+  "roots": 3
+ },
+ "entries": {
+  "0x4c1b10": {
+   "body": 272,
+   "span": 272,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "c874b1d22a330aac976616732e3e6720a89aa23a5bd11bf9760947a9c7e3be43",
+   "body_sha256": "c874b1d22a330aac976616732e3e6720a89aa23a5bd11bf9760947a9c7e3be43",
+   "symbol": "?f_4c1b10@Scripts@@QAEHPAURecord@@H@Z",
+   "pdb_length": 272,
+   "fields": [
+    [
+     32,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ],
+    [
+     52,
+     "rel32",
+     "0x404cf0",
+     "?f_404cf0@Record@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x1580",
+     "digest": "b05fde560db53b148e2891394964acf81a3edabd7a6f7fdc6d20c9da4227e4e8",
+     "raw": false
+    },
+    {
+     "rva": "0x18d0",
+     "digest": "ab6445cfd536c89085ceaa939e980cc933684fbeede3109a3c27f92ab8c39b29",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1580",
+     "digest": "ab6445cfd536c89085ceaa939e980cc933684fbeede3109a3c27f92ab8c39b29",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "949b40d2a2dd9060c15b449bcf26a8db733f9def60992709289ba8e623d1370b",
+     "raw": false
+    }
+   ],
+   "domain": "initialized table entries, null slot branch, valid indices"
+  }
+ }
+}

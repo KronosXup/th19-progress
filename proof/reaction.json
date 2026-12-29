@@ -1,0 +1,410 @@
+{
+ "module": "reaction",
+ "report": "reaction-1",
+ "ordinary": "portable-reaction",
+ "source_sha256": "8b71f8fda8266a12a7b13994203ad8d9e21639362899dbdd6a11fbe60be0468b",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 20832,
+  "length": 228,
+  "symbol": 782,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 20832,
+  "length": 228,
+  "symbol": 782,
+  "wrong_pdb": 1
+ },
+ "test": "reaction_suite",
+ "observed": {
+  "cases": 153600,
+  "invocations": 460800,
+  "failures": 0,
+  "roots": 75
+ },
+ "entries": {
+  "0x405530": {
+   "body": 44,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "3b30a0e867f5e85ede5f77e20a73833a03c5f22d52141cbfc91639590e4437f2",
+   "body_sha256": "2f4c9184e2ec79c937bce2f1fa5cd499b2faec3882396947eca947979f0acf9c",
+   "symbol": "?f_405530@Bank@@QAEPAUHandle@@PAU2@HHHH@Z",
+   "pdb_length": 44,
+   "fields": [
+    [
+     31,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x8eb0",
+     "digest": "f4d19df56e824108a33a7aef4681ee2f7052fdd33aafabfc2389527075b1c904",
+     "raw": false
+    },
+    {
+     "rva": "0x9200",
+     "digest": "f4d19df56e824108a33a7aef4681ee2f7052fdd33aafabfc2389527075b1c904",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x8eb0",
+     "digest": "f4d19df56e824108a33a7aef4681ee2f7052fdd33aafabfc2389527075b1c904",
+     "raw": false
+    },
+    {
+     "rva": "0x2fa0",
+     "digest": "ab6ce10020dafefa932436ae16d3d78a9407127e92be14d3146ce9f2d3add0fd",
+     "raw": false
+    }
+   ],
+   "domain": "Ordinary pooled creation within the checked numeric program subset. A full bytematch for caller 4CB960 is outstanding."
+  },
+  "0x40b7e0": {
+   "body": 40,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "e4959351fbbd627aa757f2bda9e7b70daa696c57875cb2957b44a2f0230f9da9",
+   "body_sha256": "ca6caaedf22cf5a43b1e3d1d814bc1de37ea12ad5872a54f8eb0926ae7ef5cc2",
+   "symbol": "?f_40b7e0@Object@@QAEXXZ",
+   "pdb_length": 40,
+   "fields": [
+    [
+     16,
+     "abs32",
+     "0x596420",
+     "_actions",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xa910",
+     "digest": "56bed53c68dd0079141b20a441c3039539d6b087c56f9982d91f61e7acc92ee2",
+     "raw": false
+    },
+    {
+     "rva": "0xac60",
+     "digest": "3afa414c170afcffcab23c700eb7fee4f1ac05cc28dff61f0e1f4ab454dd55ff",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xa910",
+     "digest": "56bed53c68dd0079141b20a441c3039539d6b087c56f9982d91f61e7acc92ee2",
+     "raw": false
+    },
+    {
+     "rva": "0x2f70",
+     "digest": "3afa414c170afcffcab23c700eb7fee4f1ac05cc28dff61f0e1f4ab454dd55ff",
+     "raw": false
+    }
+   ]
+  },
+  "0x40b810": {
+   "body": 40,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "4a1f2de691233c58ae20a51430e336bac8c41557552f379d1b6732b20e087092",
+   "body_sha256": "9c9a258bc97712d0aabb24f88c7060b080326cefea4bd9270dd0404920d8c9cb",
+   "symbol": "?f_40b810@Object@@QAEXXZ",
+   "pdb_length": 40,
+   "fields": [
+    [
+     16,
+     "abs32",
+     "0x596420",
+     "_actions",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xa940",
+     "digest": "bfb5de14d1d7e87660a914714fc94452dcd3253ce68c4ec6fba2797b09634997",
+     "raw": false
+    },
+    {
+     "rva": "0xac90",
+     "digest": "49ede161c3e570b762b0d824d9086b17fd7a939bb190d54938c5e7402ff31e7f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xa940",
+     "digest": "bfb5de14d1d7e87660a914714fc94452dcd3253ce68c4ec6fba2797b09634997",
+     "raw": false
+    },
+    {
+     "rva": "0x52a0",
+     "digest": "49ede161c3e570b762b0d824d9086b17fd7a939bb190d54938c5e7402ff31e7f",
+     "raw": false
+    }
+   ]
+  },
+  "0x40b840": {
+   "body": 40,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "db06b7b69075b1d47a756e4e11e0ef97208293409950f69c8e4e18c1fd62a2c8",
+   "body_sha256": "ae013cff700f55a96b59af12588c309a3439aaf490c1ff8879b83e7f9a767270",
+   "symbol": "?f_40b840@Object@@QAEXXZ",
+   "pdb_length": 40,
+   "fields": [
+    [
+     16,
+     "abs32",
+     "0x596420",
+     "_actions",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xa970",
+     "digest": "59f4cb18eea1a857692583fa9739c30a896d1133b22e84d71b98f710590f1ee2",
+     "raw": false
+    },
+    {
+     "rva": "0xacc0",
+     "digest": "c9bf0fd9501850ffd1ce447ccc57466222bbe595725028195a6d919cb3235a10",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xa970",
+     "digest": "59f4cb18eea1a857692583fa9739c30a896d1133b22e84d71b98f710590f1ee2",
+     "raw": false
+    },
+    {
+     "rva": "0x2f40",
+     "digest": "c9bf0fd9501850ffd1ce447ccc57466222bbe595725028195a6d919cb3235a10",
+     "raw": false
+    }
+   ]
+  },
+  "0x4caca0": {
+   "body": 44,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "c765228b684f4b1c464bd455765c350414486dbb248ba1080b223cbeee28f4bb",
+   "body_sha256": "7eecde8ebcbed8baa703bccd71d36706304dd9b3502f7a5ee55e41bf67263bce",
+   "symbol": "?f_4caca0@Handle@@QAEPAUVec@@PAU2@@Z",
+   "pdb_length": 44,
+   "fields": [
+    [
+     9,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     18,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     40,
+     "rel32",
+     "0x404230",
+     "?f_404230@Object@@QAEPAUVec@@PAU2@@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xaa00",
+     "digest": "30eaae724a1206aaa37d7ba7bb3c01ba9b370a99404f82d5ca32b0077c10da7c",
+     "raw": false
+    },
+    {
+     "rva": "0xad50",
+     "digest": "732b3a16afab8ba5769055ad5c05959e83b8c78b1939c227754252d86e8e6c0c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xaa00",
+     "digest": "30eaae724a1206aaa37d7ba7bb3c01ba9b370a99404f82d5ca32b0077c10da7c",
+     "raw": false
+    },
+    {
+     "rva": "0x2880",
+     "digest": "3a9f11c62dc444af459cd14bbb5aac4b60ef12cd890468c4ed801a31b84c4078",
+     "raw": false
+    }
+   ],
+   "domain": "Position is verified via real lookup and fallback. Nonrotated parents, finite inputs. Dependency 404230 still differs in bytes."
+  },
+  "0x4cb1e0": {
+   "body": 114,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "aa8643c46eeee92cb42c1d3da48a43bff80d2821a954ee89d56d8e949768bbdc",
+   "body_sha256": "7929eb13fb90d1091fe110a157a8a5b7e7adce4c9428973984a349535f8f8f8a",
+   "symbol": "?f_4cb1e0@Handle@@QAEXH@Z",
+   "pdb_length": 114,
+   "fields": [
+    [
+     11,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     23,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x8ee0",
+     "digest": "95c91012bd50362e3ea0460bc0d03e517449c4a5ceeab97b83531287f35b448f",
+     "raw": false
+    },
+    {
+     "rva": "0x9230",
+     "digest": "999d9d31c069cc26cc38452380f1ccc86534ba512df4274ccd4536c639542bfc",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x8ee0",
+     "digest": "95c91012bd50362e3ea0460bc0d03e517449c4a5ceeab97b83531287f35b448f",
+     "raw": false
+    },
+    {
+     "rva": "0x4ca0",
+     "digest": "58a6f9d95dffc6ae355b4ec4c1c86b4a9612942eb7adf3c8dbfca1d7d80eccb1",
+     "raw": false
+    }
+   ],
+   "domain": "Initialized replacement slot and bounded program. No heap fallback."
+  },
+  "0x4cb7a0": {
+   "body": 135,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "65286f02494587b36fc11425ec0e9dd0ee8aefee7d9f6ec719098090b8d6e3be",
+   "body_sha256": "6f128278f1c63f8f557e8e688708d7836ccf823370ca1b0a4c9dc43c98664dc6",
+   "symbol": "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+   "pdb_length": 135,
+   "fields": [
+    [
+     9,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     20,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     46,
+     "abs32",
+     "0x596420",
+     "_actions",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x4bd660",
+     "?advance@Object@@QAEHXZ",
+     0
+    ],
+    [
+     95,
+     "abs32",
+     "0x596420",
+     "_actions",
+     0
+    ],
+    [
+     115,
+     "rel32",
+     "0x4bd660",
+     "?advance@Object@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xa5d0",
+     "digest": "fb74edbae3e53590374942a1e490f820d86aa103fefb726cb2e7488c9c29f66d",
+     "raw": false
+    },
+    {
+     "rva": "0xa920",
+     "digest": "f98e5ad032b08a24a2ca1ad1849eae194f08dc06d336b124d722f305f2c857a9",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xa5d0",
+     "digest": "fb74edbae3e53590374942a1e490f820d86aa103fefb726cb2e7488c9c29f66d",
+     "raw": false
+    },
+    {
+     "rva": "0x4be0",
+     "digest": "8523d57305f76fcf7b27594a07d057306699777a1c4783bf9ba7cf27fe257f3a",
+     "raw": false
+    }
+   ],
+   "domain": "Dynamically selected callback 0..5. Direct validation uses a disabled or stopped script, including exact speed stores."
+  }
+ }
+}

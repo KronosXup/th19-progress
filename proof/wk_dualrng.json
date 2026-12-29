@@ -1,0 +1,320 @@
+{
+ "module": "wk_dualrng",
+ "report": "wk_dualrng-1",
+ "ordinary": "portable-wk_dualrng",
+ "source_sha256": "44fd85b122a06666d9a0038f9e2716a4597fa4874260e21a5a0a54a8cd6b97fe",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 10560,
+  "length": 100,
+  "symbol": 464,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 10560,
+  "length": 100,
+  "symbol": 464,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dualrng_suite",
+ "observed": {
+  "cases": 63744,
+  "invocations": 191232,
+  "failures": 0,
+  "roots": 39
+ },
+ "entries": {
+  "0x408080": {
+   "body": 75,
+   "span": 80,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "25099f7c217060f6d1a611de09776a907a425d5e92e6de096baa610cdcca8ee2",
+   "body_sha256": "345fb0aa55775dee3e06969921a36dbea5db91967d6e023f733c494cbbaa9eb4",
+   "symbol": "?f_408080@NetworkWorld@@QAEXXZ",
+   "pdb_length": 75,
+   "fields": [
+    [
+     10,
+     "rel32",
+     "0x408130",
+     "?network_checksum@NetworkInputRecord@@QBEEXZ",
+     0
+    ],
+    [
+     15,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     26,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     34,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     59,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0x3cd0",
+     "digest": "5e9316dd106d0c47caeb76b0511ef5e709abbad346a32c88531972666e3164fc",
+     "raw": false
+    },
+    {
+     "rva": "0x4030",
+     "digest": "46bf09debe78bab46b4dd1f77cbd9311286950b17ff69a6b601418254e05a6f9",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3cd0",
+     "digest": "5e9316dd106d0c47caeb76b0511ef5e709abbad346a32c88531972666e3164fc",
+     "raw": false
+    },
+    {
+     "rva": "0x2170",
+     "digest": "880c3cfef0c27d6cccd8d4684d8a76d8bec761a13194fbbfb7fecb0970f1b5de",
+     "raw": false
+    }
+   ],
+   "domain": "Memory-only records, indices 0..31, bounded queue, real checksum and RNG4 calls. OS lock model. 408130 remains excluded."
+  },
+  "0x4132c0": {
+   "body": 92,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2c07b8a19476e87347fb87f01386e93e54ee6cec8ed0b2a475190ca2d2b6eeb5",
+   "body_sha256": "1c9f9d5b5a05b8d22a9abfb51d17f9c1cba10ddddad61fed55a048668fc3a1f9",
+   "symbol": "?f_4132c0@NetworkWorld@@QAEXII@Z",
+   "pdb_length": 92,
+   "fields": [
+    [
+     24,
+     "rel32",
+     "0x408130",
+     "?network_checksum@NetworkInputRecord@@QBEEXZ",
+     0
+    ],
+    [
+     29,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     40,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     48,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     73,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0x3d90",
+     "digest": "213473b77b49f272ce70f0d9bac8fec05c52904a1fe77a6f9b6d96fe398bfe84",
+     "raw": false
+    },
+    {
+     "rva": "0x40f0",
+     "digest": "ad4f84442254b5cbcd9345b51599ca921f5ad7340df765585dd89f0607b75813",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3d90",
+     "digest": "213473b77b49f272ce70f0d9bac8fec05c52904a1fe77a6f9b6d96fe398bfe84",
+     "raw": false
+    },
+    {
+     "rva": "0x2110",
+     "digest": "c84f867cac3a2d06b378252512f66d977d84d3cb2b909a6ecfffaa854ab002ac",
+     "raw": false
+    }
+   ],
+   "domain": "Memory-only records, indices 0..31, bounded queue, real checksum and RNG4 calls. OS lock model. 408130 remains excluded."
+  },
+  "0x413d10": {
+   "body": 224,
+   "span": 224,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "5ecd0d1704a8ca7df044cb6ad1660af0fc9933b77619e24cdf7333d5d32c8ece",
+   "body_sha256": "5ecd0d1704a8ca7df044cb6ad1660af0fc9933b77619e24cdf7333d5d32c8ece",
+   "symbol": "?f_413d10@@YQXPAUVec@@MMM@Z",
+   "pdb_length": 224,
+   "fields": [
+    [
+     15,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     25,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     30,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     50,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     79,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     91,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     99,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     111,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     124,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     133,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     153,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     158,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     189,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     201,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x3f80",
+     "digest": "4591e881f6475f0d7c672a8988602073551a685d7aa164a7aa12266fff69c27f",
+     "raw": false
+    },
+    {
+     "rva": "0x42e0",
+     "digest": "af18f0af7a60aabb2229ccbeca84ba275a10017cd76c6114e32a2e67e74a58f7",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3f80",
+     "digest": "4591e881f6475f0d7c672a8988602073551a685d7aa164a7aa12266fff69c27f",
+     "raw": false
+    },
+    {
+     "rva": "0x31a0",
+     "digest": "2e408ffece3d1c5a573fee34f380babccb75f2cbecca6729013c43f3d6872128",
+     "raw": false
+    }
+   ],
+   "domain": "Finite widths and heights in XMM1 and XMM2, range > 2, RNG1. One actual caller slice at 51DA4A, OS lock model."
+  }
+ }
+}

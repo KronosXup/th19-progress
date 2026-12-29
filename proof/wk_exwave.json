@@ -1,0 +1,81 @@
+{
+ "module": "wk_exwave",
+ "report": "wk_exwave-1",
+ "ordinary": "portable-wk_exwave",
+ "source_sha256": "27e7f02b16e3a1517d6bd0f7826bb1d3701155db030f574afac93f9eaf425398",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 45536,
+  "length": 392,
+  "symbol": 1478,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 45536,
+  "length": 392,
+  "symbol": 1478,
+  "wrong_pdb": 1
+ },
+ "test": "wk_exwave_suite",
+ "observed": {
+  "cases": 184768,
+  "invocations": 554304,
+  "failures": 0,
+  "roots": 133
+ },
+ "entries": {
+  "0x54f990": {
+   "body": 313,
+   "span": 320,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "4f28b547a56ed6154c58238725b56754f6ab4fa61e6f7d38944c94d7dda737d3",
+   "body_sha256": "9ed34446cb2c576d237513adbb8d07b8d67cbae680849f29420f1d2853a380c6",
+   "symbol": "?f_54f990@AttackPool@@QAEHHHH@Z",
+   "pdb_length": 313,
+   "fields": [
+    [
+     250,
+     "rel32",
+     "0x54f150",
+     "?f_54f150@AttackPool@@QAEPAUAttackSlot@@XZ",
+     0
+    ],
+    [
+     279,
+     "rel32",
+     "0x54e960",
+     "?start@AttackSlot@@QAEHHHPBUVec@@PBXH@Z",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x11620",
+     "digest": "6d09d528614d598aa31b4341e7811d266dee561455c0cf96e87a7dcb3cba6bb7",
+     "raw": false
+    },
+    {
+     "rva": "0x11960",
+     "digest": "cb1a80e7ad3ae4f0697f1e10a63227360e9e7cf7e1ff461f570fe7631284375a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x11620",
+     "digest": "cb1a80e7ad3ae4f0697f1e10a63227360e9e7cf7e1ff461f570fe7631284375a",
+     "raw": false
+    },
+    {
+     "rva": "0x6990",
+     "digest": "735e2cbba79a1032702b2d1173d3418e76c3925451c31ec58482384b25e4dfb2",
+     "raw": false
+    }
+   ],
+   "domain": "Active player firing rules, two clocks and real acquisition from the 256-slot attack pool. Start at 54E960 recorded only. Heap and lock boundaries, valid recipe tables with terminators."
+  }
+ }
+}

@@ -1,0 +1,316 @@
+{
+ "module": "ecl_pop",
+ "report": "ecl_pop-1",
+ "ordinary": "portable-ecl_pop",
+ "source_sha256": "0b0b19dd24cd7c078ccba76d6704b79607c55cf53a50a1d67c6a8fd5df9cf1dd",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 5536,
+  "length": 84,
+  "symbol": 98,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 5536,
+  "length": 84,
+  "symbol": 98,
+  "wrong_pdb": 1
+ },
+ "test": "pop_suite",
+ "observed": {
+  "cases": 111672,
+  "invocations": 335016,
+  "failures": 0,
+  "roots": 26
+ },
+ "entries": {
+  "0x5682a0": {
+   "body": 39,
+   "span": 48,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "a39691b08fa2be34a90691269c7c78063ceded1e9a882052c3a3192dbcfeb4d9",
+   "body_sha256": "8082618204b2bb9d8891f5e190729a7e99a20014baded44698184869561f5b1b",
+   "symbol": "?f_5682a0@Context@@QAEPAU?$Link@UFrame@@@@H@Z",
+   "pdb_length": 39,
+   "fields": [],
+   "cases": 4608,
+   "ordinary": [
+    {
+     "rva": "0x2a20",
+     "digest": "a39691b08fa2be34a90691269c7c78063ceded1e9a882052c3a3192dbcfeb4d9",
+     "raw": true
+    },
+    {
+     "rva": "0x2d70",
+     "digest": "a39691b08fa2be34a90691269c7c78063ceded1e9a882052c3a3192dbcfeb4d9",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2a20",
+     "digest": "a39691b08fa2be34a90691269c7c78063ceded1e9a882052c3a3192dbcfeb4d9",
+     "raw": true
+    },
+    {
+     "rva": "0x1c30",
+     "digest": "a39691b08fa2be34a90691269c7c78063ceded1e9a882052c3a3192dbcfeb4d9",
+     "raw": true
+    }
+   ],
+   "domain": "Linked frames with valid, non-null items, including repeated ids and misses."
+  },
+  "0x5683f0": {
+   "body": 70,
+   "span": 80,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "5ddeaaeaec82beea3f83bd54c78fd11b4a0da458750f2adbacac64eacd538199",
+   "body_sha256": "1c88a6d5cd1eed94c9bf28bd2c255220857c6c9807dbb237f97694feb9c68544",
+   "symbol": "?f_5683f0@Frame@@QAEPAMPAUInstruction@@HH@Z",
+   "pdb_length": 70,
+   "fields": [
+    [
+     20,
+     "abs32",
+     "0x5aa1c0",
+     "__real@00000000",
+     0
+    ]
+   ],
+   "cases": 4608,
+   "ordinary": [
+    {
+     "rva": "0x2a50",
+     "digest": "512f759974d54eea5afbe05eff569d639d9e8972d8fc423a1b6697969311b9fd",
+     "raw": false
+    },
+    {
+     "rva": "0x2da0",
+     "digest": "8cde76dbed7f691634afc34f71f0529b463f3570ec0e30d5e7ff424b1a971dad",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2a50",
+     "digest": "512f759974d54eea5afbe05eff569d639d9e8972d8fc423a1b6697969311b9fd",
+     "raw": false
+    },
+    {
+     "rva": "0x14a0",
+     "digest": "8cde76dbed7f691634afc34f71f0529b463f3570ec0e30d5e7ff424b1a971dad",
+     "raw": false
+    }
+   ],
+   "domain": "Second operand. Explicit instruction pointer and stack origin are independent of the frame."
+  },
+  "0x568440": {
+   "body": 250,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "50e725f4f78342e95d40b7d39f738c3746853092de1f8ed7f40a6cf7f79e4a1b",
+   "body_sha256": "99421017bc6ed5f782858189bdf5cafb908f12b449ce9d322ffe8521528ebde9",
+   "symbol": "?f_568440@Frame@@QAEMHM@Z",
+   "pdb_length": 250,
+   "fields": [
+    [
+     80,
+     "abs32",
+     "0x5aa1c0",
+     "__real@00000000",
+     0
+    ],
+    [
+     113,
+     "abs32",
+     "0x5aa4d0",
+     "__real@bf800000",
+     0
+    ],
+    [
+     125,
+     "abs32",
+     "0x5aa520",
+     "__real@c2c80000",
+     0
+    ]
+   ],
+   "cases": 4608,
+   "ordinary": [
+    {
+     "rva": "0x2bd0",
+     "digest": "515ebec6727b4e5da8259e398eb41212b5dc51d7329abad26303025777f1c8b8",
+     "raw": false
+    },
+    {
+     "rva": "0x2f20",
+     "digest": "c88f5f7d868529c53a250b96b75fa917d42d5dc345214005697d15baa6b753da",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2bd0",
+     "digest": "2c72e93a1e503c0d1e6eaa8fba4d400f7af7fedb8109c5b72de9dba0d32da0b7",
+     "raw": false
+    },
+    {
+     "rva": "0x1b30",
+     "digest": "3cce6214054519c5165a550cefe9000b29149071e2758614a2d7c4c4ecd2aaa0",
+     "raw": false
+    }
+   ],
+   "domain": "Index 0..15, explicit finite float in XMM2. Both stack pointer writes observed."
+  },
+  "0x568540": {
+   "body": 191,
+   "span": 192,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "ab4540118761ddce1b2bc9490c90a15240da197e3bb2d648373d6a5a10106340",
+   "body_sha256": "01052855bc095d9023d8cd04b33372055bdbf6f69ad6f9f75563f65cd4db5f96",
+   "symbol": "?f_568540@Frame@@QAEHHH@Z",
+   "pdb_length": 191,
+   "fields": [],
+   "cases": 4608,
+   "ordinary": [
+    {
+     "rva": "0x2b10",
+     "digest": "ab4540118761ddce1b2bc9490c90a15240da197e3bb2d648373d6a5a10106340",
+     "raw": true
+    },
+    {
+     "rva": "0x2e60",
+     "digest": "ab4540118761ddce1b2bc9490c90a15240da197e3bb2d648373d6a5a10106340",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2b10",
+     "digest": "ab4540118761ddce1b2bc9490c90a15240da197e3bb2d648373d6a5a10106340",
+     "raw": true
+    },
+    {
+     "rva": "0x13e0",
+     "digest": "ab4540118761ddce1b2bc9490c90a15240da197e3bb2d648373d6a5a10106340",
+     "raw": true
+    }
+   ],
+   "domain": "Index 0..15 with distinct encoded and supplied values. Both stack pointer writes observed."
+  },
+  "0x568600": {
+   "body": 262,
+   "span": 272,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "22c2f85b739dea23ae0510aad92f7060da4b4495fae8d05a4d1e23026b638652",
+   "body_sha256": "2f0282fb45e110a7c9428aebe63047104652e5cd9450a29049f992ad322f7e39",
+   "symbol": "?f_568600@Frame@@QAEMH@Z",
+   "pdb_length": 262,
+   "fields": [
+    [
+     81,
+     "abs32",
+     "0x5aa1c0",
+     "__real@00000000",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5aa4d0",
+     "__real@bf800000",
+     0
+    ],
+    [
+     128,
+     "abs32",
+     "0x5aa520",
+     "__real@c2c80000",
+     0
+    ]
+   ],
+   "cases": 4608,
+   "ordinary": [
+    {
+     "rva": "0x2d90",
+     "digest": "9d8b902a148130cd3fa6005c322dfbf2b77b7de3da35b7b80611c3d80dad6f34",
+     "raw": false
+    },
+    {
+     "rva": "0x30e0",
+     "digest": "d6efde9ca33703ca89cf409458d826f60002b6f6713222c5c6f66c4a7ddfd339",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2d90",
+     "digest": "93bb700c0a8f379f67c4a54269e740147a76250f457dad2e7a44e34f5973d68f",
+     "raw": false
+    },
+    {
+     "rva": "0x1a20",
+     "digest": "850efa78a4f5cee85f7887fc26b4dba5aa0c6a5a0e5865ff56d3e0b4a7d5ffa0",
+     "raw": false
+    }
+   ],
+   "domain": "First floating operand, finite values, aligned bounded stack."
+  },
+  "0x56b870": {
+   "body": 141,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "d53eb0a338fb94da50b63ead5399c2a3aa5d6f83e343ad566fd1b52fcba79e98",
+   "body_sha256": "4fa27a74e03047b86e25515f819192f55788a5eea338256b93f09b6ce00bc3dd",
+   "symbol": "?f_56b870@Frame@@QAEPAMH@Z",
+   "pdb_length": 141,
+   "fields": [
+    [
+     81,
+     "abs32",
+     "0x5aa1c0",
+     "__real@00000000",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1760",
+     "digest": "5af8b9c6783b1b2f58a18a0edaf3a3ae9928dda754a6ed05d243e46f48924e3f",
+     "raw": false
+    },
+    {
+     "rva": "0x1ab0",
+     "digest": "886a5bc6469d04347c17c69f5a42b760c3764674950a5699b2b453add7b397b1",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1760",
+     "digest": "5af8b9c6783b1b2f58a18a0edaf3a3ae9928dda754a6ed05d243e46f48924e3f",
+     "raw": false
+    },
+    {
+     "rva": "0x17b0",
+     "digest": "886a5bc6469d04347c17c69f5a42b760c3764674950a5699b2b453add7b397b1",
+     "raw": false
+    }
+   ],
+   "domain": "Index 0..15, finite operands, aligned local offsets or external variable provider."
+  }
+ }
+}

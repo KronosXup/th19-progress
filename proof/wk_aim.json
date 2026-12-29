@@ -1,0 +1,165 @@
+{
+ "module": "wk_aim",
+ "report": "wk_aim-1",
+ "ordinary": "portable-wk_aim",
+ "source_sha256": "06f0bf261acb2de98d8bfdc51f11901e29a3a3a84ecd17fa9f5ec894cec7a531",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 25248,
+  "length": 264,
+  "symbol": 960,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 25248,
+  "length": 264,
+  "symbol": 960,
+  "wrong_pdb": 1
+ },
+ "test": "wk_aim_suite",
+ "observed": {
+  "cases": 163584,
+  "invocations": 490752,
+  "failures": 0,
+  "roots": 86
+ },
+ "entries": {
+  "0x54b830": {
+   "body": 364,
+   "span": 368,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "aa3706fd378b3fa401d14822f45d671100a3a0650f55f139928162498e6efe7d",
+   "body_sha256": "7ca3c4e608a13ca2b4035288b9d55926ebef7d68474a74aeaa9cc9aab2641105",
+   "symbol": "?f_54b830@ActorEvent@@QAEHH@Z",
+   "pdb_length": 364,
+   "fields": [
+    [
+     72,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     80,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     107,
+     "rel32",
+     "0x47a500",
+     "_runtime_atan2",
+     0
+    ],
+    [
+     125,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     136,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     147,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     163,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     168,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     191,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     203,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     215,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     230,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     238,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     295,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0xc450",
+     "digest": "f93f8f093477ba42a85362cd5f2996d02eab41b80e49f48e03b492f957aa33ef",
+     "raw": false
+    },
+    {
+     "rva": "0xc7a0",
+     "digest": "ec93e29a4ee8bd09175fe3531da9951ad20bb3fbcb2fc913e0bd29551febe836",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xc450",
+     "digest": "946a12745a58419cdb612c50f781c4b4112c9e1436fa91437bb5636230dd5a3c",
+     "raw": false
+    },
+    {
+     "rva": "0x43a0",
+     "digest": "4c017f6962c23edece31ed3cc373d150ffbe0a5b032e140dbbb60970579dabf1",
+     "raw": false
+    }
+   ],
+   "domain": "Two live players. Binary32 differences, finite atan2 runtime and RNG1. Uses a modeled native lock; not a general double-precision CRT claim."
+  }
+ }
+}

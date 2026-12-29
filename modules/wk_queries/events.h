@@ -1,0 +1,43 @@
+// Observer boundaries. External callbacks are never run. If no observer is active the image stops.
+extern "C" {
+void __stdcall capture_event(unsigned size, const void *value);
+void *__stdcall reserve_frame(unsigned flags);
+}
+int __cdecl unavailable();
+#include "condition807.h"
+struct PairLink : Pair {
+    u8 unknowns[0x11fc - 0x109c];
+    unsigned side;
+    __declspec(dllexport) __declspec(noinline) void drain();
+    __declspec(dllexport) __declspec(noinline) void notify();
+    __declspec(dllexport) __declspec(noinline) int first_phase();
+    __declspec(dllexport) __declspec(noinline) int second_phase();
+    __declspec(dllexport) __declspec(noinline) int third_phase();
+    __declspec(dllexport) void f_432b00();
+    __declspec(dllexport) void f_55eee0();
+    __declspec(dllexport) void f_55f070();
+    __declspec(dllexport) void f_5633c0();
+    __declspec(dllexport) int f_560da0();
+    __declspec(dllexport) int f_560e50();
+    __declspec(dllexport) int f_560f00();
+    __forceinline void record_event(unsigned n, const void *p) {
+        capture_event(n, p);
+        notify();
+    }
+    __forceinline void append_event(unsigned id) {
+        if (condition_available())
+            actions.append(6);
+        actions.append(id);
+    }
+    __forceinline bool condition_available();
+};
+static_assert(__builtin_offsetof(PairLink, side) == 0x11fc && __builtin_offsetof(PairLink, flags) == 0x70);
+static_assert(__builtin_offsetof(PairLink, actions) == 0xf28 &&
+              __builtin_offsetof(PairLink, outgoing) == 0xeb4);
+static_assert(__builtin_offsetof(PairLink, live) == 0xe48 &&
+              __builtin_offsetof(PairLink, previous) == 0xe64);
+extern "C" {
+PairLink *paired_state;
+Conditions *condition_store;
+}
+__forceinline bool PairLink::condition_available() { return condition_store->current.available(); }

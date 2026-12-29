@@ -1,0 +1,102 @@
+{
+ "module": "wk_rotation",
+ "report": "wk_rotation-1",
+ "ordinary": "portable-wk_rotation",
+ "source_sha256": "e708990d6ab0559cc36e04e1e74561080ad179a7b1cd5213fdd89f6ef82ae60f",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 3392,
+  "length": 36,
+  "symbol": 28,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 3392,
+  "length": 36,
+  "symbol": 28,
+  "wrong_pdb": 1
+ },
+ "test": "wk_rotation_suite",
+ "observed": {
+  "cases": 51200,
+  "invocations": 153600,
+  "failures": 0,
+  "roots": 20
+ },
+ "entries": {
+  "0x52bbf0": {
+   "body": 234,
+   "span": 240,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "4582b7d761018564bdb62d9221999738efd2f41d002c83f0fa956cd692eec94c",
+   "body_sha256": "5bd5addab2ff28e21c8234acbc2afa0f507c3816d389e44ef668c3c00ade7fe3",
+   "symbol": "?f_52bbf0@BeamGeometry@@QAEHPBUPoint@@M@Z",
+   "pdb_length": 234,
+   "fields": [
+    [
+     49,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     59,
+     "rel32",
+     "0x404450",
+     "?wave_sin@@YAMM@Z",
+     0
+    ],
+    [
+     74,
+     "rel32",
+     "0x404420",
+     "?wave_cos@@YAMM@Z",
+     0
+    ],
+    [
+     165,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     199,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x2cd0",
+     "digest": "eebd43a1df76643a9c7fbb0b49f7d11dd7c80ea8b92a88700f5f9801b0e601b6",
+     "raw": false
+    },
+    {
+     "rva": "0x3020",
+     "digest": "d5821ef00bbe2c2bf02453f0b27169d62c7d3d578908036a392918efafedf6c1",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2cd0",
+     "digest": "f4d9df0bb660414dbcbd0ee01e0291c14303150ceb0ec2ca2e674f1e751f8a7c",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "e618aee3898adff278e356287334e7043ac87f19b44ae0eca3ebfbaca1a15771",
+     "raw": false
+    }
+   ],
+   "domain": "Finite single-precision, nonnegative length, thickness and reach. Actual math wrappers. Boundaries and adjacent values."
+  }
+ }
+}

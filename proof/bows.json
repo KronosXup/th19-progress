@@ -1,0 +1,1830 @@
+{
+ "module": "bows",
+ "report": "bows-1",
+ "ordinary": "portable-bows",
+ "source_sha256": "028e76d82164c4fb905b60d0a785c535fbf498a36b34f030e91891909dc5a6dc",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 58208,
+  "length": 524,
+  "symbol": 1946,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 58208,
+  "length": 524,
+  "symbol": 1946,
+  "wrong_pdb": 1
+ },
+ "test": "bows_suite",
+ "observed": {
+  "cases": 415744,
+  "invocations": 1247232,
+  "failures": 0,
+  "roots": 164
+ },
+ "entries": {
+  "0x4186e0": {
+   "body": 916,
+   "span": 928,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "37cc34fc18766ccb1b11b3fe382d7012ca5fec5ff3f59ee473a161602483405d",
+   "body_sha256": "63f862c24b017203926bf36314401392db6b6afe359b7a201e87152d62005e61",
+   "symbol": "?f_4186e0@Embedded@@QAEHPBUSettings@@@Z",
+   "pdb_length": 916,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x417710",
+     "?f_417710@Configured@@QAEHPBUSettings@@@Z",
+     0
+    ],
+    [
+     54,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     80,
+     "rel32",
+     "0x401960",
+     "?f_401960@Rng@@QAEGXZ",
+     0
+    ],
+    [
+     98,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     108,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     149,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     167,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     192,
+     "abs32",
+     "0x5aa414",
+     "__real@43a00000",
+     0
+    ],
+    [
+     200,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     242,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     259,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     281,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     299,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     317,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     368,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     388,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     405,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     410,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     444,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     449,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     473,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     485,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     493,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     505,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     513,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     523,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     557,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     562,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     590,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     602,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     610,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     622,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     630,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     859,
+     "rel32",
+     "0x404cf0",
+     "?f_404cf0@Object@@QAEXXZ",
+     0
+    ],
+    [
+     891,
+     "abs32",
+     "0x5d1a60",
+     "_drop_sides",
+     0
+    ],
+    [
+     902,
+     "rel32",
+     "0x4c19c0",
+     "?f_4c19c0@Bank@@QAEXPAUObject@@H@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x10b60",
+     "digest": "23cb6a89a7022bab41339ee75c46118e2bf27c613d3d45cdda20f30da015ec2e",
+     "raw": false
+    },
+    {
+     "rva": "0x10eb0",
+     "digest": "9720bea1df587d483fbe091eb0bcd309d55c5ef2a6f18dfd29b422dc8087c08d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x10b60",
+     "digest": "23cb6a89a7022bab41339ee75c46118e2bf27c613d3d45cdda20f30da015ec2e",
+     "raw": false
+    },
+    {
+     "rva": "0x5090",
+     "digest": "10eef65fd768f18f379f9bcee8882c7bcf292e05dd595078416387826e1c7fca",
+     "raw": false
+    }
+   ],
+   "domain": "Numeric animation scripts with thread and lock primitives observed, both ownership choices and selection within the recorded table range. No complete match claim for the RNG helper or the interpreter."
+  },
+  "0x41af40": {
+   "body": 922,
+   "span": 928,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "320d1852ce3ad61c4e65d23e2f55e8fdaf486751a7584ab6e354c4debebb9560",
+   "body_sha256": "e05db997ef5a48b43d5ab4c9b93dc5c1062054b9fee16cc47e599fa9d17e2907",
+   "symbol": "?f_41af40@Embedded@@QAEHPBUSettings@@@Z",
+   "pdb_length": 922,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x417710",
+     "?f_417710@Configured@@QAEHPBUSettings@@@Z",
+     0
+    ],
+    [
+     54,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     80,
+     "rel32",
+     "0x401960",
+     "?f_401960@Rng@@QAEGXZ",
+     0
+    ],
+    [
+     98,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     108,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     150,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     168,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     193,
+     "abs32",
+     "0x5aa414",
+     "__real@43a00000",
+     0
+    ],
+    [
+     201,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     243,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     260,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     282,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     300,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     318,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     369,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     389,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     406,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     411,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     445,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     450,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     474,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     486,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     494,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     506,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     514,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     524,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     558,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     563,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     591,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     603,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     611,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     623,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     631,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     860,
+     "rel32",
+     "0x404cf0",
+     "?f_404cf0@Object@@QAEXXZ",
+     0
+    ],
+    [
+     890,
+     "abs32",
+     "0x5d1aa4",
+     "_drop_sides",
+     68
+    ],
+    [
+     908,
+     "rel32",
+     "0x4c19c0",
+     "?f_4c19c0@Bank@@QAEXPAUObject@@H@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x112a0",
+     "digest": "8262b77854b4aa079c9297836aadf8ca93fd7c866b60a34b5ea24812c50ec915",
+     "raw": false
+    },
+    {
+     "rva": "0x115f0",
+     "digest": "ce886fbe85f30e50fa8bff772a400f5635f777e7bd2345b35291abcafa800164",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x112a0",
+     "digest": "8262b77854b4aa079c9297836aadf8ca93fd7c866b60a34b5ea24812c50ec915",
+     "raw": false
+    },
+    {
+     "rva": "0xa300",
+     "digest": "f2aef7065d06869e7bda66f535801f82e6fdbee06a5d278e97e79e5037217768",
+     "raw": false
+    }
+   ],
+   "domain": "Numeric animation scripts with thread and lock primitives observed, both ownership choices and selection within the recorded table range. No complete match claim for the RNG helper or the interpreter."
+  },
+  "0x428350": {
+   "body": 832,
+   "span": 832,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "616419050b22708a1919e667ddb6679d358e51ed18a4a21b8bc7c8bb323a02c4",
+   "body_sha256": "616419050b22708a1919e667ddb6679d358e51ed18a4a21b8bc7c8bb323a02c4",
+   "symbol": "?f_428350@Arc@@QAEHPBUSettings@@@Z",
+   "pdb_length": 832,
+   "fields": [
+    [
+     16,
+     "rel32",
+     "0x417710",
+     "?f_417710@Configured@@QAEHPBUSettings@@@Z",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     81,
+     "rel32",
+     "0x401960",
+     "?f_401960@Rng@@QAEGXZ",
+     0
+    ],
+    [
+     99,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     109,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     154,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     172,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     197,
+     "abs32",
+     "0x5aa414",
+     "__real@43a00000",
+     0
+    ],
+    [
+     205,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     246,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     262,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     284,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     302,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     320,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     371,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     391,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     417,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     422,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     456,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     461,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     485,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     497,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     505,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     517,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     525,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     535,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     569,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     574,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     602,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     614,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     622,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     634,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     642,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     730,
+     "rel32",
+     "0x407ba0",
+     "?f_407ba0@VectorLine@@QAEXHHPBUVec@@000@Z",
+     0
+    ],
+    [
+     741,
+     "rel32",
+     "0x404cf0",
+     "?f_404cf0@Object@@QAEXXZ",
+     0
+    ],
+    [
+     783,
+     "abs32",
+     "0x5d1aa4",
+     "_drop_sides",
+     68
+    ],
+    [
+     808,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xf580",
+     "digest": "61e9c0f2ec001e7b27d7e34d91b154c23e412db9d4a2bcc2bb010f5683d323e3",
+     "raw": false
+    },
+    {
+     "rva": "0xf8d0",
+     "digest": "914860bcbba1a798fdb77b28ea1daa9a63af346e25216f289c9feed38b2267d3",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xf580",
+     "digest": "61e9c0f2ec001e7b27d7e34d91b154c23e412db9d4a2bcc2bb010f5683d323e3",
+     "raw": false
+    },
+    {
+     "rva": "0x40b0",
+     "digest": "d7a7b6dbe51cd501db6d0deb7adabcf6bb08bfde4368a28fa3f8d24602cce67a",
+     "raw": false
+    }
+   ],
+   "domain": "Both layouts and ordinary link now match the full span. Correct side, successful pool, numeric scripts, reference thread and lock boundaries. The prior B-layout failure remains documented."
+  },
+  "0x53bd80": {
+   "body": 955,
+   "span": 960,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "84ad6292b8485e794cb49993c93a08ded402bd8195f0936eef45e966f2bf6d39",
+   "body_sha256": "1cd6ce61a4317de32cf3101237895a2d286b31be40b7ed9d934c9b7a7e00778c",
+   "symbol": "?f_53bd80@Embedded@@QAEHPBUSettings@@@Z",
+   "pdb_length": 955,
+   "fields": [
+    [
+     12,
+     "rel32",
+     "0x417710",
+     "?f_417710@Configured@@QAEHPBUSettings@@@Z",
+     0
+    ],
+    [
+     51,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     77,
+     "rel32",
+     "0x401960",
+     "?f_401960@Rng@@QAEGXZ",
+     0
+    ],
+    [
+     95,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     105,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     147,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     165,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     190,
+     "abs32",
+     "0x5aa414",
+     "__real@43a00000",
+     0
+    ],
+    [
+     198,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     240,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     257,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     279,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     297,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     321,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     368,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     388,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     471,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     476,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     496,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     501,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     525,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     537,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     545,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     557,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     565,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     598,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     618,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     623,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     647,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     659,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     667,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     679,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     687,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     806,
+     "rel32",
+     "0x404cf0",
+     "?f_404cf0@Object@@QAEXXZ",
+     0
+    ],
+    [
+     838,
+     "abs32",
+     "0x5c6650",
+     "_trajectory_set",
+     0
+    ],
+    [
+     859,
+     "abs32",
+     "0x5d1a60",
+     "_drop_sides",
+     0
+    ],
+    [
+     870,
+     "rel32",
+     "0x4c19c0",
+     "?f_4c19c0@Bank@@QAEXPAUObject@@H@Z",
+     0
+    ],
+    [
+     878,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     898,
+     "abs32",
+     "0x5aa21c",
+     "__real@3f4ccccd",
+     0
+    ],
+    [
+     907,
+     "abs32",
+     "0x5aa21c",
+     "__real@3f4ccccd",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x103c0",
+     "digest": "30e97b71de979c1d6f042f8a37369399890063b2b0c68afd5532d270a712423d",
+     "raw": false
+    },
+    {
+     "rva": "0x10710",
+     "digest": "02473919e8be8cb18a653afb36b3ae92bd4dba54c442b41845554850f35536b5",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x103c0",
+     "digest": "30e97b71de979c1d6f042f8a37369399890063b2b0c68afd5532d270a712423d",
+     "raw": false
+    },
+    {
+     "rva": "0x71e0",
+     "digest": "d87f59cf0390aa5857ee2ae4b43e098380f3b003da79b6a73f1e159961a12a29",
+     "raw": false
+    }
+   ],
+   "domain": "Numeric animation scripts with thread and lock primitives observed, both ownership choices and selection within the recorded table range. No complete match claim for the RNG helper or the interpreter."
+  },
+  "0x53d280": {
+   "body": 990,
+   "span": 992,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "c5fa0be47dbf35808a6cb355081531f37947a0e3178535b98b754df7376a00d2",
+   "body_sha256": "c565635627d17015edc78948920d9cd3d0e53011f542547ba1712c04a35a1519",
+   "symbol": "?f_53d280@Embedded@@QAEHPBUSettings@@@Z",
+   "pdb_length": 990,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x417710",
+     "?f_417710@Configured@@QAEHPBUSettings@@@Z",
+     0
+    ],
+    [
+     54,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     80,
+     "rel32",
+     "0x401960",
+     "?f_401960@Rng@@QAEGXZ",
+     0
+    ],
+    [
+     98,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     108,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     150,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     168,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     193,
+     "abs32",
+     "0x5aa414",
+     "__real@43a00000",
+     0
+    ],
+    [
+     201,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     243,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     260,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     282,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     300,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     318,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     369,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     389,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     406,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     411,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     445,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     450,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     474,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     486,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     494,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     506,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     514,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     524,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     558,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     563,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     591,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     603,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     611,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     623,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     631,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     860,
+     "rel32",
+     "0x404cf0",
+     "?f_404cf0@Object@@QAEXXZ",
+     0
+    ],
+    [
+     892,
+     "abs32",
+     "0x5d1a60",
+     "_drop_sides",
+     0
+    ],
+    [
+     903,
+     "rel32",
+     "0x4c19c0",
+     "?f_4c19c0@Bank@@QAEXPAUObject@@H@Z",
+     0
+    ],
+    [
+     911,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     931,
+     "abs32",
+     "0x5aa21c",
+     "__real@3f4ccccd",
+     0
+    ],
+    [
+     940,
+     "abs32",
+     "0x5aa21c",
+     "__real@3f4ccccd",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x10780",
+     "digest": "dbd3306db580e935ae6caec1c19ba2cad291f250796ace23f2abbb07665f2962",
+     "raw": false
+    },
+    {
+     "rva": "0x10ad0",
+     "digest": "0fb7ded77eed8c03a1af5f01c53991e6201dbaba3b3ae76d352cf5d1826c81f8",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x10780",
+     "digest": "dbd3306db580e935ae6caec1c19ba2cad291f250796ace23f2abbb07665f2962",
+     "raw": false
+    },
+    {
+     "rva": "0x6e00",
+     "digest": "075a4b7aedad7cedb4ddaf38536a2f26b329bb94dc390fc0a3202a25f37e092b",
+     "raw": false
+    }
+   ],
+   "domain": "Numeric animation scripts with thread and lock primitives observed, both ownership choices and selection within the recorded table range. No complete match claim for the RNG helper or the interpreter."
+  },
+  "0x53f2c0": {
+   "body": 922,
+   "span": 928,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "0a7cc9cea38a5d2ef9cee9c2568ca07f3d4ec71d237fd80cd619db8a7e135f4d",
+   "body_sha256": "1998329f2295414dacf11b13cfd3f7e1db012ce2b9224f5a6e7fb1420a93a521",
+   "symbol": "?f_53f2c0@Embedded@@QAEHPBUSettings@@@Z",
+   "pdb_length": 922,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x417710",
+     "?f_417710@Configured@@QAEHPBUSettings@@@Z",
+     0
+    ],
+    [
+     54,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     80,
+     "rel32",
+     "0x401960",
+     "?f_401960@Rng@@QAEGXZ",
+     0
+    ],
+    [
+     98,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     108,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     150,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     168,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     193,
+     "abs32",
+     "0x5aa414",
+     "__real@43a00000",
+     0
+    ],
+    [
+     201,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     243,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     260,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     282,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     300,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     318,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     369,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     389,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     406,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     411,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     445,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     450,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     474,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     486,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     494,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     506,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     514,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     524,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     558,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     563,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     591,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     603,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     611,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     623,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     631,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     860,
+     "rel32",
+     "0x404cf0",
+     "?f_404cf0@Object@@QAEXXZ",
+     0
+    ],
+    [
+     890,
+     "abs32",
+     "0x5d1aa4",
+     "_drop_sides",
+     68
+    ],
+    [
+     908,
+     "rel32",
+     "0x4c19c0",
+     "?f_4c19c0@Bank@@QAEXPAUObject@@H@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x10f00",
+     "digest": "4fc7aca6a4c9fa8ad9263ff65fad8fa7d4ef750a9b4597bf52842190d6a59e13",
+     "raw": false
+    },
+    {
+     "rva": "0x11250",
+     "digest": "885f923cf9591292773b5a7ada16f4d5e95cddfac351936ba88a6d81d66e1aa4",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x10f00",
+     "digest": "4fc7aca6a4c9fa8ad9263ff65fad8fa7d4ef750a9b4597bf52842190d6a59e13",
+     "raw": false
+    },
+    {
+     "rva": "0x6920",
+     "digest": "49fb3e4cbbd6890e7b0d9f937f44e2edc4e7f34ed12f1e28f9b8f6a965e5af7d",
+     "raw": false
+    }
+   ],
+   "domain": "Numeric animation scripts with thread and lock primitives observed, both ownership choices and selection within the recorded table range. No complete match claim for the RNG helper or the interpreter."
+  }
+ }
+}

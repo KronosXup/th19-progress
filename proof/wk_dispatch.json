@@ -1,0 +1,856 @@
+{
+ "module": "wk_dispatch",
+ "report": "wk_dispatch-1",
+ "ordinary": "portable-wk_dispatch",
+ "source_sha256": "757ae9db199ca32efb451200298c90a961ef4083c39157a8beae6bee6699b6d6",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 28544,
+  "length": 420,
+  "symbol": 966,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 28544,
+  "length": 420,
+  "symbol": 966,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dispatch_suite",
+ "observed": {
+  "cases": 270336,
+  "invocations": 811008,
+  "failures": 0,
+  "roots": 132
+ },
+ "entries": {
+  "0x408330": {
+   "body": 25,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2827505c74501049eb3895c13f083c0e1b2eb3dd1792bb089360124f031fa5e2",
+   "body_sha256": "65c2e70b236e10e232d1f87a6cf7512c0229d2b1065ef6233d79c7088873256c",
+   "symbol": "?f_408330@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 25,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xcea0",
+     "digest": "6d39d358ef450e8b15b3b3a23afd90192829dc362ec02baa16182185ab1105ac",
+     "raw": false
+    },
+    {
+     "rva": "0xd1f0",
+     "digest": "f43ac0ed8f6642df1c71dff1ee5f46dfddefa9452e389d183c20ac6c4e1a7c37",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcea0",
+     "digest": "f43ac0ed8f6642df1c71dff1ee5f46dfddefa9452e389d183c20ac6c4e1a7c37",
+     "raw": false
+    },
+    {
+     "rva": "0x71c0",
+     "digest": "91831f6696321762d66640a79bc7534c51802d501ef669291383c933f5cdce05",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed."
+  },
+  "0x408460": {
+   "body": 25,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "0870f6bf91ecd37bc2a895a5919599e73b2c73ba261dc15eea68d26884803fe1",
+   "body_sha256": "bc4b931a2095fd2573379a63132125adb051a643aee413bee3af79b99bb3a3fe",
+   "symbol": "?f_408460@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 25,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xcec0",
+     "digest": "1987b9175b2d57c92ec162ced3b5ab29cfdddc71b6461103cf27416ab80cba00",
+     "raw": false
+    },
+    {
+     "rva": "0xd210",
+     "digest": "1fb4401988ffd39ff1bf9ca5ab06a3c7b80d93c725d696cab6d730714d4db278",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcec0",
+     "digest": "1fb4401988ffd39ff1bf9ca5ab06a3c7b80d93c725d696cab6d730714d4db278",
+     "raw": false
+    },
+    {
+     "rva": "0x3230",
+     "digest": "b3108172927ebb1ce7bbb03ee434f63aee63cfaa60df276a073db6460271aef8",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed."
+  },
+  "0x408640": {
+   "body": 25,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e430cacf867f7c0ddb86f9b9f576229a62b561c811553defa70e40325af4f55b",
+   "body_sha256": "7cfed34a2f197203be1b506b1a2e7b307bb84b443f4f266ba801506e70df2b83",
+   "symbol": "?f_408640@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 25,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xcee0",
+     "digest": "9ceb6b8380be1ee06e3fb397bb15c2346700ab5a117e47251dea364c5ec6ad75",
+     "raw": false
+    },
+    {
+     "rva": "0xd230",
+     "digest": "c5b5e894bb2cbecee0e236bf24232871f439594c6ee4482d8e541da1b8176f58",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcee0",
+     "digest": "c5b5e894bb2cbecee0e236bf24232871f439594c6ee4482d8e541da1b8176f58",
+     "raw": false
+    },
+    {
+     "rva": "0x71a0",
+     "digest": "391bc3f24f1c6978502bb26f1d8ab8d8c86d70c9c97d3cb1b175df2c228a3f8b",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed."
+  },
+  "0x408720": {
+   "body": 37,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "a40c30add83441aaae5d9c5a28272b6d3d11cf21e3b6fca01777963f9ad95080",
+   "body_sha256": "ff0d17596d328fc96300a6798290f5af824b72fe5468ec5e5e938302e32dac19",
+   "symbol": "?f_408720@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 37,
+   "fields": [
+    [
+     27,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xcf00",
+     "digest": "752ffd0843bb90368790762e7fc888b332c68e9fcb0051fe19294904cdf61a72",
+     "raw": false
+    },
+    {
+     "rva": "0xd250",
+     "digest": "6a1955ebf306fabc892fbfb99cf3f92e09ec9a9acef990e7d9c50b5276f5c786",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcf00",
+     "digest": "6a1955ebf306fabc892fbfb99cf3f92e09ec9a9acef990e7d9c50b5276f5c786",
+     "raw": false
+    },
+    {
+     "rva": "0x3200",
+     "digest": "640378fc275714d9b5372a7aeb271ae353e6844a53d9d23a2c016409a2260c97",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed. Verify the state copy before the call."
+  },
+  "0x408830": {
+   "body": 25,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "a7a50c4e9d73e9677d40230c08d3dfd1f8574011b4e51659e97789b1274de7f3",
+   "body_sha256": "350d0d2416a42998e0e3830f090f4ed167f2b92668a9186575d48bbae7696285",
+   "symbol": "?f_408830@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 25,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xcf30",
+     "digest": "f158190c2bf60f696bff505af36286cec17e5c6ff7ff0f265e4ca6c562252d5e",
+     "raw": false
+    },
+    {
+     "rva": "0xd280",
+     "digest": "a446884f61f91b9ea4b5524bd782f0b3d6c34670be8725c489cad0e8b7e0cea3",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcf30",
+     "digest": "a446884f61f91b9ea4b5524bd782f0b3d6c34670be8725c489cad0e8b7e0cea3",
+     "raw": false
+    },
+    {
+     "rva": "0x7180",
+     "digest": "e874150e00680f8c44aa2b9b037ac5e95dc4c63755f5250ebebeeb34ec16dcd5",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed."
+  },
+  "0x408930": {
+   "body": 25,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2181aae10936f73b5396ebaeb6a87d0d5da8f8c397d320912aa25200a770b65b",
+   "body_sha256": "3979737c8c487b2756ec13e82f8f0262c8e4f29c55621c1cecc1578fad58c836",
+   "symbol": "?f_408930@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 25,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xcf50",
+     "digest": "cbdffe12a4fba9fa50f38893b7faf2984f1dbd56aa35410ca0f46f0d14f9e09e",
+     "raw": false
+    },
+    {
+     "rva": "0xd2a0",
+     "digest": "a9b32285c046304869f20b219ec8cf99367bc708d39dd28f543b073a8e33234b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcf50",
+     "digest": "a9b32285c046304869f20b219ec8cf99367bc708d39dd28f543b073a8e33234b",
+     "raw": false
+    },
+    {
+     "rva": "0x31e0",
+     "digest": "2cf9b3b4454e33c1308210a2b403b8baa9dbb52d28155a355992a5fcb5ecc335",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed."
+  },
+  "0x408a50": {
+   "body": 25,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "23da48b4857c2d469d9952ebeee72a5b9b2bbe44dc936d108537cb2a0d85ad3f",
+   "body_sha256": "b0aef0d4c5491cf74360fff54d202a944f57bfdd0fa51194f9e556458a0a9806",
+   "symbol": "?f_408a50@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 25,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xcf70",
+     "digest": "5adbe397a4308f42368629e7a545f265a6c3c2fa6c7dc23846b6a58c4a7ee71d",
+     "raw": false
+    },
+    {
+     "rva": "0xd2c0",
+     "digest": "361d9ec17499ad6120c34ff4ecd0a2912081a1efc590ee1ba3a9dce95bfa169e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcf70",
+     "digest": "361d9ec17499ad6120c34ff4ecd0a2912081a1efc590ee1ba3a9dce95bfa169e",
+     "raw": false
+    },
+    {
+     "rva": "0x7160",
+     "digest": "cda5fbaeef984d27bf4ee0ba2b9e151e8604aefce935e847f41e15a3ce47c7e4",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed."
+  },
+  "0x408b70": {
+   "body": 25,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "700f7272a39a01141fad20186a26454f79ddd053211250726bf63f53328bc427",
+   "body_sha256": "ffd275d0a9cb86996c343322c77301a82392c1d28ddd0a6e4599c65c9da2504a",
+   "symbol": "?f_408b70@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 25,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xcf90",
+     "digest": "a2942ec2d2795b56bf187c8708d66e12fabf680f0b19e40b677a3de1d0d7ebaa",
+     "raw": false
+    },
+    {
+     "rva": "0xd2e0",
+     "digest": "23a062bc9a046eaff093b355c21b7fc5bf37586a78b977ab7b042823a712073c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcf90",
+     "digest": "23a062bc9a046eaff093b355c21b7fc5bf37586a78b977ab7b042823a712073c",
+     "raw": false
+    },
+    {
+     "rva": "0x31c0",
+     "digest": "8b2c6bd2a84cd8610a3dce4774c9bd1063ffdae300f47f5b08ab2c563b4481b7",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed."
+  },
+  "0x408c70": {
+   "body": 25,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "ca0500d5256929273836b5f9c2da81c234df59545f7a5b9924c524993d07ffae",
+   "body_sha256": "f2288f5dd8c541f350489196d4b90c6be5b5e10a4f2901f3e714a37d3c81d9a5",
+   "symbol": "?f_408c70@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 25,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xcfb0",
+     "digest": "98279929ba5d99a9afb7f1125844ee60ff53d9843994fa80bee7724bdd832f5b",
+     "raw": false
+    },
+    {
+     "rva": "0xd300",
+     "digest": "8149856d3be188e48d3a4486f2f866d663c79700eca9108b7afbd352c781d29f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcfb0",
+     "digest": "8149856d3be188e48d3a4486f2f866d663c79700eca9108b7afbd352c781d29f",
+     "raw": false
+    },
+    {
+     "rva": "0x7140",
+     "digest": "d77fbdd87ba3ce14009d745b6af4965fb034b86987050ef770d9a9d922ab4707",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed."
+  },
+  "0x408d80": {
+   "body": 25,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "46c4b4188fee9899ca53f6f8aaf210bf8ab37c4abba9a6ca6340ade0b74ca576",
+   "body_sha256": "081b1fc31da80806a4cee3256ae980f6944162749779a93180619abdd14090c4",
+   "symbol": "?f_408d80@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 25,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xcfd0",
+     "digest": "eeb673c668e4cc8fbae37fbe54d6914f0e5e634c961199eac43f8819f781cac9",
+     "raw": false
+    },
+    {
+     "rva": "0xd320",
+     "digest": "d46777c3d4157b51204975e542297d274cd70323dac75349c0130fd8628d143e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcfd0",
+     "digest": "d46777c3d4157b51204975e542297d274cd70323dac75349c0130fd8628d143e",
+     "raw": false
+    },
+    {
+     "rva": "0x31a0",
+     "digest": "c7e818cd04f61ba668423eb4a6a1002a29d0b10dac309c7cce541a3b1eec591b",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed."
+  },
+  "0x408e80": {
+   "body": 25,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "edf2f8fb52edeb91b83bbb33dd62362109857b1456682c6bc829bcfe5451d510",
+   "body_sha256": "09016b33be9bb8be13cab541b2efd7f95117c8b05c6732fc1047273c652ecdcc",
+   "symbol": "?f_408e80@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 25,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xcff0",
+     "digest": "a3501d0ccfe6a12079a291e5af5aba94d76a6ede71b20f4679fc3d5c9ba2835e",
+     "raw": false
+    },
+    {
+     "rva": "0xd340",
+     "digest": "88d0bdc9bea87b6aafab01db77dd08b334fc904a5d54dbf1ffa305a4bdbccc0d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcff0",
+     "digest": "88d0bdc9bea87b6aafab01db77dd08b334fc904a5d54dbf1ffa305a4bdbccc0d",
+     "raw": false
+    },
+    {
+     "rva": "0x7120",
+     "digest": "aceb6f03e7c3f769bd72988a3aff5ef3b31e804702261192771dd67ed3c1c1fd",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed."
+  },
+  "0x408f80": {
+   "body": 25,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "fd6465956d4df154ca1f7d82abb2e5c7c33480916774b892d27d3a7ed980eaf0",
+   "body_sha256": "1043b472a90d29cfd81b007a14f62cc61501fee1dfbf6fbacaca766b5f9b5034",
+   "symbol": "?f_408f80@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 25,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xd010",
+     "digest": "b948c1ff8f8483198eb3d4b30f166e18726c5a80231a74e3bffa5526020e655d",
+     "raw": false
+    },
+    {
+     "rva": "0xd360",
+     "digest": "1e85061979a88ad4b5029f1496cdda0f12c1746eb9cdd894d615d3854acfa15c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xd010",
+     "digest": "1e85061979a88ad4b5029f1496cdda0f12c1746eb9cdd894d615d3854acfa15c",
+     "raw": false
+    },
+    {
+     "rva": "0x3180",
+     "digest": "51391dc791e59b6594d117cf4cc01e60e92676983643e5e66223031ac56ea745",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed."
+  },
+  "0x409100": {
+   "body": 25,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "464a14250234603f3deb81cd382f8d93bccce33bc31a8c97195aeabbbfa262e5",
+   "body_sha256": "0b1c6220b62422979696b3eed73f1e671adc2d945a616bbfdc483ea3d1e370d6",
+   "symbol": "?f_409100@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 25,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xd030",
+     "digest": "4e3df927e7619da75baf07f5ce2f47002267a749f2951a184e3233149cf07a59",
+     "raw": false
+    },
+    {
+     "rva": "0xd380",
+     "digest": "3a389b9d497df4d65480f9030044c5b3141dda60f76f8792acac9d3b507a10b2",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xd030",
+     "digest": "3a389b9d497df4d65480f9030044c5b3141dda60f76f8792acac9d3b507a10b2",
+     "raw": false
+    },
+    {
+     "rva": "0x7100",
+     "digest": "3f2547ef983efefd9bb7fa9fec79af027b107c641b3cc0becc60f4b90515c7cb",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed."
+  },
+  "0x409220": {
+   "body": 25,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "889bcf7f2f71b55473ac8d80e174704c689fea1ab9f1974e296ead31b0efd43d",
+   "body_sha256": "fd614a4771a0b7f50e005133749b8cb414b7126a2dc97260a18488c932c7148b",
+   "symbol": "?f_409220@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 25,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xd050",
+     "digest": "10e05957d3d8cc2e4af906c184b98078e1268059320e2bff0f591320993b3aa5",
+     "raw": false
+    },
+    {
+     "rva": "0xd3a0",
+     "digest": "4035f1f83d0731def2e097313c5b461a8bb3d393663beb2234a9806a0fe63636",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xd050",
+     "digest": "4035f1f83d0731def2e097313c5b461a8bb3d393663beb2234a9806a0fe63636",
+     "raw": false
+    },
+    {
+     "rva": "0x3160",
+     "digest": "348dd912e37bb413696faf7b9534795c1e7f1f20108167d376d8751b3d5dc233",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed."
+  },
+  "0x409330": {
+   "body": 25,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "13f4cb9795562804316dcbcef48b9dde73b6a94369f18b2f98bdef909b6766c1",
+   "body_sha256": "35ff9254d679ccfd97d87db359ce0889f3fa3e57555a6e790765fe4191b37f73",
+   "symbol": "?f_409330@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 25,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xd070",
+     "digest": "4b95b47aa5bd39ac50c568d0ea7979d4f51bd395e107a7b88698bafd91f10fdf",
+     "raw": false
+    },
+    {
+     "rva": "0xd3c0",
+     "digest": "b9b3fa520fc3714926db723433771f7011560731afc7bf98486cec92aea5b501",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xd070",
+     "digest": "b9b3fa520fc3714926db723433771f7011560731afc7bf98486cec92aea5b501",
+     "raw": false
+    },
+    {
+     "rva": "0x70e0",
+     "digest": "7a9c6a7ab8336b8e2a0df1a5a06e5ac65e7aa152a63d3470a19639faa6709b99",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed."
+  },
+  "0x409440": {
+   "body": 25,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "11ccd1a1164989af73e2539b500580116ae3fbb14eb3516694f148e4b7e509eb",
+   "body_sha256": "b1a536a264d8d05d254e8651fe4fdc5843e057417258e7e7e78c6d9858643a0e",
+   "symbol": "?f_409440@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 25,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xd090",
+     "digest": "c7435a269a3a167aa3ecfca1e654cba019755bff87ee85de6726c43e7288125c",
+     "raw": false
+    },
+    {
+     "rva": "0xd3e0",
+     "digest": "9abc16ccb85e98a5e374953c0814c5e5019a82c2941d0bce8380f4fa5449990d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xd090",
+     "digest": "9abc16ccb85e98a5e374953c0814c5e5019a82c2941d0bce8380f4fa5449990d",
+     "raw": false
+    },
+    {
+     "rva": "0x3140",
+     "digest": "5f610232358690369fce41a7aa87c7beaf51b131bc16984983f301476c3d1516",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed."
+  },
+  "0x409560": {
+   "body": 25,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "4c7be1ed9e23ea239b393d954d2512ca1720cf6325480e12c5ccc7cdc6c5608b",
+   "body_sha256": "e96eadf6b70c069475269727bf1da3bf360a3037117ac138d9d65347bd9cdaea",
+   "symbol": "?f_409560@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 25,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xd0b0",
+     "digest": "5fec73e9087c7fd12635d16797879c6cb06a519fb9ec9138f54ac556a1c884e7",
+     "raw": false
+    },
+    {
+     "rva": "0xd400",
+     "digest": "6dc850015b8e3bf2a10562590fe1bc066223e63f8ed1acfb4cad195c2caf5c48",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xd0b0",
+     "digest": "6dc850015b8e3bf2a10562590fe1bc066223e63f8ed1acfb4cad195c2caf5c48",
+     "raw": false
+    },
+    {
+     "rva": "0x70c0",
+     "digest": "3fe93b5f7adb5ee2f1b144ce3dd5c1b822a7e445d34060535a262b0f6765baac",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed."
+  },
+  "0x409670": {
+   "body": 25,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "64b52702c57511ef47bea1ee4a117997b70abaf754cb68cfbbb4f10935826bd9",
+   "body_sha256": "1a9343a7db52dec62b41837a385fe3d260575aa64a2ddfff109620ccfcdeed70",
+   "symbol": "?f_409670@Callback@route768@@QAEHHH@Z",
+   "pdb_length": 25,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x4de910",
+     "?send@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xd0d0",
+     "digest": "2f8b690f1deeccc579a237df95e51dde31599351de5d4ed7325e442b4d183c98",
+     "raw": false
+    },
+    {
+     "rva": "0xd420",
+     "digest": "5b54941c1283246bb632eccce076f0fcfdbbd9accd3872bb65898e004e774df9",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xd0d0",
+     "digest": "5b54941c1283246bb632eccce076f0fcfdbbd9accd3872bb65898e004e774df9",
+     "raw": false
+    },
+    {
+     "rva": "0x3120",
+     "digest": "b1ea3f10bc4ff0e23be741b7618adba9a634e676e32c009b7cd86fe50606f95e",
+     "raw": false
+    }
+   ],
+   "domain": "Two 32-bit arguments and valid object graph. Forward to service 4DE910 with registered event route. External service not executed."
+  }
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "module": "retire",
+ "report": "retire-1",
+ "ordinary": "portable-retire",
+ "source_sha256": "1d8548fcbf27c43aaa497c6f22850e3baa9eed79af4feda613cb5e78644d43a5",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 12224,
+  "length": 124,
+  "symbol": 72,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 12224,
+  "length": 124,
+  "symbol": 72,
+  "wrong_pdb": 1
+ },
+ "test": "retire_suite",
+ "observed": {
+  "cases": 71680,
+  "invocations": 215040,
+  "failures": 0,
+  "roots": 36
+ },
+ "entries": {
+  "0x4068d0": {
+   "body": 141,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "5a65b2c525c6e2abab13ef70fedeb8b098d59b66723b984b15464b3218dc7f55",
+   "body_sha256": "ba8e5cb1e2c0e28ccf32935334625bf9bb50357ca805e682dfa6b278049d405e",
+   "symbol": "?f_4068d0@Record@@QAEXXZ",
+   "pdb_length": 142,
+   "fields": [
+    [
+     15,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     20,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     33,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     45,
+     "rel32",
+     "0x47a4db",
+     "_release",
+     0
+    ],
+    [
+     50,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     120,
+     "rel32",
+     "0x4627e2",
+     "?raise_error@@YAXH@Z",
+     0
+    ],
+    [
+     128,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     137,
+     "rel32",
+     "0x4627e2",
+     "?raise_error@@YAXH@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x33f0",
+     "digest": "7165773eaeb97c2d1a584dbc555c792916f3648ef50e4e64f8c01ff64257946b",
+     "raw": false
+    },
+    {
+     "rva": "0x3740",
+     "digest": "d2abbaf00cf2bd50d461a794f4070d2b08c5d6f34c0e4aff3bd8903a428d8a9f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x33f0",
+     "digest": "24a44553e48da3e04d2ca767b49ace5e6e7a2c7a5018dbf6f6996beaa81ab2a5",
+     "raw": false
+    },
+    {
+     "rva": "0x2700",
+     "digest": "eacc154ce6979e9bfdace106776dbb4bc5f35951eac32913fe790393f3d49377",
+     "raw": false
+    }
+   ],
+   "domain": "Controlled memory ownership and uncontended/recursive guards. Saturation and a pending list stop at externally observed failure boundaries; no exception unwind."
+  }
+ }
+}

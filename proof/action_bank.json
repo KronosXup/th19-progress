@@ -1,0 +1,311 @@
+{
+ "module": "action_bank",
+ "report": "action_bank-1",
+ "ordinary": "portable-action_bank",
+ "source_sha256": "69a768087c3ca5b79c8928b524d56ef02463f75303b8ba0ba4c47d07fcf88432",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 11936,
+  "length": 120,
+  "symbol": 54,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 11936,
+  "length": 120,
+  "symbol": 54,
+  "wrong_pdb": 1
+ },
+ "test": "action_bank_suite",
+ "observed": {
+  "cases": 65536,
+  "invocations": 196608,
+  "failures": 0,
+  "roots": 32
+ },
+ "entries": {
+  "0x405060": {
+   "body": 69,
+   "span": 80,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "2642c39f5c7e10b5f75786fc6ea060fe365e05d5912741385bca5708c950c7ec",
+   "body_sha256": "411b30b2288abdf3b4bd2d1cb2aabb6df03a21229b138316b706d4379999f6ca",
+   "symbol": "?f_405060@PoolSlot@@QAEPAU1@XZ",
+   "pdb_length": 69,
+   "fields": [
+    [
+     4,
+     "rel32",
+     "0x406f30",
+     "?f_406f30@Record@@QAEPAU1@XZ",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x3140",
+     "digest": "5e8719b7c719b8a06d3114359d0d1afd4843924559eb2e2467e3ba7de5d59e21",
+     "raw": false
+    },
+    {
+     "rva": "0x3490",
+     "digest": "5e8719b7c719b8a06d3114359d0d1afd4843924559eb2e2467e3ba7de5d59e21",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3140",
+     "digest": "5e8719b7c719b8a06d3114359d0d1afd4843924559eb2e2467e3ba7de5d59e21",
+     "raw": false
+    },
+    {
+     "rva": "0x2650",
+     "digest": "738df6a7260cd7a4d96adda578707f0ac5ada8200c62c8e98456546f4583b3e6",
+     "raw": false
+    }
+   ],
+   "domain": "Pooled Record and free list. The lower-level Record initializer is called and still differs statically."
+  },
+  "0x40de10": {
+   "body": 192,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "ef4de0d9875c0eee0fd9549246a365f433b833ab0d1ab8df58d76033888dfb6d",
+   "body_sha256": "ef4de0d9875c0eee0fd9549246a365f433b833ab0d1ab8df58d76033888dfb6d",
+   "symbol": "?f_40de10@ShortSetup@@QAEPAU1@XZ",
+   "pdb_length": 192,
+   "fields": [
+    [
+     174,
+     "rel32",
+     "0x40df60",
+     "?f_40df60@ActionList@@QAEPAU1@XZ",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x2e90",
+     "digest": "5a133ca13dd20a7b493771d00476c4ab2d5133404af8002c4b72e82f45b4c9fd",
+     "raw": false
+    },
+    {
+     "rva": "0x31e0",
+     "digest": "5a133ca13dd20a7b493771d00476c4ab2d5133404af8002c4b72e82f45b4c9fd",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2e90",
+     "digest": "5a133ca13dd20a7b493771d00476c4ab2d5133404af8002c4b72e82f45b4c9fd",
+     "raw": false
+    },
+    {
+     "rva": "0x12a0",
+     "digest": "a63eadce5cea04c0aa09d755853f93234d6f0325d0a8c7553fe988c9cc3a464c",
+     "raw": false
+    }
+   ],
+   "domain": "Actual 24-action defaults and direct caller. The shared list has a 5-byte debugger extent rejection."
+  },
+  "0x40ded0": {
+   "body": 142,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "e907ddcf809e92af50ba1fbd445a8d39a3ff7c01e429ea44c9cedad7f8411cfb",
+   "body_sha256": "ec437aec41fcb1294dcba912c12c9f5c3c58e861ab46a1f8d7376338f1780531",
+   "symbol": "?f_40ded0@LongSetup@@QAEPAU1@XZ",
+   "pdb_length": 142,
+   "fields": [
+    [
+     104,
+     "rel32",
+     "0x40df60",
+     "?f_40df60@ActionList@@QAEPAU1@XZ",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x2f50",
+     "digest": "b904c4773a28795105d5cf3c8f1b825ad9ba8b6b28204efad12ac23769c070a5",
+     "raw": false
+    },
+    {
+     "rva": "0x32a0",
+     "digest": "b904c4773a28795105d5cf3c8f1b825ad9ba8b6b28204efad12ac23769c070a5",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2f50",
+     "digest": "b904c4773a28795105d5cf3c8f1b825ad9ba8b6b28204efad12ac23769c070a5",
+     "raw": false
+    },
+    {
+     "rva": "0x20c0",
+     "digest": "4f6037b98a8654a7524675c518b41054741c95f24604ca7813c007d5910faf59",
+     "raw": false
+    }
+   ],
+   "domain": "Actual 24-action defaults and direct caller. The shared list has a 5-byte debugger extent rejection."
+  },
+  "0x40f620": {
+   "body": 171,
+   "span": 176,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "2d2f1796f2d1e3d9a1c0614643c033acd8de64e9b5bfef272e51fd4847f9414e",
+   "body_sha256": "2504f38dfb5e9ffd9a8f64771536f9d2eb4a6dc18eb31e07bd95ab4d2363589d",
+   "symbol": "?f_40f620@SegmentedSetup@@QAEPAU1@XZ",
+   "pdb_length": 171,
+   "fields": [
+    [
+     83,
+     "rel32",
+     "0x40df60",
+     "?f_40df60@ActionList@@QAEPAU1@XZ",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x3000",
+     "digest": "e17e18b29bfd7f81bf8dec55ecc10dee8c7d66df69e88388ce8eac832ce6f370",
+     "raw": false
+    },
+    {
+     "rva": "0x3350",
+     "digest": "e17e18b29bfd7f81bf8dec55ecc10dee8c7d66df69e88388ce8eac832ce6f370",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3000",
+     "digest": "e17e18b29bfd7f81bf8dec55ecc10dee8c7d66df69e88388ce8eac832ce6f370",
+     "raw": false
+    },
+    {
+     "rva": "0x1f60",
+     "digest": "ec8c69b429163efc20e906ed74327d6586ea0834695b4242cfb358895de0e7ab",
+     "raw": false
+    }
+   ],
+   "domain": "Actual 24-action defaults and direct caller. The shared list has a 5-byte debugger extent rejection."
+  },
+  "0x40f6d0": {
+   "body": 129,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "f70a1e28daf7373980e06abc1c7d1cbd9fdb4e1c18212c67fd37e5fc0f30fcfe",
+   "body_sha256": "8a3499692fa7f6d125599e93e0f63e3d6cb5e40b3687b6a20d89a86737ca379b",
+   "symbol": "?f_40f6d0@RingSetup@@QAEPAU1@XZ",
+   "pdb_length": 129,
+   "fields": [
+    [
+     111,
+     "rel32",
+     "0x40df60",
+     "?f_40df60@ActionList@@QAEPAU1@XZ",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x30b0",
+     "digest": "73a61f4b9ee98283b6bf9a1a9e6561268f1327615efb8742ed033331a2d32c50",
+     "raw": false
+    },
+    {
+     "rva": "0x3400",
+     "digest": "73a61f4b9ee98283b6bf9a1a9e6561268f1327615efb8742ed033331a2d32c50",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x30b0",
+     "digest": "73a61f4b9ee98283b6bf9a1a9e6561268f1327615efb8742ed033331a2d32c50",
+     "raw": false
+    },
+    {
+     "rva": "0x10f0",
+     "digest": "c9b3244e2b6fda2216260307233f2290d4380ea7e0c5d54afe764309f3ba651b",
+     "raw": false
+    }
+   ],
+   "domain": "Actual 24-action defaults and direct caller. The shared list has a 5-byte debugger extent rejection."
+  },
+  "0x414400": {
+   "body": 350,
+   "span": 352,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "21a244a2b45d879494a9f3502c2aed6a179d12d2b2551796252f0b1b2d396b0b",
+   "body_sha256": "d2750dbc6c460a833e434e80a884b8ec0c4ad1f89d252826ac37d28b37e3c758",
+   "symbol": "?f_414400@ItemSlot@@QAEPAU1@XZ",
+   "pdb_length": 350,
+   "fields": [
+    [
+     41,
+     "rel32",
+     "0x406f30",
+     "?f_406f30@Record@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     52,
+     "rel32",
+     "0x406f30",
+     "?f_406f30@Record@@QAEPAU1@XZ",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x3190",
+     "digest": "6e1a607ac9870961fcc0189edd1ef8c5d3878ccb3e785d97549cc0dd2dd9026d",
+     "raw": false
+    },
+    {
+     "rva": "0x34e0",
+     "digest": "6e1a607ac9870961fcc0189edd1ef8c5d3878ccb3e785d97549cc0dd2dd9026d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3190",
+     "digest": "6e1a607ac9870961fcc0189edd1ef8c5d3878ccb3e785d97549cc0dd2dd9026d",
+     "raw": false
+    },
+    {
+     "rva": "0x1e00",
+     "digest": "cd0edcce440c244fb6959d8d0fdb44e6887d06002bcb922c48444246f355f354",
+     "raw": false
+    }
+   ],
+   "domain": "Two actual record initializations and item fields. No allocation. Record initializer still has static differences."
+  }
+ }
+}

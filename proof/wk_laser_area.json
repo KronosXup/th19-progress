@@ -1,0 +1,142 @@
+{
+ "module": "wk_laser_area",
+ "report": "wk_laser_area-1",
+ "ordinary": "portable-wk_laser_area",
+ "source_sha256": "8995b0f9f7ff13b289f9f55d15ace67d7ea4570e5838830b3ee267fdb6502d1e",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 16736,
+  "length": 232,
+  "symbol": 98,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 16736,
+  "length": 232,
+  "symbol": 98,
+  "wrong_pdb": 1
+ },
+ "test": "wk_laser_area_suite",
+ "observed": {
+  "cases": 135410,
+  "invocations": 406230,
+  "failures": 0,
+  "roots": 69
+ },
+ "entries": {
+  "0x530180": {
+   "body": 205,
+   "span": 208,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "882d705d3fa5b2b5d1a3d22440b0f7892f3b0eb987087c6dc8e29019283fab39",
+   "body_sha256": "f7451bb4fcdc06e88639a109b695333deccb421deb3049b670a775e401423561",
+   "symbol": "?f_530180@LaserController@@QAEHPBUVec@@MMMHH@Z",
+   "pdb_length": 205,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x4610",
+     "digest": "882d705d3fa5b2b5d1a3d22440b0f7892f3b0eb987087c6dc8e29019283fab39",
+     "raw": true
+    },
+    {
+     "rva": "0x4960",
+     "digest": "882d705d3fa5b2b5d1a3d22440b0f7892f3b0eb987087c6dc8e29019283fab39",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x4610",
+     "digest": "882d705d3fa5b2b5d1a3d22440b0f7892f3b0eb987087c6dc8e29019283fab39",
+     "raw": true
+    },
+    {
+     "rva": "0x1280",
+     "digest": "882d705d3fa5b2b5d1a3d22440b0f7892f3b0eb987087c6dc8e29019283fab39",
+     "raw": true
+    }
+   ],
+   "domain": "Original list and exact virtual call ABI. Bounded synthetic links and callback return/redirect models. No display or full parent claim."
+  },
+  "0x530250": {
+   "body": 207,
+   "span": 208,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "2c700f0b953a4c9b00e09d01f7359469b1558d4b9b453f6c953cc85de52e7474",
+   "body_sha256": "56c9220174dbf2276ee0814989ba71b70fbf73ab5224191843a39dd6b4713c87",
+   "symbol": "?f_530250@LaserController@@QAEHPBUVec@@MMMHHH@Z",
+   "pdb_length": 207,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x46e0",
+     "digest": "2c700f0b953a4c9b00e09d01f7359469b1558d4b9b453f6c953cc85de52e7474",
+     "raw": true
+    },
+    {
+     "rva": "0x4a30",
+     "digest": "2c700f0b953a4c9b00e09d01f7359469b1558d4b9b453f6c953cc85de52e7474",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x46e0",
+     "digest": "2c700f0b953a4c9b00e09d01f7359469b1558d4b9b453f6c953cc85de52e7474",
+     "raw": true
+    },
+    {
+     "rva": "0x2be0",
+     "digest": "2c700f0b953a4c9b00e09d01f7359469b1558d4b9b453f6c953cc85de52e7474",
+     "raw": true
+    }
+   ],
+   "domain": "Original list and exact virtual call ABI. Bounded synthetic links and callback return/redirect models. No display or full parent claim. No native caller confirmed; only the measured callee domain."
+  },
+  "0x530320": {
+   "body": 197,
+   "span": 208,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "660acfdc69dd4ea48b38753f1b8a794597270ed14c123273e930b1756bf51d03",
+   "body_sha256": "e3a8e5e6a1fe7b51717d137bd8dd5bc0270934e6a364bbfbf62eae9cd961c0c7",
+   "symbol": "?f_530320@LaserController@@QAEHPBUVec@@MMHHH@Z",
+   "pdb_length": 197,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x47b0",
+     "digest": "660acfdc69dd4ea48b38753f1b8a794597270ed14c123273e930b1756bf51d03",
+     "raw": true
+    },
+    {
+     "rva": "0x4b00",
+     "digest": "660acfdc69dd4ea48b38753f1b8a794597270ed14c123273e930b1756bf51d03",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x47b0",
+     "digest": "660acfdc69dd4ea48b38753f1b8a794597270ed14c123273e930b1756bf51d03",
+     "raw": true
+    },
+    {
+     "rva": "0x11b0",
+     "digest": "660acfdc69dd4ea48b38753f1b8a794597270ed14c123273e930b1756bf51d03",
+     "raw": true
+    }
+   ],
+   "domain": "Original list and exact virtual call ABI. Bounded synthetic links and callback return/redirect models. No display or full parent claim."
+  }
+ }
+}

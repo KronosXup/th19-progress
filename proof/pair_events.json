@@ -1,0 +1,1040 @@
+{
+ "module": "pair_events",
+ "report": "pair_events-1",
+ "ordinary": "portable-pair_events-float",
+ "source_sha256": "899ee55b58d8dd6b6f28eab0f806f3e426b2c667d6170993dc00d5946a41e4c4",
+ "client_float": true,
+ "primary_checks": {
+  "byte": 5248,
+  "length": 56,
+  "symbol": 206,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 5248,
+  "length": 56,
+  "symbol": 206,
+  "wrong_pdb": 1
+ },
+ "test": "pair_events_suite",
+ "observed": {
+  "cases": 38912,
+  "invocations": 116736,
+  "failures": 0,
+  "roots": 19
+ },
+ "entries": {
+  "0x432b00": {
+   "body": 47,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "09b427544206f670776eed06e8cfdbb32a49226e488149cce2c6434e1373fdea",
+   "body_sha256": "68b6db3b84539c9b43754ee40efeff4f99efc0ef164833b79a3243aaced975a6",
+   "symbol": "?f_432b00@PairLink@@QAEXXZ",
+   "pdb_length": 47,
+   "fields": [
+    [
+     28,
+     "rel32",
+     "0x432ee0",
+     "?drain@PairLink@@QAEXXZ",
+     0
+    ],
+    [
+     43,
+     "rel32",
+     "0x432990",
+     "?f_432990@Pair@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x1920",
+     "digest": "f4eaba73d0f562e134ebddd6afa151cb99541101e41cfff201e64618b7c60b99",
+     "raw": false
+    },
+    {
+     "rva": "0x1c70",
+     "digest": "f4eaba73d0f562e134ebddd6afa151cb99541101e41cfff201e64618b7c60b99",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1920",
+     "digest": "f4eaba73d0f562e134ebddd6afa151cb99541101e41cfff201e64618b7c60b99",
+     "raw": false
+    },
+    {
+     "rva": "0x15c0",
+     "digest": "0700baa48d423c8069b28184fe9b1d7a7f179569b5112346eb098484b688d288",
+     "raw": false
+    }
+   ],
+   "domain": "Reset after the modeled drain. Actual pair reset and buffer clearing performed."
+  },
+  "0x55efa0": {
+   "body": 201,
+   "span": 208,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e85124ad93ca0c702db854e10a969ffecc65689835ca1d52852cc2693457114f",
+   "body_sha256": "565613af483fd804cb6ab50efb87d9e88833e8ad698ad7394ec7dc262f9fbae7",
+   "symbol": "?f_55efa0@@YAXXZ",
+   "pdb_length": 202,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x578cdb",
+     "__ehhandler$?f_55efa0@@YAXXZ",
+     0
+    ],
+    [
+     20,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     38,
+     "abs32",
+     "0x5d1c28",
+     "_paired_state",
+     0
+    ],
+    [
+     43,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     50,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     68,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     90,
+     "abs32",
+     "0x5d1c2c",
+     "_condition_store",
+     0
+    ],
+    [
+     98,
+     "rel32",
+     "0x4493b0",
+     "?available@Condition@@QAE_NXZ",
+     0
+    ],
+    [
+     115,
+     "rel32",
+     "0x40ae00",
+     "?append@LocalList@@QAEXI@Z",
+     0
+    ],
+    [
+     128,
+     "rel32",
+     "0x40ae00",
+     "?append@LocalList@@QAEXI@Z",
+     0
+    ],
+    [
+     146,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     154,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     180,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     188,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     197,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x1a10",
+     "digest": "2c40902f64e6a62ad9eeb984ce7016a81f8fb58eee7d943522eb1d6c532eeeb1",
+     "raw": false
+    },
+    {
+     "rva": "0x1d60",
+     "digest": "afd20a68fd6cc0af5ac5af25261e07650c09c925abbe06249282b6db07502dbd",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1a10",
+     "digest": "efbc92d7a28edf48e5d8c4180a70dfceb4af0168cae94a2a84beed257ee63fd0",
+     "raw": false
+    },
+    {
+     "rva": "0x13d0",
+     "digest": "3ea9822c5a96570e4e1209fb0cd719f573924ca3916de225061ccfa7dbbe580a",
+     "raw": false
+    }
+   ],
+   "domain": "Global paired receiver, single-threaded queue observer. No delivery or transport."
+  },
+  "0x55f070": {
+   "body": 149,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "fc0c515781d9b3f64decb6e3f53924535093bf80c147dbfada68a89ade75e9e0",
+   "body_sha256": "045c0c7737b0f0fab2e2be195bd9034f8c11c078773c4bbcbec10471aa055f5b",
+   "symbol": "?f_55f070@PairLink@@QAEXXZ",
+   "pdb_length": 150,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x578d05",
+     "__ehhandler$?f_55f070@PairLink@@QAEXXZ",
+     0
+    ],
+    [
+     20,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     39,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     46,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     51,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     64,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     92,
+     "rel32",
+     "0x40ae00",
+     "?append@LocalList@@QAEXI@Z",
+     0
+    ],
+    [
+     97,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     102,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     128,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     136,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     145,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x1ae0",
+     "digest": "eb2b2fc8565456fe91208502870a0b4bfe7c325d09686fc847d178c700feb54e",
+     "raw": false
+    },
+    {
+     "rva": "0x1e30",
+     "digest": "ee6db01eadbcd63b30a2e593c8817c4ec49ae045b404a9962528056a079bdd7d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1ae0",
+     "digest": "74f575452b95dcf1411a0a54a9e1b9cb9d82958ca40c2ff2df9eda3a5aa972f3",
+     "raw": false
+    },
+    {
+     "rva": "0x1c10",
+     "digest": "d17d2a1fb6a948d8a30392caa33e16b02bde8ab0c240b7ee86f3c70c75de5c6e",
+     "raw": false
+    }
+   ],
+   "domain": "External list append observed, no downstream execution."
+  },
+  "0x560da0": {
+   "body": 170,
+   "span": 176,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "1636f29e8b16e77c701f5c2b623bb6f18a499e07d3c5268c692b8776f9344ac9",
+   "body_sha256": "0d283daf763d91b073529d069062f3493bf1a8c6c9b5c6133b53d2f204462fbc",
+   "symbol": "?f_560da0@PairLink@@QAEHXZ",
+   "pdb_length": 171,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x578ed9",
+     "__ehhandler$?f_560da0@PairLink@@QAEHXZ",
+     0
+    ],
+    [
+     22,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     41,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     48,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     53,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     66,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     104,
+     "rel32",
+     "0x4320d0",
+     "_capture_event@8",
+     0
+    ],
+    [
+     111,
+     "rel32",
+     "0x432b30",
+     "?notify@PairLink@@QAEXXZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     121,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     149,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     157,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     166,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x2050",
+     "digest": "839434eb507ea85e26f3b268a1c1a6222cd7686a35cf4bbc5a4ba7b29e098388",
+     "raw": false
+    },
+    {
+     "rva": "0x23a0",
+     "digest": "e37b19560f59f03e04ec3bb216d626f722b64cd2b521582c9243fe6306c796fc",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2050",
+     "digest": "05eb518ed462b3e19222b7579ce24dad330176b0ae5d1b46e16710a5cf54b07c",
+     "raw": false
+    },
+    {
+     "rva": "0x1a80",
+     "digest": "231a9f1e1a7954990adc459f2446b667aec003c24615fb0a699349f82f8cc4bc",
+     "raw": false
+    }
+   ],
+   "domain": "Local word construction, captured before delivery, no transport."
+  },
+  "0x560e50": {
+   "body": 170,
+   "span": 176,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "59aac7f0fffcfc41cc2d3a01779cabfb0227b39f839483b2cda1f046b6f1e14a",
+   "body_sha256": "6ec11cae367e19bad707385d7fc0a9573d7c776b810e3de71ad2bc5a37556fe9",
+   "symbol": "?f_560e50@PairLink@@QAEHXZ",
+   "pdb_length": 171,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x578f03",
+     "__ehhandler$?f_560e50@PairLink@@QAEHXZ",
+     0
+    ],
+    [
+     22,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     41,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     48,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     53,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     66,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     104,
+     "rel32",
+     "0x4320d0",
+     "_capture_event@8",
+     0
+    ],
+    [
+     111,
+     "rel32",
+     "0x432b30",
+     "?notify@PairLink@@QAEXXZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     121,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     149,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     157,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     166,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x2100",
+     "digest": "8403da07c525d99720caa55f445830155f717e31b35b6b8a5680bea0bd4b1bf2",
+     "raw": false
+    },
+    {
+     "rva": "0x2450",
+     "digest": "c4596641d4c0e5b0da0dd1f7b0673281f2655b32d5333c4d63da3f7bc5db8922",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2100",
+     "digest": "38738dee4b3f6872400f2ab8dd38821e76d80b5afc5b5f6d00baf65a29f15fab",
+     "raw": false
+    },
+    {
+     "rva": "0x1160",
+     "digest": "9bbf178cef8994743d781eef8bc517b2dbd9965f204ebb3fb6294493d20a9e25",
+     "raw": false
+    }
+   ],
+   "domain": "Local word construction, captured before delivery, no transport."
+  },
+  "0x563230": {
+   "body": 191,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "29845d871ef4f9fa9fe068ccbccdd806216f36e3edf092369974b236d6f537c9",
+   "body_sha256": "0bfe59a230328505db9d1071fc9dca47d14f635f6410854808170efa49c61c56",
+   "symbol": "?f_563230@@YAXXZ",
+   "pdb_length": 192,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x5790ca",
+     "__ehhandler$?f_563230@@YAXXZ",
+     0
+    ],
+    [
+     20,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     38,
+     "abs32",
+     "0x5d1c28",
+     "_paired_state",
+     0
+    ],
+    [
+     43,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     50,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     68,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     89,
+     "abs32",
+     "0x5d1c2c",
+     "_condition_store",
+     0
+    ],
+    [
+     97,
+     "rel32",
+     "0x4493b0",
+     "?available@Condition@@QAE_NXZ",
+     0
+    ],
+    [
+     114,
+     "rel32",
+     "0x40ae00",
+     "?append@LocalList@@QAEXI@Z",
+     0
+    ],
+    [
+     127,
+     "rel32",
+     "0x40ae00",
+     "?append@LocalList@@QAEXI@Z",
+     0
+    ],
+    [
+     139,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     144,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     170,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     178,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     187,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x1b80",
+     "digest": "be484c6945e7e3da056c8aa154f5435db1c674fc5a373faf0d91fbd29a3ff973",
+     "raw": false
+    },
+    {
+     "rva": "0x1ed0",
+     "digest": "7b9fe531c4bc640679736c4d8fa6ce7721cfe290356b9646d485e2602c445665",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1b80",
+     "digest": "57e80babca473b3a49d8e74b39340e963a198fd7c55167e1d0769575efee7c53",
+     "raw": false
+    },
+    {
+     "rva": "0x10a0",
+     "digest": "498199a9e1850d9da3c2d12816e8b7018374d9a74e4486a99e8724376a590d32",
+     "raw": false
+    }
+   ],
+   "domain": "Global receiver and conditional event recorded, no downstream execution."
+  },
+  "0x5632f0": {
+   "body": 201,
+   "span": 208,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f7892ac8ff6b8b70fd40e83155b32bb545aac74f6b452e790d5ad667c1f316c2",
+   "body_sha256": "cfd2b2e7883362cc0610f7acc36b1fb16b89ec26be99eef6bfd7cef34d28b76e",
+   "symbol": "?f_5632f0@@YAXXZ",
+   "pdb_length": 202,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x5790f4",
+     "__ehhandler$?f_5632f0@@YAXXZ",
+     0
+    ],
+    [
+     20,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     38,
+     "abs32",
+     "0x5d1c28",
+     "_paired_state",
+     0
+    ],
+    [
+     43,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     50,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     68,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     90,
+     "abs32",
+     "0x5d1c2c",
+     "_condition_store",
+     0
+    ],
+    [
+     98,
+     "rel32",
+     "0x4493b0",
+     "?available@Condition@@QAE_NXZ",
+     0
+    ],
+    [
+     115,
+     "rel32",
+     "0x40ae00",
+     "?append@LocalList@@QAEXI@Z",
+     0
+    ],
+    [
+     128,
+     "rel32",
+     "0x40ae00",
+     "?append@LocalList@@QAEXI@Z",
+     0
+    ],
+    [
+     146,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     154,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     180,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     188,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     197,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x1c40",
+     "digest": "c6d2f463d9aa45d5e7dc0f3eb94f854d4217f242291d3101489eeab3c6b43c45",
+     "raw": false
+    },
+    {
+     "rva": "0x1f90",
+     "digest": "9772d1b0524c7b315b32a0a5c2f203f6ae6e9750680c0263fd68f5dfb8404a05",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1c40",
+     "digest": "d184ecd0428a0adf06617923550466d892b19c10529880ae130ce921484f43b8",
+     "raw": false
+    },
+    {
+     "rva": "0x1790",
+     "digest": "5d1abea8307a7e15a71a92e947952d407473334ec63df8724e82c6feeeda84f6",
+     "raw": false
+    }
+   ],
+   "domain": "Global receiver and conditional event recorded, no downstream execution."
+  },
+  "0x5633c0": {
+   "body": 156,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "7acb0c42cc3d0d65c44cfb5dedda166124adeda8b2af1a71620ac5b96a12c988",
+   "body_sha256": "1794b499279807ef2e6a473dc4d04b59c76027373771719042287f56d2bd0178",
+   "symbol": "?f_5633c0@PairLink@@QAEXXZ",
+   "pdb_length": 157,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x57911e",
+     "__ehhandler$?f_5633c0@PairLink@@QAEXXZ",
+     0
+    ],
+    [
+     20,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     39,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     46,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     51,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     64,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     92,
+     "rel32",
+     "0x40ae00",
+     "?append@LocalList@@QAEXI@Z",
+     0
+    ],
+    [
+     104,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     109,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     135,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     143,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     152,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x1d10",
+     "digest": "912eda1b184015b58f2235d6286c7a39438ca7c70fbea8497e0adb6911d2c898",
+     "raw": false
+    },
+    {
+     "rva": "0x2060",
+     "digest": "b9f0f42e0d3f6a4fcd9ee4c9535a72c818a5533b0bdf427adec27077b29d606e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1d10",
+     "digest": "7a29a823adf0a05858206bce4c9514ad8959bdfd298a84d9abae5d33c43ec6b2",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "da75b9739aaae068d56638acb9f57397ebff16e110ae6afa2e7e04abc7bb3773",
+     "raw": false
+    }
+   ],
+   "domain": "External list append observed, no downstream execution."
+  }
+ }
+}

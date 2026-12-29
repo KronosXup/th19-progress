@@ -1,0 +1,197 @@
+{
+ "module": "wk_reigeki",
+ "report": "wk_reigeki-1",
+ "ordinary": "portable-wk_reigeki",
+ "source_sha256": "bee78e6db56a45efcef63b0d93f88d0b3cc97c721c1b306ef9782970039e3b18",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 31808,
+  "length": 344,
+  "symbol": 1244,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 31808,
+  "length": 344,
+  "symbol": 1244,
+  "wrong_pdb": 1
+ },
+ "test": "wk_reigeki_suite",
+ "observed": {
+  "cases": 179520,
+  "invocations": 538560,
+  "failures": 0,
+  "roots": 112
+ },
+ "entries": {
+  "0x50d640": {
+   "body": 172,
+   "span": 176,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "5e056ba67bf4520e9e9e751a1d8645400ce24737ca9318c06357fc7aa98511e2",
+   "body_sha256": "f9a75275b12039ac111b068b5ddfca87d1e8ca5d2c82768e492f3b3b9d56bc96",
+   "symbol": "?f_50d640@EXOwner@@QAEHXZ",
+   "pdb_length": 172,
+   "fields": [
+    [
+     95,
+     "abs32",
+     "0x5d1a98",
+     "_drop_sides",
+     56
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xdf80",
+     "digest": "0990db0b3283e8fad08b5c731726382f7907df09b755b48ea35fcda38edc34bf",
+     "raw": false
+    },
+    {
+     "rva": "0xe2c0",
+     "digest": "a808069d1a1ae2dc5dd02374ac4f36f1de305ffff085259d77fda0af72158cbf",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xdf80",
+     "digest": "0990db0b3283e8fad08b5c731726382f7907df09b755b48ea35fcda38edc34bf",
+     "raw": false
+    },
+    {
+     "rva": "0x1d60",
+     "digest": "a808069d1a1ae2dc5dd02374ac4f36f1de305ffff085259d77fda0af72158cbf",
+     "raw": false
+    }
+   ],
+   "domain": "Child list, callback cursor changes and notification identifiers. Controlled callbacks and mixed live EX slot 2/5. Reference destructor, projectile code, modeled virtual laser target and allocation services."
+  },
+  "0x53b920": {
+   "body": 568,
+   "span": 576,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "c9219f426c1fd5fa20d71eacd6c9ff95d58df3207371c9e3348ef6ad809846f4",
+   "body_sha256": "bc67a09f3afb8d98b394405fdea52c1b6c6ce5ed87b301fe854ca187b6a42363",
+   "symbol": "?f_53b920@Reigeki@@QAEHPBUExSpawnArgs@@@Z",
+   "pdb_length": 568,
+   "fields": [
+    [
+     13,
+     "rel32",
+     "0x417710",
+     "?prepare@Reigeki@@QAEHPBUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     147,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     228,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     297,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     305,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     313,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     333,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     338,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     362,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     430,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     473,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     486,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xe5b0",
+     "digest": "aa54767638e3d6c1f630db8672e9723bfb74d7718102eb6fde4180d49a2d09bc",
+     "raw": false
+    },
+    {
+     "rva": "0xe8f0",
+     "digest": "2225eb8567133cc3bbaa1b8f87fae5ec8fd639698eaae105a8489a2c9d33c390",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xe5b0",
+     "digest": "aa54767638e3d6c1f630db8672e9723bfb74d7718102eb6fde4180d49a2d09bc",
+     "raw": false
+    },
+    {
+     "rva": "0x1710",
+     "digest": "4b97b9abcae19b4952ddc8dc1e77df8cc00d2ece178b92185cda7b0ea15ee8f6",
+     "raw": false
+    }
+   ],
+   "domain": "Three animations, numeric programs, initial phase and protected clock. Small positive RNG ranges included for angle folds. 27 static bytes after confirmed initialized clock. Thread and lock boundary."
+  }
+ }
+}

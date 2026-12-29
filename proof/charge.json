@@ -1,0 +1,398 @@
+{
+ "module": "charge",
+ "report": "charge-1",
+ "ordinary": "portable-charge",
+ "source_sha256": "12adaef2d82e3b2262706913778568b7f8556f388f3e21b7fa7ba95c6b17e06e",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 2912,
+  "length": 32,
+  "symbol": 18,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 2912,
+  "length": 32,
+  "symbol": 18,
+  "wrong_pdb": 1
+ },
+ "test": "charge_probe",
+ "observed": {
+  "cases": 55296,
+  "invocations": 165888,
+  "failures": 0,
+  "roots": 12
+ },
+ "entries": {
+  "0x416f10": {
+   "body": 74,
+   "span": 80,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "e37a47093f97d82f257924e4fe7cbe9a743eb24c2fbfd4d493410cc822fff4f5",
+   "body_sha256": "4e9f417bb40ebe23a3ec3b8f9094924e01d9735e79d98c6200dc40d0428ceeae",
+   "symbol": "?f_416f10@Field@@QAEHPBUPoint@@M@Z",
+   "pdb_length": 74,
+   "fields": [],
+   "cases": 4608,
+   "ordinary": [
+    {
+     "rva": "0x14e0",
+     "digest": "e37a47093f97d82f257924e4fe7cbe9a743eb24c2fbfd4d493410cc822fff4f5",
+     "raw": true
+    },
+    {
+     "rva": "0x1830",
+     "digest": "e37a47093f97d82f257924e4fe7cbe9a743eb24c2fbfd4d493410cc822fff4f5",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x14e0",
+     "digest": "e37a47093f97d82f257924e4fe7cbe9a743eb24c2fbfd4d493410cc822fff4f5",
+     "raw": true
+    },
+    {
+     "rva": "0x1890",
+     "digest": "e37a47093f97d82f257924e4fe7cbe9a743eb24c2fbfd4d493410cc822fff4f5",
+     "raw": true
+    }
+   ],
+   "domain": "Strict comparison of squared distance with r1 squared plus r2 squared. Finite binary32."
+  },
+  "0x418690": {
+   "body": 66,
+   "span": 80,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "1d178de3a5090a95b3a8dc4aca46a92f295a9f9d4d082966519f3369471e3d28",
+   "body_sha256": "aeed1699615bc0c8f36c16e48eaa50b0c0df8a6518d867cec0da38824abc8d69",
+   "symbol": "?f_418690@Field@@QAEHPBUPoint@@M@Z",
+   "pdb_length": 66,
+   "fields": [],
+   "cases": 4608,
+   "ordinary": [
+    {
+     "rva": "0x1570",
+     "digest": "1d178de3a5090a95b3a8dc4aca46a92f295a9f9d4d082966519f3369471e3d28",
+     "raw": true
+    },
+    {
+     "rva": "0x18c0",
+     "digest": "1d178de3a5090a95b3a8dc4aca46a92f295a9f9d4d082966519f3369471e3d28",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1570",
+     "digest": "1d178de3a5090a95b3a8dc4aca46a92f295a9f9d4d082966519f3369471e3d28",
+     "raw": true
+    },
+    {
+     "rva": "0x1840",
+     "digest": "1d178de3a5090a95b3a8dc4aca46a92f295a9f9d4d082966519f3369471e3d28",
+     "raw": true
+    }
+   ],
+   "domain": "Closed disk of radius r1+r2, finite nonnegative radii."
+  },
+  "0x41fce0": {
+   "body": 219,
+   "span": 224,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "ce4306c12e4c51433d7d19e2066264c5c2ca67efd4cd85f665d92db072e36c9a",
+   "body_sha256": "51c40422f6a9a0bdc0e269edde332970ebbefd26c09bc6aff4ddbd1c1948a7c8",
+   "symbol": "?f_41fce0@Outer@@QAEHPBUPoint@@M@Z",
+   "pdb_length": 219,
+   "fields": [],
+   "cases": 4608,
+   "ordinary": [
+    {
+     "rva": "0x1b60",
+     "digest": "ce4306c12e4c51433d7d19e2066264c5c2ca67efd4cd85f665d92db072e36c9a",
+     "raw": true
+    },
+    {
+     "rva": "0x1eb0",
+     "digest": "ce4306c12e4c51433d7d19e2066264c5c2ca67efd4cd85f665d92db072e36c9a",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1b60",
+     "digest": "ce4306c12e4c51433d7d19e2066264c5c2ca67efd4cd85f665d92db072e36c9a",
+     "raw": true
+    },
+    {
+     "rva": "0x1760",
+     "digest": "ce4306c12e4c51433d7d19e2066264c5c2ca67efd4cd85f665d92db072e36c9a",
+     "raw": true
+    }
+   ],
+   "domain": "Three secondary locations, center not tested."
+  },
+  "0x4264d0": {
+   "body": 213,
+   "span": 224,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "ea50d3a7544175fc24f899d6b2bfbfa96690de35ba47f11de7b856ed7908a919",
+   "body_sha256": "60087e94c76ca545d31184fc4239285c2b2bc1b1956d76c60322c5cd24595ad0",
+   "symbol": "?f_4264d0@Central@@QAEHPBUPoint@@M@Z",
+   "pdb_length": 213,
+   "fields": [],
+   "cases": 4608,
+   "ordinary": [
+    {
+     "rva": "0x1730",
+     "digest": "ea50d3a7544175fc24f899d6b2bfbfa96690de35ba47f11de7b856ed7908a919",
+     "raw": true
+    },
+    {
+     "rva": "0x1a80",
+     "digest": "ea50d3a7544175fc24f899d6b2bfbfa96690de35ba47f11de7b856ed7908a919",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1730",
+     "digest": "ea50d3a7544175fc24f899d6b2bfbfa96690de35ba47f11de7b856ed7908a919",
+     "raw": true
+    },
+    {
+     "rva": "0x1680",
+     "digest": "ea50d3a7544175fc24f899d6b2bfbfa96690de35ba47f11de7b856ed7908a919",
+     "raw": true
+    }
+   ],
+   "domain": "Center plus two sites at +ac and +b8. Thresholds inclusive."
+  },
+  "0x4265b0": {
+   "body": 285,
+   "span": 288,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "1f6a43b7006ef6b56dc396c45ed0f445ca4251c01d45d36e7fefcfc095ff8ea6",
+   "body_sha256": "d91d0675d1681228c72adba67a6a4ca069ba8126cfe9cc7582340fd99dd85fce",
+   "symbol": "?f_4265b0@Central@@QAEHPBUPoint@@MMM@Z",
+   "pdb_length": 285,
+   "fields": [
+    [
+     79,
+     "rel32",
+     "0x4d44e0",
+     "?f_4d44e0@@YA_NMMMMMMMM@Z",
+     0
+    ],
+    [
+     169,
+     "rel32",
+     "0x4d44e0",
+     "?f_4d44e0@@YA_NMMMMMMMM@Z",
+     0
+    ],
+    [
+     255,
+     "rel32",
+     "0x4d44e0",
+     "?f_4d44e0@@YA_NMMMMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 4608,
+   "ordinary": [
+    {
+     "rva": "0x1810",
+     "digest": "4c855b00ff9f46a1d35dc4802505bc054ecb66a8516e4ab2875c411ce4e24fbf",
+     "raw": false
+    },
+    {
+     "rva": "0x1b60",
+     "digest": "4c855b00ff9f46a1d35dc4802505bc054ecb66a8516e4ab2875c411ce4e24fbf",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1810",
+     "digest": "4c855b00ff9f46a1d35dc4802505bc054ecb66a8516e4ab2875c411ce4e24fbf",
+     "raw": false
+    },
+    {
+     "rva": "0x12c0",
+     "digest": "deb96f74d8ce96463819d5710fc354fe96fb9417799e9bedef1a98b969956fcb",
+     "raw": false
+    }
+   ],
+   "domain": "Three sites and a real call to 4d44e0. Callee does not match bytes. Finite inputs, width and height nonnegative."
+  },
+  "0x4266d0": {
+   "body": 37,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "23e6899acfe3ddc2e768fcaa756fee614b285b170cc23405e1b2cca14b839b13",
+   "body_sha256": "e965124323f11229d5292db727a158d8f9add487a54815ef4924f417ff7c26a5",
+   "symbol": "?f_4266d0@Central@@QAEHXZ",
+   "pdb_length": 37,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x4cb3d0",
+     "?retire@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     18,
+     "rel32",
+     "0x4cb3d0",
+     "?retire@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     29,
+     "rel32",
+     "0x4cb3d0",
+     "?retire@Handle@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 4608,
+   "ordinary": [
+    {
+     "rva": "0x1700",
+     "digest": "3960468e574af20cd6bce82907adba8d49bc411fd795c5707b80f8f9a69a654e",
+     "raw": false
+    },
+    {
+     "rva": "0x1a50",
+     "digest": "3960468e574af20cd6bce82907adba8d49bc411fd795c5707b80f8f9a69a654e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1700",
+     "digest": "3960468e574af20cd6bce82907adba8d49bc411fd795c5707b80f8f9a69a654e",
+     "raw": false
+    },
+    {
+     "rva": "0x1650",
+     "digest": "b3daa7c505ff992ef38db936fa666f837dd0549d490fed36c991fe95fb3bed7e",
+     "raw": false
+    }
+   ],
+   "domain": "Three real handle releases, bounded lists, stale slots, small child trees."
+  },
+  "0x42a1b0": {
+   "body": 213,
+   "span": 224,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "4855d52df98a5d0c9af40a8742614ac795ff57756f475d23ae09003471865897",
+   "body_sha256": "928b626032ec9ee92ded67f02038463d01e2a6248eb9b3a055a4b227b89decbf",
+   "symbol": "?f_42a1b0@Offset@@QAEHPBUPoint@@M@Z",
+   "pdb_length": 213,
+   "fields": [],
+   "cases": 4608,
+   "ordinary": [
+    {
+     "rva": "0x1960",
+     "digest": "4855d52df98a5d0c9af40a8742614ac795ff57756f475d23ae09003471865897",
+     "raw": true
+    },
+    {
+     "rva": "0x1cb0",
+     "digest": "4855d52df98a5d0c9af40a8742614ac795ff57756f475d23ae09003471865897",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1960",
+     "digest": "4855d52df98a5d0c9af40a8742614ac795ff57756f475d23ae09003471865897",
+     "raw": true
+    },
+    {
+     "rva": "0x11e0",
+     "digest": "4855d52df98a5d0c9af40a8742614ac795ff57756f475d23ae09003471865897",
+     "raw": true
+    }
+   ],
+   "domain": "Center plus two sites at +b0 and +bc. Thresholds inclusive."
+  },
+  "0x42a290": {
+   "body": 285,
+   "span": 288,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "565ddab53de231f8d67c84822d0c46013378eeb147e051668052ebec8ce703e2",
+   "body_sha256": "591beaaeb1527c4e5b790c6d253d9f41c40722f2322491d52090f28606211381",
+   "symbol": "?f_42a290@Offset@@QAEHPBUPoint@@MMM@Z",
+   "pdb_length": 285,
+   "fields": [
+    [
+     79,
+     "rel32",
+     "0x4d44e0",
+     "?f_4d44e0@@YA_NMMMMMMMM@Z",
+     0
+    ],
+    [
+     169,
+     "rel32",
+     "0x4d44e0",
+     "?f_4d44e0@@YA_NMMMMMMMM@Z",
+     0
+    ],
+    [
+     255,
+     "rel32",
+     "0x4d44e0",
+     "?f_4d44e0@@YA_NMMMMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 4608,
+   "ordinary": [
+    {
+     "rva": "0x1a40",
+     "digest": "0ef1aca8af6737deb186b8cc69aeb575be46c1291607d410355253b4569d8a5d",
+     "raw": false
+    },
+    {
+     "rva": "0x1d90",
+     "digest": "0ef1aca8af6737deb186b8cc69aeb575be46c1291607d410355253b4569d8a5d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1a40",
+     "digest": "0ef1aca8af6737deb186b8cc69aeb575be46c1291607d410355253b4569d8a5d",
+     "raw": false
+    },
+    {
+     "rva": "0x1530",
+     "digest": "a4eb447a9799fc21b63d12a79defa0c44b83b483aed4d3b9c67b1f0bf3fabe5d",
+     "raw": false
+    }
+   ],
+   "domain": "Three sites and a real call to 4d44e0. Callee does not match bytes. Finite inputs, width and height nonnegative."
+  }
+ }
+}

@@ -1,0 +1,47 @@
+"""Full combined test set. No selected root can be omitted or assigned to two drivers."""
+import sys
+sys.path[:0]=['/judge','/libpy']
+from bare import *
+import credit_probe,paired_effects,spawn_check,feedback_probe
+import tween_probe,template_pooled,phase_probe,extra_children
+import reaction_probe,fallback_probe
+import drive_probe,drive_signals,partners_probe,beam_probe,drops_probe,pickup_lists,pickup_effects
+import wk_dispatch_probe as dispatches
+def run(seed,n):
+    plan=load('plan')
+    # These partitions are the previously declared public interfaces, never filtered by score.
+    operands=('0x404320','0x404990','0x4049a0','0x4049c0','0x404ae0','0x4c1400','0x4c14c0',
+      '0x4c1600','0x4c1760','0x4c1c20','0x4d0b30','0x50f1d0','0x521c60','0x549fb0')
+    workers=[
+        ('operands',lambda:credit_probe.exercise(seed,n,operands)),
+        ('storage',lambda:paired_effects.test(seed,n)),
+        ('construction',lambda:spawn_check.test(seed,n)),
+        ('queue',lambda:feedback_probe.check_direct(seed,n)),
+        ('interpolation',lambda:tween_probe.run(seed,n,('0x402bf0', '0x402c00', '0x402c10', '0x402c20', '0x402c30', '0x402dd0', '0x403000', '0x403250', '0x403410', '0x4037e0', '0x403b40', '0x403b70', '0x403c80', '0x403d00', '0x4bc9a0', '0x4d5e10'))),
+        ('initialize',lambda:template_pooled.test(seed,n)),
+        ('ownership',lambda:phase_probe.test(seed,n)),
+        ('child_objects',lambda:extra_children.extra_test(seed,n)),
+        ('interrupt',lambda:reaction_probe.run_group(seed,n)),
+        ('fallback',lambda:fallback_probe.run_handles(seed,n)),
+        ('beam',lambda:beam_probe.test(seed,n)),
+        ('drops',lambda:drops_probe.run(seed,n)),
+        ('pickup_lists',lambda:pickup_lists.run(seed,n)),
+        ('pickup_effects',lambda:pickup_effects.run(seed,n)),
+        ('player',lambda:partners_probe.run(seed,n)),
+        ('controller',lambda:drive_probe.run(seed,n)),
+        ('broadcasts',lambda:drive_signals.exercise(seed,n)),
+        ('dispatches',lambda:dispatches.test(seed,n))]
+    controls={};tests={};errors={};summaries={}
+    for name,measure in workers:
+        x=measure()
+        check(not set(x['observations'])&set(tests),'duplicate')
+        check(x['summary']['invocations']==3*sum(q['cases']for q in x['observations'].values()),'wrong invocation count')
+        tests.update(x['observations']);errors.update(x['differences']);summaries[name]=x['summary']
+        controls[name]=x.get('os',x.get('original_os',{}))
+    check(set(tests)==set(plan['procedures']) and len(tests)==132,'incomplete combined scope')
+    for h,q in tests.items():
+        check(q['cases']==n,'incomplete batch')
+        check(bool(q.get('failures'))==(h in errors),'unreported mismatch')
+    return dict(summary=dict(cases=n*len(tests),roots=len(tests),invocations=n*len(tests)*3,failures=sum(q.get('failures',0)for q in tests.values())),
+        observations=tests,differences=errors,parts=summaries,services=controls)
+if __name__=='__main__':print(json.dumps(run(sys.argv[1],int(sys.argv[2]))))

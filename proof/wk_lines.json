@@ -1,0 +1,66 @@
+{
+ "module": "wk_lines",
+ "report": "wk_lines-1",
+ "ordinary": "portable-wk_lines",
+ "source_sha256": "49645ba2585c58f3e55727b3b9395906c4d64fb37785c1dc530404f8a3ad4471",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 5696,
+  "length": 120,
+  "symbol": 216,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 5696,
+  "length": 120,
+  "symbol": 216,
+  "wrong_pdb": 1
+ },
+ "test": "wk_lines_suite",
+ "observed": {
+  "cases": 73600,
+  "invocations": 220800,
+  "failures": 0,
+  "roots": 35
+ },
+ "entries": {
+  "0x5551b0": {
+   "body": 74,
+   "span": 80,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "6d0db0c63209bf44115aec01e467350100bdd4b0346958d061d9bcf279a3935f",
+   "body_sha256": "aa4f5e941fb26e889073c220bbee6d95cae10d8c58e8946b7caeaa94d75421c3",
+   "symbol": "?f_5551b0@lines768@@YIPBDPBDPAH@Z",
+   "pdb_length": 74,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x1be0",
+     "digest": "6d0db0c63209bf44115aec01e467350100bdd4b0346958d061d9bcf279a3935f",
+     "raw": true
+    },
+    {
+     "rva": "0x1f30",
+     "digest": "6d0db0c63209bf44115aec01e467350100bdd4b0346958d061d9bcf279a3935f",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1be0",
+     "digest": "6d0db0c63209bf44115aec01e467350100bdd4b0346958d061d9bcf279a3935f",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "6d0db0c63209bf44115aec01e467350100bdd4b0346958d061d9bcf279a3935f",
+     "raw": true
+    }
+   ],
+   "domain": "Nonnegative remaining count and readable extra byte for lookahead. CR and LF delimiters. No service or decoding."
+  }
+ }
+}

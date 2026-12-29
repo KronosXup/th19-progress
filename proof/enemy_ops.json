@@ -1,0 +1,1013 @@
+{
+ "module": "enemy_ops",
+ "report": "enemy_ops-1",
+ "ordinary": "portable-enemy_ops",
+ "source_sha256": "2105ef8934490120ec0b6c4536ed9bb43e59ebb4c2c936a2e4df04c01e7b168c",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 2944,
+  "length": 120,
+  "symbol": 56,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 2944,
+  "length": 120,
+  "symbol": 56,
+  "wrong_pdb": 1
+ },
+ "test": "enemy_ops_suite",
+ "observed": {
+  "cases": 102400,
+  "invocations": 307200,
+  "failures": 0,
+  "roots": 31
+ },
+ "entries": {
+  "0x406780": {
+   "body": 9,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "c486a1f1ada48f0923b43f2169c87381a738f31dd84414a66929ab57ae9cec08",
+   "body_sha256": "65a95f4244df0c3f9f8bf0a04a96dbf10a295add1146664e683651fed30fe12b",
+   "symbol": "?f_406780@Word@@QAEPAU1@XZ",
+   "pdb_length": 9,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x10a0",
+     "digest": "c486a1f1ada48f0923b43f2169c87381a738f31dd84414a66929ab57ae9cec08",
+     "raw": true
+    },
+    {
+     "rva": "0x13f0",
+     "digest": "c486a1f1ada48f0923b43f2169c87381a738f31dd84414a66929ab57ae9cec08",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x10a0",
+     "digest": "c486a1f1ada48f0923b43f2169c87381a738f31dd84414a66929ab57ae9cec08",
+     "raw": true
+    },
+    {
+     "rva": "0x12a0",
+     "digest": "c486a1f1ada48f0923b43f2169c87381a738f31dd84414a66929ab57ae9cec08",
+     "raw": true
+    }
+   ]
+  },
+  "0x407390": {
+   "body": 31,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "7a953ea5a2f45459bf4f58254b6e7055436a842cb1a24ac557af588ef2e7e63c",
+   "body_sha256": "1113ccd04b8dc4fe19b2af9143be4f439298e97a8e345e0909ad35dd39c7d277",
+   "symbol": "?f_407390@FieldPair@@QBIMABU1@@Z",
+   "pdb_length": 31,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x15b0",
+     "digest": "7a953ea5a2f45459bf4f58254b6e7055436a842cb1a24ac557af588ef2e7e63c",
+     "raw": true
+    },
+    {
+     "rva": "0x1900",
+     "digest": "7a953ea5a2f45459bf4f58254b6e7055436a842cb1a24ac557af588ef2e7e63c",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x15b0",
+     "digest": "7a953ea5a2f45459bf4f58254b6e7055436a842cb1a24ac557af588ef2e7e63c",
+     "raw": true
+    },
+    {
+     "rva": "0x1640",
+     "digest": "7a953ea5a2f45459bf4f58254b6e7055436a842cb1a24ac557af588ef2e7e63c",
+     "raw": true
+    }
+   ],
+   "domain": "Finite 2D float inputs, XMM0 result."
+  },
+  "0x407c60": {
+   "body": 31,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "0ceea9630671c766ca998b2d05655e99642e3524b270e979ca519ea3dd6d5139",
+   "body_sha256": "66ed9647114bdcafaef510f7da626b8544f9b53c8eda4465b1dadf07ffb71361",
+   "symbol": "?f_407c60@Focus@@QAEXABUVec@@@Z",
+   "pdb_length": 31,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x10f0",
+     "digest": "0ceea9630671c766ca998b2d05655e99642e3524b270e979ca519ea3dd6d5139",
+     "raw": true
+    },
+    {
+     "rva": "0x1440",
+     "digest": "0ceea9630671c766ca998b2d05655e99642e3524b270e979ca519ea3dd6d5139",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x10f0",
+     "digest": "0ceea9630671c766ca998b2d05655e99642e3524b270e979ca519ea3dd6d5139",
+     "raw": true
+    },
+    {
+     "rva": "0x1280",
+     "digest": "0ceea9630671c766ca998b2d05655e99642e3524b270e979ca519ea3dd6d5139",
+     "raw": true
+    }
+   ]
+  },
+  "0x407c80": {
+   "body": 12,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "1f6762bb6915150b17b38bd9f03c9f438924f608dc22229aa6d42276db7bda7a",
+   "body_sha256": "b29587fe7e842c797d06fed2d130573e0eb5e6703abb1086752a05ee88ad6fc6",
+   "symbol": "?f_407c80@Word@@QAEXI@Z",
+   "pdb_length": 12,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x10b0",
+     "digest": "1f6762bb6915150b17b38bd9f03c9f438924f608dc22229aa6d42276db7bda7a",
+     "raw": true
+    },
+    {
+     "rva": "0x1400",
+     "digest": "1f6762bb6915150b17b38bd9f03c9f438924f608dc22229aa6d42276db7bda7a",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x10b0",
+     "digest": "1f6762bb6915150b17b38bd9f03c9f438924f608dc22229aa6d42276db7bda7a",
+     "raw": true
+    },
+    {
+     "rva": "0x1630",
+     "digest": "1f6762bb6915150b17b38bd9f03c9f438924f608dc22229aa6d42276db7bda7a",
+     "raw": true
+    }
+   ]
+  },
+  "0x4080d0": {
+   "body": 12,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "98c55547678838116862a491f7a2140f1c035667e2ed5fa13e5ea50833ab4264",
+   "body_sha256": "fbb2cc71bd5820735c9996a7f60642827730d211d52fc39751d200c45eda67d0",
+   "symbol": "?f_4080d0@Timeline@@QBEHXZ",
+   "pdb_length": 12,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x1120",
+     "digest": "98c55547678838116862a491f7a2140f1c035667e2ed5fa13e5ea50833ab4264",
+     "raw": true
+    },
+    {
+     "rva": "0x1470",
+     "digest": "98c55547678838116862a491f7a2140f1c035667e2ed5fa13e5ea50833ab4264",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1120",
+     "digest": "98c55547678838116862a491f7a2140f1c035667e2ed5fa13e5ea50833ab4264",
+     "raw": true
+    },
+    {
+     "rva": "0x1270",
+     "digest": "98c55547678838116862a491f7a2140f1c035667e2ed5fa13e5ea50833ab4264",
+     "raw": true
+    }
+   ]
+  },
+  "0x4080f0": {
+   "body": 16,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "3dc26c5af379a4d969e83a31855c6eb8ffacacc67aecb8075e6dd9b1832f0467",
+   "body_sha256": "3dc26c5af379a4d969e83a31855c6eb8ffacacc67aecb8075e6dd9b1832f0467",
+   "symbol": "?f_4080f0@Index@@QBE_NI@Z",
+   "pdb_length": 16,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x10e0",
+     "digest": "3dc26c5af379a4d969e83a31855c6eb8ffacacc67aecb8075e6dd9b1832f0467",
+     "raw": true
+    },
+    {
+     "rva": "0x1430",
+     "digest": "3dc26c5af379a4d969e83a31855c6eb8ffacacc67aecb8075e6dd9b1832f0467",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x10e0",
+     "digest": "3dc26c5af379a4d969e83a31855c6eb8ffacacc67aecb8075e6dd9b1832f0467",
+     "raw": true
+    },
+    {
+     "rva": "0x1620",
+     "digest": "3dc26c5af379a4d969e83a31855c6eb8ffacacc67aecb8075e6dd9b1832f0467",
+     "raw": true
+    }
+   ]
+  },
+  "0x408100": {
+   "body": 7,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "fd4853743561ce5d35b36777d8d26477fe24f96d6d620a088724b3bf5e6a1536",
+   "body_sha256": "c8f4d79cbb28e18c876d94a855eb57141937cc0aaffdb3943d95a238cd41105a",
+   "symbol": "?f_408100@PlayerState@@QAEPAUVec@@XZ",
+   "pdb_length": 7,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x1110",
+     "digest": "fd4853743561ce5d35b36777d8d26477fe24f96d6d620a088724b3bf5e6a1536",
+     "raw": true
+    },
+    {
+     "rva": "0x1460",
+     "digest": "fd4853743561ce5d35b36777d8d26477fe24f96d6d620a088724b3bf5e6a1536",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1110",
+     "digest": "fd4853743561ce5d35b36777d8d26477fe24f96d6d620a088724b3bf5e6a1536",
+     "raw": true
+    },
+    {
+     "rva": "0x1260",
+     "digest": "fd4853743561ce5d35b36777d8d26477fe24f96d6d620a088724b3bf5e6a1536",
+     "raw": true
+    }
+   ]
+  },
+  "0x408110": {
+   "body": 27,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "b4a847c188e3457ca8f358ee6d5a9b7c57e140bcce1aad23b53d65ba956388e5",
+   "body_sha256": "69dc8165dd06a98ea1678151bfa765359a08c7ee0c406b33f72a7c1c3af5b621",
+   "symbol": "?f_408110@@YAHXZ",
+   "pdb_length": 27,
+   "fields": [
+    [
+     1,
+     "abs32",
+     "0x5d1a54",
+     "_world",
+     0
+    ]
+   ],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x1620",
+     "digest": "813b824dfbfcec198124869c6f37edc76a19f1f4bb1d1dcc6a3e34d8b2d9707e",
+     "raw": false
+    },
+    {
+     "rva": "0x1970",
+     "digest": "650d5fd6624077d5a633bfcb736313c9f724f263a3650149fdb893e26a1e7c0b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1620",
+     "digest": "813b824dfbfcec198124869c6f37edc76a19f1f4bb1d1dcc6a3e34d8b2d9707e",
+     "raw": false
+    },
+    {
+     "rva": "0x1600",
+     "digest": "650d5fd6624077d5a633bfcb736313c9f724f263a3650149fdb893e26a1e7c0b",
+     "raw": false
+    }
+   ]
+  },
+  "0x40ea90": {
+   "body": 3,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "8af4c8f48d4306f4ffa3b51b428b8ceed27a2741682b4156b77779f341a63e43",
+   "body_sha256": "19d200194d49b34530548575f37a1bb4203ee60f18d42f0084e86b7a8c899faa",
+   "symbol": "?f_40ea90@Word@@QBEIXZ",
+   "pdb_length": 3,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x10c0",
+     "digest": "8af4c8f48d4306f4ffa3b51b428b8ceed27a2741682b4156b77779f341a63e43",
+     "raw": true
+    },
+    {
+     "rva": "0x1410",
+     "digest": "8af4c8f48d4306f4ffa3b51b428b8ceed27a2741682b4156b77779f341a63e43",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x10c0",
+     "digest": "8af4c8f48d4306f4ffa3b51b428b8ceed27a2741682b4156b77779f341a63e43",
+     "raw": true
+    },
+    {
+     "rva": "0x11c0",
+     "digest": "8af4c8f48d4306f4ffa3b51b428b8ceed27a2741682b4156b77779f341a63e43",
+     "raw": true
+    }
+   ]
+  },
+  "0x40eaa0": {
+   "body": 13,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "49f3515f2cd07edfe5305f17aa1037ad04639210cab733678496703ae15af5bd",
+   "body_sha256": "3da23f80d5806a5d0353da957e9afcfc24e2cdc1e39c9caa69a501bb8759d650",
+   "symbol": "?f_40eaa0@WordArea@@QAEPAUWord@@I@Z",
+   "pdb_length": 13,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x10d0",
+     "digest": "49f3515f2cd07edfe5305f17aa1037ad04639210cab733678496703ae15af5bd",
+     "raw": true
+    },
+    {
+     "rva": "0x1420",
+     "digest": "49f3515f2cd07edfe5305f17aa1037ad04639210cab733678496703ae15af5bd",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x10d0",
+     "digest": "49f3515f2cd07edfe5305f17aa1037ad04639210cab733678496703ae15af5bd",
+     "raw": true
+    },
+    {
+     "rva": "0x14d0",
+     "digest": "49f3515f2cd07edfe5305f17aa1037ad04639210cab733678496703ae15af5bd",
+     "raw": true
+    }
+   ],
+   "domain": "Tested 64 consecutive word positions. No assumption that all uses have this capacity."
+  },
+  "0x40f760": {
+   "body": 25,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "dc466d3943be4cfc71ec4ece222eba5a63a774936b93d9a794a5d58e3ce3f978",
+   "body_sha256": "b1d319637f3fe28c9bc08655dfa0355fef219b8d7dbc08fa5ba18bbeae1da3fd",
+   "symbol": "?f_40f760@BulletControl@@QAEXI@Z",
+   "pdb_length": 25,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x1130",
+     "digest": "dc466d3943be4cfc71ec4ece222eba5a63a774936b93d9a794a5d58e3ce3f978",
+     "raw": true
+    },
+    {
+     "rva": "0x1480",
+     "digest": "dc466d3943be4cfc71ec4ece222eba5a63a774936b93d9a794a5d58e3ce3f978",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1130",
+     "digest": "dc466d3943be4cfc71ec4ece222eba5a63a774936b93d9a794a5d58e3ce3f978",
+     "raw": true
+    },
+    {
+     "rva": "0x11a0",
+     "digest": "dc466d3943be4cfc71ec4ece222eba5a63a774936b93d9a794a5d58e3ce3f978",
+     "raw": true
+    }
+   ]
+  },
+  "0x40f790": {
+   "body": 5,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "2b216917a2860c0ba8ea6a8e86c5c2ee83d5a73a3db66fcc5f74288363a4ba7b",
+   "body_sha256": "b005f696bbe73aaf3c5535507282d0dde96d2635d3d71fd085c92a67540cbde9",
+   "symbol": "?f_40f790@BulletControl@@QAEXXZ",
+   "pdb_length": 5,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x1150",
+     "digest": "2b216917a2860c0ba8ea6a8e86c5c2ee83d5a73a3db66fcc5f74288363a4ba7b",
+     "raw": true
+    },
+    {
+     "rva": "0x14a0",
+     "digest": "2b216917a2860c0ba8ea6a8e86c5c2ee83d5a73a3db66fcc5f74288363a4ba7b",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1150",
+     "digest": "2b216917a2860c0ba8ea6a8e86c5c2ee83d5a73a3db66fcc5f74288363a4ba7b",
+     "raw": true
+    },
+    {
+     "rva": "0x14c0",
+     "digest": "2b216917a2860c0ba8ea6a8e86c5c2ee83d5a73a3db66fcc5f74288363a4ba7b",
+     "raw": true
+    }
+   ]
+  },
+  "0x40f7a0": {
+   "body": 19,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "bd64c44bc23cb0e2fc626e9f3ad0384ecc37f21c4e16832262f03368b7c6a7a9",
+   "body_sha256": "81f237cf9d11c22ebd9c74ba9ce5916ab589e15135f225079bc6e92f3747929f",
+   "symbol": "?f_40f7a0@SwitchWord@@QAEXI@Z",
+   "pdb_length": 19,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x1160",
+     "digest": "bd64c44bc23cb0e2fc626e9f3ad0384ecc37f21c4e16832262f03368b7c6a7a9",
+     "raw": true
+    },
+    {
+     "rva": "0x14b0",
+     "digest": "bd64c44bc23cb0e2fc626e9f3ad0384ecc37f21c4e16832262f03368b7c6a7a9",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1160",
+     "digest": "bd64c44bc23cb0e2fc626e9f3ad0384ecc37f21c4e16832262f03368b7c6a7a9",
+     "raw": true
+    },
+    {
+     "rva": "0x1180",
+     "digest": "bd64c44bc23cb0e2fc626e9f3ad0384ecc37f21c4e16832262f03368b7c6a7a9",
+     "raw": true
+    }
+   ]
+  },
+  "0x40f7c0": {
+   "body": 18,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "b3f935d4c1c1c5f431e3e766e41f6468467cf169d30c5957601463335c40a195",
+   "body_sha256": "a2430af1e54d85f9cc502e372c9f1cc2713c0018d1e665d2c6247bfb67ce6611",
+   "symbol": "?f_40f7c0@@YAHXZ",
+   "pdb_length": 18,
+   "fields": [
+    [
+     1,
+     "abs32",
+     "0x5d1a50",
+     "_timeline",
+     0
+    ]
+   ],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x1640",
+     "digest": "884e86e1b150a86fca2df429177c48f4952a33e2a63a0e59fdc5a977e8a5b1f3",
+     "raw": false
+    },
+    {
+     "rva": "0x1990",
+     "digest": "710ed3dad8c4dac6a2e870b7e173e890d0da7dcfaa3baa173340d44548a834d7",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1640",
+     "digest": "884e86e1b150a86fca2df429177c48f4952a33e2a63a0e59fdc5a977e8a5b1f3",
+     "raw": false
+    },
+    {
+     "rva": "0x14a0",
+     "digest": "710ed3dad8c4dac6a2e870b7e173e890d0da7dcfaa3baa173340d44548a834d7",
+     "raw": false
+    }
+   ]
+  },
+  "0x40f7e0": {
+   "body": 6,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "9af0d5e19a920914755fb21f38b151723e2129d620b76dacee71b7e755e14d43",
+   "body_sha256": "9bf0120486c525ec803aa783e166c62e0b7ef9fe00c37f91d674b445d7dfb5e5",
+   "symbol": "?f_40f7e0@ViewportState@@QAEXM@Z",
+   "pdb_length": 6,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x15f0",
+     "digest": "9af0d5e19a920914755fb21f38b151723e2129d620b76dacee71b7e755e14d43",
+     "raw": true
+    },
+    {
+     "rva": "0x1940",
+     "digest": "9af0d5e19a920914755fb21f38b151723e2129d620b76dacee71b7e755e14d43",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x15f0",
+     "digest": "9af0d5e19a920914755fb21f38b151723e2129d620b76dacee71b7e755e14d43",
+     "raw": true
+    },
+    {
+     "rva": "0x1170",
+     "digest": "9af0d5e19a920914755fb21f38b151723e2129d620b76dacee71b7e755e14d43",
+     "raw": true
+    }
+   ]
+  },
+  "0x40f7f0": {
+   "body": 18,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "f207a507dea0ed9795042de14b37d9b4a150c54c7a89b2037fb58dc2de5185d4",
+   "body_sha256": "6272c2fc55cad3cba50d5bc11238d8cd63292f7d6b03d2dbd8ec90b96fbfafee",
+   "symbol": "?f_40f7f0@Enemy@@QBEPAURef@@PAU2@@Z",
+   "pdb_length": 18,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x11a0",
+     "digest": "f207a507dea0ed9795042de14b37d9b4a150c54c7a89b2037fb58dc2de5185d4",
+     "raw": true
+    },
+    {
+     "rva": "0x14f0",
+     "digest": "f207a507dea0ed9795042de14b37d9b4a150c54c7a89b2037fb58dc2de5185d4",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x11a0",
+     "digest": "f207a507dea0ed9795042de14b37d9b4a150c54c7a89b2037fb58dc2de5185d4",
+     "raw": true
+    },
+    {
+     "rva": "0x1480",
+     "digest": "f207a507dea0ed9795042de14b37d9b4a150c54c7a89b2037fb58dc2de5185d4",
+     "raw": true
+    }
+   ]
+  },
+  "0x40f810": {
+   "body": 43,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "1a423a1dca3b8984ab2d0d1991d6ad6932bda8060218a87230fa0ebcf9b38ed2",
+   "body_sha256": "ce9552422c04fbc3fee461d42544bdfe8f55fdc6b5bf10d76687fb495cbaa587",
+   "symbol": "?f_40f810@EnemyManager@@QAEXIPBUEnemy@@@Z",
+   "pdb_length": 44,
+   "fields": [
+    [
+     39,
+     "rel32",
+     "0x4027a0",
+     "_out_of_range",
+     0
+    ]
+   ],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x1660",
+     "digest": "7f0977e1043edad8141c79026faca19fccc54811477246a5b987998c850630d7",
+     "raw": false
+    },
+    {
+     "rva": "0x19b0",
+     "digest": "f058257c64fd289d05c4d504628c655cc1254588550e659ecd10b6c66eb08620",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1660",
+     "digest": "f058257c64fd289d05c4d504628c655cc1254588550e659ecd10b6c66eb08620",
+     "raw": false
+    },
+    {
+     "rva": "0x1140",
+     "digest": "a953d058dc0129e1e0207e193909a2a4c33c07f22df711ba9334af6b2a4db97e",
+     "raw": false
+    }
+   ],
+   "domain": "Tested valid slot range and eight invalid indices to the nonreturning error. Stop before the runtime exception."
+  },
+  "0x40f8f0": {
+   "body": 15,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "e4e18e5238b09703646b826637cf34ea37e1a4cd8b06e10a0068157f4010b667",
+   "body_sha256": "0c95c96bd69aa7505555925afa1e51b6a36630045d4c1a25acaeae8a55ccea73",
+   "symbol": "?f_40f8f0@Condition@@QBEHXZ",
+   "pdb_length": 15,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x1180",
+     "digest": "e4e18e5238b09703646b826637cf34ea37e1a4cd8b06e10a0068157f4010b667",
+     "raw": true
+    },
+    {
+     "rva": "0x14d0",
+     "digest": "e4e18e5238b09703646b826637cf34ea37e1a4cd8b06e10a0068157f4010b667",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1180",
+     "digest": "e4e18e5238b09703646b826637cf34ea37e1a4cd8b06e10a0068157f4010b667",
+     "raw": true
+    },
+    {
+     "rva": "0x1470",
+     "digest": "e4e18e5238b09703646b826637cf34ea37e1a4cd8b06e10a0068157f4010b667",
+     "raw": true
+    }
+   ]
+  },
+  "0x410030": {
+   "body": 4,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "63d23948aedc30539e4c8948b3a9496cfea0bc52342a3ca99437c4e2a6f314d0",
+   "body_sha256": "a9eec68a8feddbf3ba9e4b0d5ab23576105bfa0be1eb52cddb414ceb0f242c4d",
+   "symbol": "?f_410030@Enemy@@QAEPAUVec@@XZ",
+   "pdb_length": 4,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x1190",
+     "digest": "63d23948aedc30539e4c8948b3a9496cfea0bc52342a3ca99437c4e2a6f314d0",
+     "raw": true
+    },
+    {
+     "rva": "0x14e0",
+     "digest": "63d23948aedc30539e4c8948b3a9496cfea0bc52342a3ca99437c4e2a6f314d0",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1190",
+     "digest": "63d23948aedc30539e4c8948b3a9496cfea0bc52342a3ca99437c4e2a6f314d0",
+     "raw": true
+    },
+    {
+     "rva": "0x1130",
+     "digest": "63d23948aedc30539e4c8948b3a9496cfea0bc52342a3ca99437c4e2a6f314d0",
+     "raw": true
+    }
+   ]
+  },
+  "0x4100e0": {
+   "body": 29,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "aea3311c80cdcd63da807439783715b7955599faffdb8251d072e19ecf4668fa",
+   "body_sha256": "7d9b21443fb5fcf33a2231e81dfc58e4b11a0cd95f91f4eac2e88c0ddcfb0126",
+   "symbol": "?f_4100e0@EnemyManager@@QAEXI@Z",
+   "pdb_length": 29,
+   "fields": [],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x11c0",
+     "digest": "aea3311c80cdcd63da807439783715b7955599faffdb8251d072e19ecf4668fa",
+     "raw": true
+    },
+    {
+     "rva": "0x1510",
+     "digest": "aea3311c80cdcd63da807439783715b7955599faffdb8251d072e19ecf4668fa",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x11c0",
+     "digest": "aea3311c80cdcd63da807439783715b7955599faffdb8251d072e19ecf4668fa",
+     "raw": true
+    },
+    {
+     "rva": "0x1110",
+     "digest": "aea3311c80cdcd63da807439783715b7955599faffdb8251d072e19ecf4668fa",
+     "raw": true
+    }
+   ]
+  },
+  "0x50d080": {
+   "body": 106,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "ef191084c3f8b406b683fac3ddfb8058aa8b9b1fa8602435558cc702b4008dc4",
+   "body_sha256": "5f37b530a7bd74cb7849381cf55dceb25dc5b0febe60d18a67c1c1690d024421",
+   "symbol": "?f_50d080@Enemy@@QAEXIHIPBD@Z",
+   "pdb_length": 107,
+   "fields": [
+    [
+     67,
+     "rel32",
+     "0x46d433",
+     "_copy_text",
+     0
+    ],
+    [
+     76,
+     "rel32",
+     "0x46d433",
+     "_copy_text",
+     0
+    ],
+    [
+     102,
+     "rel32",
+     "0x4027a0",
+     "_out_of_range",
+     0
+    ]
+   ],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x1750",
+     "digest": "7194593f8e75ae2ab36c10c5ae81476fc3f2593efb7124b30f5d7da7c30c4a12",
+     "raw": false
+    },
+    {
+     "rva": "0x1aa0",
+     "digest": "0253c11b776efabff28ccc82bdd42793bb5c009fc08c937aa77ad8a7055c569a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1750",
+     "digest": "0253c11b776efabff28ccc82bdd42793bb5c009fc08c937aa77ad8a7055c569a",
+     "raw": false
+    },
+    {
+     "rva": "0x1360",
+     "digest": "51ac395a49bddcf2f6874105decfcbe04343bd093679b435aa57d8620f1213cb",
+     "raw": false
+    }
+   ],
+   "domain": "Tested valid slot range and eight invalid indices to the nonreturning error. Stop before the runtime exception."
+  },
+  "0x50d0f0": {
+   "body": 72,
+   "span": 80,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "aaa2e31d857ce583f2b2cb41af49f2dedb7c21166e3914fb98795749e4c79cf4",
+   "body_sha256": "e11b6d6d5e4ff1f6c37ab62d840c6de2ce02365b87f91d752687d1eda465e372",
+   "symbol": "?f_50d0f0@Enemy@@QAEXIPBD@Z",
+   "pdb_length": 73,
+   "fields": [
+    [
+     37,
+     "rel32",
+     "0x46d433",
+     "_copy_text",
+     0
+    ],
+    [
+     68,
+     "rel32",
+     "0x4027a0",
+     "_out_of_range",
+     0
+    ]
+   ],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x17c0",
+     "digest": "0486bb01cc0170c85aab088aa640df163120ebc987cc67fe74b740e150dcff1d",
+     "raw": false
+    },
+    {
+     "rva": "0x1b10",
+     "digest": "3e77cee0f6d216152e0c6218490b1a9436ff67341aee54056eaa06099a305baa",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x17c0",
+     "digest": "3e77cee0f6d216152e0c6218490b1a9436ff67341aee54056eaa06099a305baa",
+     "raw": false
+    },
+    {
+     "rva": "0x10c0",
+     "digest": "119fc4102a511eeceeb037b3e64096f0813baeae494c5a62133c578c693a25b5",
+     "raw": false
+    }
+   ],
+   "domain": "Missing labels tested in bounds only. Valid terminated buffers to 63 bytes. Eight invalid indices with non-null sources stop at the runtime rejection."
+  },
+  "0x50d380": {
+   "body": 90,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "cd447baa272e67f2a06509ee680881e321c9425087988735c2377c16c62eb10c",
+   "body_sha256": "69bc26b0f864bb405bac8a19f1e1301e706236106eedcce11840db6f1b6eb8d8",
+   "symbol": "?f_50d380@EnemyManager@@QBEHI@Z",
+   "pdb_length": 91,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5d1a3c",
+     "_combat",
+     0
+    ],
+    [
+     86,
+     "rel32",
+     "0x4027a0",
+     "_out_of_range",
+     0
+    ]
+   ],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x1810",
+     "digest": "9a710af52a44032b622d765c2c46241525551bfd548a2ef4838d0918b9387372",
+     "raw": false
+    },
+    {
+     "rva": "0x1b60",
+     "digest": "1ed10d07a434dcfff4dc05775b89ffb4b0bea4b568bf72be441768b2583a1286",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1810",
+     "digest": "a23ca90afaec4ccf68e825fd67ee9584eac77d3512521dc3582e8970fd2ae4ee",
+     "raw": false
+    },
+    {
+     "rva": "0x1300",
+     "digest": "988982830d0011d7a7583b351204f857d6b27382b33e1400c4c24c503a8470a2",
+     "raw": false
+    }
+   ],
+   "domain": "Tested valid slot range and eight invalid indices to the nonreturning error. Stop before the runtime exception."
+  },
+  "0x50d6f0": {
+   "body": 70,
+   "span": 80,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "52ef782b0d0cc1538e8bc24206a5419736f35f6eed072184a0531ad6096bfc3f",
+   "body_sha256": "e3cbc9637d379d9b223fba740fe634e803cfac3943cc20b5b24f5b8ce01b0fba",
+   "symbol": "?f_50d6f0@Receiver@@QAEHH@Z",
+   "pdb_length": 70,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5d1a54",
+     "_world",
+     0
+    ],
+    [
+     39,
+     "abs32",
+     "0x5d1aa4",
+     "_sides",
+     68
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x14d0",
+     "digest": "e0728f9a42cf421c0fbe951b1d39f4dc2018fada23da69cad2b722e9a12bae97",
+     "raw": false
+    },
+    {
+     "rva": "0x1820",
+     "digest": "807f2f1052c12ddeb8cd13bf464d9dd3e5f3570a9d71b4f48aed4f3324c06e47",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x14d0",
+     "digest": "e0728f9a42cf421c0fbe951b1d39f4dc2018fada23da69cad2b722e9a12bae97",
+     "raw": false
+    },
+    {
+     "rva": "0x12b0",
+     "digest": "807f2f1052c12ddeb8cd13bf464d9dd3e5f3570a9d71b4f48aed4f3324c06e47",
+     "raw": false
+    }
+   ]
+  }
+ }
+}

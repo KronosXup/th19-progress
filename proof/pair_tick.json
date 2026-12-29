@@ -1,0 +1,158 @@
+{
+ "module": "pair_tick",
+ "report": "pair_tick-1",
+ "ordinary": "portable-pair_tick-float",
+ "source_sha256": "c68b4a310bf33840a5fa4aec66ce876c0a7eb4e7351ecb19a097b701b1ffa531",
+ "client_float": true,
+ "primary_checks": {
+  "byte": 5824,
+  "length": 60,
+  "symbol": 232,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 5824,
+  "length": 60,
+  "symbol": 232,
+  "wrong_pdb": 1
+ },
+ "test": "tick_suite",
+ "observed": {
+  "cases": 52736,
+  "invocations": 158208,
+  "failures": 0,
+  "roots": 24
+ },
+ "entries": {
+  "0x5623b0": {
+   "body": 285,
+   "span": 288,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "157b38cafcd49f5b3672ff15eb87410313ba6892c4c72d214654da6e3fc51d11",
+   "body_sha256": "66c2f1f13e77ffe4ccfe5c266310c6268ab00aea6581307bfc5863f1326060c2",
+   "symbol": "?f_5623b0@PairLink@@QAEHXZ",
+   "pdb_length": 286,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x578fe5",
+     "__ehhandler$?f_5623b0@PairLink@@QAEHXZ",
+     0
+    ],
+    [
+     22,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     41,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     48,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     53,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     70,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     107,
+     "rel32",
+     "0x4b7c80",
+     "?use_backup@@YAXH@Z",
+     0
+    ],
+    [
+     114,
+     "rel32",
+     "0x561440",
+     "?advance_state@PairLink@@QAEHXZ",
+     0
+    ],
+    [
+     229,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     234,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     264,
+     "rel32",
+     "0x4627e2",
+     "?raise_error@@YAXH@Z",
+     0
+    ],
+    [
+     272,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     281,
+     "rel32",
+     "0x4627e2",
+     "?raise_error@@YAXH@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x2730",
+     "digest": "cbe7dfd8f5aabc3fdacdf704e76490b8b353e6a6cadab7a80ca0b899b297e15f",
+     "raw": false
+    },
+    {
+     "rva": "0x2a80",
+     "digest": "67639def6de3b89ac5dd223746d52f7e38cf6a57d67e6d355db4f033bc44fd51",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2730",
+     "digest": "e4a611bf48233adaee02a72afaa9d414153a8357466bfda1f611bf0e956a4201",
+     "raw": false
+    },
+    {
+     "rva": "0x1c30",
+     "digest": "213a4beba5ce9001df139afbbf6fc2ed7ab83ccdb64bfd8c9fbcc1ca034cc721",
+     "raw": false
+    }
+   ],
+   "domain": "Local control flags, cadence, and the verified input backup switch. Single-thread guard services and subsequent progress call are modeled."
+  }
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "module": "wk_rectbomb",
+ "report": "wk_rectbomb-1",
+ "ordinary": "portable-wk_rectbomb",
+ "source_sha256": "8baff675b9bbedaec0378b27a4ef83b30cd93a4080bdab74b3bdd780128772b2",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 27808,
+  "length": 316,
+  "symbol": 1164,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 27808,
+  "length": 316,
+  "symbol": 1164,
+  "wrong_pdb": 1
+ },
+ "test": "wk_rectbomb_suite",
+ "observed": {
+  "cases": 173824,
+  "invocations": 521472,
+  "failures": 0,
+  "roots": 101
+ },
+ "entries": {
+  "0x4bb8a0": {
+   "body": 36,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "657fd10b3962992af3e61643da5744d1503c952e83e61b70e089f5709cf9f229",
+   "body_sha256": "a151a146af08b6399dfb533a882156ccf1bd4069911775f571fcdde697747b3f",
+   "symbol": "?f_4bb8a0@Notice@@QAEXHM@Z",
+   "pdb_length": 36,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5aa478",
+     "__real@447a0000",
+     0
+    ],
+    [
+     15,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     28,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0xcca0",
+     "digest": "aff33173180d31667f398e901304d30a3f393180dcb5bb72163654e1f8caba45",
+     "raw": false
+    },
+    {
+     "rva": "0xcfe0",
+     "digest": "6303d572a845ad6377224f842289f7cd0b13917669a2041cd393636dcc39ea02",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcca0",
+     "digest": "847cb4368c561d4544ad502aec03c0b6844d5375f9b309992f0ee227f55581ea",
+     "raw": false
+    },
+    {
+     "rva": "0x6720",
+     "digest": "00dd7c76582cc6e332b98a7f860d73d1f28467b412f58d61bd3f9d05701d1511",
+     "raw": false
+    }
+   ],
+   "domain": "Queued horizontal parameter only. 90 valid indices, all occupancy branches. No playback or audio output."
+  }
+ }
+}

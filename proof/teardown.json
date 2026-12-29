@@ -1,0 +1,3593 @@
+{
+ "module": "teardown",
+ "report": "teardown-1",
+ "ordinary": "portable-teardown",
+ "source_sha256": "498a946d5d79da7cc3228f1378654180d49bd8950be226328320791226134c8a",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 14816,
+  "length": 220,
+  "symbol": 812,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 15008,
+  "length": 222,
+  "symbol": 821,
+  "wrong_pdb": 1
+ },
+ "test": "teardown_suite",
+ "observed": {
+  "cases": 151872,
+  "invocations": 455616,
+  "failures": 0,
+  "roots": 59
+ },
+ "entries": {
+  "0x402860": {
+   "body": 96,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "816f9ff8db3398010e1ae621e6df9e24804c1ecf16a346178da7737cbba47a5c",
+   "body_sha256": "2d55dbfa148a3cf060d99892a64d0f334509f3d12457a0dfcda1a5589469a669",
+   "symbol": "?f_402860@@YGXPAUDisposable@@@Z",
+   "pdb_length": 97,
+   "fields": [
+    [
+     20,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     25,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     38,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     50,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     60,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     75,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     83,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     92,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x2b60",
+     "digest": "6a9164fa18a50ef7a8728ff444e3071cf6b25039110abcf490b1ddcb67c61b33",
+     "raw": false
+    },
+    {
+     "rva": "0x2eb0",
+     "digest": "ce52d41b75885a3ccdccced0a21c53a6f8a7c0f608c3e5f67322cbf29c40fecb",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2b60",
+     "digest": "81555493250f1551a3da51489c03fb383dac49293e84b106c8e2848def397279",
+     "raw": false
+    },
+    {
+     "rva": "0x20f0",
+     "digest": "5e5215017bf0ba5eb9b486ad371b3090b996e4472bcc59c3459bd0db060f2bf8",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x4078c0": {
+   "body": 87,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "21904f151e8a4dc5b0fc6bb31c2130b898d1a3e28eaf05229fff5a10b26b3b97",
+   "body_sha256": "95ce894254c4bbd73c70f05fa068e0912b2b4726a34baf0e84a246b8e51da7fe",
+   "symbol": "?f_4078c0@@YGXPAX@Z",
+   "pdb_length": 88,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     15,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     28,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     42,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     52,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     74,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     83,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x2bd0",
+     "digest": "a0ba89c76b34a74dec7be0c9a67574452b99066f49b8f815311e8fa4aaa96a62",
+     "raw": false
+    },
+    {
+     "rva": "0x2f20",
+     "digest": "db1d6ef5898bb438db876c0afa88a9719938279ba02b3026f0205d1b18d771c5",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2bd0",
+     "digest": "e182e23df43645765f3e3fee3cf5bb0c5245628454e87978113e9b97d3a6bbba",
+     "raw": false
+    },
+    {
+     "rva": "0x2fe0",
+     "digest": "a53bf376fa87673db536d3df7eeb49ee45bac2fc119b550f6892e3b3de2c4544",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x4133d0": {
+   "body": 310,
+   "span": 320,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "ea09ec3136bde97c86fda0d112ff002655f4a269e3dd2bc8e4a93ef02ea0d818",
+   "body_sha256": "343e7295643b98dbc4fa43a628f255dc3a4af796188810988cd9e5487c34db17",
+   "symbol": "?f_4133d0@@YIXPAUDrain@@@Z",
+   "pdb_length": 311,
+   "fields": [
+    [
+     170,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     175,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     188,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     200,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     205,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     210,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     290,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     299,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     306,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x2cb0",
+     "digest": "cd038a927eaaf3885ce148bb424e398c802e103e0b131a70e0a256672eace3cf",
+     "raw": false
+    },
+    {
+     "rva": "0x3000",
+     "digest": "fed7e8ee9a56596ea8059a81581b2f9c00596071c37e8e9896304098deea8984",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2cb0",
+     "digest": "08ba753e599ceff0f0ad7e4221411e0826253e04b3dd26df5216ba53a686e767",
+     "raw": false
+    },
+    {
+     "rva": "0x1fb0",
+     "digest": "1eb6390d75645ec6c324704f2e50e9dbc744c3231db7163634a2f60e23b18d1e",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x4b9fa0": {
+   "body": 96,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "4af8c202c871ee6f0635ab8cd23e2c90f172eea6eb7ec892e5be53fa2f2031b1",
+   "body_sha256": "d81bb153f4c4d5debc18da29caf8025a5dacbc60a52d2f863fdba92b6127b1ef",
+   "symbol": "?f_4b9fa0@@YAHPAUDisposable@@@Z",
+   "pdb_length": 97,
+   "fields": [
+    [
+     20,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     25,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     38,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     50,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     60,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     75,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     83,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     92,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x2eb0",
+     "digest": "db97c781404a5dd4e7c67aae01011b7fca5fb10e58424e818f26d9bf9e157dc7",
+     "raw": false
+    },
+    {
+     "rva": "0x3200",
+     "digest": "8489dc82e918a278daccad1cb1b4402c7cd290b7500b9ade1afb9e0952bb6813",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2eb0",
+     "digest": "63c49e33fd9d990c01f319c538519f771a0cc99442dbadb6c2d5b96dad1ad328",
+     "raw": false
+    },
+    {
+     "rva": "0x1f40",
+     "digest": "7942da91d31b61c91ab9614e6535389a91f3c127a8dc0cd46698e334a3bfc8e0",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x4ba010": {
+   "body": 563,
+   "span": 576,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "528c46d18b499f2c6a862e52dd127bf54ec815734196939325d7e0cc933f84b2",
+   "body_sha256": "2e38b5abcc1051f5219675a434c35cadf35730bbe49171a496ccaf368479984c",
+   "symbol": "?f_4ba010@@YAHPAUScreenEffect@@@Z",
+   "pdb_length": 563,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x5d19b4",
+     "_effect_stop",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     71,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     113,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     150,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     182,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     200,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     217,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     227,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     269,
+     "abs32",
+     "0x62c404",
+     "_graphics",
+     2244
+    ],
+    [
+     288,
+     "abs32",
+     "0x62eeb0",
+     "_text_scale",
+     0
+    ],
+    [
+     297,
+     "abs32",
+     "0x62c0ec",
+     "_graphics",
+     1452
+    ],
+    [
+     318,
+     "abs32",
+     "0x62eeb0",
+     "_text_scale",
+     0
+    ],
+    [
+     327,
+     "abs32",
+     "0x62c404",
+     "_graphics",
+     2244
+    ],
+    [
+     339,
+     "abs32",
+     "0x62c0ec",
+     "_graphics",
+     1452
+    ],
+    [
+     351,
+     "abs32",
+     "0x62c404",
+     "_graphics",
+     2244
+    ],
+    [
+     365,
+     "abs32",
+     "0x62c0ec",
+     "_graphics",
+     1452
+    ],
+    [
+     374,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     379,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     416,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     423,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     431,
+     "abs32",
+     "0x62eeb0",
+     "_text_scale",
+     0
+    ],
+    [
+     441,
+     "abs32",
+     "0x62c408",
+     "_graphics",
+     2248
+    ],
+    [
+     454,
+     "abs32",
+     "0x62c0f0",
+     "_graphics",
+     1456
+    ],
+    [
+     479,
+     "abs32",
+     "0x62c408",
+     "_graphics",
+     2248
+    ],
+    [
+     490,
+     "abs32",
+     "0x62eeb0",
+     "_text_scale",
+     0
+    ],
+    [
+     500,
+     "abs32",
+     "0x62c0f0",
+     "_graphics",
+     1456
+    ],
+    [
+     519,
+     "abs32",
+     "0x62c408",
+     "_graphics",
+     2248
+    ],
+    [
+     533,
+     "abs32",
+     "0x62c0f0",
+     "_graphics",
+     1456
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1dc0",
+     "digest": "960f0ad6ffdf5eff6521bcc11872cabca417e5ad5a8d571607a502198d4e9486",
+     "raw": false
+    },
+    {
+     "rva": "0x2110",
+     "digest": "3c80f5109feafe5a992f58155bb7fa084283b8d43c0f6f55c9bfd951cd3c5a2d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1dc0",
+     "digest": "d7928e0509ac36be52576b7a21c75a7ce6a5653c69c107665aea72e7d0a86039",
+     "raw": false
+    },
+    {
+     "rva": "0x2cd0",
+     "digest": "dd4914dbba68624ec2d997c7319e240d47a1895495cf595612837703eb85a4bb",
+     "raw": false
+    }
+   ],
+   "domain": "Finite inputs for two valid sides, plus explicit zero-duration edge cases. Positive stream range. Native lock and thread service simulated."
+  },
+  "0x4ba490": {
+   "body": 132,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "fd4a0ca43086a7f44f2586203ddb27ecc5adc718ba23253baaa31ed70a9dfdb7",
+   "body_sha256": "a7b498a1f4f305da6fe3ebc2abe419c98112b05d698e3bfca3679416f8b88f79",
+   "symbol": "?f_4ba490@@YAHPAUScreenEffect@@@Z",
+   "pdb_length": 132,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x62ce10",
+     "_field_bounds",
+     8
+    ],
+    [
+     13,
+     "abs32",
+     "0x62ce14",
+     "_field_bounds",
+     12
+    ],
+    [
+     72,
+     "abs32",
+     "0x62ce08",
+     "_field_bounds",
+     0
+    ],
+    [
+     87,
+     "abs32",
+     "0x62ce0c",
+     "_field_bounds",
+     4
+    ],
+    [
+     119,
+     "rel32",
+     "0x4ba8f0",
+     "?f_4ba8f0@@YIXPBURectF@@I@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x2250",
+     "digest": "79936762f732c00abfa124116eb1a8a5c2320d70682f93c903fa1b3c936dca96",
+     "raw": false
+    },
+    {
+     "rva": "0x25a0",
+     "digest": "68fd4c717a7d2f6f9a0e3670b3f698b2ae6f7c616d518fafb4104b3fdc0b8574",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2250",
+     "digest": "79936762f732c00abfa124116eb1a8a5c2320d70682f93c903fa1b3c936dca96",
+     "raw": false
+    },
+    {
+     "rva": "0x2c40",
+     "digest": "f53df485f094a123a479f7689cd619461196bb53ded654716bd799ecf74e5d85",
+     "raw": false
+    }
+   ],
+   "domain": "Numeric viewport state, vertices, cache and device arguments. No native device, rasterization or full scheduler."
+  },
+  "0x4ba520": {
+   "body": 207,
+   "span": 208,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "264054c182ea9787c6ae696d7f7a31ac29f564c80f8976edd4f3772c72e97542",
+   "body_sha256": "06a152022f08a19e5378beff7ab6d8fd6621dde4cf118ee41d409dc8734af6ba",
+   "symbol": "?f_4ba520@@YAHPAUScreenEffect@@@Z",
+   "pdb_length": 207,
+   "fields": [
+    [
+     5,
+     "abs32",
+     "0x5d19b4",
+     "_effect_stop",
+     0
+    ],
+    [
+     50,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     97,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     187,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x22e0",
+     "digest": "23b410a88f6cc6cbd82c2413fc6c9cfa6b23fa479b23bcb4ff49a5830c86ad4e",
+     "raw": false
+    },
+    {
+     "rva": "0x2630",
+     "digest": "13e949aee9dd4c9534d49ff3639f6fe6b1d1f1facd98059637bc8bc1cdfeae25",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x22e0",
+     "digest": "70575c43acb12fe6a84c8a65b2046cbab7c3f081675dcb30ee601d298cf62cac",
+     "raw": false
+    },
+    {
+     "rva": "0x1c40",
+     "digest": "43ddee44d86b949e7664fdf2e03f6197bb236e7525b9820127b4730cd5814d9d",
+     "raw": false
+    }
+   ]
+  },
+  "0x4ba5f0": {
+   "body": 124,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "26a7b12d53bcaee3c82a43ce12be5d5645a37b5a1e97b72399cdca2ebadeb689",
+   "body_sha256": "adcf17c09aeb3eb4a2fb6e26695590afbcd80d82510e3046d01ab0a4563feac8",
+   "symbol": "?f_4ba5f0@@YAHPAUScreenEffect@@@Z",
+   "pdb_length": 124,
+   "fields": [
+    [
+     26,
+     "abs32",
+     "0x5aa418",
+     "__real@43a40000",
+     0
+    ],
+    [
+     34,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     51,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     72,
+     "abs32",
+     "0x5aa440",
+     "__real@43e00000",
+     0
+    ],
+    [
+     80,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     111,
+     "rel32",
+     "0x4ba8f0",
+     "?f_4ba8f0@@YIXPBURectF@@I@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x23b0",
+     "digest": "87d476453ea194d113f4b5f5135214d0c4709c4146e0d89a3456d3bd7ef3aacb",
+     "raw": false
+    },
+    {
+     "rva": "0x2700",
+     "digest": "1be68e310ef5f3e95e8443db61fa4fc55431aeb73f7c405058dce8aeaa00bc56",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x23b0",
+     "digest": "dcc03a021a657c1005a6ae7bbdb924ddc4693d02b5516a91f03cad41b6e5c303",
+     "raw": false
+    },
+    {
+     "rva": "0x2bc0",
+     "digest": "82c8b74a257f5ce78d8eee64a116cba8b0d652cb9fc1037be529f8adb9c01bc9",
+     "raw": false
+    }
+   ],
+   "domain": "Numeric viewport state, vertices, cache and device arguments. No native device, rasterization or full scheduler."
+  },
+  "0x4ba670": {
+   "body": 81,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "81b2e83383dd421fac00fb97bcc8ef642009c74fa249e1e949763003aca585cc",
+   "body_sha256": "ae77395770075a2b783d65b62f8c19f62c8b66008820f366eb5f5444c8e33313",
+   "symbol": "?f_4ba670@@YAHPAUScreenEffect@@@Z",
+   "pdb_length": 81,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x62ee90",
+     "_viewport_size",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x62ee94",
+     "_viewport_size",
+     4
+    ],
+    [
+     68,
+     "rel32",
+     "0x4ba8f0",
+     "?f_4ba8f0@@YIXPBURectF@@I@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x2430",
+     "digest": "2a6790895ddfe7b579406580575505a5559014a9fc2f32f389f92d3f9bf8c20d",
+     "raw": false
+    },
+    {
+     "rva": "0x2780",
+     "digest": "7249e6c356da549d257ef4961f86189150f209dc2d4d97702b38d8e99c9779b0",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2430",
+     "digest": "2a6790895ddfe7b579406580575505a5559014a9fc2f32f389f92d3f9bf8c20d",
+     "raw": false
+    },
+    {
+     "rva": "0x1be0",
+     "digest": "305e31671f4b89f72ebf963aacb700e7cc50398d79ce9418e47236a99760b093",
+     "raw": false
+    }
+   ],
+   "domain": "Numeric viewport state, vertices, cache and device arguments. No native device, rasterization or full scheduler."
+  },
+  "0x4ba6d0": {
+   "body": 44,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "fe4807b0cddf11ec8468019348fb85ea57370ccd1778b1eb8d9f95e22b376e5e",
+   "body_sha256": "f5a620b7766fdd2ba6264301c632d7217a1ea621f96f8e2472eb2449673c865d",
+   "symbol": "?f_4ba6d0@@YAHPAUScreenEffect@@@Z",
+   "pdb_length": 44,
+   "fields": [
+    [
+     33,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x2490",
+     "digest": "5f976435c23e250c739c5dbbebd0cc6e9a6522a6a6e3984d72570b5859bd4253",
+     "raw": false
+    },
+    {
+     "rva": "0x27e0",
+     "digest": "5f976435c23e250c739c5dbbebd0cc6e9a6522a6a6e3984d72570b5859bd4253",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2490",
+     "digest": "5f976435c23e250c739c5dbbebd0cc6e9a6522a6a6e3984d72570b5859bd4253",
+     "raw": false
+    },
+    {
+     "rva": "0x2b90",
+     "digest": "36c63de58120d2acca20c350919553368c5a11a1d245c7410639cf8d4e8c4ad9",
+     "raw": false
+    }
+   ]
+  },
+  "0x4ba700": {
+   "body": 135,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "d9b37adba2a8bc5740dcdbe93c5662f55d2bbbd3aa10fd598800e08152432df6",
+   "body_sha256": "65cca8423db8cfbef969bb905a16e82363a67a2670391bef721857a2a845a094",
+   "symbol": "?f_4ba700@@YAHPAUScreenEffect@@@Z",
+   "pdb_length": 135,
+   "fields": [
+    [
+     33,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     60,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     91,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     99,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     117,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x24c0",
+     "digest": "76c77a42332e0044b35059682e458da3293ac4275c14b53d14e1bfc350b613dd",
+     "raw": false
+    },
+    {
+     "rva": "0x2810",
+     "digest": "9df58d7057478cc5b6d7377092afab985722f11e57b2fc7bd92ec889ba8b80d7",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x24c0",
+     "digest": "03ddd4c94cff474aca82620827bc0298a4e5c98e7b1a1ceeaaacbc8f25e7b13f",
+     "raw": false
+    },
+    {
+     "rva": "0x1b50",
+     "digest": "942a53369beec3c6ef4bf53f4bd111dd1b2060eaccb37dfe0a01e5901b5e566e",
+     "raw": false
+    }
+   ]
+  },
+  "0x4ba790": {
+   "body": 81,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "1207ed7900458022cd13a1dc0f04eeb9be6efbf3bb729f1d86c1633f5e76ac0c",
+   "body_sha256": "060671368c67aa978e7245e87c137a3edad1afdc6dfa3d202d10b209b925e9a8",
+   "symbol": "?f_4ba790@@YAHPAUScreenEffect@@@Z",
+   "pdb_length": 81,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x62ee90",
+     "_viewport_size",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x62ee94",
+     "_viewport_size",
+     4
+    ],
+    [
+     68,
+     "rel32",
+     "0x4ba8f0",
+     "?f_4ba8f0@@YIXPBURectF@@I@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x2550",
+     "digest": "be59812396199c574da6a95d2fbc53667b0a56c9c49d089cba6ee48796529616",
+     "raw": false
+    },
+    {
+     "rva": "0x28a0",
+     "digest": "5bd472fa96345c90141ecc7bc624e48f3d0c24021722c5eb131cfba15d4262c2",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2550",
+     "digest": "be59812396199c574da6a95d2fbc53667b0a56c9c49d089cba6ee48796529616",
+     "raw": false
+    },
+    {
+     "rva": "0x2b30",
+     "digest": "f2972127d0adda5653b3199bcbfdb5b8a7b7a5b3f370046f06236cca3c7ce83f",
+     "raw": false
+    }
+   ],
+   "domain": "Numeric viewport state, vertices, cache and device arguments. No native device, rasterization or full scheduler."
+  },
+  "0x4ba7f0": {
+   "body": 136,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "23993e2a620e7583be94e458d461d390242a1ac0e2527edc666e603737679516",
+   "body_sha256": "4163cabcaf7de8b3745ae711b621f579f9ae0c22ae72049af22b8c5db88d4e55",
+   "symbol": "?f_4ba7f0@@YAHPAUScreenEffect@@@Z",
+   "pdb_length": 136,
+   "fields": [
+    [
+     5,
+     "abs32",
+     "0x5d19b4",
+     "_effect_stop",
+     0
+    ],
+    [
+     36,
+     "abs32",
+     "0x5aa3f4",
+     "__real@437f0000",
+     0
+    ],
+    [
+     87,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     118,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x25b0",
+     "digest": "f350876230e191436b7686bd058c151c8c2d24139a53cb6bdabfff3512e12001",
+     "raw": false
+    },
+    {
+     "rva": "0x2900",
+     "digest": "de3b12571c928f6b1d9e5523aff056dd83e49178d556c83d5b3e09ffc99dc544",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x25b0",
+     "digest": "79e7cc82f401636db0f26a838bcd0d78834cc84bf4a909438f7c007513c8584a",
+     "raw": false
+    },
+    {
+     "rva": "0x1ac0",
+     "digest": "6e0b47cc10619028598239ed194d9aba3f0600e360cc5770b6b548dfc57f1cc9",
+     "raw": false
+    }
+   ]
+  },
+  "0x4ba880": {
+   "body": 104,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "9eddb5143fb09ead4bd9936734a6f25a6af8e7cc7439974a2091a8014fdecde7",
+   "body_sha256": "164cddb08f3f452d6a2fa8da8ded92934d2633f6ed720b104afedceb792f93e0",
+   "symbol": "?f_4ba880@@YAHPAUScreenEffect@@@Z",
+   "pdb_length": 104,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x62ee90",
+     "_viewport_size",
+     0
+    ],
+    [
+     16,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     46,
+     "abs32",
+     "0x62ee94",
+     "_viewport_size",
+     4
+    ],
+    [
+     59,
+     "rel32",
+     "0x4ca360",
+     "?f_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     66,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     71,
+     "rel32",
+     "0x401ae0",
+     "?f_401ae0@Graphics@@QAEXH@Z",
+     0
+    ],
+    [
+     91,
+     "rel32",
+     "0x4ba8f0",
+     "?f_4ba8f0@@YIXPBURectF@@I@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x2640",
+     "digest": "81c404fb1b82d7aec5fe216be0477cd5d4a4be700385cd85dc92423fb27597ac",
+     "raw": false
+    },
+    {
+     "rva": "0x2990",
+     "digest": "a85c9d9cfab676148a57d71388cf63df0a9e73ef02f1ee776ab06a2d7e2d5076",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2640",
+     "digest": "81c404fb1b82d7aec5fe216be0477cd5d4a4be700385cd85dc92423fb27597ac",
+     "raw": false
+    },
+    {
+     "rva": "0x2ac0",
+     "digest": "3fccdb49dfede24d7f4001814930bf806fbae71b041cc95dd8a186fd1d7621f7",
+     "raw": false
+    }
+   ],
+   "domain": "Numeric viewport state, vertices, cache and device arguments. No native device, rasterization or full scheduler."
+  },
+  "0x4ba8f0": {
+   "body": 624,
+   "span": 624,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "d84764bd77c53f22cc7a16b7f744d316e1c14153097d09f182613f8507c8134e",
+   "body_sha256": "d84764bd77c53f22cc7a16b7f744d316e1c14153097d09f182613f8507c8134e",
+   "symbol": "?f_4ba8f0@@YIXPBURectF@@I@Z",
+   "pdb_length": 624,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     25,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     30,
+     "rel32",
+     "0x4ca360",
+     "?f_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     167,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     316,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     375,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     394,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     412,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     430,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     448,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     464,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     488,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     537,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     551,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     570,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     589,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     616,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x2720",
+     "digest": "9b590464dec6a8404d537f73fd7c7dee74d200487c53c07735aebb3ee774c2a2",
+     "raw": false
+    },
+    {
+     "rva": "0x2a70",
+     "digest": "65fbc73e1bf24289b899c048865baad84d95638b1265c07b02cfa29b9020ab8e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2720",
+     "digest": "b7756293383225f63cc3c5de528ff3ce959275a51b5759f19a9a87841bbfd191",
+     "raw": false
+    },
+    {
+     "rva": "0x1850",
+     "digest": "f73d8d1b0e0989cd79fb8bf56fe284e112431680af7ef1d36c6e1901f80b3961",
+     "raw": false
+    }
+   ],
+   "domain": "Numeric viewport state, vertices, cache and device arguments. No native device, rasterization or full scheduler."
+  },
+  "0x4bab60": {
+   "body": 100,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "85d11505ba22db6190ab6f5a72305b7875627f550f449d44385eeecef2c19e68",
+   "body_sha256": "886a43c0f246634e8d81d529504402dba9352c9792e8465c6d7f63a9b1103dcb",
+   "symbol": "?f_4bab60@@YAHPAUScreenEffect@@@Z",
+   "pdb_length": 100,
+   "fields": [
+    [
+     5,
+     "abs32",
+     "0x5d19b4",
+     "_effect_stop",
+     0
+    ],
+    [
+     26,
+     "abs32",
+     "0x5aa3f4",
+     "__real@437f0000",
+     0
+    ],
+    [
+     82,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x29c0",
+     "digest": "426730ff07ced9aa69dece3cc637abb4b19b518e314447012c4687eda3359de5",
+     "raw": false
+    },
+    {
+     "rva": "0x2d10",
+     "digest": "85cfbce1443838632bac943a67ad46d2a3f5a329ca26d38ffcb0e4a2b1ed6ea0",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x29c0",
+     "digest": "191816d8e5528ff9a7914918ae433a38f4153fc9ecdfd4d6841b26e6d82e3bec",
+     "raw": false
+    },
+    {
+     "rva": "0x2a50",
+     "digest": "99dff26141d0b05d13739d6017717390da94d4d796b9c03c2c6e982913542a18",
+     "raw": false
+    }
+   ]
+  },
+  "0x4dd9e0": {
+   "body": 114,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "84a0ef837feb7bb6ebc22f07f497717877be500ce2132485fdba358b0669fc3c",
+   "body_sha256": "f4f88369d36812002a18a12584350eaa84d22a57d00ebca9ad356c101685cc8f",
+   "symbol": "?f_4dd9e0@@YIXH@Z",
+   "pdb_length": 115,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5d1a80",
+     "_drop_sides",
+     32
+    ],
+    [
+     29,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     34,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     59,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     64,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     69,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     80,
+     "abs32",
+     "0x5d1a80",
+     "_drop_sides",
+     32
+    ],
+    [
+     93,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     101,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     110,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x33c0",
+     "digest": "9d04d340b8de6334c4488d7873c2c83ab0a46ef1d4cece7cf9f52076c449f967",
+     "raw": false
+    },
+    {
+     "rva": "0x3700",
+     "digest": "abb01168a2115dc1a4c6a282e5f704be6f58ca9af489c59ca66bb943c3c18c31",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x33c0",
+     "digest": "ad25255b04a43e6b74afa39c8e8c186e176c11a73ac5221250652baadcbdeab0",
+     "raw": false
+    },
+    {
+     "rva": "0x1770",
+     "digest": "249da1f3619212a0e372027de266ae894f04ceb636853a5e6edc20b736c4bfcd",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x4e54d0": {
+   "body": 87,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "485bb865f474d1302ac928dcc14cf87d7615bc17dc17c833c918d6dec9818db7",
+   "body_sha256": "da4a4e95a825290a6d98062b52ee106a83ccd92b36611556dfc030d128355811",
+   "symbol": "?f_4e54d0@@YIXPAUDisposable@@@Z",
+   "pdb_length": 88,
+   "fields": [
+    [
+     14,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     19,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     32,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     44,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     54,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     74,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     83,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x3000",
+     "digest": "6481340349966843bc9eab039eae5860e80fee5ea5ffd4716350b0c870cb753e",
+     "raw": false
+    },
+    {
+     "rva": "0x3340",
+     "digest": "d5434a5c0912af1d5770ba034e9d5cd03bfc3e3ed58fcb47219970a1298c5296",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3000",
+     "digest": "766ddc7e08862c5b50e909833e65bd06d64b75c1b3b2b7c6794fb271eef9ef63",
+     "raw": false
+    },
+    {
+     "rva": "0x1710",
+     "digest": "37b7a06b6ad66f0999caeda81ba375a9e121036d6496f7bd31a516e5e17d44f0",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x4ecba0": {
+   "body": 87,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "5dc7d95fd011635bf390214c0183d9664d555f924a32bc2317178e3e0eff1402",
+   "body_sha256": "eac0b3600b636f2757806f845c1d1b331b5cb4f788e6e85f264c542261640681",
+   "symbol": "?f_4ecba0@@YIXPAUDisposable@@@Z",
+   "pdb_length": 88,
+   "fields": [
+    [
+     14,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     19,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     32,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     44,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     54,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     74,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     83,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x3060",
+     "digest": "adf86098e22cf241ae90112eba5b84bef872f1cc63004f04a2b954d617108856",
+     "raw": false
+    },
+    {
+     "rva": "0x33a0",
+     "digest": "8d91d8aa09762b5e8e86ef916c456a677ade724e067a633cdc2aba01b4c66ddb",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3060",
+     "digest": "3cbffa928b8caa2f01d3014a410de8d5172db1a17441b7720a793adcc277d228",
+     "raw": false
+    },
+    {
+     "rva": "0x1440",
+     "digest": "9a52f80476ed11e549ff230c9b860c961eccc4d6e5bfe44c3a4058d2c87feb90",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x4eda10": {
+   "body": 114,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "ea1ccb4b861a16e7ba775683ac8219f07233e841ae6b66061a9d697e22805f26",
+   "body_sha256": "a848e86b8360252f5039b01729a2ae39b3042e8b717a6ab72639d989b4e4e221",
+   "symbol": "?f_4eda10@@YIXH@Z",
+   "pdb_length": 115,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5d1a7c",
+     "_drop_sides",
+     28
+    ],
+    [
+     29,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     34,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     59,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     64,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     69,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     80,
+     "abs32",
+     "0x5d1a7c",
+     "_drop_sides",
+     28
+    ],
+    [
+     93,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     101,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     110,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x3440",
+     "digest": "1094bfed6d4a5fada9690c0760b618daab3de647736508a7320ec3a8a438549c",
+     "raw": false
+    },
+    {
+     "rva": "0x3780",
+     "digest": "252fa87d4ecac3b922c0d50bc8eaca125ea6a1bd6a7df97231e2cd1d7a713f67",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3440",
+     "digest": "d05db050c793f35a93a6e03c17d73a0059f0ec0dc8a93d6779dbeffe9731ffb9",
+     "raw": false
+    },
+    {
+     "rva": "0x25f0",
+     "digest": "18f59ef051477027452f792a08bc8f536448a5240678f642eb4d4ffab592c00b",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x4f7160": {
+   "body": 114,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "ccdb9441a6bb63b8b8c8899862283b9ea8fbb1b88b927951058690fc32cef0a0",
+   "body_sha256": "e37ae9054f0904e9354c7ad49cc8e99a93a46aafd3eee9753d1bfb4539cda1e8",
+   "symbol": "?f_4f7160@@YIXH@Z",
+   "pdb_length": 115,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5d1a70",
+     "_drop_sides",
+     16
+    ],
+    [
+     29,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     34,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     59,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     64,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     69,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     80,
+     "abs32",
+     "0x5d1a70",
+     "_drop_sides",
+     16
+    ],
+    [
+     93,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     101,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     110,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x34c0",
+     "digest": "91fac3fa28b3d8b0e306a3822aa6c4293593de72247f065de49a74d53d36e9ab",
+     "raw": false
+    },
+    {
+     "rva": "0x3800",
+     "digest": "bb06592ca119f8ccb26c66f5c6d2e37a93fe70e7cf5220897ae3d912e94c2925",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x34c0",
+     "digest": "b048585e03bd37820212eadcf802f04d5e94d5ce4f7061406e8aa4c887a0a688",
+     "raw": false
+    },
+    {
+     "rva": "0x13c0",
+     "digest": "b12d28065ca1429b922f1993d3b44a9636647e04c67049b674c59e0323700bec",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x505e40": {
+   "body": 114,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "3f139df4af305c6af79de28ab064de42209f1129709f7d07fec902cd5277a18e",
+   "body_sha256": "356d7c0db9dd9871e967c6434475f37b520dbbb3eb5c0004dd0123edb83cda72",
+   "symbol": "?f_505e40@@YIXH@Z",
+   "pdb_length": 115,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5d1a88",
+     "_drop_sides",
+     40
+    ],
+    [
+     29,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     34,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     59,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     64,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     69,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     80,
+     "abs32",
+     "0x5d1a88",
+     "_drop_sides",
+     40
+    ],
+    [
+     93,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     101,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     110,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x3540",
+     "digest": "757d3b90d801c62c86bb16240c2426eafc62d7e94e9ac7008fef1e5796cae422",
+     "raw": false
+    },
+    {
+     "rva": "0x3880",
+     "digest": "76c54a6546a44fda03f9ae0962b43c7aef61c10f7573d68e844775174636a780",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3540",
+     "digest": "cb8431c3d36ceb17adf63cd11bb514f523d8c9ca31391e0fe66ea86a3d7bffcf",
+     "raw": false
+    },
+    {
+     "rva": "0x2570",
+     "digest": "e46104227e892b25548395521e4b9c3ffe21cd5148dacc5c83e9f541881826e5",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x507c40": {
+   "body": 93,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "a57bcd8e1304f11fb153a9e29aab62d837d7d8d57a44aede63c40df70a04f748",
+   "body_sha256": "e71644890dfb6da7db25e498bdb3d614d196f1793b52ecfb7820439177d9692d",
+   "symbol": "?f_507c40@@YAXXZ",
+   "pdb_length": 94,
+   "fields": [
+    [
+     3,
+     "abs32",
+     "0x5d1a40",
+     "_single_5d1a40",
+     0
+    ],
+    [
+     20,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     25,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     38,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     50,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     60,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     72,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     80,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     89,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x32a0",
+     "digest": "87542db19ac26d487e197bc5b68377e7084e72b3e8b9b24e86aa795633111fb0",
+     "raw": false
+    },
+    {
+     "rva": "0x35e0",
+     "digest": "0971a771979e672d7bfb3c0de5a71a12a90d14aef01ca3c08f7b1b8ab7bba270",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x32a0",
+     "digest": "b6585fa980b4e00ec79bc80ed2251d972a79a44d9d17d3b3cbb83bc81eeb5f84",
+     "raw": false
+    },
+    {
+     "rva": "0x1360",
+     "digest": "24b689545e42505e2771ec7747b8ed7f8cd350b62ab5657d32457f40a17a8fdf",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x50b440": {
+   "body": 114,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "4cf8a0a54e2f996988396947958c890f587d4eaec4e3e5a8312c67c1504c5364",
+   "body_sha256": "1943068f8937fcf0e930774646c17d3aa26d57dbdfc763bb18f393b146733bac",
+   "symbol": "?f_50b440@@YIXH@Z",
+   "pdb_length": 115,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5d1a68",
+     "_drop_sides",
+     8
+    ],
+    [
+     29,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     34,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     59,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     64,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     69,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     79,
+     "abs32",
+     "0x5d1a68",
+     "_drop_sides",
+     8
+    ],
+    [
+     93,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     101,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     110,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x35c0",
+     "digest": "fce891398dc9f04c198ee6afd4335e389d1e2b4c8cc756deb4f97e7057a00433",
+     "raw": false
+    },
+    {
+     "rva": "0x3900",
+     "digest": "a562e1c273e9f4ac12801a776bfc377ba39a26b15630823b080decb83856dfb4",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x35c0",
+     "digest": "6d05e9d9ee63f170ec53ecd7924f271cd01f1c6dc5d00431229bd8b67b94edb0",
+     "raw": false
+    },
+    {
+     "rva": "0x24f0",
+     "digest": "56edb340f65b16885a6e4cf0a7d75bc833c62be7e59e90142a2ff4b583dffe5c",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x516cf0": {
+   "body": 103,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e38ba8b38073f0842ab1d28bb0352a3c3039430e308c57bfc6d63751fe7b2083",
+   "body_sha256": "14c832ff3cae4da866d108173553393bfa2126e00f166710c70a3343af513ae9",
+   "symbol": "?f_516cf0@@YAXXZ",
+   "pdb_length": 104,
+   "fields": [
+    [
+     3,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     9,
+     "abs32",
+     "0x62eef0",
+     "_pause_display",
+     0
+    ],
+    [
+     30,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     35,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     48,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     60,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     65,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     70,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     82,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     90,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     99,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x2f20",
+     "digest": "70d3c742cfa2eaf66f57f9a4e7c830851417d57a39ad2ca9b4f467ff1d5ef23e",
+     "raw": false
+    },
+    {
+     "rva": "0x3270",
+     "digest": "e980d95e6bccba5f8588fe9ecb4bef55925e9fda1ef06921a23a0218735663f6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2f20",
+     "digest": "085caecf861205f008da5355350a205cca1afcfbdab85d89ce86682c5dcca9c6",
+     "raw": false
+    },
+    {
+     "rva": "0x12f0",
+     "digest": "acbba12322e145a044325eb04a08a3166ec555dc71de4ecddfb92ca32fff4f1b",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x51a6e0": {
+   "body": 87,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "25a525de6a82c58e5d70f5be20db2045a6c058df4397542c42c11cdc42971508",
+   "body_sha256": "76b69b8361d9a81792dd64eeacb26d3648684df180de13e86750478d09b4a880",
+   "symbol": "?f_51a6e0@@YIXPAUDisposable@@@Z",
+   "pdb_length": 88,
+   "fields": [
+    [
+     14,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     19,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     32,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     44,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     54,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     74,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     83,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x30c0",
+     "digest": "1972cf6068c1c493ec53747042d904bd774374d0dc7948495705269aa3d741af",
+     "raw": false
+    },
+    {
+     "rva": "0x3400",
+     "digest": "0a368a9bdbc586532714245b9b038c366fccd4032942574bf798fb3addb1ad51",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x30c0",
+     "digest": "b449185127f85a58946636640e82946bd19bc69e4787ad9258a21ea5346a4781",
+     "raw": false
+    },
+    {
+     "rva": "0x2490",
+     "digest": "62a8baed7c38c1c3fab98e72364c64018fe92ca808a45dc670fee69cd6396cff",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x51e090": {
+   "body": 93,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "975bda71543fd23517342cd161aa0fd5919ad38433346b0c5d1b44c285956529",
+   "body_sha256": "eaf278d3a0a23567f3699d2a13f131229a96abd3608d750309f32e9f958fcbdb",
+   "symbol": "?f_51e090@@YAXXZ",
+   "pdb_length": 94,
+   "fields": [
+    [
+     3,
+     "abs32",
+     "0x5d1bdc",
+     "_single_5d1bdc",
+     0
+    ],
+    [
+     20,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     25,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     38,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     50,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     60,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     72,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     80,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     89,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x3300",
+     "digest": "fd0d168ee902f3fbcc443b6646fd82dd31423fef1956ab3db42a3746105706d8",
+     "raw": false
+    },
+    {
+     "rva": "0x3640",
+     "digest": "a5ff8140c56b004f713f1898c1ac4052a31931031c0bd8fa30810b23a492c15a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3300",
+     "digest": "f4b927ce9dcf59abbf0af76d2e0a915032defb4ad8bac9a29a1c6945fd040bd9",
+     "raw": false
+    },
+    {
+     "rva": "0x1290",
+     "digest": "6b4c1369aceb14ba5b40a376a1bdea610e3b30328fe28bd5834192ddc48cdcb1",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x51fd30": {
+   "body": 114,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "84e252f493ebbeb0bf31bfbc4ce8c38942edd6ef8c4b3faf8a8c0ea7c8cdb171",
+   "body_sha256": "84c8f07bbfeab2cfb6aeab205406b838ca1d55058c10428931fb7f1731b2a5e8",
+   "symbol": "?f_51fd30@@YIXH@Z",
+   "pdb_length": 115,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5d1a90",
+     "_drop_sides",
+     48
+    ],
+    [
+     29,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     34,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     59,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     64,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     69,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     79,
+     "abs32",
+     "0x5d1a90",
+     "_drop_sides",
+     48
+    ],
+    [
+     93,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     101,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     110,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x3640",
+     "digest": "6c54c506b250e60a242f96ca9d6176d3c41ac527df86293fd2a4674ba75a5fec",
+     "raw": false
+    },
+    {
+     "rva": "0x3980",
+     "digest": "842af97b198c66fa57e8ea093592ce012320ae90301f6b2273018137719089cc",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3640",
+     "digest": "4e421c12810e7becc932fe33a5838866f96bbdd2cb013470ffa46480a61713fb",
+     "raw": false
+    },
+    {
+     "rva": "0x2410",
+     "digest": "5178a46c6bb32b9f714231365ddfee054313ccf9cfcc51b4d50ea81448543704",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x521af0": {
+   "body": 114,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "be267ee64f1352939f7d75d1dbf2efdea96e0e3027994e8d731fea851a1799a0",
+   "body_sha256": "954e7a47b298157e8a367eab1a1175baeaefb51c9ee06274702f858db88e24f6",
+   "symbol": "?f_521af0@@YIXH@Z",
+   "pdb_length": 115,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5d1a6c",
+     "_drop_sides",
+     12
+    ],
+    [
+     29,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     34,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     59,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     64,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     69,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     80,
+     "abs32",
+     "0x5d1a6c",
+     "_drop_sides",
+     12
+    ],
+    [
+     93,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     101,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     110,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x36c0",
+     "digest": "0fdad02f7b8f96464c6ca2f066acc3174ef7f16b6d1b32690a9ae3632962d28c",
+     "raw": false
+    },
+    {
+     "rva": "0x3a00",
+     "digest": "e5ac5563aedec6c300ae1dcf7dc0ac5329f1f2345d567abb8bca1484d085886f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x36c0",
+     "digest": "38ee2dccc33d50c9918526a82e7d4c1290bbbb9dc64c0ef0c93d97b5d2376997",
+     "raw": false
+    },
+    {
+     "rva": "0x1210",
+     "digest": "40eb3304004c07d557995032a625ceaae2e82d70273f81aca9bb1c80cca1f78b",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x523840": {
+   "body": 87,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "4ae030a126fa74c0fd8aa851aef4bfbf9e8acf7023d0fd66daf38a4551eac531",
+   "body_sha256": "05b8b0db9e44719d7d3d7f71fb739124c1f8ceb58174cccf025e9c4a12db6aee",
+   "symbol": "?f_523840@@YIXPAUDisposable@@@Z",
+   "pdb_length": 88,
+   "fields": [
+    [
+     14,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     19,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     32,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     44,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     54,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     74,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     83,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x3120",
+     "digest": "b3407d3ba2f85c6f2e8ed742e7a36356a3021a3e0f2d963c17b5d9eb5e466c08",
+     "raw": false
+    },
+    {
+     "rva": "0x3460",
+     "digest": "f0aaf92bf44e75d7be6df48bddc3716c426e069875af920e1a83bc710cb7032e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3120",
+     "digest": "fbd39cdc7a1575b52ffa5f4259c5170528c9a8b88fd228506f42c39282eca626",
+     "raw": false
+    },
+    {
+     "rva": "0x23b0",
+     "digest": "1f094f426144315efc16a96e3f6aac34b11a9d3c03a5723e76d5e6bf14a57412",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x5376f0": {
+   "body": 87,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "4466b0aa5e20f5cf9bb057b08d02d559c463b275e4aea5ba955002136aefc693",
+   "body_sha256": "53ede85ae05f6ef26e9d0eb932ca8796ef75a158c962647537c9f176ca466355",
+   "symbol": "?f_5376f0@@YIXPAUDisposable@@@Z",
+   "pdb_length": 88,
+   "fields": [
+    [
+     14,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     19,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     32,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     44,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     54,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     74,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     83,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x3180",
+     "digest": "5571cf148c166e6e0572ded9f016c4157e10fdfe8dc66716663230fe4f447fb4",
+     "raw": false
+    },
+    {
+     "rva": "0x34c0",
+     "digest": "e85d35d7454a2a9e0ede6f7e3e49088bdae8f57e5c6a8162180efee08a54249b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3180",
+     "digest": "37ef68b57be4b511880adbf57b8b337d5d300f596968fdce353e064ad0c29fad",
+     "raw": false
+    },
+    {
+     "rva": "0x10c0",
+     "digest": "a3764b3cb07304075ec1610995c1d3bb2c2f71595c615f4b64377a30bc14a9bc",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x5535e0": {
+   "body": 114,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "0c7c7785c4fcef06b74a0f3fc17b8bbd1984ec1fa9253c688a552052484add4f",
+   "body_sha256": "1ee9bb7d771dbc9357baaf3749e775e74915681c306c5c1a513f380aa8ee80a6",
+   "symbol": "?f_5535e0@@YIXH@Z",
+   "pdb_length": 115,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5d1a84",
+     "_drop_sides",
+     36
+    ],
+    [
+     29,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     34,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     59,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     64,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     69,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     80,
+     "abs32",
+     "0x5d1a84",
+     "_drop_sides",
+     36
+    ],
+    [
+     93,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     101,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     110,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x3740",
+     "digest": "894978d0fde6ae0992428b97e2a3a47944221dbb79aad5455b53619c49ff17ad",
+     "raw": false
+    },
+    {
+     "rva": "0x3a80",
+     "digest": "af5ad619bc51d15867dc6c05757e4914864fa08bd2a11a98982abfd9b9cb9384",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3740",
+     "digest": "0812d1af3516c7ed3bb2eab402cb170e94d13515dca084c46b6e1369cc9d83e9",
+     "raw": false
+    },
+    {
+     "rva": "0x2280",
+     "digest": "3c2ad7951425ee597eba84c02a1d124ea82b041f952318ac846cedf89881487f",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x553e60": {
+   "body": 87,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f4f38175c230ce6b1c565ffba0a982eab3d8d94d916767cd248288a4745d9fb1",
+   "body_sha256": "058d44ed4872950d172b67ff1aa9391170143a4be3cfe4145181990ef8707b9b",
+   "symbol": "?f_553e60@@YIXPAUDisposable@@@Z",
+   "pdb_length": 88,
+   "fields": [
+    [
+     14,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     19,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     32,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     44,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     54,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     74,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     83,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x31e0",
+     "digest": "306ccef5b2a1a83de801f1fe99c832ee937610415195c3f4956ccaedd0d38b62",
+     "raw": false
+    },
+    {
+     "rva": "0x3520",
+     "digest": "52ca0c160382c2e4ecc78299435fc288cbc08ce4e27ae756d26c8bfa36104771",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x31e0",
+     "digest": "bd59b528bd817fe1d71fab8fbb6febc1587d0e5b9cc931d271dd7a580a3d683e",
+     "raw": false
+    },
+    {
+     "rva": "0x1060",
+     "digest": "1ac9446bf8ce8219ede2e8f5c9ae1dde0a28f176d80758a1fdf2ae12bac0fc68",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x55bc40": {
+   "body": 93,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e488c8c16171339b1cdb438d4aefebe21c9b0768362b44380bb4c0c261ed16fc",
+   "body_sha256": "d7fb94ea985aca3715d396feda9bc4a3c4ce03985dd87d1407d6f43e485b4685",
+   "symbol": "?f_55bc40@@YAXXZ",
+   "pdb_length": 94,
+   "fields": [
+    [
+     3,
+     "abs32",
+     "0x5d1c18",
+     "_single_5d1c18",
+     0
+    ],
+    [
+     20,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     25,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     38,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     50,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     60,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     72,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     80,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     89,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x3360",
+     "digest": "0346756ad5a46aa46debba0208f94ee25d7014aa3b8573b0d0f1c4bf081769f9",
+     "raw": false
+    },
+    {
+     "rva": "0x36a0",
+     "digest": "21cb82b0898c0847447d76ab8a454c93a67afb0e51c2477b9d9833c0e2c70f1e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3360",
+     "digest": "a4ed63d0b94d27b8dc381fc3de1c5661a764082b2c135a379bf5415cd0caa2ae",
+     "raw": false
+    },
+    {
+     "rva": "0x2220",
+     "digest": "bc44b6d43be10197c90fe81c88840343b1352afeed94151edd2516a475648574",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  },
+  "0x55c150": {
+   "body": 87,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "d4c5d6ccc2d3d5eb5b09e45298960ddf8926dff45ff0d9fd0658344117ccd024",
+   "body_sha256": "e8a05469308c7c137f42ff271a60e2778858014c48282d4f9fc5602db61c26ef",
+   "symbol": "?f_55c150@@YIXPAUDisposable@@@Z",
+   "pdb_length": 88,
+   "fields": [
+    [
+     14,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     19,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     32,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     44,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     54,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     74,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     83,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x3240",
+     "digest": "50e9fcfdda8212f6230c4898b612bcc4366248fe42a0d5524ceebcb66b4ea611",
+     "raw": false
+    },
+    {
+     "rva": "0x3580",
+     "digest": "dbeff3ca29509dec57c984073b8980745414995d056a100ee8730248c2d5aa8f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3240",
+     "digest": "94fd612c27852e70b6d4d1cb6a54f04e043d81dae14c6442decb4b4cca9ee69c",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "c21ac1a5b6e5f281e952eba2c9c287461fd7aa44990bc6de6e649b26dd001a80",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual close endpoint if present, reference heap and OS synchronization modeled. Candidate checks private ownership. Untested concurrent mutation."
+  }
+ }
+}

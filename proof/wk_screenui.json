@@ -1,0 +1,569 @@
+{
+ "module": "wk_screenui",
+ "report": "wk_screenui-1",
+ "ordinary": "portable-wk_screenui",
+ "source_sha256": "0751d59e975995bf809749407b5dd8ccd62d457c5de72bc49c9f83ab74d8d07e",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 19744,
+  "length": 328,
+  "symbol": 1052,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 19744,
+  "length": 328,
+  "symbol": 1052,
+  "wrong_pdb": 1
+ },
+ "test": "wk_screenui_suite",
+ "observed": {
+  "cases": 194880,
+  "invocations": 584640,
+  "failures": 0,
+  "roots": 90
+ },
+ "entries": {
+  "0x4ea560": {
+   "body": 374,
+   "span": 384,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e2b0c20bf0296f8841af1a0aad6d28fc9e06732e6a5c54c35ea9ca483b9157c6",
+   "body_sha256": "672251c2d2fad78b32278b1bc90bee238d7a33cf14ef044c513b8606b5ce4750",
+   "symbol": "?f_4ea560@@YAXXZ",
+   "pdb_length": 374,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x576e3d",
+     "__ehhandler$?f_4ea560@@YAXXZ",
+     0
+    ],
+    [
+     22,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1a38",
+     "_primary_screen_side",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     75,
+     "rel32",
+     "0x402480",
+     "?f_402480@ScreenEffect@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     89,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     102,
+     "abs32",
+     "0x4ba7f0",
+     "?f_4ba7f0@@YAHPAUScreenEffect@@@Z",
+     0
+    ],
+    [
+     114,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     131,
+     "rel32",
+     "0x4d5c70",
+     "?insert_update@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     136,
+     "abs32",
+     "0x4ba790",
+     "?f_4ba790@@YAHPAUScreenEffect@@@Z",
+     0
+    ],
+    [
+     144,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     161,
+     "rel32",
+     "0x4d5bb0",
+     "?insert_draw@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     174,
+     "abs32",
+     "0x4b9fa0",
+     "?f_4b9fa0@@YAHPAUDisposable@@@Z",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x4bf0",
+     "digest": "076dc78de40eabe4612d5f6f34894dcdf31ec9de6a404ff07051c77c0165cf89",
+     "raw": false
+    },
+    {
+     "rva": "0x4f40",
+     "digest": "0b8c1929efda077b6c113e247545cf1676b6499b6f93e2f1a97a78fab9e64ebb",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4bf0",
+     "digest": "9ae5e11914472dfe98c7acb17bccaaa11cba186d75500c723e2df3abd78b9590",
+     "raw": false
+    },
+    {
+     "rva": "0x1780",
+     "digest": "1a3c68d42e390a59d1ba26f765042c3f426c27d4c0b2ab568b65cb100f850b34",
+     "raw": false
+    }
+   ],
+   "domain": "Actual task lists and bounded non-null owner allocation. OS and native heap boundaries, supplied child."
+  },
+  "0x4eda90": {
+   "body": 25,
+   "span": 32,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "74bb407b0833090c1dbe727786669cfbe51702a2f6eedb010b19fb58590dd86d",
+   "body_sha256": "d2bf6d0a28c1a324f8aa75f670cb44bbc504e2495a9a6245c37eddcd53aec9b9",
+   "symbol": "?f_4eda90@@YAHPAX@Z",
+   "pdb_length": 25,
+   "fields": [],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0x4ea0",
+     "digest": "74bb407b0833090c1dbe727786669cfbe51702a2f6eedb010b19fb58590dd86d",
+     "raw": true
+    },
+    {
+     "rva": "0x51f0",
+     "digest": "74bb407b0833090c1dbe727786669cfbe51702a2f6eedb010b19fb58590dd86d",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x4ea0",
+     "digest": "74bb407b0833090c1dbe727786669cfbe51702a2f6eedb010b19fb58590dd86d",
+     "raw": true
+    },
+    {
+     "rva": "0x16f0",
+     "digest": "74bb407b0833090c1dbe727786669cfbe51702a2f6eedb010b19fb58590dd86d",
+     "raw": true
+    }
+   ],
+   "domain": "Dynamic child methods supplied. Real clock and receiver logic executed."
+  },
+  "0x4edab0": {
+   "body": 62,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "94491a7556d3781b646e89b5be770e84baab3f77bb0f586958b696ca548f3cc9",
+   "body_sha256": "194a63d9bef116ec2ac209b10f72ec6386b96ac0b71928e7667754188a57c40f",
+   "symbol": "?f_4edab0@@YAHPAX@Z",
+   "pdb_length": 62,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     50,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0x4ec0",
+     "digest": "36daee1e4814ef4a9c740d398f0f0f55cf078de53d1a71a33e5eebf1085a27be",
+     "raw": false
+    },
+    {
+     "rva": "0x5210",
+     "digest": "fd092e36afef06970573fd20de3ee252f4b29b60a2cd2c0b819e6c8f3722a89c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4ec0",
+     "digest": "36daee1e4814ef4a9c740d398f0f0f55cf078de53d1a71a33e5eebf1085a27be",
+     "raw": false
+    },
+    {
+     "rva": "0x2ae0",
+     "digest": "3b3035bc25e110e245ab57ce4f2827f6a72c68f83047711afb8d55058b0cba4a",
+     "raw": false
+    }
+   ],
+   "domain": "Dynamic child methods supplied. Real clock and receiver logic executed."
+  },
+  "0x4edb10": {
+   "body": 374,
+   "span": 384,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "17ef4227ac5e1857b3691a8d92889e0059e8a730dbc27da7f286d4f7ee883a58",
+   "body_sha256": "ccc30e30ef894b56d74816c20f08c69e7f27820be1c44d810f7cd47cda24da5a",
+   "symbol": "?f_4edb10@@YIPAUSlotEffect@@H@Z",
+   "pdb_length": 374,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x576f1a",
+     "__ehhandler$?f_4edb10@@YIPAUSlotEffect@@H@Z",
+     0
+    ],
+    [
+     22,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     43,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     62,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     123,
+     "abs32",
+     "0x5a8400",
+     "_slot_ops",
+     0
+    ],
+    [
+     193,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     220,
+     "abs32",
+     "0x4edab0",
+     "?f_4edab0@@YAHPAX@Z",
+     0
+    ],
+    [
+     225,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     242,
+     "rel32",
+     "0x4d5c70",
+     "?insert_update@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     247,
+     "abs32",
+     "0x4eda90",
+     "?f_4eda90@@YAHPAX@Z",
+     0
+    ],
+    [
+     255,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     272,
+     "rel32",
+     "0x4d5bb0",
+     "?insert_draw@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     340,
+     "abs32",
+     "0x5d1a60",
+     "_drop_sides",
+     0
+    ],
+    [
+     352,
+     "abs32",
+     "0x5d1a7c",
+     "_drop_sides",
+     28
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x50e0",
+     "digest": "6f47a6ae25983b8d526a75dbe526ca367988dc04ec24e9646983fa39c71e18ed",
+     "raw": false
+    },
+    {
+     "rva": "0x5430",
+     "digest": "08f9c3c5f014634cc452a4105391a0034ccb513092277222ff614aa8a9cd0815",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x50e0",
+     "digest": "ec762378aae2865d4dd73e74cfb021fd37084495d98b387e33fb55bad0b9255f",
+     "raw": false
+    },
+    {
+     "rva": "0x1570",
+     "digest": "44befd9e589bd96f5369aa750fb909506b1537b87e4174d935bb61aa000a6d70",
+     "raw": false
+    }
+   ],
+   "domain": "Actual task lists and bounded non-null owner allocation. OS and native heap boundaries, supplied child."
+  },
+  "0x54ff60": {
+   "body": 201,
+   "span": 208,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "a22241ba96348d74d39d0bfcc1635e1e99ae3396bdd96ba277108843c6b3ba82",
+   "body_sha256": "ef320b327ec77ccb1c44794ffc236cfb9715651ceb47c4a589d0a3a2f812b96b",
+   "symbol": "?f_54ff60@@YAHPAUFrameRateElement@@@Z",
+   "pdb_length": 201,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     66,
+     "abs32",
+     "0x5aa32c",
+     "__real@41f00000",
+     0
+    ],
+    [
+     114,
+     "abs32",
+     "0x5aa354",
+     "__real@42480000",
+     0
+    ],
+    [
+     141,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ],
+    [
+     160,
+     "abs32",
+     "0x5a0534",
+     "_fps_format",
+     0
+    ],
+    [
+     170,
+     "rel32",
+     "0x4e7610",
+     "_format_fps_number",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ]
+   ],
+   "cases": 640,
+   "ordinary": [
+    {
+     "rva": "0x1f00",
+     "digest": "24968ab412bb4f5c02cd236d92d5390b0902ce87354c513ea9e44e3d9d58f3fb",
+     "raw": false
+    },
+    {
+     "rva": "0x2250",
+     "digest": "89eeb3ab6ffd138fc482627d6d8b98683f24254765cce80798eabbddd9e0a435",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1f00",
+     "digest": "ce0a74a9aea526780e9a79e42c12d0a4937474babb0c0e6dcd8fabc221584d70",
+     "raw": false
+    },
+    {
+     "rva": "0x1110",
+     "digest": "982650eec69f8fdcee471264c9750d0f64e50ccec0c2a367c3b27666184b8d05",
+     "raw": false
+    }
+   ],
+   "domain": "Byte rates, fixed %3d, real queue writes. Original terminal CRT formatting modeled. No output device."
+  },
+  "0x5505b0": {
+   "body": 187,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "b1f9bfa09ccc93783c1f4fcfaf2454455fd82d40775e820f74189e13370b36c9",
+   "body_sha256": "d68e663d7ce682ef2012b544da485e2f274e779bac5c4facdaff5dd30b1f6f39",
+   "symbol": "?f_5505b0@FrameRateElement@@QAEHXZ",
+   "pdb_length": 187,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     52,
+     "abs32",
+     "0x5aa32c",
+     "__real@41f00000",
+     0
+    ],
+    [
+     100,
+     "abs32",
+     "0x5aa354",
+     "__real@42480000",
+     0
+    ],
+    [
+     127,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ],
+    [
+     146,
+     "abs32",
+     "0x5a0534",
+     "_fps_format",
+     0
+    ],
+    [
+     156,
+     "rel32",
+     "0x4e7610",
+     "_format_fps_number",
+     0
+    ],
+    [
+     161,
+     "abs32",
+     "0x5d1a34",
+     "_notifications",
+     0
+    ]
+   ],
+   "cases": 640,
+   "ordinary": [
+    {
+     "rva": "0x1fd0",
+     "digest": "180d658e853010c8b9884b309a14968462b5887bd550a5671a8839d98a801e11",
+     "raw": false
+    },
+    {
+     "rva": "0x2320",
+     "digest": "c579ce6efce56d34f4c407d037a315fb11f18b983c7b0ebc0d2a65d070a8af65",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1fd0",
+     "digest": "8def001e61780275cd39500123cfdf7261a1346f69a084f0726a2ca7f34802f1",
+     "raw": false
+    },
+    {
+     "rva": "0x26c0",
+     "digest": "0803cc1b2ceac6d277c9b5a3d930693e3576a50196c85c4bfa402ca339a2d46f",
+     "raw": false
+    }
+   ],
+   "domain": "Byte rates, fixed %3d, real queue writes. Original terminal CRT formatting modeled. No output device."
+  }
+ }
+}

@@ -1,0 +1,744 @@
+{
+ "module": "screen_tasks",
+ "report": "screen_tasks-1",
+ "ordinary": "portable-screen_tasks",
+ "source_sha256": "8349bb0233b2e177f0f553beff8a17788c07ab847fd913504a76d2bb34499743",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 16704,
+  "length": 240,
+  "symbol": 932,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 16704,
+  "length": 240,
+  "symbol": 932,
+  "wrong_pdb": 1
+ },
+ "test": "screen_tasks_suite",
+ "observed": {
+  "cases": 172352,
+  "invocations": 517056,
+  "failures": 0,
+  "roots": 64
+ },
+ "entries": {
+  "0x402480": {
+   "body": 132,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "09facdb193c97d60ffb42b11d1787b91343f5e4511dde3edcc632069f8780180",
+   "body_sha256": "a84a6614e21de329a2ccf6c0c1bdafb9ed16deea2fe76406fe2b0af3ad34d422",
+   "symbol": "?f_402480@ScreenEffect@@QAEPAU1@XZ",
+   "pdb_length": 132,
+   "fields": [
+    [
+     57,
+     "abs32",
+     "0x5a72b8",
+     "_screen_ops",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x4300",
+     "digest": "ba83d2874588130d89a213acbc2615114310cf6ddf410e48c0a82bd45a212d5f",
+     "raw": false
+    },
+    {
+     "rva": "0x4650",
+     "digest": "4d4b6e1517cfdac84fb1df94c30dd1d19db0831d1f2b6244fe9f979cc722e9dd",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4300",
+     "digest": "ba83d2874588130d89a213acbc2615114310cf6ddf410e48c0a82bd45a212d5f",
+     "raw": false
+    },
+    {
+     "rva": "0x33c0",
+     "digest": "4d4b6e1517cfdac84fb1df94c30dd1d19db0831d1f2b6244fe9f979cc722e9dd",
+     "raw": false
+    }
+   ]
+  },
+  "0x402510": {
+   "body": 35,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "92b010b36f781eaf3256defff2048b2cbaff101ee6a2392a5d62b150d930f3ca",
+   "body_sha256": "ce8195fb384231d69419d5a8ddc3d6f87c20163a5785b541749c99d688ee05c7",
+   "symbol": "?f_402510@ScreenEffect@@QAEPAU1@I@Z",
+   "pdb_length": 35,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x4b9c50",
+     "?f_4b9c50@ScreenEffect@@QAEXXZ",
+     0
+    ],
+    [
+     21,
+     "rel32",
+     "0x46338c",
+     "_release_sized",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x4390",
+     "digest": "db6553fa64ccab57de766c7289dcd094a2b931957b9b29a68993cfc32e98eef7",
+     "raw": false
+    },
+    {
+     "rva": "0x46e0",
+     "digest": "153d364083c2c0355d7422d689714529cd2645e713eee11bc6905c727f59ca46",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4390",
+     "digest": "153d364083c2c0355d7422d689714529cd2645e713eee11bc6905c727f59ca46",
+     "raw": false
+    },
+    {
+     "rva": "0x2290",
+     "digest": "1135d55b2c1e4a5cbf3689802fe636fcbae571e3058b87d8b231b227d31fd035",
+     "raw": false
+    }
+   ],
+   "domain": "Single-thread, nonempty allocation arena. Heap, native lock and thread operations on the reference modeled. Valid screen kinds only."
+  },
+  "0x418bd0": {
+   "body": 182,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "1c1dad855d08d9f3b3c7aa78b87fb3a8f143ef16ecf4f6babb1aef3181294173",
+   "body_sha256": "d5c353d823a5c2a68f43845e7d8f1f0519ec8878c73739736e8aabeea37a37c9",
+   "symbol": "?f_418bd0@@YIHPAULinkedObject@@@Z",
+   "pdb_length": 183,
+   "fields": [
+    [
+     105,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     110,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     123,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     135,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     140,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     145,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     161,
+     "rel32",
+     "0x4627e2",
+     "?raise_error@@YAXH@Z",
+     0
+    ],
+    [
+     169,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     178,
+     "rel32",
+     "0x4627e2",
+     "?raise_error@@YAXH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x38d0",
+     "digest": "e196102ee8d84bc817d862df7460ce91d98572d3ed9da1d7b26992d2fd23de26",
+     "raw": false
+    },
+    {
+     "rva": "0x3c20",
+     "digest": "a26db5e5eb2a22ae584bbdca99cf14efc31c0b187a36e253b6cd8d1feaa3ab6b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x38d0",
+     "digest": "56cd6077e2035d59c5df8622a82083a182fb2a81affbb30d2dd1f5d3a6a2a0e3",
+     "raw": false
+    },
+    {
+     "rva": "0x2170",
+     "digest": "f8c1c78f70cb3a9c46cd20bc6559e4adcc7f08e025cdb45d42813656b93e68c4",
+     "raw": false
+    }
+   ],
+   "domain": "Observed virtual close on a valid list node followed by the actual unlink consumer. Original heap and lock endpoint modeled."
+  },
+  "0x4b9d40": {
+   "body": 401,
+   "span": 448,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "cca075be510060d0966c3bf57eec1d678090c3b0ac0bee540abebeb746fb1b68",
+   "body_sha256": "050c4bebcbe28ebb11258087a6ff9a3788d6ea81089c967cbe834d529175d3c9",
+   "symbol": "?f_4b9d40@ScreenEffect@@QAEXHHHHHH@Z",
+   "pdb_length": 444,
+   "fields": [
+    [
+     23,
+     "abs32",
+     "0x4b9ed4",
+     "?f_4b9d40@ScreenEffect@@QAEXHHHHHH@Z",
+     404
+    ],
+    [
+     28,
+     "abs32",
+     "0x4bab60",
+     "?f_4bab60@@YAHPAUScreenEffect@@@Z",
+     0
+    ],
+    [
+     33,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     50,
+     "rel32",
+     "0x4d5c70",
+     "?insert_update@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x4ba880",
+     "?f_4ba880@@YAHPAUScreenEffect@@@Z",
+     0
+    ],
+    [
+     65,
+     "abs32",
+     "0x4ba250",
+     "?f_4ba250@@YAHPAUScreenEffect@@@Z",
+     0
+    ],
+    [
+     75,
+     "abs32",
+     "0x4ba7f0",
+     "?f_4ba7f0@@YAHPAUScreenEffect@@@Z",
+     0
+    ],
+    [
+     80,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     97,
+     "rel32",
+     "0x4d5c70",
+     "?insert_update@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     102,
+     "abs32",
+     "0x4ba790",
+     "?f_4ba790@@YAHPAUScreenEffect@@@Z",
+     0
+    ],
+    [
+     119,
+     "abs32",
+     "0x4bab60",
+     "?f_4bab60@@YAHPAUScreenEffect@@@Z",
+     0
+    ],
+    [
+     126,
+     "abs32",
+     "0x4ba7f0",
+     "?f_4ba7f0@@YAHPAUScreenEffect@@@Z",
+     0
+    ],
+    [
+     133,
+     "abs32",
+     "0x4ba520",
+     "?f_4ba520@@YAHPAUScreenEffect@@@Z",
+     0
+    ],
+    [
+     138,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     155,
+     "rel32",
+     "0x4d5c70",
+     "?insert_update@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     160,
+     "abs32",
+     "0x4ba490",
+     "?f_4ba490@@YAHPAUScreenEffect@@@Z",
+     0
+    ],
+    [
+     167,
+     "abs32",
+     "0x4ba700",
+     "?f_4ba700@@YAHPAUScreenEffect@@@Z",
+     0
+    ],
+    [
+     174,
+     "abs32",
+     "0x4ba700",
+     "?f_4ba700@@YAHPAUScreenEffect@@@Z",
+     0
+    ],
+    [
+     179,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     196,
+     "rel32",
+     "0x4d5c70",
+     "?insert_update@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     201,
+     "abs32",
+     "0x4ba5f0",
+     "?f_4ba5f0@@YAHPAUScreenEffect@@@Z",
+     0
+    ],
+    [
+     208,
+     "abs32",
+     "0x4ba010",
+     "?f_4ba010@@YAHPAUScreenEffect@@@Z",
+     0
+    ],
+    [
+     213,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     230,
+     "rel32",
+     "0x4d5c70",
+     "?insert_update@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     240,
+     "abs32",
+     "0x4ba6d0",
+     "?f_4ba6d0@@YAHPAUScreenEffect@@@Z",
+     0
+    ],
+    [
+     245,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     262,
+     "rel32",
+     "0x4d5c70",
+     "?insert_update@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     267,
+     "abs32",
+     "0x4ba670",
+     "?f_4ba670@@YAHPAUScreenEffect@@@Z",
+     0
+    ],
+    [
+     275,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     293,
+     "rel32",
+     "0x4d5bb0",
+     "?insert_draw@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     307,
+     "abs32",
+     "0x4b9fa0",
+     "?f_4b9fa0@@YAHPAUDisposable@@@Z",
+     0
+    ],
+    [
+     404,
+     "abs32",
+     "0x4b9d5b",
+     "?f_4b9d40@ScreenEffect@@QAEXHHHHHH@Z",
+     27
+    ],
+    [
+     408,
+     "abs32",
+     "0x4b9d80",
+     "?f_4b9d40@ScreenEffect@@QAEXHHHHHH@Z",
+     64
+    ],
+    [
+     412,
+     "abs32",
+     "0x4b9d8a",
+     "?f_4b9d40@ScreenEffect@@QAEXHHHHHH@Z",
+     74
+    ],
+    [
+     416,
+     "abs32",
+     "0x4b9daf",
+     "?f_4b9d40@ScreenEffect@@QAEXHHHHHH@Z",
+     111
+    ],
+    [
+     420,
+     "abs32",
+     "0x4b9dc4",
+     "?f_4b9d40@ScreenEffect@@QAEXHHHHHH@Z",
+     132
+    ],
+    [
+     424,
+     "abs32",
+     "0x4b9dbd",
+     "?f_4b9d40@ScreenEffect@@QAEXHHHHHH@Z",
+     125
+    ],
+    [
+     428,
+     "abs32",
+     "0x4b9de6",
+     "?f_4b9d40@ScreenEffect@@QAEXHHHHHH@Z",
+     166
+    ],
+    [
+     432,
+     "abs32",
+     "0x4b9ded",
+     "?f_4b9d40@ScreenEffect@@QAEXHHHHHH@Z",
+     173
+    ],
+    [
+     436,
+     "abs32",
+     "0x4b9e0f",
+     "?f_4b9d40@ScreenEffect@@QAEXHHHHHH@Z",
+     207
+    ],
+    [
+     440,
+     "abs32",
+     "0x4b9e2f",
+     "?f_4b9d40@ScreenEffect@@QAEXHHHHHH@Z",
+     239
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x45c0",
+     "digest": "71a53e8a18b23c9861817d404defcb42f6829ce70b6f335c4ac6c1fa0a1e31b0",
+     "raw": false
+    },
+    {
+     "rva": "0x4910",
+     "digest": "318ac0e9f33b2421d28333ed7b940b8fc48da93554a42d6dad7339921d05d009",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x45c0",
+     "digest": "71a53e8a18b23c9861817d404defcb42f6829ce70b6f335c4ac6c1fa0a1e31b0",
+     "raw": false
+    },
+    {
+     "rva": "0x1fb0",
+     "digest": "615f9f1f377998edd5ccf0e28b918a6d592721ec349a0ace22c125b286e32a27",
+     "raw": false
+    }
+   ],
+   "domain": "Single-thread, nonempty allocation arena. Heap, native lock and thread operations on the reference modeled. Valid screen kinds only."
+  },
+  "0x4b9f00": {
+   "body": 160,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "9ace76880ef1cb68b6e4bdb4eed9e5187bff320ddbedf9ca78cb855e6bb20da4",
+   "body_sha256": "9ace76880ef1cb68b6e4bdb4eed9e5187bff320ddbedf9ca78cb855e6bb20da4",
+   "symbol": "?f_4b9f00@@YAPAUScreenEffect@@HHHHHHH@Z",
+   "pdb_length": 160,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x57652a",
+     "__ehhandler$?f_4b9f00@@YAPAUScreenEffect@@HHHHHHH@Z",
+     0
+    ],
+    [
+     22,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     45,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     64,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     73,
+     "rel32",
+     "0x402480",
+     "?f_402480@ScreenEffect@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     87,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     136,
+     "rel32",
+     "0x4b9d40",
+     "?f_4b9d40@ScreenEffect@@QAEXHHHHHH@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x4780",
+     "digest": "6eb45a2b81fd56fed90d5b84f209dd0e40e62b9924cb784a99690c75bc482685",
+     "raw": false
+    },
+    {
+     "rva": "0x4ad0",
+     "digest": "383a922aa1be1071e9182d11479a517c3bfc747c69e25e314c52094ba5312d20",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4780",
+     "digest": "72710666cd7f19e4d4c20eae886e6cbaa2ef9bc8a465892be8b016ca31dc1224",
+     "raw": false
+    },
+    {
+     "rva": "0x3080",
+     "digest": "0d1cd34b9740e12206e9b3126254b6b7564be5a70079c31621d8ed589cac6b4a",
+     "raw": false
+    }
+   ],
+   "domain": "Single-thread, nonempty allocation arena. Heap, native lock and thread operations on the reference modeled. Valid screen kinds only."
+  },
+  "0x4e3740": {
+   "body": 87,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "4aabec8944a70a6780e17e5528d2bc86610388dbbdeb44e7f5b87bcef8c9415c",
+   "body_sha256": "e3d9b9e1b3d1f3d0eb8c5f61a5d1a9faab660f649a199ed625e8944163d90b7d",
+   "symbol": "?f_4e3740@@YIXPAUDisposable@@@Z",
+   "pdb_length": 88,
+   "fields": [
+    [
+     14,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     19,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     32,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     44,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     54,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x4627e2",
+     "?raise_error@@YAXH@Z",
+     0
+    ],
+    [
+     74,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     83,
+     "rel32",
+     "0x4627e2",
+     "?raise_error@@YAXH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x3a70",
+     "digest": "6a182a076908eeaae3bc3e04ebdea13f400f9ca56ea1f6bad87178151649c366",
+     "raw": false
+    },
+    {
+     "rva": "0x3dc0",
+     "digest": "3863def6d83a4b9c319009c0cbefd93d2443d133b452c9e30215cad5cf368f2c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3a70",
+     "digest": "c1e4aeb743618a385469ec311e11c1dd68f2a99eb6442df806d933065f745b3d",
+     "raw": false
+    },
+    {
+     "rva": "0x2b10",
+     "digest": "f1b018889586a49a664340f10d20808fd8a378f2f3806ca93006d85a03eeb6e7",
+     "raw": false
+    }
+   ],
+   "domain": "Virtual cleanup endpoint, reference OS lock and reference heap modeled. Null and live receivers."
+  }
+ }
+}

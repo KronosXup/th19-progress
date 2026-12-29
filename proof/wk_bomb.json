@@ -1,0 +1,998 @@
+{
+ "module": "wk_bomb",
+ "report": "wk_bomb-1",
+ "ordinary": "portable-wk_bomb",
+ "source_sha256": "a130189279e72c18585065e3194f5938519b2c76064e9d002a96e78f0b77c981",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 27712,
+  "length": 312,
+  "symbol": 1158,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 27712,
+  "length": 312,
+  "symbol": 1158,
+  "wrong_pdb": 1
+ },
+ "test": "wk_bomb_suite",
+ "observed": {
+  "cases": 170752,
+  "invocations": 512256,
+  "failures": 0,
+  "roots": 98
+ },
+ "entries": {
+  "0x40d030": {
+   "body": 107,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f49bc5752574493739b26268e01f30e4c90eee33a52513f6a0f47fd4961e914b",
+   "body_sha256": "8b73beac28b23ffeb9090cb714ba5a69f35d7a7a6ed9ab6c563375ab58680dc8",
+   "symbol": "?f_40d030@BombRuntime@@QAEHXZ",
+   "pdb_length": 108,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     15,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     32,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     37,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     50,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     62,
+     "rel32",
+     "0x4633ed",
+     "_release_actor_record",
+     0
+    ],
+    [
+     67,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     72,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     86,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     94,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     103,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0xc7b0",
+     "digest": "f67a31c9b9e3d43cc235d96e53b407dc6eab82b3fbf8d71d052bff5c983183c4",
+     "raw": false
+    },
+    {
+     "rva": "0xcb00",
+     "digest": "3321906b0f3ba0673560c25fd3fd8ceef04f27bb3c068397a7753dad8d090f13",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xc7b0",
+     "digest": "7a4a654269a7a75df76cc333a8668a54151465ab5c0f0dd6d8488bfb25ae8f2a",
+     "raw": false
+    },
+    {
+     "rva": "0x2f20",
+     "digest": "0499c7004aa2e027444f3a81ad483e838b6590f05301a45a2313b4db0c81d7ff",
+     "raw": false
+    }
+   ],
+   "domain": "Real slot-0 method from the supplied reference. Animation handles, owner removal, one release. Modeled native locks and free, no contention, panel off. Final 24 bytes of exception exits static only."
+  },
+  "0x41ab30": {
+   "body": 107,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "abc6441970c6ca62ca52a9624f23f0ab36a6d41a547df8c7032dd158507b1772",
+   "body_sha256": "8671c0db5190ba085f353d9be0c56660672d54e01044656d45453926265a9f79",
+   "symbol": "?f_41ab30@BombSharedStop@@QAEHXZ",
+   "pdb_length": 108,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     15,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     32,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     37,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     50,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     62,
+     "rel32",
+     "0x4633ed",
+     "_release_actor_record",
+     0
+    ],
+    [
+     67,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     72,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     86,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     94,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     103,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0xc8b0",
+     "digest": "67463f14c2334043bf0cf8e9ccb0258dd7a425154b8e6cd76ee5d60a7c6d48b1",
+     "raw": false
+    },
+    {
+     "rva": "0xcc00",
+     "digest": "17220f456eb2eb66db79204ae1c582221ecd7076674c087b665048bf5ee6c7ae",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xc8b0",
+     "digest": "0246d446b4df5291ad8a218eb39fa14fc44db68c3cacf7e88c71d22343e8e332",
+     "raw": false
+    },
+    {
+     "rva": "0x6220",
+     "digest": "2b5b6d181538d9195514c73d9dd727b3e008444738bfb30af275e687d9afc487",
+     "raw": false
+    }
+   ],
+   "domain": "Real slot-0 method from the supplied reference. Animation handles, owner removal, one release. Modeled native locks and free, no contention, panel off. Final 24 bytes of exception exits static only."
+  },
+  "0x41f3e0": {
+   "body": 133,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "bd797b7f735a76166b46e13d1e69206f57d57e614601a1eaed3aea72b02f5013",
+   "body_sha256": "8fffa79b2cd93e71fbc1ec599665a6dead4e71ede7280d42bcb78ae56659c0c5",
+   "symbol": "?f_41f3e0@BombMamizouStop@@QAEHXZ",
+   "pdb_length": 134,
+   "fields": [
+    [
+     9,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     19,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     32,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     45,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     58,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     63,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     76,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     88,
+     "rel32",
+     "0x4633ed",
+     "_release_actor_record",
+     0
+    ],
+    [
+     93,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     98,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     112,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     120,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     129,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0xca70",
+     "digest": "fb6311e223e92af6541806f6953361900ea0d3a7a671a0f6151425b7d7113a8c",
+     "raw": false
+    },
+    {
+     "rva": "0xcdc0",
+     "digest": "aa35b7d6a75fa9e0a1a68d92e306fb2b6b0b4000866d221ce890340c18f70a3d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xca70",
+     "digest": "44cb806a7665e806718d2366189a855e84315d4c046f7447e4db52bc281997c0",
+     "raw": false
+    },
+    {
+     "rva": "0x2e90",
+     "digest": "2b41fd7a4e494fdcb6d64fbdf00697083c71bb37011f7d76068280a997caa9e5",
+     "raw": false
+    }
+   ],
+   "domain": "Real slot-0 method from the supplied reference. Animation handles, owner removal, one release. Modeled native locks and free, no contention, panel off. Final 24 bytes of exception exits static only."
+  },
+  "0x4260b0": {
+   "body": 133,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "55ddc7d792d0142f9ffd57d16aceae9c399e53bedb044145b269e62ab5899d53",
+   "body_sha256": "f0a9922a1dc4bcdd0e12f1358fa8cb6cc763263c8c3a5e3dea6d237ae5037cce",
+   "symbol": "?f_4260b0@BombSuikaStop@@QAEHXZ",
+   "pdb_length": 134,
+   "fields": [
+    [
+     9,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     19,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     32,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     45,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     58,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     63,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     76,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     88,
+     "rel32",
+     "0x4633ed",
+     "_release_actor_record",
+     0
+    ],
+    [
+     93,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     98,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     112,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     120,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     129,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0xcb00",
+     "digest": "6a711dd309c285161c76824562b55edb72b36c69b6da89e1469919a03f95a2bd",
+     "raw": false
+    },
+    {
+     "rva": "0xce50",
+     "digest": "dec1373babb113d92a7d022bb27d3d633a70d8beaadd67c68e7e6b536695f6ab",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcb00",
+     "digest": "629881429ddc16ef2f36afd662ee5520f1a92ceda51bbb7e3a1f6466f6aa70a3",
+     "raw": false
+    },
+    {
+     "rva": "0x6190",
+     "digest": "1c669eb316747bb0bd53e16f6eebb52b964accf1801340369a36cdba5c94d933",
+     "raw": false
+    }
+   ],
+   "domain": "Real slot-0 method from the supplied reference. Animation handles, owner removal, one release. Modeled native locks and free, no contention, panel off. Final 24 bytes of exception exits static only."
+  },
+  "0x4298c0": {
+   "body": 133,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e1f8c3895b5ffcff864d4dc0002ca4c4c0dc85c7c712fceebd47dcf1872ae181",
+   "body_sha256": "0d8b902790e540587f3cdeff402b17f335e55375b0774d903d2a6b85dc4b1247",
+   "symbol": "?f_4298c0@BombSlot15Stop@@QAEHXZ",
+   "pdb_length": 134,
+   "fields": [
+    [
+     9,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     19,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     32,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     45,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     58,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     63,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     76,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     88,
+     "rel32",
+     "0x4633ed",
+     "_release_actor_record",
+     0
+    ],
+    [
+     93,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     98,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     112,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     120,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     129,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0xcb90",
+     "digest": "60626b9542e13fe2b32e5ecec658b65c7d40f77ca127058bc288f57842a64336",
+     "raw": false
+    },
+    {
+     "rva": "0xcee0",
+     "digest": "e36d9c6744597c3dcf27a93056d16450d3d6f8fc0e93967306563927d54b19db",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcb90",
+     "digest": "0be996ec3ad038bf971fc976e4b467b6018af8c9ff3aba323e2e7712de31934e",
+     "raw": false
+    },
+    {
+     "rva": "0x2e00",
+     "digest": "2b23e15a42915dc8a9f9f7840319d9acdde50bd9d00439ef8518b6c8265a4ac9",
+     "raw": false
+    }
+   ],
+   "domain": "Real slot-0 method from the supplied reference. Animation handles, owner removal, one release. Modeled native locks and free, no contention, panel off. Final 24 bytes of exception exits static only."
+  },
+  "0x53c410": {
+   "body": 107,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "cd74b27288d87d891263512530516a3d56de58506c60fd6fc2a8c6c4b71d5310",
+   "body_sha256": "0f27ff211de1676f4bdfa74c3593ed0ec08403ecd470f8a7b13c6d820c5d2e83",
+   "symbol": "?f_53c410@BombReimuStop@@QAEHXZ",
+   "pdb_length": 108,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     15,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     32,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     37,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     50,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     62,
+     "rel32",
+     "0x4633ed",
+     "_release_actor_record",
+     0
+    ],
+    [
+     67,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     72,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     86,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     94,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     103,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0xc920",
+     "digest": "004abe5d310d6e1b1e9e9e47c9c6480fd5decece842f24ad8ed541e854e0b071",
+     "raw": false
+    },
+    {
+     "rva": "0xcc70",
+     "digest": "7e5f4af4fb9b047ca8dd9816e3cdad03968a95cee99fd93384ceefbb7facd973",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xc920",
+     "digest": "bbcf2a03632958ae5837392e0a6342678f8e5ed3c6d3c504cb56b05d933d9bed",
+     "raw": false
+    },
+    {
+     "rva": "0x41f0",
+     "digest": "9b1fd107f14e62b07ac0ddad8bd670a2a578a2e1704a6c36d21dfb9a27cf757c",
+     "raw": false
+    }
+   ],
+   "domain": "Real slot-0 method from the supplied reference. Animation handles, owner removal, one release. Modeled native locks and free, no contention, panel off. Final 24 bytes of exception exits static only."
+  },
+  "0x53d8b0": {
+   "body": 107,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "14f8ce95907ac6009a29725c28552339898f12922b31201542fbf4e615c586af",
+   "body_sha256": "144f9f5db6d2e33c4a4733db72af4c0f206176bb5a2234ecdc0d5309ab47a22f",
+   "symbol": "?f_53d8b0@BombMarisaStop@@QAEHXZ",
+   "pdb_length": 108,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     15,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     32,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     37,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     50,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     62,
+     "rel32",
+     "0x4633ed",
+     "_release_actor_record",
+     0
+    ],
+    [
+     67,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     72,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     86,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     94,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     103,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0xc990",
+     "digest": "c81e494305f030b54bff97f6fb422262ce171e1a5cbed8c63522f7fcaaa770d9",
+     "raw": false
+    },
+    {
+     "rva": "0xcce0",
+     "digest": "274b0ba222b0c93b61ee3afcf299db6b97dc402cb8875e34f23ff1fd8c7ec079",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xc990",
+     "digest": "2b888fb42e39f511a06bc90cd1d061b3c3dc7796ec0c8820059ebaa040867f8c",
+     "raw": false
+    },
+    {
+     "rva": "0x14a0",
+     "digest": "bd3b0bbee93c7b1e569c03cdc9f7a47ece18e4b8db2602c2f7a4a0b37f7194c0",
+     "raw": false
+    }
+   ],
+   "domain": "Real slot-0 method from the supplied reference. Animation handles, owner removal, one release. Modeled native locks and free, no contention, panel off. Final 24 bytes of exception exits static only."
+  },
+  "0x53f9c0": {
+   "body": 107,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "5e4424fa2bc8d637670521cabd88a31b72c01c90ec95e775c476f9418f658ff1",
+   "body_sha256": "81fee5dfbbb77538b0cfefbf08bbdce0b591fff8a1968ec89554425972c57dc0",
+   "symbol": "?f_53f9c0@BombAunStop@@QAEHXZ",
+   "pdb_length": 108,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     15,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     32,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     37,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     50,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     62,
+     "rel32",
+     "0x4633ed",
+     "_release_actor_record",
+     0
+    ],
+    [
+     67,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     72,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     86,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     94,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     103,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0xca00",
+     "digest": "51d315632011f9aa03a303ff952ea2eb3de8bc21cd49b19f010b3de6852d08ea",
+     "raw": false
+    },
+    {
+     "rva": "0xcd50",
+     "digest": "23b89470d12ee3ac8057307519b4831e8ee0735384189ac2a2392f90a3d21618",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xca00",
+     "digest": "8df481d79745b955dd52ddb1992cb311813d43addb81b53b45810f48908ea082",
+     "raw": false
+    },
+    {
+     "rva": "0x4180",
+     "digest": "78649884c77013e0933b8ec6d1f74ad8a775e70b50a12c16156b8dbcd5ed8cde",
+     "raw": false
+    }
+   ],
+   "domain": "Real slot-0 method from the supplied reference. Animation handles, owner removal, one release. Modeled native locks and free, no contention, panel off. Final 24 bytes of exception exits static only."
+  }
+ }
+}

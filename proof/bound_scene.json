@@ -1,0 +1,115 @@
+{
+ "module": "bound_scene",
+ "report": "bound_scene-1",
+ "ordinary": "portable-bound_scene-float",
+ "source_sha256": "c568c6a68385cfc3e5c1f579244eb92484da87aad13f41db19365e852c5dfe1f",
+ "client_float": true,
+ "primary_checks": {
+  "byte": 2144,
+  "length": 32,
+  "symbol": 64,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 2144,
+  "length": 32,
+  "symbol": 64,
+  "wrong_pdb": 1
+ },
+ "test": "scene_path",
+ "observed": {
+  "cases": 19564,
+  "invocations": 58692,
+  "failures": 0,
+  "roots": 8
+ },
+ "entries": {
+  "0x416c20": {
+   "body": 119,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "40f05cb36b53c554bd331684fcb2624b58007f4322cf57f187581bc44f9bb245",
+   "body_sha256": "bca7438c06f8d4a733a8260ffef15dcbd05d02296c806d70dd97cc9c4b5f265d",
+   "symbol": "?f_416c20@Scene@@QAEXXZ",
+   "pdb_length": 119,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     13,
+     "abs32",
+     "0x5d1a50",
+     "_scene",
+     0
+    ],
+    [
+     21,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     51,
+     "rel32",
+     "0x4cb420",
+     "?f_4cb420@Object@@QAEXXZ",
+     0
+    ],
+    [
+     70,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     75,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     104,
+     "rel32",
+     "0x4cb420",
+     "?f_4cb420@Object@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x1200",
+     "digest": "f711d1a47dd8080b09f4f72a27af409ed638d99af56832a66c8dbe28badd6fd6",
+     "raw": false
+    },
+    {
+     "rva": "0x1550",
+     "digest": "11474d49308b21a18541f5f16781989ca6aaca62e64bd92627566a511e622d11",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1200",
+     "digest": "f711d1a47dd8080b09f4f72a27af409ed638d99af56832a66c8dbe28badd6fd6",
+     "raw": false
+    },
+    {
+     "rva": "0x1250",
+     "digest": "df640e4492bce2236f94350222c624d2a60ae20d8847f4b35183f0647665871b",
+     "raw": false
+    }
+   ]
+  }
+ }
+}

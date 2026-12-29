@@ -1,0 +1,507 @@
+{
+ "module": "formations",
+ "report": "formations-1",
+ "ordinary": "portable-formations",
+ "source_sha256": "c026e076d8b5a2b1b023a8b3f30a187cb4304108b0ad8672c483ba78df59dc03",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 8576,
+  "length": 168,
+  "symbol": 124,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 8576,
+  "length": 168,
+  "symbol": 124,
+  "wrong_pdb": 1
+ },
+ "test": "formations_suite",
+ "observed": {
+  "cases": 179712,
+  "invocations": 539136,
+  "failures": 0,
+  "roots": 57
+ },
+ "entries": {
+  "0x4121a0": {
+   "body": 153,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "0bb7a3765a6fd70bd4295b2dea8a1394aca05e7a97172b25bd77464cd709377d",
+   "body_sha256": "988a04efb0dab9021c83062aea4349abcc5ba24183547902a720452eab55b2ce",
+   "symbol": "?f_4121a0@Parameters@@QAEXHH@Z",
+   "pdb_length": 153,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x62b254",
+     "_mode_index",
+     0
+    ],
+    [
+     13,
+     "abs32",
+     "0x62b254",
+     "_mode_index",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x62b254",
+     "_mode_index",
+     0
+    ],
+    [
+     70,
+     "abs32",
+     "0x62ba80",
+     "_bonus_index",
+     0
+    ],
+    [
+     75,
+     "abs32",
+     "0x62ba80",
+     "_bonus_index",
+     0
+    ],
+    [
+     109,
+     "abs32",
+     "0x62ba80",
+     "_bonus_index",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x20f0",
+     "digest": "99d882b4a58c28883ced10dcf40411354a9f028a68516bb80168d11c21163ab8",
+     "raw": false
+    },
+    {
+     "rva": "0x2440",
+     "digest": "39853f05fa7d3095fb1864e7f42ff8aef0aed263219870ccdd6f1f6c42ad3b95",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x20f0",
+     "digest": "b11374db74a88f981150e57c5df9e8c3ce48857c9e42dfea3001dd1b69a18ad4",
+     "raw": false
+    },
+    {
+     "rva": "0x1ec0",
+     "digest": "acd7093c49cacb6a99e78087ecf3b18b8133bb387a65c1d3950717a5da27e73c",
+     "raw": false
+    }
+   ],
+   "domain": "Signed amounts within the non-overflowing domain. Entire 32-bit correction variables and both player buffers are observed."
+  },
+  "0x4172e0": {
+   "body": 281,
+   "span": 288,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "c012cc4b0ed4351e84173ab5d36073b8ed571b9abd23be5ca17dfbcb9adead10",
+   "body_sha256": "833358266c51497a363b102e67c0f5cc1939476e6f3568bf2fb3ede5540f3a87",
+   "symbol": "?f_4172e0@Formation@@QAEPAU1@XZ",
+   "pdb_length": 281,
+   "fields": [
+    [
+     5,
+     "abs32",
+     "0x5a8a68",
+     "_formation_base",
+     0
+    ],
+    [
+     48,
+     "rel32",
+     "0x4111e0",
+     "?reset@Motion@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x40e330",
+     "?reset@Queue@@QAEXPAURecord@@@Z",
+     0
+    ],
+    [
+     273,
+     "rel32",
+     "0x40e330",
+     "?reset@Queue@@QAEXPAURecord@@@Z",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x2190",
+     "digest": "91b73c1e14d37bb90edc11dfc989fce52c6e18fd254ac894435a2d85c0d29804",
+     "raw": false
+    },
+    {
+     "rva": "0x24e0",
+     "digest": "3291dd016411889fa9dd361e704f9591b4c4ef8cd1f885fe72c4a06e3a41778b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2190",
+     "digest": "04eb6365c875f66d08a850778952a23376c8eff18d3307bf4cecb29027f612f3",
+     "raw": false
+    },
+    {
+     "rva": "0x1c10",
+     "digest": "0ba8684146d827ab2ff2e97bbcb142ad00c0dc4a3a34dbcd96737366162c12b0",
+     "raw": false
+    }
+   ],
+   "domain": "The 212-byte base initialization, movement and both resets. No allocation or removal in this entry."
+  },
+  "0x420260": {
+   "body": 152,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "84ae2822e4f7c3abb79ffa6e42254b3d8b021c725fb8277ac8b52517505d64a1",
+   "body_sha256": "b03b5114c9a90b2a95dc7c19290ba8c462a12414d260bb268dbcd0c908592de0",
+   "symbol": "?f_420260@Formation@@QAEHH@Z",
+   "pdb_length": 152,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     23,
+     "rel32",
+     "0x417650",
+     "?f_417650@Formation@@QAEHH@Z",
+     0
+    ],
+    [
+     36,
+     "abs32",
+     "0x5aa620",
+     "__xmm@00000020000000200000002000000020",
+     0
+    ],
+    [
+     67,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     73,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     120,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     129,
+     "rel32",
+     "0x4121a0",
+     "?f_4121a0@Parameters@@QAEXHH@Z",
+     0
+    ],
+    [
+     142,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x2380",
+     "digest": "b95b690d17ca1f69f17c3f5329f4e37d7fe8a30ba9b8b050cce8c9c5e7c5527d",
+     "raw": false
+    },
+    {
+     "rva": "0x26d0",
+     "digest": "d5220961177e97ba3295c4100a10a435f7f7b0574bcedd11fc2184af789d2827",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2380",
+     "digest": "ff8440fd070ae75869609eb9b91fe2eb9cd98648e7dcb84fb84e270b76c186d9",
+     "raw": false
+    },
+    {
+     "rva": "0x2af0",
+     "digest": "a280d90240ca2802eeda781ad8e4d71b2fb0f27be7077f626b201c6b5ba9f02e",
+     "raw": false
+    }
+   ],
+   "domain": "Two sides, clamped table indices 0 through 3 only. Initial side timers include previously initialized states. No behavior claim for indices outside the four-element array."
+  },
+  "0x421ee0": {
+   "body": 152,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "512b1adfabe5d8a2befc7963db61a4d8ee8a5814a8aaec0f32618cf5528d95d1",
+   "body_sha256": "0d4c89a688575bdfd1c31df8457c509fb77a7b088b1aa018fe2e3ec16d2e748e",
+   "symbol": "?f_421ee0@Formation@@QAEHH@Z",
+   "pdb_length": 152,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     23,
+     "rel32",
+     "0x417650",
+     "?f_417650@Formation@@QAEHH@Z",
+     0
+    ],
+    [
+     36,
+     "abs32",
+     "0x5aa5e0",
+     "__xmm@00000014000000100000000e0000000a",
+     0
+    ],
+    [
+     67,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     73,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     120,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     129,
+     "rel32",
+     "0x4121a0",
+     "?f_4121a0@Parameters@@QAEXHH@Z",
+     0
+    ],
+    [
+     142,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x2420",
+     "digest": "058343265b53fab115d062f064284fa2de4e633cc05cf1b8405369ecfd21bb8f",
+     "raw": false
+    },
+    {
+     "rva": "0x2770",
+     "digest": "7f28a816f30ecd646ebca6a28f59fedd2a4a1408b185a5d805cd5e5a3eb211f4",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2420",
+     "digest": "01eee3e43fa72c766d3c8a5d0e1dec7e6264e2565dd965aabb1a70411c77ea9c",
+     "raw": false
+    },
+    {
+     "rva": "0x2a50",
+     "digest": "7c38cbff2e16e58e4b7cc07868788a1673f9112b89305e141a2881a851527148",
+     "raw": false
+    }
+   ],
+   "domain": "Two sides, clamped table indices 0 through 3 only. Initial side timers include previously initialized states. No behavior claim for indices outside the four-element array."
+  },
+  "0x428690": {
+   "body": 152,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "f19baa5b962c8d8ffc2d0c30fc242733384e78374407d3de7fabf47f8085d641",
+   "body_sha256": "c65ffb5881eae98ef9400516d00c418810839826a9a3872d697633ddc9f36838",
+   "symbol": "?f_428690@Formation@@QAEHH@Z",
+   "pdb_length": 152,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     23,
+     "rel32",
+     "0x417650",
+     "?f_417650@Formation@@QAEHH@Z",
+     0
+    ],
+    [
+     36,
+     "abs32",
+     "0x5aa600",
+     "__xmm@0000001e0000001e0000001e0000001e",
+     0
+    ],
+    [
+     67,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     73,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     120,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     129,
+     "rel32",
+     "0x4121a0",
+     "?f_4121a0@Parameters@@QAEXHH@Z",
+     0
+    ],
+    [
+     142,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x2560",
+     "digest": "f55660b39b639a087906fe2d14c038ded134c0c36c6c414c72f008b8301f38cf",
+     "raw": false
+    },
+    {
+     "rva": "0x28b0",
+     "digest": "027f3269b9e1800d95f7f66993e644a8ab593203f98aba5e7181fde8769b3ae8",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2560",
+     "digest": "135b7b2e15daa57f319006ff7462d363a202be0134dfb9ec98b849fd84adfcb8",
+     "raw": false
+    },
+    {
+     "rva": "0x1930",
+     "digest": "df43340779e226a82d89218b6d3976f994e2d0224c05e28f8c6ed0934a16ddb7",
+     "raw": false
+    }
+   ],
+   "domain": "Two sides, clamped table indices 0 through 3 only. Initial side timers include previously initialized states. No behavior claim for indices outside the four-element array."
+  },
+  "0x42b670": {
+   "body": 51,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "08548a1196f5e82c8d818e188197b4cc00a2dcdefa76942887f9b027e2778726",
+   "body_sha256": "9a0c2310e34a3b30d83fb5624b320dbbe7e35c46b4f07700217855a8a2409ce1",
+   "symbol": "?f_42b670@Formation@@QAEHH@Z",
+   "pdb_length": 51,
+   "fields": [
+    [
+     10,
+     "rel32",
+     "0x417650",
+     "?f_417650@Formation@@QAEHH@Z",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x2600",
+     "digest": "0dc48ccedeb5458d523c8bb860ab31174c729dbc4c4e29e361a51d96e2f69864",
+     "raw": false
+    },
+    {
+     "rva": "0x2950",
+     "digest": "0dc48ccedeb5458d523c8bb860ab31174c729dbc4c4e29e361a51d96e2f69864",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2600",
+     "digest": "0dc48ccedeb5458d523c8bb860ab31174c729dbc4c4e29e361a51d96e2f69864",
+     "raw": false
+    },
+    {
+     "rva": "0x29b0",
+     "digest": "8a6ba5db3e939b7d8f7a6a7bf82e2b06ec0a69b6ed326b7300550b9a9d7c7555",
+     "raw": false
+    }
+   ],
+   "domain": "Two sides, initialized owner storage. Tested with the 236-byte object containing the cooldown field."
+  }
+ }
+}

@@ -1,0 +1,417 @@
+{
+ "module": "wk_drawlist",
+ "report": "wk_drawlist-1",
+ "ordinary": "portable-wk_drawlist",
+ "source_sha256": "eb90539c9bd08cd23e32cfb95389a9f9c1f7f5a74546daf24bd23d42345137e1",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 22528,
+  "length": 344,
+  "symbol": 1188,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 22528,
+  "length": 344,
+  "symbol": 1188,
+  "wrong_pdb": 1
+ },
+ "test": "wk_drawlist_suite",
+ "observed": {
+  "cases": 199744,
+  "invocations": 599232,
+  "failures": 0,
+  "roots": 94
+ },
+ "entries": {
+  "0x534fc0": {
+   "body": 389,
+   "span": 400,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "46e1a3843ae24b107919a0e4fbf2ed1e46f95dc88c9bc5ccd611c29793210e92",
+   "body_sha256": "d620bb01c577fa9c1c132b93efe2568380ad239a87e45efdb8d35f3508a31dc6",
+   "symbol": "?f_534fc0@@YAHXZ",
+   "pdb_length": 389,
+   "fields": [
+    [
+     1,
+     "abs32",
+     "0x534490",
+     "_render_tick",
+     0
+    ],
+    [
+     7,
+     "abs32",
+     "0x62c44c",
+     "_graphics",
+     2316
+    ],
+    [
+     17,
+     "abs32",
+     "0x62c450",
+     "_graphics",
+     2320
+    ],
+    [
+     27,
+     "abs32",
+     "0x62c458",
+     "_graphics",
+     2328
+    ],
+    [
+     36,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     50,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     57,
+     "abs32",
+     "0x533c30",
+     "_render_begin",
+     0
+    ],
+    [
+     62,
+     "rel32",
+     "0x4d5c70",
+     "?insert_update@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     75,
+     "abs32",
+     "0x532bc0",
+     "_draw_pass_1",
+     0
+    ],
+    [
+     80,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     94,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     99,
+     "rel32",
+     "0x4d5bb0",
+     "?insert_draw@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     104,
+     "abs32",
+     "0x532760",
+     "_draw_pass_14",
+     0
+    ],
+    [
+     109,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     123,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     128,
+     "rel32",
+     "0x4d5bb0",
+     "?insert_draw@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     133,
+     "abs32",
+     "0x532650",
+     "_draw_pass_15",
+     0
+    ],
+    [
+     138,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     152,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     157,
+     "rel32",
+     "0x4d5bb0",
+     "?insert_draw@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     162,
+     "abs32",
+     "0x5325b0",
+     "_draw_pass_25",
+     0
+    ],
+    [
+     167,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     181,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     186,
+     "rel32",
+     "0x4d5bb0",
+     "?insert_draw@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     191,
+     "abs32",
+     "0x5324e0",
+     "_draw_pass_26",
+     0
+    ],
+    [
+     196,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     210,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     215,
+     "rel32",
+     "0x4d5bb0",
+     "?insert_draw@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     220,
+     "abs32",
+     "0x532440",
+     "_draw_pass_47",
+     0
+    ],
+    [
+     225,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     239,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     244,
+     "rel32",
+     "0x4d5bb0",
+     "?insert_draw@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     249,
+     "abs32",
+     "0x532380",
+     "_draw_pass_48",
+     0
+    ],
+    [
+     254,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     268,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     273,
+     "rel32",
+     "0x4d5bb0",
+     "?insert_draw@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     278,
+     "abs32",
+     "0x532330",
+     "_draw_pass_64",
+     0
+    ],
+    [
+     283,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     297,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     302,
+     "rel32",
+     "0x4d5bb0",
+     "?insert_draw@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     307,
+     "abs32",
+     "0x5321a0",
+     "_draw_pass_65",
+     0
+    ],
+    [
+     312,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     326,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     331,
+     "rel32",
+     "0x4d5bb0",
+     "?insert_draw@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     336,
+     "abs32",
+     "0x532090",
+     "_draw_pass_104",
+     0
+    ],
+    [
+     341,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@@YGPAUTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     355,
+     "abs32",
+     "0x62bb40",
+     "_graphics",
+     0
+    ],
+    [
+     360,
+     "rel32",
+     "0x4d5bb0",
+     "?insert_draw@Chain@@YGHPAUTask@@H@Z",
+     0
+    ],
+    [
+     365,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     370,
+     "abs32",
+     "0x62bce4",
+     "_graphics",
+     420
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x56b0",
+     "digest": "7ccff9d2b4624512a4c7f7b5a2abdb926c31a2e54061ddee09d9882d206d082f",
+     "raw": false
+    },
+    {
+     "rva": "0x5a00",
+     "digest": "f2f973b759970aa7113996655946c719a2ac1be91b00bc24e58348a59e70bf38",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x56b0",
+     "digest": "df27baadbfa688edaa582b1ecb9ab00b96af75114858730b2c2fdeb106cee405",
+     "raw": false
+    },
+    {
+     "rva": "0x2c00",
+     "digest": "1e2c2a63cb81217496b943fa82043ee9ad8a65ba831606944a536f35468ad5a0",
+     "raw": false
+    }
+   ],
+   "domain": "Attached to 4B7567 with real chain allocation and ordered insertion. Graphics startup callback, device method and reference OS/heap modeled. No drawing."
+  }
+ }
+}

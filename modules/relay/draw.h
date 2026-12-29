@@ -1,0 +1,72 @@
+#include "bounded.h"
+#pragma once
+#include "vars.h"
+struct Profile {
+    int other[3];
+    int character;
+    u8 to_meter[0x24 - 0x10];
+    int meter;
+
+    u8 before_active[0x68 - 0x28];
+    int active, pending;
+    u8 to_power[0x8c - 0x70];
+    int strength, multiplier;
+    __forceinline int active_count();
+    __forceinline int pending_count();
+
+    __forceinline int level();
+};
+struct Table {
+    struct Item {
+        u8 weight, id, other, kind;
+        unsigned data;
+    };
+    int count;
+    u8 extra[0x54];
+    Item items[256];
+};
+struct DropSide;
+struct EventRow {
+    u8 before[0x1c];
+    Handle entries[10];
+    u8 after[0x64 - 0x44];
+    int side_index;
+    DropSide *side;
+    __forceinline int lit() { return side->profile->active_count(); }
+    __forceinline int remain() { return side->profile->pending_count(); }
+    __forceinline void trigger(int i, int code) { animation->f_4cb7a0(entries[i], code); }
+    __declspec(dllexport) __declspec(noinline) void f_515200();
+};
+static_assert(sizeof(EventRow) == 0x6c);
+struct Scene {
+    u8 header[0x10];
+    EventRow rows[2];
+    u8 extra[0x314 - 0x10 - 2 * 0x6c];
+    Table *table;
+};
+struct RewardPoint {
+    float x, y;
+};
+struct RewardPool {
+    __declspec(noinline) int submit(int upper);
+    __declspec(noinline) RewardEntry *f_521b70(const RewardPoint *at, float radius);
+    u8 records[0xff858];
+    RewardList live, normal, special;
+    u8 to_requests[8];
+    int requests, remainder, pressure, group, rate, progress;
+    u8 tail[0xff900 - 0xff8f0];
+    int player;
+    DropSide *side;
+    void *issue(int kind, const Vec *at, int item_arg, float angle, float speed, int flags, int extra,
+                int side);
+    void f_521c60(const Vec *at);
+};
+static_assert(__builtin_offsetof(RewardPool, progress) == 0xff8ec);
+extern "C" {
+extern Scene *scene;
+}
+
+static_assert(__builtin_offsetof(RewardPool, live) == 0xff858 &&
+              __builtin_offsetof(RewardPool, normal) == 0xff880 &&
+              __builtin_offsetof(RewardPool, special) == 0xff8a8 &&
+              __builtin_offsetof(RewardPool, player) == 0xff900);

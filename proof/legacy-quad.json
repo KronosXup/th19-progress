@@ -1,0 +1,87 @@
+{
+ "module": "legacy-quad",
+ "source": "legacy/quad-guarded-3/battle",
+ "source_sha256": "6cff03bf366f4f82b77c7e28c6ec0034f5559695a4d722b8d49240f8a9c02b73",
+ "entries": {
+  "0x4d46d0": {
+   "body": 563,
+   "span": 576,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "c1f376fd3dcc75d4683ea8b20af33a92e12450b07ef09537180d63535e3efa4e",
+   "body_sha256": "5498a9c085e885892f86f6e0b4f9ebd34e8cdfd5b0c38e0e82e0a71083f8b3e7",
+   "symbol": "?f_4d46d0@@YA_NMMMMMPAUPoint@@@Z",
+   "pdb_length": 563,
+   "fields": [
+    [
+     26,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     236,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     250,
+     "rel32",
+     "0x4d5290",
+     "?f_4d5290@@YAXPAUPoint@@PBU1@MI@Z",
+     0
+    ],
+    [
+     331,
+     "abs32",
+     "0x5aa680",
+     "__xmm@7fffffff7fffffff7fffffff7fffffff",
+     0
+    ],
+    [
+     350,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     491,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ],
+    [
+     533,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ],
+    [
+     552,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ]
+   ],
+   "primary": [
+    {
+     "rva": "0x2b30",
+     "digest": "c95eb6c30b561e6788449b816ef7b7f7342a83c74e74c2ed4ed8cc8f2da46620",
+     "raw": false
+    },
+    {
+     "rva": "0x1f00",
+     "digest": "85513c9180afe1b36dfc59ef8b983dfeaa44d19d6cc27a02829c190229269250",
+     "raw": false
+    }
+   ]
+  }
+ }
+}

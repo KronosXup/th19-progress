@@ -1,0 +1,474 @@
+{
+ "module": "wk_sparks",
+ "report": "wk_sparks-1",
+ "ordinary": "portable-wk_sparks",
+ "source_sha256": "19cff85f84d9f88b8f9710e24bb1d6b6ededc4ef1918faa9f787f386998750e0",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 24512,
+  "length": 260,
+  "symbol": 932,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 24512,
+  "length": 260,
+  "symbol": 932,
+  "wrong_pdb": 1
+ },
+ "test": "wk_sparks_suite",
+ "observed": {
+  "cases": 160512,
+  "invocations": 481536,
+  "failures": 0,
+  "roots": 84
+ },
+ "entries": {
+  "0x4cacd0": {
+   "body": 399,
+   "span": 400,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "232ac6f95da7f2e0b87d2af3ffe833c334e04e294d37ac199f46cea0d82aad5b",
+   "body_sha256": "d7addcf9728fa3f9a9ec49e2af09ca4f0e7cdb2969d7ebf1c28cdfee685dce5c",
+   "symbol": "?f_4cacd0@Manager@@QAEPAUObject@@XZ",
+   "pdb_length": 399,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x5765fd",
+     "__ehhandler$?f_4cacd0@Manager@@QAEPAUObject@@XZ",
+     0
+    ],
+    [
+     22,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     320,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     342,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     351,
+     "rel32",
+     "0x406f30",
+     "??0Object@@QAE@XZ",
+     0
+    ],
+    [
+     360,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     365,
+     "rel32",
+     "0x404cf0",
+     "?f_404cf0@Object@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x97f0",
+     "digest": "1455df2874313ded516de079f0ab34b9ba37cb2b6caa973102282c4f30e142bd",
+     "raw": false
+    },
+    {
+     "rva": "0x9b40",
+     "digest": "90f5a5140c28e5a0bf3c159dd79eb86c895d90c2d1b8e36f13aac313e0510caf",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x97f0",
+     "digest": "29ee5e09b1e4731dc21039d3a80c5007f4810ab2905a0cbc48933855ccb83d99",
+     "raw": false
+    },
+    {
+     "rva": "0x2b70",
+     "digest": "7c835bf80c460a15f09d755021ad46bcd769d74225a5cd20d3a391ea111913f5",
+     "raw": false
+    }
+   ],
+   "domain": "Available, detached and empty free lists. Real cold constructor, zero fills and PMR allocation. OS mutex and CRT allocator modeled. No allocation failure or unwinding."
+  },
+  "0x54bd90": {
+   "body": 433,
+   "span": 448,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "0474970ee766cb027a1a639db41f0590c6d4ef1f2f90dbb853996473d8bbbc43",
+   "body_sha256": "ccea25a649edfec66335ef836dd46719ecf4d4ee13e6cd4b537aea8f068cd6ea",
+   "symbol": "?f_54bd90@ActorEvent@@QAEHHHHH@Z",
+   "pdb_length": 433,
+   "fields": [
+    [
+     13,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     30,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     50,
+     "abs32",
+     "0x5aa314",
+     "__real@41a00000",
+     0
+    ],
+    [
+     61,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     69,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     89,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     94,
+     "abs32",
+     "0x5c6648",
+     "_rng4",
+     16
+    ],
+    [
+     118,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     130,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     142,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     154,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     206,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     280,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     290,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     295,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     354,
+     "rel32",
+     "0x4044b0",
+     "?begin_transition@SizeLine@@QAEXHHPBUPair@@0@Z",
+     0
+    ],
+    [
+     359,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     364,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     371,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     384,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     391,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     404,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     421,
+     "rel32",
+     "0x54fba0",
+     "?f_54fba0@ActorEvent@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0xc290",
+     "digest": "86c818370ccdee700df6a6a7b17781ad35a44d2b3b6f80927be45bf239f4839b",
+     "raw": false
+    },
+    {
+     "rva": "0xc5e0",
+     "digest": "7ff7fb9dc52918a48695f95c4baee67888248c3310cafe74339e36f4a4e0d7b5",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xc290",
+     "digest": "86c818370ccdee700df6a6a7b17781ad35a44d2b3b6f80927be45bf239f4839b",
+     "raw": false
+    },
+    {
+     "rva": "0x4140",
+     "digest": "6ce2345ea3a5c304b056a6a99e8a345ef587283fd716c9855e22e70fb8275d43",
+     "raw": false
+    }
+   ],
+   "domain": "Animation template 142, valid actor and animation, finite angles, actual generator, animation VM and live-list release. Pool available. Native mutex and actor release modeled."
+  },
+  "0x54bf50": {
+   "body": 294,
+   "span": 304,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "cc260941fd17ea80f21b08ed4be8da9bb573e1266870f196702851f9375b0fcb",
+   "body_sha256": "4b888a6917e07dbfba9a22adf6a9979c78227fa66a8515330b9a82d60ca8306e",
+   "symbol": "?f_54bf50@ActorEvent@@QAEHHHHH@Z",
+   "pdb_length": 294,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     16,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     24,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     45,
+     "abs32",
+     "0x5aa314",
+     "__real@41a00000",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     83,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     88,
+     "abs32",
+     "0x5c6648",
+     "_rng4",
+     16
+    ],
+    [
+     112,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     124,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     136,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     148,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     199,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     275,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     282,
+     "rel32",
+     "0x54fba0",
+     "?f_54fba0@ActorEvent@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0xbf00",
+     "digest": "9f2ddb7a5be785bd7ed522ec6c002b32d2539cede6d4078d763d56fedaba544b",
+     "raw": false
+    },
+    {
+     "rva": "0xc250",
+     "digest": "badd6b010eb774537f059ecc062fc3ec93fef97e0e6587ee5a1abab0ce8b4c81",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xbf00",
+     "digest": "9f2ddb7a5be785bd7ed522ec6c002b32d2539cede6d4078d763d56fedaba544b",
+     "raw": false
+    },
+    {
+     "rva": "0x11c0",
+     "digest": "50d7965f1aa3b8ee6d71172071cbfa15174dec60d9aab8a179c0d4125d1ec19d",
+     "raw": false
+    }
+   ],
+   "domain": "Animation template 142, valid actor and animation, finite angles, actual generator, animation VM and live-list release. Pool available. Native mutex and actor release modeled."
+  }
+ }
+}

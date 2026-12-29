@@ -1,0 +1,285 @@
+{
+ "module": "wk_marker",
+ "report": "wk_marker-1",
+ "ordinary": "portable-wk_marker",
+ "source_sha256": "57829c33432f6edbb25212f3dfee0dfa46d316efc0445e2f1509b88807bb059c",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 29920,
+  "length": 332,
+  "symbol": 1218,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 29920,
+  "length": 332,
+  "symbol": 1218,
+  "wrong_pdb": 1
+ },
+ "test": "wk_marker_suite",
+ "observed": {
+  "cases": 175936,
+  "invocations": 527808,
+  "failures": 0,
+  "roots": 107
+ },
+ "entries": {
+  "0x41b420": {
+   "body": 300,
+   "span": 304,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "cea8363bb1b5888f5faaec1fa78f497c1ebad6b0a5dc67bcc598351d5716cc72",
+   "body_sha256": "2dc54922db15b3b842b8a50501a4cfc7bce2fa5036b749666b8d920426e1995e",
+   "symbol": "?f_41b420@NazrinEX@@QAEHXZ",
+   "pdb_length": 300,
+   "fields": [
+    [
+     9,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x5aa478",
+     "__real@447a0000",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     75,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     114,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     183,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     236,
+     "rel32",
+     "0x5200f0",
+     "?create_circle@ActorPool@@QAEPAIPAIPBUVec@@MMHH@Z",
+     0
+    ],
+    [
+     259,
+     "rel32",
+     "0x520240",
+     "?lookup@ActorPool@@QAEPAUActorRecord@@I@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xe130",
+     "digest": "d3aea6fbc679e36aed8341bbaed3e80c4f0507c59aaa24431001b8cd53bcca93",
+     "raw": false
+    },
+    {
+     "rva": "0xe470",
+     "digest": "666371e6fe05af62fb5bc1ea3251245e47638e4b96947a85a7d49b4b768c5f6e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xe130",
+     "digest": "d3aea6fbc679e36aed8341bbaed3e80c4f0507c59aaa24431001b8cd53bcca93",
+     "raw": false
+    },
+    {
+     "rva": "0x32b0",
+     "digest": "0219e6900b57a65047362057b7e3d9b58831134a500a5afbd9cc03c5f7de6da1",
+     "raw": false
+    }
+   ],
+   "domain": "EX slot 4 with player position, queue, real script factory, protection timer and preallocated region. Modeled native thread/lock services. No renderer or sound."
+  },
+  "0x50d740": {
+   "body": 191,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "74970bb8c876396e7eac0ee72bab6bb8d29125752b31c8d06a3927d7d3977bcc",
+   "body_sha256": "df446d11f565e776a24faea9da0905825e06af9ef87c5ac2c41a62d34227e18b",
+   "symbol": "?f_50d740@EXOwner@@QAEHH@Z",
+   "pdb_length": 191,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     35,
+     "rel32",
+     "0x40b300",
+     "?reset_request@AttackSpec@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     54,
+     "abs32",
+     "0x5d1aa4",
+     "_drop_sides",
+     68
+    ],
+    [
+     67,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     161,
+     "abs32",
+     "0x599b24",
+     "_selected_boss_attack",
+     0
+    ],
+    [
+     168,
+     "rel32",
+     "0x50d410",
+     "?post@FocusGate@@QAEXPBDPBUAttackSpec@@@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xdd80",
+     "digest": "88c06594b3e4f0aa12357b73863b09b4087a39d98798d6473003e7e98010995e",
+     "raw": false
+    },
+    {
+     "rva": "0xe0c0",
+     "digest": "c73e12a552bb9cf64c267be48ca42ab35d3df6d0990ee805a7f00629ae9546a6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xdd80",
+     "digest": "0e254ae25e205e3a49ff1fc90b367450c295f4253fbce9b63cd72d6340dd8127",
+     "raw": false
+    },
+    {
+     "rva": "0x4f10",
+     "digest": "4c4ff09e6523c30c2bad24f24ca526f5542db3935d43d21d46571b88397e4d28",
+     "raw": false
+    }
+   ],
+   "domain": "Opposite gate selection, 84-byte request, real slot 17 and animation VM. Modeled post and native thread/lock services. Target consumption excluded."
+  },
+  "0x50d800": {
+   "body": 155,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2104e117fd42c4e9fda5feff0215ec430c9d57cde8e988f6b8b2c0e99665c4d6",
+   "body_sha256": "7ac46147ae547ba1b11381ea32af2cdb6f216168c42ca62bec0eac008efb8605",
+   "symbol": "?f_50d800@EXOwner@@QAEHXZ",
+   "pdb_length": 155,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     30,
+     "rel32",
+     "0x40b300",
+     "?reset_request@AttackSpec@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     57,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     97,
+     "abs32",
+     "0x5d1aa4",
+     "_drop_sides",
+     68
+    ],
+    [
+     128,
+     "abs32",
+     "0x599b18",
+     "_boss_attack",
+     0
+    ],
+    [
+     135,
+     "rel32",
+     "0x50d410",
+     "?post@FocusGate@@QAEXPBDPBUAttackSpec@@@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xdce0",
+     "digest": "0da77fb1ebc46fcf1eb91ed490e25e1e22d9253a1c916e84865274b26b8db56f",
+     "raw": false
+    },
+    {
+     "rva": "0xe020",
+     "digest": "4c21702742042f8edc9fb58d3e022dfb0e1db026cff11b4561fb876a828c976c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xdce0",
+     "digest": "dd3809d4b8f8c4eb7eb25bfa4536005139152f106ac370aeffe1c88a6620ddfc",
+     "raw": false
+    },
+    {
+     "rva": "0x1960",
+     "digest": "2e1640b12218dc5bca5bb9e28caaea2881028e6c31f336ec0ee76244dbb78fab",
+     "raw": false
+    }
+   ],
+   "domain": "Opposite gate selection, 84-byte request, real slot 17 and animation VM. Modeled post and native thread/lock services. Target consumption excluded."
+  }
+ }
+}

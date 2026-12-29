@@ -1,0 +1,373 @@
+{
+ "module": "drops",
+ "report": "drops-1",
+ "ordinary": "portable-drops",
+ "source_sha256": "7f9e45c48242a35033027cbefea4a728ab055d52ca9c5056cf80641ba801da46",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 22464,
+  "length": 268,
+  "symbol": 794,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 22464,
+  "length": 268,
+  "symbol": 794,
+  "wrong_pdb": 1
+ },
+ "test": "drops_suite",
+ "observed": {
+  "cases": 184320,
+  "invocations": 552960,
+  "failures": 0,
+  "roots": 90
+ },
+ "entries": {
+  "0x40f840": {
+   "body": 22,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "13272413938dd5ca7404fada75a5c0663058297979e5d7316751a3e8bf6d848d",
+   "body_sha256": "af576f942f095ff907cd7975baf86dd67adc8801b4b0c3d528351812b68629af",
+   "symbol": "?f_40f840@Drop@@QAEXH@Z",
+   "pdb_length": 22,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xb090",
+     "digest": "13272413938dd5ca7404fada75a5c0663058297979e5d7316751a3e8bf6d848d",
+     "raw": true
+    },
+    {
+     "rva": "0xb3d0",
+     "digest": "13272413938dd5ca7404fada75a5c0663058297979e5d7316751a3e8bf6d848d",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xb090",
+     "digest": "13272413938dd5ca7404fada75a5c0663058297979e5d7316751a3e8bf6d848d",
+     "raw": true
+    },
+    {
+     "rva": "0x2aa0",
+     "digest": "13272413938dd5ca7404fada75a5c0663058297979e5d7316751a3e8bf6d848d",
+     "raw": true
+    }
+   ]
+  },
+  "0x40f860": {
+   "body": 13,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "769fda9138c6dc6e0f58bed3f7d8afa91c61bc3ff22055099ac0051a9c92e4bb",
+   "body_sha256": "7dd3c0df92e475b5ecdbd89e4b18571bfe34961f32b51a9f9c3b8326dfd56f3c",
+   "symbol": "?f_40f860@Drop@@QAEXH@Z",
+   "pdb_length": 13,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xb0b0",
+     "digest": "769fda9138c6dc6e0f58bed3f7d8afa91c61bc3ff22055099ac0051a9c92e4bb",
+     "raw": true
+    },
+    {
+     "rva": "0xb3f0",
+     "digest": "769fda9138c6dc6e0f58bed3f7d8afa91c61bc3ff22055099ac0051a9c92e4bb",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xb0b0",
+     "digest": "769fda9138c6dc6e0f58bed3f7d8afa91c61bc3ff22055099ac0051a9c92e4bb",
+     "raw": true
+    },
+    {
+     "rva": "0x5cf0",
+     "digest": "769fda9138c6dc6e0f58bed3f7d8afa91c61bc3ff22055099ac0051a9c92e4bb",
+     "raw": true
+    }
+   ]
+  },
+  "0x40f870": {
+   "body": 13,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "27d87f8ffe71e2000b9cb8c064c1e2fbec93648f4c2dca916c5284c8169680f7",
+   "body_sha256": "de8f7da299f04a4488afc2eb5581093be8a8c778c1bfa0a2ff76d4f1b6fcec1e",
+   "symbol": "?f_40f870@Drop@@QAEXH@Z",
+   "pdb_length": 13,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xb0c0",
+     "digest": "27d87f8ffe71e2000b9cb8c064c1e2fbec93648f4c2dca916c5284c8169680f7",
+     "raw": true
+    },
+    {
+     "rva": "0xb400",
+     "digest": "27d87f8ffe71e2000b9cb8c064c1e2fbec93648f4c2dca916c5284c8169680f7",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xb0c0",
+     "digest": "27d87f8ffe71e2000b9cb8c064c1e2fbec93648f4c2dca916c5284c8169680f7",
+     "raw": true
+    },
+    {
+     "rva": "0x2a90",
+     "digest": "27d87f8ffe71e2000b9cb8c064c1e2fbec93648f4c2dca916c5284c8169680f7",
+     "raw": true
+    }
+   ]
+  },
+  "0x40f880": {
+   "body": 98,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2b8bc65fe38d52c2206f30d97c0d66a7689e17b8ccc017848f33432bd5d4ee8f",
+   "body_sha256": "001826e6e86bbe8ad4d1f988010e50bb0eec00e86b797975571cbacaa740de3b",
+   "symbol": "?f_40f880@Drop@@QAEXPBUVec@@@Z",
+   "pdb_length": 98,
+   "fields": [
+    [
+     17,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     25,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     56,
+     "abs32",
+     "0x5d1a6c",
+     "_drop_sides",
+     12
+    ],
+    [
+     72,
+     "rel32",
+     "0x521d60",
+     "?issue@RewardPool@@QAEPAXHPBUVec@@HMMHHH@Z",
+     0
+    ],
+    [
+     82,
+     "rel32",
+     "0x50c6d0",
+     "?f_50c6d0@Drop@@QAEXPBUVec@@@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xb2e0",
+     "digest": "a582fc7c6cb9af5fe3b179ccbef827076d8841103c57e5e6e32ee3557ec82d44",
+     "raw": false
+    },
+    {
+     "rva": "0xb620",
+     "digest": "51775f1d2637317f8c2e92932ba53aefc8455c4d2ee5057c21fd2872b62bbb92",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xb2e0",
+     "digest": "d812cb8899f5d4d180cbef114fef0ad6d3c326cad4ff4fabc0eb9bb74227108e",
+     "raw": false
+    },
+    {
+     "rva": "0x5c80",
+     "digest": "2256b7184bd4320de1548a7683375a93b3d0c2818f2b71ee7a213c62cf042456",
+     "raw": false
+    }
+   ],
+   "domain": "Valid sides, types 1..21 or absent primary. Normal pool exhausted. Live and exhausted special list. Listener and OS endpoints supplied."
+  },
+  "0x40f900": {
+   "body": 17,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "9fc2df5c5c871460492d425820aad19a6d8268a11909f1784a686ade9a7dcdec",
+   "body_sha256": "c3bc060fc1f0c4ce4e586acceb6be291d430be1b900c06d1393b2ae35173a463",
+   "symbol": "?f_40f900@Drop@@QAEXMM@Z",
+   "pdb_length": 17,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xb0d0",
+     "digest": "9fc2df5c5c871460492d425820aad19a6d8268a11909f1784a686ade9a7dcdec",
+     "raw": true
+    },
+    {
+     "rva": "0xb410",
+     "digest": "9fc2df5c5c871460492d425820aad19a6d8268a11909f1784a686ade9a7dcdec",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xb0d0",
+     "digest": "9fc2df5c5c871460492d425820aad19a6d8268a11909f1784a686ade9a7dcdec",
+     "raw": true
+    },
+    {
+     "rva": "0x2a70",
+     "digest": "9fc2df5c5c871460492d425820aad19a6d8268a11909f1784a686ade9a7dcdec",
+     "raw": true
+    }
+   ],
+   "domain": "Two raw float arguments in XMM1 and XMM2."
+  },
+  "0x40f990": {
+   "body": 17,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "24b60cc617e2bc3545d50f3a44286003d4c74ac2f0323191730a85a6a4d4da41",
+   "body_sha256": "da74c629f8236881aa920724f9c769c2394338a84a8d36b2b576d8f5e6aeb15b",
+   "symbol": "?f_40f990@Drop@@QAEXIH@Z",
+   "pdb_length": 17,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xb160",
+     "digest": "24b60cc617e2bc3545d50f3a44286003d4c74ac2f0323191730a85a6a4d4da41",
+     "raw": true
+    },
+    {
+     "rva": "0xb4a0",
+     "digest": "24b60cc617e2bc3545d50f3a44286003d4c74ac2f0323191730a85a6a4d4da41",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xb160",
+     "digest": "24b60cc617e2bc3545d50f3a44286003d4c74ac2f0323191730a85a6a4d4da41",
+     "raw": true
+    },
+    {
+     "rva": "0x2a50",
+     "digest": "24b60cc617e2bc3545d50f3a44286003d4c74ac2f0323191730a85a6a4d4da41",
+     "raw": true
+    }
+   ],
+   "domain": "Bonus registration, indices 0..20."
+  },
+  "0x40f9b0": {
+   "body": 17,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "e078ddba6812a10eef11824df3305130f9e7b186dcd8ce2e6a39e43f94f2c602",
+   "body_sha256": "4f30acfa77bc5b16e1e0f8a5105c77708720c82d510fa35fb93d9ffd5f447b27",
+   "symbol": "?f_40f9b0@Drop@@QAEXIH@Z",
+   "pdb_length": 17,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xb180",
+     "digest": "e078ddba6812a10eef11824df3305130f9e7b186dcd8ce2e6a39e43f94f2c602",
+     "raw": true
+    },
+    {
+     "rva": "0xb4c0",
+     "digest": "e078ddba6812a10eef11824df3305130f9e7b186dcd8ce2e6a39e43f94f2c602",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xb180",
+     "digest": "e078ddba6812a10eef11824df3305130f9e7b186dcd8ce2e6a39e43f94f2c602",
+     "raw": true
+    },
+    {
+     "rva": "0x5bf0",
+     "digest": "e078ddba6812a10eef11824df3305130f9e7b186dcd8ce2e6a39e43f94f2c602",
+     "raw": true
+    }
+   ],
+   "domain": "Base registration, indices 0..20."
+  },
+  "0x40f9d0": {
+   "body": 177,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "9e7a67a17ad733788ca5c9f105ab9764e77abe7f4e258a2fd7f271cde448c3f6",
+   "body_sha256": "b6ecfa8486443cd01211c270fe4bb6ac71035c959cfe1d531a23028ed3f93e7e",
+   "symbol": "?f_40f9d0@Drop@@QAEXXZ",
+   "pdb_length": 177,
+   "fields": [
+    [
+     44,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xb200",
+     "digest": "62572179421c316828ad7f7857d8ce5765cf2ffb2969d16495133132258d23f8",
+     "raw": false
+    },
+    {
+     "rva": "0xb540",
+     "digest": "f4d2dc1906e3276dd529a765d649d3c41acc88d696ba305f5013915b6e4a9b96",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xb200",
+     "digest": "f4d2dc1906e3276dd529a765d649d3c41acc88d696ba305f5013915b6e4a9b96",
+     "raw": false
+    },
+    {
+     "rva": "0x2990",
+     "digest": "52b0e9e67ce9f93f6d3368cb55be3cfbd0862fbede52a539ee4bb32a9158141f",
+     "raw": false
+    }
+   ],
+   "domain": "Clears 21 words including the spare at offset +0x58. Leaves later bonus quantities intact."
+  }
+ }
+}

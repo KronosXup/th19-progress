@@ -1,0 +1,179 @@
+{
+ "module": "wk_requests",
+ "report": "wk_requests-1",
+ "ordinary": "portable-wk_requests-float",
+ "source_sha256": "ed3810ebee235ad98942d2b564da274bdc7f3c04b6704af4745d814c38368b94",
+ "client_float": true,
+ "primary_checks": {
+  "byte": 6560,
+  "length": 68,
+  "symbol": 272,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 6560,
+  "length": 68,
+  "symbol": 272,
+  "wrong_pdb": 1
+ },
+ "test": "wk_requests_suite",
+ "observed": {
+  "cases": 54080,
+  "invocations": 162240,
+  "failures": 0,
+  "roots": 27
+ },
+ "entries": {
+  "0x563750": {
+   "body": 246,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "48afd100c7032dff6b2332667cc2743cf2363680337109aa979fd6e1c5f51039",
+   "body_sha256": "12c47c7ef81f7997a5a07d8f261c21282e255f6f4f615ae34bb3bf2bb6e65267",
+   "symbol": "?f_563750@@YGHH@Z",
+   "pdb_length": 247,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x57917a",
+     "__ehhandler$?f_563750@@YGHH@Z",
+     0
+    ],
+    [
+     20,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     38,
+     "abs32",
+     "0x5d1c28",
+     "_paired_state",
+     0
+    ],
+    [
+     43,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     50,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     72,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     131,
+     "abs32",
+     "0x5d1c2c",
+     "_condition_store",
+     0
+    ],
+    [
+     139,
+     "rel32",
+     "0x4493b0",
+     "?available@Condition@@QAE_NXZ",
+     0
+    ],
+    [
+     149,
+     "abs32",
+     "0x5d1c2c",
+     "_condition_store",
+     0
+    ],
+    [
+     157,
+     "rel32",
+     "0x448e70",
+     "?current@Condition@@QAEPAUStatus@@XZ",
+     0
+    ],
+    [
+     190,
+     "abs32",
+     "0x62b018",
+     "_pair_lock",
+     0
+    ],
+    [
+     195,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     225,
+     "rel32",
+     "0x4627e2",
+     "?raise_error@@YAXH@Z",
+     0
+    ],
+    [
+     233,
+     "abs32",
+     "0x62b044",
+     "_pair_lock",
+     44
+    ],
+    [
+     242,
+     "rel32",
+     "0x4627e2",
+     "?raise_error@@YAXH@Z",
+     0
+    ]
+   ],
+   "cases": 448,
+   "ordinary": [
+    {
+     "rva": "0x3020",
+     "digest": "44679bd6f7d4c7325e1246264039bf84c00eb4e4219162d83e5bc303ba2aab59",
+     "raw": false
+    },
+    {
+     "rva": "0x3370",
+     "digest": "a028dce13cdefe16733f3249f06625f79dcceb0c2b07c3d2f3478da9d1f0d008",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3020",
+     "digest": "67f8aa0e57d2e59968f8c0be2a89e9bf7e713f430e753ea7667f2edaa4e6f0b7",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "e0104ce12e192328fe4b21fb83f8e3d5eb000d1e3105a1bdfa12e2085972b82d",
+     "raw": false
+    }
+   ],
+   "domain": "Selector 5164FC with three arguments. Real guard. Status, current object and mode monitored. Throwing paths static only."
+  }
+ }
+}

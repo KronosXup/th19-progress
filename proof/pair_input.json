@@ -1,0 +1,278 @@
+{
+ "module": "pair_input",
+ "report": "pair_input-1",
+ "ordinary": "portable-pair_input-float",
+ "source_sha256": "79195c406b8ba3d500722edf22aaa4925a5a31924ed7cbc8839fd7de1bbc250c",
+ "client_float": true,
+ "primary_checks": {
+  "byte": 2592,
+  "length": 24,
+  "symbol": 6,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 2592,
+  "length": 24,
+  "symbol": 6,
+  "wrong_pdb": 1
+ },
+ "test": "input_probe",
+ "observed": {
+  "cases": 24576,
+  "invocations": 73728,
+  "failures": 0,
+  "roots": 6
+ },
+ "entries": {
+  "0x432260": {
+   "body": 365,
+   "span": 368,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "86aee5421f6424f69440b9215c31ee7d1e02e0b49f2547297749f7ac3e23a718",
+   "body_sha256": "bfe96b3085774074ac44a40debb398434d4e040b65b0ef802f5eb0927eff99f2",
+   "symbol": "?f_432260@QueuePair@@QAEXXZ",
+   "pdb_length": 365,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1160",
+     "digest": "86aee5421f6424f69440b9215c31ee7d1e02e0b49f2547297749f7ac3e23a718",
+     "raw": true
+    },
+    {
+     "rva": "0x14b0",
+     "digest": "86aee5421f6424f69440b9215c31ee7d1e02e0b49f2547297749f7ac3e23a718",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1160",
+     "digest": "86aee5421f6424f69440b9215c31ee7d1e02e0b49f2547297749f7ac3e23a718",
+     "raw": true
+    },
+    {
+     "rva": "0x13a0",
+     "digest": "86aee5421f6424f69440b9215c31ee7d1e02e0b49f2547297749f7ac3e23a718",
+     "raw": true
+    }
+   ],
+   "domain": "All 20 key/flag pairs are cleared but the frame words are preserved. Delay is copied as data only."
+  },
+  "0x4323d0": {
+   "body": 44,
+   "span": 48,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "eb4e561293f5bbad79f6ed470af4b808881b78547b146573430378d075a81490",
+   "body_sha256": "ce99d38678e01a8d3aac2991991aedb95c90b1525d68f2bb946c82a073be7444",
+   "symbol": "?f_4323d0@History@@QAEHH@Z",
+   "pdb_length": 44,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x14a0",
+     "digest": "eb4e561293f5bbad79f6ed470af4b808881b78547b146573430378d075a81490",
+     "raw": true
+    },
+    {
+     "rva": "0x17f0",
+     "digest": "eb4e561293f5bbad79f6ed470af4b808881b78547b146573430378d075a81490",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x14a0",
+     "digest": "eb4e561293f5bbad79f6ed470af4b808881b78547b146573430378d075a81490",
+     "raw": true
+    },
+    {
+     "rva": "0x1290",
+     "digest": "eb4e561293f5bbad79f6ed470af4b808881b78547b146573430378d075a81490",
+     "raw": true
+    }
+   ],
+   "domain": "Eight entries, first match or absent. Scans every slot regardless of write cursor."
+  },
+  "0x432400": {
+   "body": 45,
+   "span": 48,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "99ff3ff7e8ec6ac9f58028d45c74dafe13e9e522e65e41f3e71fda24fba3260f",
+   "body_sha256": "a7749992abbbcf474c4f814ef4a47466fe745645b88bd99b327a535222bf0917",
+   "symbol": "?f_432400@History@@QAEIH@Z",
+   "pdb_length": 45,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x14d0",
+     "digest": "99ff3ff7e8ec6ac9f58028d45c74dafe13e9e522e65e41f3e71fda24fba3260f",
+     "raw": true
+    },
+    {
+     "rva": "0x1820",
+     "digest": "99ff3ff7e8ec6ac9f58028d45c74dafe13e9e522e65e41f3e71fda24fba3260f",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x14d0",
+     "digest": "99ff3ff7e8ec6ac9f58028d45c74dafe13e9e522e65e41f3e71fda24fba3260f",
+     "raw": true
+    },
+    {
+     "rva": "0x1370",
+     "digest": "99ff3ff7e8ec6ac9f58028d45c74dafe13e9e522e65e41f3e71fda24fba3260f",
+     "raw": true
+    }
+   ],
+   "domain": "Eight entries, first match returns the corresponding word. Absent returns zero."
+  },
+  "0x432990": {
+   "body": 353,
+   "span": 368,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "e42ae36a68593a21ba1d21f89d88900e14c0473ce5e8361a41e1d23e5c9106a0",
+   "body_sha256": "104f2a65d832e781bb0c446011cae73d97e2e58a098a75b729ce62536848b9fd",
+   "symbol": "?f_432990@Pair@@QAEXXZ",
+   "pdb_length": 353,
+   "fields": [
+    [
+     10,
+     "rel32",
+     "0x432260",
+     "?f_432260@QueuePair@@QAEXXZ",
+     0
+    ],
+    [
+     295,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ],
+    [
+     314,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1580",
+     "digest": "f00932aeb5ec58749bd79099e3431a9ef9efc208a5f321ca87dff3cf112546f4",
+     "raw": false
+    },
+    {
+     "rva": "0x18d0",
+     "digest": "eee9aea50468501cf6bda5e47cf45f3894d620b69aea7796b502be646aef6866",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1580",
+     "digest": "eee9aea50468501cf6bda5e47cf45f3894d620b69aea7796b502be646aef6866",
+     "raw": false
+    },
+    {
+     "rva": "0x1120",
+     "digest": "b2db8d5d7d24c82a2031a4a16d989bb0d0655262b38c9fe2d5dd2bf7feb894f3",
+     "raw": false
+    }
+   ],
+   "domain": "Local-only reset. Full buffers cleared with compiled byte fill, with surrounding bytes verified."
+  },
+  "0x55ea20": {
+   "body": 169,
+   "span": 176,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "ccf2bb963fe808de8d236309f86289fab89658f8c13fa5135a367a3d6fce6c64",
+   "body_sha256": "3999bf201e1cd95b3384ae967b62b1ec3feced7cdacb70a28fec90312a7aa1ad",
+   "symbol": "?f_55ea20@QueuePair@@QAEPAUFrameInput@@HPAU2@@Z",
+   "pdb_length": 169,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x12d0",
+     "digest": "ccf2bb963fe808de8d236309f86289fab89658f8c13fa5135a367a3d6fce6c64",
+     "raw": true
+    },
+    {
+     "rva": "0x1620",
+     "digest": "ccf2bb963fe808de8d236309f86289fab89658f8c13fa5135a367a3d6fce6c64",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x12d0",
+     "digest": "ccf2bb963fe808de8d236309f86289fab89658f8c13fa5135a367a3d6fce6c64",
+     "raw": true
+    },
+    {
+     "rva": "0x12c0",
+     "digest": "ccf2bb963fe808de8d236309f86289fab89658f8c13fa5135a367a3d6fce6c64",
+     "raw": true
+    }
+   ],
+   "domain": "Seat 0 or 1. Length 0..8, writable destination. Comparison includes spare slots, saved triple and returned pointer."
+  },
+  "0x55ead0": {
+   "body": 278,
+   "span": 288,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "3a26c928fd109d36efb6aab2d03160ac4ee64d86d3bf55d5a21526176d932abb",
+   "body_sha256": "2b5e97926149d4313d3c6000511178c8a02b50280e2096ed198125884c73bdf3",
+   "symbol": "?f_55ead0@QueuePair@@QAEXHPBUFrameInput@@@Z",
+   "pdb_length": 278,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1380",
+     "digest": "3a26c928fd109d36efb6aab2d03160ac4ee64d86d3bf55d5a21526176d932abb",
+     "raw": true
+    },
+    {
+     "rva": "0x16d0",
+     "digest": "3a26c928fd109d36efb6aab2d03160ac4ee64d86d3bf55d5a21526176d932abb",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1380",
+     "digest": "3a26c928fd109d36efb6aab2d03160ac4ee64d86d3bf55d5a21526176d932abb",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "3a26c928fd109d36efb6aab2d03160ac4ee64d86d3bf55d5a21526176d932abb",
+     "raw": true
+    }
+   ],
+   "domain": "Seat 0 or 1. Length 0..8. First duplicate after frame 10 suppressed. Extra write at capacity accounted for."
+  }
+ }
+}

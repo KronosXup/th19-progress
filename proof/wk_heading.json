@@ -1,0 +1,414 @@
+{
+ "module": "wk_heading",
+ "report": "wk_heading-1",
+ "ordinary": "portable-wk_heading",
+ "source_sha256": "70421078086d7b98b1b2c75fd0f582d99f967447442b5697a7eb9ce4344be471",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 27424,
+  "length": 252,
+  "symbol": 932,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 27424,
+  "length": 252,
+  "symbol": 932,
+  "wrong_pdb": 1
+ },
+ "test": "wk_heading_suite",
+ "observed": {
+  "cases": 155136,
+  "invocations": 465408,
+  "failures": 0,
+  "roots": 83
+ },
+ "entries": {
+  "0x41f470": {
+   "body": 768,
+   "span": 768,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "574c785d1db167871d921867109d30e624f35a6d9c34008db3bc9a5476b84545",
+   "body_sha256": "574c785d1db167871d921867109d30e624f35a6d9c34008db3bc9a5476b84545",
+   "symbol": "?f_41f470@DirectionalChargeCluster@@QAEHXZ",
+   "pdb_length": 768,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     73,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     111,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     132,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     170,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     285,
+     "abs32",
+     "0x5aa328",
+     "__real@41e00000",
+     0
+    ],
+    [
+     293,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     356,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     419,
+     "abs32",
+     "0x5aa4c8",
+     "__real@bdcccccd",
+     0
+    ],
+    [
+     445,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     452,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     460,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     477,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     490,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     498,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     521,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     551,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     569,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     618,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     647,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     660,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0xb560",
+     "digest": "99b79444108f3da302424c43f5b523a3495ef22990d3aebbd160e960cd986ec9",
+     "raw": false
+    },
+    {
+     "rva": "0xb8b0",
+     "digest": "b2293664f5eed083f6b90af7b5f612bcbb1400f7326845f1dfcf5f5d320522c6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xb560",
+     "digest": "99b79444108f3da302424c43f5b523a3495ef22990d3aebbd160e960cd986ec9",
+     "raw": false
+    },
+    {
+     "rva": "0x5f20",
+     "digest": "e04edbbd364c5c46e1f18130c2b4dc3b7c3476917a8d290ecb9045f7ba15d118",
+     "raw": false
+    }
+   ],
+   "domain": "Three actual allocations, signed finite directional thresholds with both adjacent binary32 numbers and exact ties. Original OS lock primitives only. No renderer."
+  },
+  "0x429950": {
+   "body": 768,
+   "span": 768,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e7d75b34284b51b649dd0d8544837f6e1c0f9fb79aceea32d8212691b52e002e",
+   "body_sha256": "e7d75b34284b51b649dd0d8544837f6e1c0f9fb79aceea32d8212691b52e002e",
+   "symbol": "?f_429950@DirectionalChargeCluster@@QAEHXZ",
+   "pdb_length": 768,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     73,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     111,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     132,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     170,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     285,
+     "abs32",
+     "0x5aa350",
+     "__real@42400000",
+     0
+    ],
+    [
+     293,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     356,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     419,
+     "abs32",
+     "0x5aa4c8",
+     "__real@bdcccccd",
+     0
+    ],
+    [
+     445,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     452,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     460,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     477,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     490,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     498,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     521,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     551,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     569,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     618,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     647,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     660,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0xb860",
+     "digest": "af3ef45a421b7e65231271424981cc9f8d0daa627fe5ee847db5f4733780f179",
+     "raw": false
+    },
+    {
+     "rva": "0xbbb0",
+     "digest": "ea13c8869f00d79d3b07224c9459cbe28a30bf877eed8445f9f4a5e1ed3928a5",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xb860",
+     "digest": "af3ef45a421b7e65231271424981cc9f8d0daa627fe5ee847db5f4733780f179",
+     "raw": false
+    },
+    {
+     "rva": "0x2fe0",
+     "digest": "f93952ec2d62d059b8d1db57fe9ef8ea4d1d363af76612ad50c480287f9acca7",
+     "raw": false
+    }
+   ],
+   "domain": "Three actual allocations, signed finite directional thresholds with both adjacent binary32 numbers and exact ties. Original OS lock primitives only. No renderer."
+  }
+ }
+}

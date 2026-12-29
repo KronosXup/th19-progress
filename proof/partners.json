@@ -1,0 +1,528 @@
+{
+ "module": "partners",
+ "report": "partners-1",
+ "ordinary": "portable-partners",
+ "source_sha256": "bb58ad23787c3615d864b159c152a7a8792c16b3e6ba8058d8826342efe9738d",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 26208,
+  "length": 320,
+  "symbol": 874,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 26208,
+  "length": 320,
+  "symbol": 874,
+  "wrong_pdb": 1
+ },
+ "test": "partners_suite",
+ "observed": {
+  "cases": 215040,
+  "invocations": 645120,
+  "failures": 0,
+  "roots": 105
+ },
+ "entries": {
+  "0x4073d0": {
+   "body": 179,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "81ab27141e92460960047ba304d5fd250e0642bdff97029fa8f1dda5769a2002",
+   "body_sha256": "7ae901f501e75f16568388bf04eaebd087bbb22ee937f57523eac5156314f78f",
+   "symbol": "?f_4073d0@Angle@@QBE?AU1@M@Z",
+   "pdb_length": 179,
+   "fields": [
+    [
+     11,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     34,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     67,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     93,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     129,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     142,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xc120",
+     "digest": "a344990405b6c2fd306ab08de49fd5b5479a60b58f8f566c5cb1d89954ec7e0e",
+     "raw": false
+    },
+    {
+     "rva": "0xc470",
+     "digest": "89dddf4b6c0ad930a24081e5fa05216ca2c3dad0980d6884ee9c906a24186f8c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xc120",
+     "digest": "a344990405b6c2fd306ab08de49fd5b5479a60b58f8f566c5cb1d89954ec7e0e",
+     "raw": false
+    },
+    {
+     "rva": "0x39d0",
+     "digest": "89dddf4b6c0ad930a24081e5fa05216ca2c3dad0980d6884ee9c906a24186f8c",
+     "raw": false
+    }
+   ],
+   "domain": "Finite turn difference around the branch cut and 34-iteration cap."
+  },
+  "0x412b30": {
+   "body": 104,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "d4ce018ff9f38ced241a133d03134f9b87617aa72f6f305555ee54caac83238e",
+   "body_sha256": "51db3ba8309223b0995d0fac328e3ed7cf916bc53acbe576b354389b82a0cb40",
+   "symbol": "?f_412b30@AvatarMotion@@QAEXXZ",
+   "pdb_length": 104,
+   "fields": [
+    [
+     26,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     35,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     70,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     79,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xc230",
+     "digest": "f9d5efca269c957d7ba61cf2d156310951bc3e99a6ac3f8fc65eac221f9def90",
+     "raw": false
+    },
+    {
+     "rva": "0xc580",
+     "digest": "ac1bc40c7f0e1e8111db92c5fa944846adb5d588bcefecb28c991b21139a6146",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xc230",
+     "digest": "f9d5efca269c957d7ba61cf2d156310951bc3e99a6ac3f8fc65eac221f9def90",
+     "raw": false
+    },
+    {
+     "rva": "0x64c0",
+     "digest": "cb2e425d8783461da095a07471797a9f50d9325a714151d68b6297770b56df7f",
+     "raw": false
+    }
+   ],
+   "domain": "Both 10- and 12-entry arrays. Original lookup and signal routines. Direct/indirect, stale and empty references. Action slots zero and 3..5, finite hierarchies."
+  },
+  "0x412ba0": {
+   "body": 47,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "88a32a3a3f58a1e20d98f22ff36c2bf1f30d82a2025c7c9795cbd0cfe826d6da",
+   "body_sha256": "5745ac4abafb8c48fb503c45d5686601ccc63a3664ac1359ff0767f022a52f9b",
+   "symbol": "?f_412ba0@AvatarMotion@@QAEXXZ",
+   "pdb_length": 47,
+   "fields": [
+    [
+     22,
+     "rel32",
+     "0x4cb420",
+     "?hide_recursive@Object@@QAEXXZ",
+     0
+    ],
+    [
+     43,
+     "rel32",
+     "0x412b30",
+     "?f_412b30@AvatarMotion@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xc2f0",
+     "digest": "2644a261707a4ae47ba809025273fc519281dedf323eb6be46ac36e04fa92603",
+     "raw": false
+    },
+    {
+     "rva": "0xc640",
+     "digest": "2644a261707a4ae47ba809025273fc519281dedf323eb6be46ac36e04fa92603",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xc2f0",
+     "digest": "2644a261707a4ae47ba809025273fc519281dedf323eb6be46ac36e04fa92603",
+     "raw": false
+    },
+    {
+     "rva": "0x3840",
+     "digest": "25b0bfbcc44e163c13bb8e8aec1c40d2d045a76e2fc93cc1a46446d1dfc64a0b",
+     "raw": false
+    }
+   ],
+   "domain": "Both 10- and 12-entry arrays. Original lookup and signal routines. Direct/indirect, stale and empty references. Action slots zero and 3..5, finite hierarchies."
+  },
+  "0x42fce0": {
+   "body": 332,
+   "span": 336,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "4de67e86aefac340a7260b38fd3042519b02665fd710321544bb128cc13b97ea",
+   "body_sha256": "79e614827bc520dc82525f589d48015bb727c5dbc36c6bc8990a970a004e67cf",
+   "symbol": "?f_42fce0@AvatarMotion@@QAEXHH@Z",
+   "pdb_length": 332,
+   "fields": [
+    [
+     26,
+     "abs32",
+     "0x5c6418",
+     "_game_speed",
+     0
+    ],
+    [
+     50,
+     "abs32",
+     "0x5c6418",
+     "_game_speed",
+     0
+    ],
+    [
+     136,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     239,
+     "abs32",
+     "0x5aa440",
+     "__real@43e00000",
+     0
+    ],
+    [
+     247,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xbe00",
+     "digest": "8a42f19e07f8658d1e62f41b149e4b59a20480293b43198245951002baecc583",
+     "raw": false
+    },
+    {
+     "rva": "0xc150",
+     "digest": "691f8d326356d978db78a7f802c9ee6884440af07357f26cbda28af8d5f343fc",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xbe00",
+     "digest": "8a42f19e07f8658d1e62f41b149e4b59a20480293b43198245951002baecc583",
+     "raw": false
+    },
+    {
+     "rva": "0x6370",
+     "digest": "691f8d326356d978db78a7f802c9ee6884440af07357f26cbda28af8d5f343fc",
+     "raw": false
+    }
+   ],
+   "domain": "Binary32 speed scaling and integer grid, bounded input sums and conversions. Normal clamp and flag bypass."
+  },
+  "0x42fe80": {
+   "body": 104,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "0d58bab805a95e0d55a925333223ce58c3019cf93aaaf39656d78ee69cf7157c",
+   "body_sha256": "642dbdccf835dec1aad79a244401ed86097d3d91de6a3c5888317593d993b618",
+   "symbol": "?f_42fe80@AvatarMotion@@QAEXXZ",
+   "pdb_length": 104,
+   "fields": [
+    [
+     26,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     35,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     70,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     79,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xbf50",
+     "digest": "8e262ab854dfb39131b326cbe8cadca8cfeb1647d484af2d2abde6b448128e52",
+     "raw": false
+    },
+    {
+     "rva": "0xc2a0",
+     "digest": "7649fc56cd8bef30f3ce9fe2f6fcc1ff52f04301fec733dab5f99d6ee124c247",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xbf50",
+     "digest": "8e262ab854dfb39131b326cbe8cadca8cfeb1647d484af2d2abde6b448128e52",
+     "raw": false
+    },
+    {
+     "rva": "0x37d0",
+     "digest": "1e70d1e4472627518766683cfd90e743061349fcd6edb5f57ec68e1873c15334",
+     "raw": false
+    }
+   ],
+   "domain": "Both 10- and 12-entry arrays. Original lookup and signal routines. Direct/indirect, stale and empty references. Action slots zero and 3..5, finite hierarchies."
+  },
+  "0x42fef0": {
+   "body": 132,
+   "span": 144,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "01971fa07ab68e08983eb162cd9cf3d0ef2db07704d5c0c232b12d6ea28d2234",
+   "body_sha256": "bf282f7c19d6bddd4ddf0ce845a3dac4e645ae2d43df68c03036fc57b23e911b",
+   "symbol": "?f_42fef0@AvatarMotion@@QAEXH@Z",
+   "pdb_length": 132,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xbfc0",
+     "digest": "01971fa07ab68e08983eb162cd9cf3d0ef2db07704d5c0c232b12d6ea28d2234",
+     "raw": true
+    },
+    {
+     "rva": "0xc310",
+     "digest": "01971fa07ab68e08983eb162cd9cf3d0ef2db07704d5c0c232b12d6ea28d2234",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xbfc0",
+     "digest": "01971fa07ab68e08983eb162cd9cf3d0ef2db07704d5c0c232b12d6ea28d2234",
+     "raw": true
+    },
+    {
+     "rva": "0x62e0",
+     "digest": "01971fa07ab68e08983eb162cd9cf3d0ef2db07704d5c0c232b12d6ea28d2234",
+     "raw": true
+    }
+   ],
+   "domain": "Reset fields for 22 entries and verify all other bytes."
+  },
+  "0x42ff80": {
+   "body": 81,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "2fd79e321163abcd3fd990e620848c7a33d4ff96b25de774a81a33ada417f25a",
+   "body_sha256": "719d180097315d3367cfc73f0007e90f71bff9cb0c9f7b9f8a71ef98101ec28c",
+   "symbol": "?f_42ff80@AvatarMotion@@QAEXMM@Z",
+   "pdb_length": 81,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     76,
+     "rel32",
+     "0x42fef0",
+     "?f_42fef0@AvatarMotion@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xc050",
+     "digest": "a6a01713311f8701a8f14c5e848640a58b8e480b5081cc3250674df1bd948bac",
+     "raw": false
+    },
+    {
+     "rva": "0xc3a0",
+     "digest": "4c3fec99a67343689e4adf24af72a71fcebd2e11d6373f9667af84a7add8976b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xc050",
+     "digest": "a6a01713311f8701a8f14c5e848640a58b8e480b5081cc3250674df1bd948bac",
+     "raw": false
+    },
+    {
+     "rva": "0x3770",
+     "digest": "4c0ece282e4a1ba83c70d3c0f63c74f7671af6775c24119e5e256f2cf484d952",
+     "raw": false
+    }
+   ],
+   "domain": "Finite world coordinate pairs, 128 grid steps per unit; both satellite groups reset."
+  },
+  "0x42ffe0": {
+   "body": 106,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "1f4d9c4c2c805bec7e39527b9118199255f6f68feae2c51282587afbe1133299",
+   "body_sha256": "b78fcc284df328e5af5b4875581862114e0b3d36a2d0d44f02a48b8f26388067",
+   "symbol": "?f_42ffe0@TurnState@@QAEXM@Z",
+   "pdb_length": 106,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     24,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     59,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     72,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xc0b0",
+     "digest": "54e810fd7d477ebcb0e30117692f66a5d1b095415e70f28317042824cabd61e6",
+     "raw": false
+    },
+    {
+     "rva": "0xc400",
+     "digest": "a3888024375bfc97e5e4f466413009f540868038cbcd0f1123bcbdf12a5d9e00",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xc0b0",
+     "digest": "54e810fd7d477ebcb0e30117692f66a5d1b095415e70f28317042824cabd61e6",
+     "raw": false
+    },
+    {
+     "rva": "0x6270",
+     "digest": "a3888024375bfc97e5e4f466413009f540868038cbcd0f1123bcbdf12a5d9e00",
+     "raw": false
+    }
+   ],
+   "domain": "Finite signed angles including the cutoff and magnitude beyond the bounded loop."
+  }
+ }
+}

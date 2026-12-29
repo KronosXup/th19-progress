@@ -1,0 +1,351 @@
+{
+ "module": "steer",
+ "report": "steer-1",
+ "ordinary": "portable-steer",
+ "source_sha256": "13e4d01e2d5cddb95a5966bc80826683c0a825ac7f8ce749caeb91d5caa08498",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 4320,
+  "length": 48,
+  "symbol": 58,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 4320,
+  "length": 48,
+  "symbol": 58,
+  "wrong_pdb": 1
+ },
+ "test": "steer_suite",
+ "observed": {
+  "cases": 65536,
+  "invocations": 196608,
+  "failures": 0,
+  "roots": 17
+ },
+ "entries": {
+  "0x4f8c50": {
+   "body": 186,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "36d4eac97926dedee2e746a843c6d7b13e33a54981ff0f823006ea7b0ac2cb82",
+   "body_sha256": "cbe818dfef1d064a32fe9456cf24f9d55b6dff4247df919945f21cf5146bf476",
+   "symbol": "?f_4f8c50@Navigator@@QAEHPBUTracked@@@Z",
+   "pdb_length": 186,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x5aa368",
+     "__real@42800000",
+     0
+    ],
+    [
+     69,
+     "abs32",
+     "0x5aa300",
+     "__real@41400000",
+     0
+    ],
+    [
+     77,
+     "abs32",
+     "0x5aa3c8",
+     "__real@43200000",
+     0
+    ],
+    [
+     118,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     148,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     156,
+     "abs32",
+     "0x5aa37c",
+     "__real@42a00000",
+     0
+    ],
+    [
+     164,
+     "abs32",
+     "0x5aa3f8",
+     "__real@43800000",
+     0
+    ],
+    [
+     176,
+     "rel32",
+     "0x4f8dd0",
+     "?f_4f8dd0@Navigator@@QAEHPBUTracked@@MMM@Z",
+     0
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x1e20",
+     "digest": "f18e2797b095bfb1f6caaba802da4aebf4568917f32527be9ec2c8adc882534d",
+     "raw": false
+    },
+    {
+     "rva": "0x2170",
+     "digest": "466ab396331a980918eaf17fea79fc93531ad23bd77cb69c52c4c833714d5f57",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1e20",
+     "digest": "4cbbd49d99ed1b7c927b5b5c3c91e251f3decdefac035402ea30879622df77dd",
+     "raw": false
+    },
+    {
+     "rva": "0x1c80",
+     "digest": "f491dba7c9c964ebb00ee27202af7de44922dad0a1f2d2c5560c5fb5431583ba",
+     "raw": false
+    }
+   ],
+   "domain": "Finite positions with readable linked enemy, boundary equalities and all 8 directions. The three clients use their actual internal calling convention."
+  },
+  "0x4f8d10": {
+   "body": 186,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "6ead46ffda9f84c6360e9cc8fd1e08e8e3698c9f855fe0fe657026c248548b4d",
+   "body_sha256": "9d85045075057f543c43eb97c726cde524f6ae40d133d5791fda16673ba42dff",
+   "symbol": "?f_4f8d10@Navigator@@QAEHPBUTracked@@@Z",
+   "pdb_length": 186,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x5aa368",
+     "__real@42800000",
+     0
+    ],
+    [
+     69,
+     "abs32",
+     "0x5aa3f8",
+     "__real@43800000",
+     0
+    ],
+    [
+     77,
+     "abs32",
+     "0x5aa3c8",
+     "__real@43200000",
+     0
+    ],
+    [
+     118,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     148,
+     "abs32",
+     "0x5aa344",
+     "__real@42200000",
+     0
+    ],
+    [
+     156,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     164,
+     "abs32",
+     "0x5aa300",
+     "__real@41400000",
+     0
+    ],
+    [
+     176,
+     "rel32",
+     "0x4f8dd0",
+     "?f_4f8dd0@Navigator@@QAEHPBUTracked@@MMM@Z",
+     0
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x1ee0",
+     "digest": "73b5ada7d492c74d1e160e8f33805d36bcb141e871a41f63be2aaffae0c60cfb",
+     "raw": false
+    },
+    {
+     "rva": "0x2230",
+     "digest": "95860dc2844ef1332540f2a5f657291dbd82c81317ffb3a1151ba908fc610a6c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1ee0",
+     "digest": "d98d833aa2f1f395481ef5f081ce7ba953414afa6a250f982cf5fb320fe23a00",
+     "raw": false
+    },
+    {
+     "rva": "0x1530",
+     "digest": "5788a959feee1db90e0ed66b9e64afe6afbcb44311630fe386e99bb51ca93346",
+     "raw": false
+    }
+   ],
+   "domain": "Finite positions with readable linked enemy, boundary equalities and all 8 directions. The three clients use their actual internal calling convention."
+  },
+  "0x4f8dd0": {
+   "body": 208,
+   "span": 208,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "c58f2bd62795ce7dffe9f22e50c46e86cb2c44e0fd8022c3cdb824d9c63b8fd2",
+   "body_sha256": "c58f2bd62795ce7dffe9f22e50c46e86cb2c44e0fd8022c3cdb824d9c63b8fd2",
+   "symbol": "?f_4f8dd0@Navigator@@QAEHPBUTracked@@MMM@Z",
+   "pdb_length": 208,
+   "fields": [],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x1d50",
+     "digest": "c58f2bd62795ce7dffe9f22e50c46e86cb2c44e0fd8022c3cdb824d9c63b8fd2",
+     "raw": true
+    },
+    {
+     "rva": "0x20a0",
+     "digest": "c58f2bd62795ce7dffe9f22e50c46e86cb2c44e0fd8022c3cdb824d9c63b8fd2",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1d50",
+     "digest": "c58f2bd62795ce7dffe9f22e50c46e86cb2c44e0fd8022c3cdb824d9c63b8fd2",
+     "raw": true
+    },
+    {
+     "rva": "0x1bb0",
+     "digest": "c58f2bd62795ce7dffe9f22e50c46e86cb2c44e0fd8022c3cdb824d9c63b8fd2",
+     "raw": true
+    }
+   ],
+   "domain": "Finite positions with readable linked enemy, boundary equalities and all 8 directions. The three clients use their actual internal calling convention."
+  },
+  "0x4f8ea0": {
+   "body": 186,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "df685644dc0bbbf60e7bd182c16fe21498e022df783f02f7f98011df27e49125",
+   "body_sha256": "b0546c2ba7f7db4f493198d38965d9af74162fd6aa0e30fcd2a5217974172220",
+   "symbol": "?f_4f8ea0@Navigator@@QAEHPBUTracked@@@Z",
+   "pdb_length": 186,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x5aa368",
+     "__real@42800000",
+     0
+    ],
+    [
+     69,
+     "abs32",
+     "0x5aa3f8",
+     "__real@43800000",
+     0
+    ],
+    [
+     77,
+     "abs32",
+     "0x5aa3c8",
+     "__real@43200000",
+     0
+    ],
+    [
+     118,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     148,
+     "abs32",
+     "0x5aa344",
+     "__real@42200000",
+     0
+    ],
+    [
+     156,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     164,
+     "abs32",
+     "0x5aa300",
+     "__real@41400000",
+     0
+    ],
+    [
+     176,
+     "rel32",
+     "0x4f8dd0",
+     "?f_4f8dd0@Navigator@@QAEHPBUTracked@@MMM@Z",
+     0
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x1fa0",
+     "digest": "734b10778498fc5fffab205dafac3a3488fb42ad7dac7e72a2bf37f5d10c3101",
+     "raw": false
+    },
+    {
+     "rva": "0x22f0",
+     "digest": "c0569f10fcbe62784c31476dadda47e811eeacc2881cfc78629d690de3ef72ef",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1fa0",
+     "digest": "251cf80c52a7bf114f466f11f3ed30be95a7b5be7e54830f14d5707076f744bc",
+     "raw": false
+    },
+    {
+     "rva": "0x1470",
+     "digest": "6e6099a8f1a79bea36cc58c25004e92147060124435ba3f347aa7465f6979cb8",
+     "raw": false
+    }
+   ],
+   "domain": "Finite positions with readable linked enemy, boundary equalities and all 8 directions. The three clients use their actual internal calling convention."
+  }
+ }
+}

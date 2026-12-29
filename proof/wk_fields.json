@@ -1,0 +1,837 @@
+{
+ "module": "wk_fields",
+ "report": "wk_fields-1",
+ "ordinary": "portable-wk_fields-float",
+ "source_sha256": "ae5a2825b7f2dceeee46dacb9ac4a7c39f02f73bf769baa1fd9ab66993eab210",
+ "client_float": true,
+ "primary_checks": {
+  "byte": 7296,
+  "length": 248,
+  "symbol": 26,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 7296,
+  "length": 248,
+  "symbol": 26,
+  "wrong_pdb": 1
+ },
+ "test": "wk_fields_suite",
+ "observed": {
+  "cases": 183424,
+  "invocations": 550272,
+  "failures": 0,
+  "roots": 62
+ },
+ "entries": {
+  "0x412310": {
+   "body": 24,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "1d1211ff9f696922a30243a51580b28a5b7df6bd253c9ec2ec55037862aa7774",
+   "body_sha256": "95b3bbdd22f7d33c4f843a8768b6bf78f4d6bc7938ecbbe029fbf780d880b066",
+   "symbol": "?f_412310@Mode@menu807@@QBE_NXZ",
+   "pdb_length": 24,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1060",
+     "digest": "1d1211ff9f696922a30243a51580b28a5b7df6bd253c9ec2ec55037862aa7774",
+     "raw": true
+    },
+    {
+     "rva": "0x13b0",
+     "digest": "1d1211ff9f696922a30243a51580b28a5b7df6bd253c9ec2ec55037862aa7774",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1060",
+     "digest": "1d1211ff9f696922a30243a51580b28a5b7df6bd253c9ec2ec55037862aa7774",
+     "raw": true
+    },
+    {
+     "rva": "0x1a60",
+     "digest": "1d1211ff9f696922a30243a51580b28a5b7df6bd253c9ec2ec55037862aa7774",
+     "raw": true
+    }
+   ]
+  },
+  "0x412af0": {
+   "body": 59,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "7ea95f7ae11ad244a0bb12308b92fb495b1db251493b7a35820b2ccd0269503a",
+   "body_sha256": "6daa3d271e3396b914fc06f92f11573e5874a954226880aae0f3203df0c562cd",
+   "symbol": "?f_412af0@@YAHXZ",
+   "pdb_length": 59,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x62b25c",
+     "_menu_index807",
+     0
+    ],
+    [
+     25,
+     "abs32",
+     "0x62b25c",
+     "_menu_index807",
+     0
+    ],
+    [
+     51,
+     "abs32",
+     "0x62b25c",
+     "_menu_index807",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1020",
+     "digest": "c6f91d3e7ef3061e3567ede4875ee4506970d570d35bb325b62a752e281928e1",
+     "raw": false
+    },
+    {
+     "rva": "0x1370",
+     "digest": "8f27e25174f5baa6f2a3c7171e26fcf07a56daded53884c4bbb32e5396d87d2a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1020",
+     "digest": "c6f91d3e7ef3061e3567ede4875ee4506970d570d35bb325b62a752e281928e1",
+     "raw": false
+    },
+    {
+     "rva": "0x1340",
+     "digest": "8f27e25174f5baa6f2a3c7171e26fcf07a56daded53884c4bbb32e5396d87d2a",
+     "raw": false
+    }
+   ]
+  },
+  "0x43a3e0": {
+   "body": 45,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "c8186421d603ccf007c38c02227a4b5aac11a16d12c07d7ce31acc1b4bdeea10",
+   "body_sha256": "1478237f80bd71c9896cafeca172f6d0d19116f92d93e04c1d66b3cc5ddb279b",
+   "symbol": "?f_43a3e0@Value@tagged807@@QAEXPBXEEIE@Z",
+   "pdb_length": 45,
+   "fields": [
+    [
+     11,
+     "rel32",
+     "0x438ec0",
+     "?release_storage@Value@tagged807@@QAEXPAXI@Z",
+     0
+    ],
+    [
+     36,
+     "rel32",
+     "0x43a670",
+     "?initialize@Value@tagged807@@QAEXPBXEEIPBIE@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1cc0",
+     "digest": "f63a55cb77d254d4f232e1545373800573e4ff4fed22ef2a16aaeb57fdbcce3b",
+     "raw": false
+    },
+    {
+     "rva": "0x2010",
+     "digest": "9886cd9f70e32af32d6839729c47abdb44d70363164262d6f50f5d57af4c4b8c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1cc0",
+     "digest": "9886cd9f70e32af32d6839729c47abdb44d70363164262d6f50f5d57af4c4b8c",
+     "raw": false
+    },
+    {
+     "rva": "0x18f0",
+     "digest": "b9242d98f5a62903abd2f5f1227e745c56a737dd8fcec82d7af385dacfa37205",
+     "raw": false
+    }
+   ],
+   "domain": "Explicit tagged-value services, stack lifetimes and shape only. No recursive allocation."
+  },
+  "0x43a410": {
+   "body": 45,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "31902a17f0fff922de00890399c0cfcd29334e12f1d4bd46866b14d15b50845c",
+   "body_sha256": "51daae9835f7fb645a51a769e9c443e36984456297e7e6c082868beaaa4434c1",
+   "symbol": "?f_43a410@Value@tagged807@@QAEXPBXEEIPBIE@Z",
+   "pdb_length": 45,
+   "fields": [
+    [
+     11,
+     "rel32",
+     "0x438ec0",
+     "?release_storage@Value@tagged807@@QAEXPAXI@Z",
+     0
+    ],
+    [
+     36,
+     "rel32",
+     "0x43a670",
+     "?initialize@Value@tagged807@@QAEXPBXEEIPBIE@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1cf0",
+     "digest": "d2850db89729d6520c6bf4dea6ec1798f5d4ddb19256cb5f570999a5fab53d04",
+     "raw": false
+    },
+    {
+     "rva": "0x2040",
+     "digest": "a9cfb44bafe2b0a04041642cd9e584ddecfdca7f5dc43720417877b4634ec660",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1cf0",
+     "digest": "a9cfb44bafe2b0a04041642cd9e584ddecfdca7f5dc43720417877b4634ec660",
+     "raw": false
+    },
+    {
+     "rva": "0x11d0",
+     "digest": "f10c642625473018ae96ef7418bc72461cd2d298af25bd7f4425a2d766629c76",
+     "raw": false
+    }
+   ],
+   "domain": "Explicit tagged-value services, stack lifetimes and shape only. No recursive allocation."
+  },
+  "0x43a440": {
+   "body": 55,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "3faa8dfc79e74f7a90c589e5d6baace6bb26ebb714f5ef1ec7b0ef9fbeb718fa",
+   "body_sha256": "517e120af34c8013fb3243a78eb0c4c82e8159029d792bcc3b60d0cf13139cbf",
+   "symbol": "?f_43a440@Value@tagged807@@QAEXPBXEEE@Z",
+   "pdb_length": 55,
+   "fields": [
+    [
+     19,
+     "rel32",
+     "0x438ec0",
+     "?release_storage@Value@tagged807@@QAEXPAXI@Z",
+     0
+    ],
+    [
+     44,
+     "rel32",
+     "0x43a670",
+     "?initialize@Value@tagged807@@QAEXPBXEEIPBIE@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1d20",
+     "digest": "2eaf9878d9fb3fcbcc4415a4beec6b219f6091fb80973448bcb358dd981dcf15",
+     "raw": false
+    },
+    {
+     "rva": "0x2070",
+     "digest": "ce8daf3e484d4235d0710251a0fc212a3153866eab15d8ba0e9a67cdddd1faa1",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1d20",
+     "digest": "ce8daf3e484d4235d0710251a0fc212a3153866eab15d8ba0e9a67cdddd1faa1",
+     "raw": false
+    },
+    {
+     "rva": "0x18b0",
+     "digest": "6b95f60d35fc3ef81b6aa3253fac39e3c69a90a166190e623277a79e45a7fc7d",
+     "raw": false
+    }
+   ],
+   "domain": "Explicit tagged-value services, stack lifetimes and shape only. No recursive allocation."
+  },
+  "0x43a640": {
+   "body": 18,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "df21e9743abc3248a7f74a16d2069ae465fa1f4212bc1d76a160244db059dcd6",
+   "body_sha256": "b4b080ce4cfba9067c6ab1042b1fc861988cefdaa01709b1f82268e9274ccf3a",
+   "symbol": "?f_43a640@Value@tagged807@@QAEXXZ",
+   "pdb_length": 18,
+   "fields": [
+    [
+     13,
+     "rel32",
+     "0x43a670",
+     "?initialize@Value@tagged807@@QAEXPBXEEIPBIE@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1d60",
+     "digest": "0f1575d89fa78cdd95415bcc1758bff0e1a7153b563f419018863d927abbc33c",
+     "raw": false
+    },
+    {
+     "rva": "0x20b0",
+     "digest": "9f5b851f01c4a5db59f9effb715f46a7837986cb4348fa451f581936a5a33cef",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1d60",
+     "digest": "9f5b851f01c4a5db59f9effb715f46a7837986cb4348fa451f581936a5a33cef",
+     "raw": false
+    },
+    {
+     "rva": "0x11b0",
+     "digest": "08223b800ec09be51ead100c110a9ce44d75c954c0e57f73b81e4987f095d059",
+     "raw": false
+    }
+   ],
+   "domain": "Explicit tagged-value services, stack lifetimes and shape only. No recursive allocation."
+  },
+  "0x43a660": {
+   "body": 13,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "b256ba4d82e4bfb5840de01079c10aab4a269b2d1ab1d4563af6828d35df8194",
+   "body_sha256": "80ede3c6a15c653015de06c61729e89ed6ec4cb58fbeff89f47ad3f03c6bccdc",
+   "symbol": "?f_43a660@Value@tagged807@@QAEXE@Z",
+   "pdb_length": 13,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1d80",
+     "digest": "b256ba4d82e4bfb5840de01079c10aab4a269b2d1ab1d4563af6828d35df8194",
+     "raw": true
+    },
+    {
+     "rva": "0x20d0",
+     "digest": "b256ba4d82e4bfb5840de01079c10aab4a269b2d1ab1d4563af6828d35df8194",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1d80",
+     "digest": "b256ba4d82e4bfb5840de01079c10aab4a269b2d1ab1d4563af6828d35df8194",
+     "raw": true
+    },
+    {
+     "rva": "0x18a0",
+     "digest": "b256ba4d82e4bfb5840de01079c10aab4a269b2d1ab1d4563af6828d35df8194",
+     "raw": true
+    }
+   ]
+  },
+  "0x443cc0": {
+   "body": 78,
+   "span": 80,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "91f2010dc9146ed374afba5a264b0c2def52eba28a5d2b18101d9715b1b5c7e0",
+   "body_sha256": "cb499e09e179575b3a56f81d9b390a2bcf87f0f03b52bd2e3d84e0b136bf0658",
+   "symbol": "?f_443cc0@Pool@pool807@@QAEPAXXZ",
+   "pdb_length": 78,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x443d10",
+     "?f_443d10@Pool@pool807@@QAEXI@Z",
+     0
+    ],
+    [
+     54,
+     "rel32",
+     "0x443d10",
+     "?f_443d10@Pool@pool807@@QAEXI@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1c20",
+     "digest": "c85a9c9a56355a32cd28eeff6e8d44d60c3d2c51c40bd261118ef25191028026",
+     "raw": false
+    },
+    {
+     "rva": "0x1f70",
+     "digest": "c85a9c9a56355a32cd28eeff6e8d44d60c3d2c51c40bd261118ef25191028026",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1c20",
+     "digest": "c85a9c9a56355a32cd28eeff6e8d44d60c3d2c51c40bd261118ef25191028026",
+     "raw": false
+    },
+    {
+     "rva": "0x1160",
+     "digest": "6c67a04e4aea4fbef5d543663a295fe0c61ea19793e098ccafe63baa8ead6389",
+     "raw": false
+    }
+   ],
+   "domain": "Nonempty allocation counts, valid object lists, bounded test heap and reference new model."
+  },
+  "0x443d10": {
+   "body": 97,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "df8f17b807fb9943a9ebbfda0cd44e75bffa6825eea23aac57f3030d3f8f7cd1",
+   "body_sha256": "e5bb3ab1998657594fbaaa2efe9f4c3428f869e758f26cc44cd839fcf1734b8e",
+   "symbol": "?f_443d10@Pool@pool807@@QAEXI@Z",
+   "pdb_length": 97,
+   "fields": [
+    [
+     25,
+     "rel32",
+     "0x4633f2",
+     "_pool_allocate",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1bb0",
+     "digest": "f42122f339b134ffbb1caf9e01193ca0bb34e840b0251874e289afd5a78d7d04",
+     "raw": false
+    },
+    {
+     "rva": "0x1f00",
+     "digest": "e7d74e82315e6b577d41e0f80cfd895c0392caed6df838b715e527bd4dbfedfd",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1bb0",
+     "digest": "e7d74e82315e6b577d41e0f80cfd895c0392caed6df838b715e527bd4dbfedfd",
+     "raw": false
+    },
+    {
+     "rva": "0x1830",
+     "digest": "4ca4ffa1f58a67803b71e379006dfba0929224463e3314b83bafbfb1b5195b0d",
+     "raw": false
+    }
+   ],
+   "domain": "Nonempty allocation counts, valid object lists, bounded test heap and reference new model."
+  },
+  "0x443d80": {
+   "body": 19,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "2f93f0ad9cd240a03d7a7a79b0f3f97052d6dc7a0a162db46422b82a8818bf18",
+   "body_sha256": "9ed2eeb89f7d03d45a60fdf28e202e7d7ae40324ef75be011d9547d8f06a63ad",
+   "symbol": "?f_443d80@Pool@pool807@@QAEXPAX@Z",
+   "pdb_length": 19,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1c70",
+     "digest": "2f93f0ad9cd240a03d7a7a79b0f3f97052d6dc7a0a162db46422b82a8818bf18",
+     "raw": true
+    },
+    {
+     "rva": "0x1fc0",
+     "digest": "2f93f0ad9cd240a03d7a7a79b0f3f97052d6dc7a0a162db46422b82a8818bf18",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1c70",
+     "digest": "2f93f0ad9cd240a03d7a7a79b0f3f97052d6dc7a0a162db46422b82a8818bf18",
+     "raw": true
+    },
+    {
+     "rva": "0x1140",
+     "digest": "2f93f0ad9cd240a03d7a7a79b0f3f97052d6dc7a0a162db46422b82a8818bf18",
+     "raw": true
+    }
+   ]
+  },
+  "0x443da0": {
+   "body": 25,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "8ef5b11314adfce7b002673a21d9dee601ec149a18dcd9b50f0abf58a5468b28",
+   "body_sha256": "f32b572d86ed11bccb1a387cf3cb578db7d9137d70311e04c5716744367d47fc",
+   "symbol": "?f_443da0@Pool@pool807@@QAEXIII@Z",
+   "pdb_length": 25,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1c90",
+     "digest": "8ef5b11314adfce7b002673a21d9dee601ec149a18dcd9b50f0abf58a5468b28",
+     "raw": true
+    },
+    {
+     "rva": "0x1fe0",
+     "digest": "8ef5b11314adfce7b002673a21d9dee601ec149a18dcd9b50f0abf58a5468b28",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1c90",
+     "digest": "8ef5b11314adfce7b002673a21d9dee601ec149a18dcd9b50f0abf58a5468b28",
+     "raw": true
+    },
+    {
+     "rva": "0x1810",
+     "digest": "8ef5b11314adfce7b002673a21d9dee601ec149a18dcd9b50f0abf58a5468b28",
+     "raw": true
+    }
+   ]
+  },
+  "0x443dc0": {
+   "body": 13,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "7e9cc4b583800b4cdfe9ed4202a7291895e1a7d59983da15e81d3aab33d8ea47",
+   "body_sha256": "4744c1e6770848eaab1629c519f68011b49fe3e4b4b2ef0525318444fc1d1397",
+   "symbol": "?f_443dc0@Pool@pool807@@QAEXI@Z",
+   "pdb_length": 13,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1cb0",
+     "digest": "7e9cc4b583800b4cdfe9ed4202a7291895e1a7d59983da15e81d3aab33d8ea47",
+     "raw": true
+    },
+    {
+     "rva": "0x2000",
+     "digest": "7e9cc4b583800b4cdfe9ed4202a7291895e1a7d59983da15e81d3aab33d8ea47",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1cb0",
+     "digest": "7e9cc4b583800b4cdfe9ed4202a7291895e1a7d59983da15e81d3aab33d8ea47",
+     "raw": true
+    },
+    {
+     "rva": "0x1130",
+     "digest": "7e9cc4b583800b4cdfe9ed4202a7291895e1a7d59983da15e81d3aab33d8ea47",
+     "raw": true
+    }
+   ]
+  },
+  "0x456d10": {
+   "body": 15,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "04260672bc7342e35620d29eb2e7bf035485a6f53a995a8dbcfa3db46cb58a5b",
+   "body_sha256": "39303c058432a26b6e46f0f064d07ba4320f4cb10dc93cdc34a6b68fed3b2316",
+   "symbol": "?f_456d10@Flags@fluent807@@QAEPAU12@E@Z",
+   "pdb_length": 15,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1d90",
+     "digest": "04260672bc7342e35620d29eb2e7bf035485a6f53a995a8dbcfa3db46cb58a5b",
+     "raw": true
+    },
+    {
+     "rva": "0x20e0",
+     "digest": "04260672bc7342e35620d29eb2e7bf035485a6f53a995a8dbcfa3db46cb58a5b",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1d90",
+     "digest": "04260672bc7342e35620d29eb2e7bf035485a6f53a995a8dbcfa3db46cb58a5b",
+     "raw": true
+    },
+    {
+     "rva": "0x1800",
+     "digest": "04260672bc7342e35620d29eb2e7bf035485a6f53a995a8dbcfa3db46cb58a5b",
+     "raw": true
+    }
+   ]
+  },
+  "0x456d20": {
+   "body": 15,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "fb3b11e800334ecf98d7a133d2319521035362c39120a5b14c765fe9f64c54da",
+   "body_sha256": "286b0e61b427e2f727f17e8b51f3b3fcbbff629ee9105422b13ca8da1eb08e3c",
+   "symbol": "?f_456d20@Flags@fluent807@@QAEPAU12@E@Z",
+   "pdb_length": 15,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1da0",
+     "digest": "fb3b11e800334ecf98d7a133d2319521035362c39120a5b14c765fe9f64c54da",
+     "raw": true
+    },
+    {
+     "rva": "0x20f0",
+     "digest": "fb3b11e800334ecf98d7a133d2319521035362c39120a5b14c765fe9f64c54da",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1da0",
+     "digest": "fb3b11e800334ecf98d7a133d2319521035362c39120a5b14c765fe9f64c54da",
+     "raw": true
+    },
+    {
+     "rva": "0x1120",
+     "digest": "fb3b11e800334ecf98d7a133d2319521035362c39120a5b14c765fe9f64c54da",
+     "raw": true
+    }
+   ]
+  },
+  "0x458400": {
+   "body": 44,
+   "span": 48,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "84688634b6bfb5856341ea3e00be0f63c86e4becb2ec771a6e0588c5d1a9e4ec",
+   "body_sha256": "0219ba20ba6828f69c822c30b01ce771dc458beee24197bb076c58cdca3e4dff",
+   "symbol": "?f_458400@Settings@fluent807@@QAEPAU12@PBUAssignmentSource@2@@Z",
+   "pdb_length": 44,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1e10",
+     "digest": "84688634b6bfb5856341ea3e00be0f63c86e4becb2ec771a6e0588c5d1a9e4ec",
+     "raw": true
+    },
+    {
+     "rva": "0x2160",
+     "digest": "84688634b6bfb5856341ea3e00be0f63c86e4becb2ec771a6e0588c5d1a9e4ec",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e10",
+     "digest": "84688634b6bfb5856341ea3e00be0f63c86e4becb2ec771a6e0588c5d1a9e4ec",
+     "raw": true
+    },
+    {
+     "rva": "0x17d0",
+     "digest": "84688634b6bfb5856341ea3e00be0f63c86e4becb2ec771a6e0588c5d1a9e4ec",
+     "raw": true
+    }
+   ],
+   "domain": "Synthetic receiver slots with ordered calls and guarded state."
+  },
+  "0x458430": {
+   "body": 18,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "3485e89052e618bcb98288473d64300b76d1d031c35243412cf8d4386a4b4854",
+   "body_sha256": "6269a979316af190958b11f1da3eff722e4ed4485642bd2212413e2a2e5ac122",
+   "symbol": "?f_458430@Settings@fluent807@@QAEPAU12@E@Z",
+   "pdb_length": 18,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1db0",
+     "digest": "3485e89052e618bcb98288473d64300b76d1d031c35243412cf8d4386a4b4854",
+     "raw": true
+    },
+    {
+     "rva": "0x2100",
+     "digest": "3485e89052e618bcb98288473d64300b76d1d031c35243412cf8d4386a4b4854",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1db0",
+     "digest": "3485e89052e618bcb98288473d64300b76d1d031c35243412cf8d4386a4b4854",
+     "raw": true
+    },
+    {
+     "rva": "0x1100",
+     "digest": "3485e89052e618bcb98288473d64300b76d1d031c35243412cf8d4386a4b4854",
+     "raw": true
+    }
+   ]
+  },
+  "0x458450": {
+   "body": 18,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "30e1701945dc2914b36f1be36413344d7f043181859e025e590b99b460ef7390",
+   "body_sha256": "0a1b9933e35d22353b34c593616784d2827e6dec5682e27efe8c2c0eaa22a1de",
+   "symbol": "?f_458450@Settings@fluent807@@QAEPAU12@I@Z",
+   "pdb_length": 18,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1dd0",
+     "digest": "30e1701945dc2914b36f1be36413344d7f043181859e025e590b99b460ef7390",
+     "raw": true
+    },
+    {
+     "rva": "0x2120",
+     "digest": "30e1701945dc2914b36f1be36413344d7f043181859e025e590b99b460ef7390",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1dd0",
+     "digest": "30e1701945dc2914b36f1be36413344d7f043181859e025e590b99b460ef7390",
+     "raw": true
+    },
+    {
+     "rva": "0x17b0",
+     "digest": "30e1701945dc2914b36f1be36413344d7f043181859e025e590b99b460ef7390",
+     "raw": true
+    }
+   ]
+  },
+  "0x458470": {
+   "body": 18,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "e782004840fc3550dfbb8e41d3f8573d1fb70d65d555b326075eec7364a60c2f",
+   "body_sha256": "98fe399ef661fb437d7c12eeb1fb67a24e45874598344911aa0933c29506816d",
+   "symbol": "?f_458470@Settings@fluent807@@QAEPAU12@I@Z",
+   "pdb_length": 18,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1df0",
+     "digest": "e782004840fc3550dfbb8e41d3f8573d1fb70d65d555b326075eec7364a60c2f",
+     "raw": true
+    },
+    {
+     "rva": "0x2140",
+     "digest": "e782004840fc3550dfbb8e41d3f8573d1fb70d65d555b326075eec7364a60c2f",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1df0",
+     "digest": "e782004840fc3550dfbb8e41d3f8573d1fb70d65d555b326075eec7364a60c2f",
+     "raw": true
+    },
+    {
+     "rva": "0x10e0",
+     "digest": "e782004840fc3550dfbb8e41d3f8573d1fb70d65d555b326075eec7364a60c2f",
+     "raw": true
+    }
+   ]
+  },
+  "0x458490": {
+   "body": 25,
+   "span": 32,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "ce5a042623476f597a014909737bd66b4e45ec517282b3207b09160f6d8121da",
+   "body_sha256": "13f38681c19bee2f6398a59dc4e18ed0721f279f4118aa5d727c0eb9f902b71d",
+   "symbol": "?f_458490@Settings@fluent807@@QAEPAU12@PBX@Z",
+   "pdb_length": 25,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1e40",
+     "digest": "ce5a042623476f597a014909737bd66b4e45ec517282b3207b09160f6d8121da",
+     "raw": true
+    },
+    {
+     "rva": "0x2190",
+     "digest": "ce5a042623476f597a014909737bd66b4e45ec517282b3207b09160f6d8121da",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e40",
+     "digest": "ce5a042623476f597a014909737bd66b4e45ec517282b3207b09160f6d8121da",
+     "raw": true
+    },
+    {
+     "rva": "0x1790",
+     "digest": "ce5a042623476f597a014909737bd66b4e45ec517282b3207b09160f6d8121da",
+     "raw": true
+    }
+   ],
+   "domain": "Synthetic receiver slots with ordered calls and guarded state."
+  }
+ }
+}

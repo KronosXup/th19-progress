@@ -1,0 +1,88 @@
+"""Materialize only the compiler inputs for a specified research module in memory."""
+import hashlib
+import json
+import struct
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+ORIGINAL = "804107d9033601f69c251a5e6e449bd88d9add36591129db394765295893bac6"
+
+
+def require(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def sha(blob):
+    return hashlib.sha256(blob).hexdigest()
+
+
+def stamp(items):
+    lines = (sha(items[name]) + "  " + name + "\n" for name in sorted(items))
+    return sha("".join(lines).encode())
+
+
+class Reference:
+    def __init__(self, path):
+        self.blob = path.read_bytes()
+        require(sha(self.blob) == ORIGINAL, "unexpected original SHA-256")
+        pe = struct.unpack_from("<I", self.blob, 60)[0]
+        machine, count = struct.unpack_from("<HH", self.blob, pe + 4)
+        opt = pe + 24
+        require(machine == 332 and self.blob[pe:pe+4] == b"PE\0\0", "expected PE32")
+        base = struct.unpack_from("<I", self.blob, opt + 28)[0]
+        table = opt + struct.unpack_from("<H", self.blob, pe + 20)[0]
+        self.sections = []
+        for i in range(count):
+            off = table + 40 * i
+            size, start, physical, pos = struct.unpack_from("<IIII", self.blob, off + 8)
+            self.sections.append((base + start, min(size, physical), pos))
+        self.code = self.sections[0]
+
+    def read(self, va, size):
+        for start, length, pos in self.sections:
+            if start <= va and va + size <= start + length:
+                delta = pos + va - start
+                return self.blob[delta:delta + size]
+        raise ValueError("invalid reference range")
+
+
+def laser_input(ref, template):
+    # Keep the numeric initializers and diagnostic strings outside the repository.
+    rows = []
+    for i in range(48):
+        data = struct.unpack("<86i", ref.read(0x5c6650 + i * 344, 344))
+        variants = ["{" + ", ".join(map(str, data[j:j+5])) + "}" for j in range(1, 86, 5)]
+        rows.append("{" + str(data[0]) + ",\n" + " " * 32 + "{" +
+                    (",\n" + " " * 33).join(variants) + "}}")
+    text = template.replace("@STYLES@", (",\n" + " " * 31).join(rows))
+    for i, (where, size) in enumerate([(0x59b820, 69), (0x59b868, 65), (0x59b8b0, 66)]):
+        word = ref.read(where, size)
+        require(word.endswith(b"\0"), "descriptor length")
+        text = text.replace(f"@DESC{i}@", json.dumps(word[:-1].decode("ascii")))
+    return text.encode()
+
+
+def gather(doc, ref=None):
+    root = ROOT / doc["source"] if "source" in doc else ROOT / "modules" / doc["module"]
+    data = {p.name: p.read_bytes() for p in root.iterdir() if p.is_file()}
+    if "laser_data.inl.in" in data or "services.cpp.in" in data:
+        require(ref is not None, doc["module"] + " needs --original for local input data")
+    if "laser_data.inl.in" in data:
+        data["laser_data.inl"] = laser_input(ref, data.pop("laser_data.inl.in").decode())
+    if "services.cpp.in" in data:
+        msg = ref.read(0x5987c4, 18)
+        require(msg[-2:] == b"\n\0", "message length")
+        field = "".join(f"\\x{b:02x}" for b in msg[:-2]) + r"\n"
+        data["services.cpp"] = data.pop("services.cpp.in").replace(b"@AURA_MSG@", field.encode())
+    require(stamp(data) == doc["source_sha256"], "source mismatch in " + doc["module"])
+    return data
+
+
+def client(extra):
+    folder = ROOT / "client"
+    data = {p.relative_to(folder).as_posix(): p.read_bytes() for p in folder.rglob("*") if p.is_file()}
+    marker = data.pop("float-marker.cpp")
+    if extra:
+        data["portable.cpp"] += b"\n" + marker
+    return data

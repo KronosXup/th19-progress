@@ -1,0 +1,9 @@
+// 48 measured numeric resource descriptors, each with 17 five-field records.
+extern "C" {
+LaserStyle laser_styles[48] = {@STYLES@};
+extern const char desc_infinite[] =
+    @DESC0@;
+extern const char desc_beam[] = @DESC1@;
+extern const char desc_curve[] =
+    @DESC2@;
+}

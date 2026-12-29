@@ -1,0 +1,162 @@
+{
+ "module": "wk_attack",
+ "report": "wk_attack-1",
+ "ordinary": "portable-wk_attack",
+ "source_sha256": "47701b4893fea61c31e1cb30f0532760ea294ea820b3585c0dbcff7b734ef0c4",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 10880,
+  "length": 176,
+  "symbol": 140,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 10880,
+  "length": 176,
+  "symbol": 140,
+  "wrong_pdb": 1
+ },
+ "test": "wk_attack_suite",
+ "observed": {
+  "cases": 180096,
+  "invocations": 540288,
+  "failures": 0,
+  "roots": 60
+ },
+ "entries": {
+  "0x54f340": {
+   "body": 665,
+   "span": 672,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "29389d4bef45cdd97fbdd92418dfaad2d523cdad0b8ec81e4b7dfe234fbe0e58",
+   "body_sha256": "ead6a462820d8c67967f2409bd78f02fff6a2928683017440988549f30415eea",
+   "symbol": "?f_54f340@StartingAttackPool@@QAEXH@Z",
+   "pdb_length": 665,
+   "fields": [
+    [
+     41,
+     "abs32",
+     "0x5d1a60",
+     "_sides",
+     0
+    ],
+    [
+     70,
+     "rel32",
+     "0x40e330",
+     "?reset@Queue@@QAEXPAURecord@@@Z",
+     0
+    ],
+    [
+     86,
+     "rel32",
+     "0x40e330",
+     "?reset@Queue@@QAEXPAURecord@@@Z",
+     0
+    ],
+    [
+     421,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     429,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     474,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ]
+   ],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x3e60",
+     "digest": "6bd489f979b14398254ed017f3766243230f1952d4353501a6d8b816afea3103",
+     "raw": false
+    },
+    {
+     "rva": "0x41b0",
+     "digest": "8978e655d1d0f20686fb7e83d699d72ff61d18e5fc95c59f877e4c5322734d5e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3e60",
+     "digest": "8a3e5c1c2d7574d4787013300f33b2c7753c5f60f60def14f078d387c52bd596",
+     "raw": false
+    },
+    {
+     "rva": "0x2290",
+     "digest": "6d867a4aeb31ce6c87aca34962be65fe7ad15a3e1c4132af68b949cc6b6be52b",
+     "raw": false
+    }
+   ],
+   "domain": "256 slots and two queue resets. Constant half-pi and tail insertion preclude three basic-block ranges. No service calls."
+  },
+  "0x54f5e0": {
+   "body": 473,
+   "span": 480,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "be2ab53ae3b051cfafe8476de5347ab79f04c9295278e9f6555e46df788aa3e6",
+   "body_sha256": "f8818200e5698e18c8782dd3b97c476e1b60f3875236be4e90f64fd996ccc333",
+   "symbol": "?f_54f5e0@StartingAttackPool@@QAEXXZ",
+   "pdb_length": 473,
+   "fields": [
+    [
+     75,
+     "rel32",
+     "0x54f020",
+     "?f_54f020@AttackPoolEntry@@QAEXXZ",
+     0
+    ],
+    [
+     421,
+     "rel32",
+     "0x465370",
+     "_pool_clear_memory",
+     0
+    ]
+   ],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x4500",
+     "digest": "975823323086cc2ebe423462aa76b8ecb7f3769a1792a15d717e0b31895fb796",
+     "raw": false
+    },
+    {
+     "rva": "0x4850",
+     "digest": "75fdcad4d0fbe29ac85ddae797af92191933e5a1236920da8cdef320ff39587b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4500",
+     "digest": "75fdcad4d0fbe29ac85ddae797af92191933e5a1236920da8cdef320ff39587b",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "e6653cf3e040554642506599b7eeab478a36327e470634c9179645e9210ba31e",
+     "raw": false
+    }
+   ],
+   "domain": "Active list and timer reset. The alternative clear branch is unreachable for the two zero words. Real execution of statically rejected 54F020, region helpers and display. One heap release at most, lock and heap boundaries modeled."
+  }
+ }
+}

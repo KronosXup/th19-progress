@@ -1,0 +1,247 @@
+{
+ "module": "ecl_owner",
+ "report": "ecl_owner-1",
+ "ordinary": "portable-ecl_owner",
+ "source_sha256": "02ee9c5d40b8537d1d92f55be95d4be87fc17ed6926a4a2b2b8b763d7a9cb9dc",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 3552,
+  "length": 60,
+  "symbol": 82,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 3552,
+  "length": 60,
+  "symbol": 82,
+  "wrong_pdb": 1
+ },
+ "test": "owner_suite",
+ "observed": {
+  "cases": 92216,
+  "invocations": 276648,
+  "failures": 0,
+  "roots": 20
+ },
+ "entries": {
+  "0x40f220": {
+   "body": 196,
+   "span": 208,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "8cbf6c1228ef1a2801d12f64160351805ca17c107e2f40278972dc3c74a41735",
+   "body_sha256": "da22801532f5f9fb35fcd01db8c36c0fac39f59765c24e14207cc18aa3047a10",
+   "symbol": "?f_40f220@Context@@QAEXXZ",
+   "pdb_length": 196,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x28f0",
+     "digest": "8cbf6c1228ef1a2801d12f64160351805ca17c107e2f40278972dc3c74a41735",
+     "raw": true
+    },
+    {
+     "rva": "0x2c40",
+     "digest": "8cbf6c1228ef1a2801d12f64160351805ca17c107e2f40278972dc3c74a41735",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x28f0",
+     "digest": "8cbf6c1228ef1a2801d12f64160351805ca17c107e2f40278972dc3c74a41735",
+     "raw": true
+    },
+    {
+     "rva": "0x1890",
+     "digest": "8cbf6c1228ef1a2801d12f64160351805ca17c107e2f40278972dc3c74a41735",
+     "raw": true
+    }
+   ]
+  },
+  "0x40f2f0": {
+   "body": 155,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "d7333069aa316afd5e3b478d16c88990b50c9ac082f6a1e7220ce44e04746b8c",
+   "body_sha256": "de8f62121783f97cd54e16477a748c2058f4dc7d3ea28076b119e6d1f0a068dc",
+   "symbol": "?f_40f2f0@Context@@QAEXXZ",
+   "pdb_length": 156,
+   "fields": [
+    [
+     26,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     31,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     44,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     56,
+     "rel32",
+     "0x4633ed",
+     "_free_frame",
+     0
+    ],
+    [
+     61,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     74,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     79,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     92,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     104,
+     "rel32",
+     "0x4633ed",
+     "_free_frame",
+     0
+    ],
+    [
+     109,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     114,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     134,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     142,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     151,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x2850",
+     "digest": "c0d86cc48b71c6b34588e84f7ec1a23ffd9cfcf91a5996cb0779b8c653afd144",
+     "raw": false
+    },
+    {
+     "rva": "0x2ba0",
+     "digest": "3378b0809d039d1729f71d3352cec8a1615b853da566cc5d57b8aee1dc46a3e9",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2850",
+     "digest": "bfd6c8749be08ef609e2a22ad68402417e2e129f793fbd46d56a06b027b43c52",
+     "raw": false
+    },
+    {
+     "rva": "0x1410",
+     "digest": "0bed1f57f8d3c9742ea037e2f3fc51ae4ae8599dbc6d73b97c9e5ebdd1cdaac1",
+     "raw": false
+    }
+   ],
+   "domain": "Release endpoint observed, no external heap implementation. List is reinitialized separately."
+  },
+  "0x40f390": {
+   "body": 7,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "e2b6a0c1973fa90485a6650f9ab5cb7af0b6c8d22d9f1ea99043e07dff147136",
+   "body_sha256": "cbdd7c993c88a5c8b28a339935e175524ede475e792b57d812527258da1fdfbc",
+   "symbol": "?f_40f390@Context@@QAEPAEXZ",
+   "pdb_length": 7,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x27f0",
+     "digest": "e2b6a0c1973fa90485a6650f9ab5cb7af0b6c8d22d9f1ea99043e07dff147136",
+     "raw": true
+    },
+    {
+     "rva": "0x2b40",
+     "digest": "e2b6a0c1973fa90485a6650f9ab5cb7af0b6c8d22d9f1ea99043e07dff147136",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x27f0",
+     "digest": "e2b6a0c1973fa90485a6650f9ab5cb7af0b6c8d22d9f1ea99043e07dff147136",
+     "raw": true
+    },
+    {
+     "rva": "0x1880",
+     "digest": "e2b6a0c1973fa90485a6650f9ab5cb7af0b6c8d22d9f1ea99043e07dff147136",
+     "raw": true
+    }
+   ],
+   "domain": "Offset getter only. No assumptions about data after +0x1230."
+  }
+ }
+}

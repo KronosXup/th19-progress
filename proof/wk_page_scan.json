@@ -1,0 +1,66 @@
+{
+ "module": "wk_page_scan",
+ "report": "wk_page_scan-1",
+ "ordinary": "portable-wk_page_scan",
+ "source_sha256": "2043b8102ea4c691a87f878d6b31539c04b610415967cf2b867681edc30614fc",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 5856,
+  "length": 124,
+  "symbol": 216,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 5856,
+  "length": 124,
+  "symbol": 216,
+  "wrong_pdb": 1
+ },
+ "test": "wk_lines_suite",
+ "observed": {
+  "cases": 73600,
+  "invocations": 220800,
+  "failures": 0,
+  "roots": 35
+ },
+ "entries": {
+  "0x4e4110": {
+   "body": 76,
+   "span": 80,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "d4fa171f97bb63bf17a3658c04acf866440316e20fa9726b08ecd77b81ac078a",
+   "body_sha256": "7b4ad7830f35b7a6d24634f683261a8597b0506a62236ef1ee12c568aa7b0640",
+   "symbol": "?f_4e4110@lines768@@YIPBDPBDPAH@Z",
+   "pdb_length": 76,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x1b80",
+     "digest": "d4fa171f97bb63bf17a3658c04acf866440316e20fa9726b08ecd77b81ac078a",
+     "raw": true
+    },
+    {
+     "rva": "0x1ed0",
+     "digest": "d4fa171f97bb63bf17a3658c04acf866440316e20fa9726b08ecd77b81ac078a",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1b80",
+     "digest": "d4fa171f97bb63bf17a3658c04acf866440316e20fa9726b08ecd77b81ac078a",
+     "raw": true
+    },
+    {
+     "rva": "0x1420",
+     "digest": "d4fa171f97bb63bf17a3658c04acf866440316e20fa9726b08ecd77b81ac078a",
+     "raw": true
+    }
+   ],
+   "domain": "CR/LF and form feed. Bounded nonnegative remaining count with one byte of readable lookahead. FF tested through a second load; no concurrency claim."
+  }
+ }
+}

@@ -1,0 +1,2128 @@
+{
+ "module": "transits",
+ "report": "transits-1",
+ "ordinary": "portable-transits",
+ "source_sha256": "0d95cacab2b868013dc74b5b341f45723ecd405695ab775558fec5296d994086",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 47904,
+  "length": 502,
+  "symbol": 1535,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 48736,
+  "length": 504,
+  "symbol": 1572,
+  "wrong_pdb": 1
+ },
+ "test": "transits_suite",
+ "observed": {
+  "cases": 403456,
+  "invocations": 1210368,
+  "failures": 0,
+  "roots": 158
+ },
+ "entries": {
+  "0x419720": {
+   "body": 778,
+   "span": 784,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "95ed9061f5c0dc50303400e0bee1f30c654bb258ffb4c96068d6c166e17897c8",
+   "body_sha256": "b194f37cf1a9fdd8f65fc218794ba16bff3b0efab063711b01863954261bbb37",
+   "symbol": "?f_419720@Arc@@QAEHPBUSettings@@@Z",
+   "pdb_length": 778,
+   "fields": [
+    [
+     16,
+     "rel32",
+     "0x417710",
+     "?f_417710@Configured@@QAEHPBUSettings@@@Z",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     81,
+     "rel32",
+     "0x401960",
+     "?f_401960@Rng@@QAEGXZ",
+     0
+    ],
+    [
+     99,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     109,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     151,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     169,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     195,
+     "abs32",
+     "0x5aa414",
+     "__real@43a00000",
+     0
+    ],
+    [
+     208,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     250,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     267,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     289,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     307,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     325,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     366,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     382,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     396,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     401,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     435,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     440,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     464,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     476,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     484,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     496,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     504,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     514,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     548,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     553,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     581,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     593,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     601,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     613,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     621,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     704,
+     "rel32",
+     "0x407ba0",
+     "?f_407ba0@VectorLine@@QAEXHHPBUVec@@000@Z",
+     0
+    ],
+    [
+     715,
+     "rel32",
+     "0x404cf0",
+     "?f_404cf0@Object@@QAEXXZ",
+     0
+    ],
+    [
+     745,
+     "abs32",
+     "0x5d1aa4",
+     "_drop_sides",
+     68
+    ],
+    [
+     763,
+     "rel32",
+     "0x4c19c0",
+     "?f_4c19c0@Bank@@QAEXPAUObject@@H@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xe580",
+     "digest": "d0cc4237c2c992be5e40ddc805f7b76e331fa0c5db6fe8eff297a0f0a7da98b4",
+     "raw": false
+    },
+    {
+     "rva": "0xe8d0",
+     "digest": "36877c6a2d1deb5be4d5c4650e5016017ae33bf7840e650f4eded876a2d76090",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xe580",
+     "digest": "d0cc4237c2c992be5e40ddc805f7b76e331fa0c5db6fe8eff297a0f0a7da98b4",
+     "raw": false
+    },
+    {
+     "rva": "0x4ad0",
+     "digest": "073aca67a576ed652d1b30a9f097ddb387188b27f878f8ef1608cded0aff73e5",
+     "raw": false
+    }
+   ],
+   "domain": "Two valid sides. Actual short and full draws, overwritten and generated tangents, numeric overlay or a nonempty animation pool. Observed threading/lock calls are modeled. The short RNG code is behaviorally verified but not counted."
+  },
+  "0x41cbb0": {
+   "body": 852,
+   "span": 864,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "dc6751d5597acee9312c3f6d738a4ef34a5b580b284ebbad91f6c79436625716",
+   "body_sha256": "412ccbf0b22ac9d02b566eaa67498b0e062a990df684e55432e7c5f3b52db262",
+   "symbol": "?f_41cbb0@Arc@@QAEHPBUSettings@@@Z",
+   "pdb_length": 852,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x417710",
+     "?f_417710@Configured@@QAEHPBUSettings@@@Z",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     81,
+     "rel32",
+     "0x401960",
+     "?f_401960@Rng@@QAEGXZ",
+     0
+    ],
+    [
+     99,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     109,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     154,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     172,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     197,
+     "abs32",
+     "0x5aa414",
+     "__real@43a00000",
+     0
+    ],
+    [
+     205,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     246,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     262,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     284,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     302,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     320,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     371,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     391,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     408,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     413,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     447,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     452,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     476,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     488,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     496,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     508,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     516,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     526,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     560,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     565,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     593,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     605,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     613,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     625,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     633,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     721,
+     "rel32",
+     "0x407ba0",
+     "?f_407ba0@VectorLine@@QAEXHHPBUVec@@000@Z",
+     0
+    ],
+    [
+     732,
+     "rel32",
+     "0x404cf0",
+     "?f_404cf0@Object@@QAEXXZ",
+     0
+    ],
+    [
+     774,
+     "abs32",
+     "0x5d1aa4",
+     "_drop_sides",
+     68
+    ],
+    [
+     799,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     808,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     820,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xe220",
+     "digest": "97f88b34d96e06d84f2c58857b5b03397ff9c9f77ac8134687cad2783f2043db",
+     "raw": false
+    },
+    {
+     "rva": "0xe570",
+     "digest": "a312fcb5a889abac1bfcb597aaa93ef6052896b62bb62ce1a4e167fc78639882",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xe220",
+     "digest": "97f88b34d96e06d84f2c58857b5b03397ff9c9f77ac8134687cad2783f2043db",
+     "raw": false
+    },
+    {
+     "rva": "0x4610",
+     "digest": "780c6c9c98d4e76871121188cdb9fe9cebb2ed1b1d4f73e43ba0137993097d73",
+     "raw": false
+    }
+   ],
+   "domain": "Two valid sides. Actual short and full draws, overwritten and generated tangents, numeric overlay or a nonempty animation pool. Observed threading/lock calls are modeled. The short RNG code is behaviorally verified but not counted."
+  },
+  "0x41fe00": {
+   "body": 832,
+   "span": 832,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "b65ab020464d6fb5d595d47e9b95e98ec91c826d0e00770cbf3794d586fd6198",
+   "body_sha256": "b65ab020464d6fb5d595d47e9b95e98ec91c826d0e00770cbf3794d586fd6198",
+   "symbol": "?f_41fe00@Arc@@QAEHPBUSettings@@@Z",
+   "pdb_length": 832,
+   "fields": [
+    [
+     16,
+     "rel32",
+     "0x417710",
+     "?f_417710@Configured@@QAEHPBUSettings@@@Z",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     81,
+     "rel32",
+     "0x401960",
+     "?f_401960@Rng@@QAEGXZ",
+     0
+    ],
+    [
+     99,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     109,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     154,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     172,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     197,
+     "abs32",
+     "0x5aa414",
+     "__real@43a00000",
+     0
+    ],
+    [
+     205,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     246,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     262,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     284,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     302,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     320,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     371,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     391,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     417,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     422,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     456,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     461,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     485,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     497,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     505,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     517,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     525,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     535,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     569,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     574,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     602,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     614,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     622,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     634,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     642,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     730,
+     "rel32",
+     "0x407ba0",
+     "?f_407ba0@VectorLine@@QAEXHHPBUVec@@000@Z",
+     0
+    ],
+    [
+     741,
+     "rel32",
+     "0x404cf0",
+     "?f_404cf0@Object@@QAEXXZ",
+     0
+    ],
+    [
+     783,
+     "abs32",
+     "0x5d1aa4",
+     "_drop_sides",
+     68
+    ],
+    [
+     808,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xe890",
+     "digest": "27178e6ced0788137a2ca60fba6c4c43aa9d9ec931f9d945e94648a32d55d210",
+     "raw": false
+    },
+    {
+     "rva": "0xebe0",
+     "digest": "74df7de04199903e1f9e304679da82dcfcde9a068a32c7c7b52c5e43a2f7cee9",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xe890",
+     "digest": "27178e6ced0788137a2ca60fba6c4c43aa9d9ec931f9d945e94648a32d55d210",
+     "raw": false
+    },
+    {
+     "rva": "0x9040",
+     "digest": "dab1e24234522e4e296f271abcc2f285decd50ce1172b0d2b38b4e8e1b01aa27",
+     "raw": false
+    }
+   ],
+   "domain": "Two valid sides. Actual short and full draws, overwritten and generated tangents, numeric overlay or a nonempty animation pool. Observed threading/lock calls are modeled. The short RNG code is behaviorally verified but not counted."
+  },
+  "0x421a90": {
+   "body": 832,
+   "span": 832,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "7053fa372441089310fd90f8d67c2c10ab88ac5cf896f56622581c010c93d7fc",
+   "body_sha256": "7053fa372441089310fd90f8d67c2c10ab88ac5cf896f56622581c010c93d7fc",
+   "symbol": "?f_421a90@Arc@@QAEHPBUSettings@@@Z",
+   "pdb_length": 832,
+   "fields": [
+    [
+     16,
+     "rel32",
+     "0x417710",
+     "?f_417710@Configured@@QAEHPBUSettings@@@Z",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     81,
+     "rel32",
+     "0x401960",
+     "?f_401960@Rng@@QAEGXZ",
+     0
+    ],
+    [
+     99,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     109,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     154,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     172,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     197,
+     "abs32",
+     "0x5aa414",
+     "__real@43a00000",
+     0
+    ],
+    [
+     205,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     246,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     262,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     284,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     302,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     320,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     371,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     391,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     417,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     422,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     456,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     461,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     485,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     497,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     505,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     517,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     525,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     535,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     569,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     574,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     602,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     614,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     622,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     634,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     642,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     730,
+     "rel32",
+     "0x407ba0",
+     "?f_407ba0@VectorLine@@QAEXHHPBUVec@@000@Z",
+     0
+    ],
+    [
+     741,
+     "rel32",
+     "0x404cf0",
+     "?f_404cf0@Object@@QAEXXZ",
+     0
+    ],
+    [
+     783,
+     "abs32",
+     "0x5d1aa4",
+     "_drop_sides",
+     68
+    ],
+    [
+     808,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xebd0",
+     "digest": "f3caee0a07f8adad9ec9e0e713a39e3ca3e9a00496480c0b0e27f30c59d3beaf",
+     "raw": false
+    },
+    {
+     "rva": "0xef20",
+     "digest": "8870253bbc1dfc2e074ca3f89e684c66d4de666fc34f587c68c5a3aff1b96245",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xebd0",
+     "digest": "f3caee0a07f8adad9ec9e0e713a39e3ca3e9a00496480c0b0e27f30c59d3beaf",
+     "raw": false
+    },
+    {
+     "rva": "0x8d00",
+     "digest": "8b423c2f7f3c0188650f958dd28914e4cd5cef3ba020752b982f986f4118c804",
+     "raw": false
+    }
+   ],
+   "domain": "Two valid sides. Actual short and full draws, overwritten and generated tangents, numeric overlay or a nonempty animation pool. Observed threading/lock calls are modeled. The short RNG code is behaviorally verified but not counted."
+  },
+  "0x4239f0": {
+   "body": 832,
+   "span": 832,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "3d26bcfbb354049874cb39012ba38f9ca75c0d1f3ac6b4c53eb98accf8b2c79c",
+   "body_sha256": "3d26bcfbb354049874cb39012ba38f9ca75c0d1f3ac6b4c53eb98accf8b2c79c",
+   "symbol": "?f_4239f0@Arc@@QAEHPBUSettings@@@Z",
+   "pdb_length": 832,
+   "fields": [
+    [
+     16,
+     "rel32",
+     "0x417710",
+     "?f_417710@Configured@@QAEHPBUSettings@@@Z",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     81,
+     "rel32",
+     "0x401960",
+     "?f_401960@Rng@@QAEGXZ",
+     0
+    ],
+    [
+     99,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     109,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     154,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     172,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     197,
+     "abs32",
+     "0x5aa414",
+     "__real@43a00000",
+     0
+    ],
+    [
+     205,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     246,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     262,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     284,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     302,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     320,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     371,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     391,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     417,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     422,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     456,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     461,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     485,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     497,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     505,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     517,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     525,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     535,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     569,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     574,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     602,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     614,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     622,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     634,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     642,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     730,
+     "rel32",
+     "0x407ba0",
+     "?f_407ba0@VectorLine@@QAEXHHPBUVec@@000@Z",
+     0
+    ],
+    [
+     741,
+     "rel32",
+     "0x404cf0",
+     "?f_404cf0@Object@@QAEXXZ",
+     0
+    ],
+    [
+     783,
+     "abs32",
+     "0x5d1aa4",
+     "_drop_sides",
+     68
+    ],
+    [
+     808,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xef10",
+     "digest": "94bf90147395d99064c6de90e9a73f5ab9d302050861ee327635f0ec46961e3d",
+     "raw": false
+    },
+    {
+     "rva": "0xf260",
+     "digest": "f1e2985d92bf5f44e9487c9a28a6470b858321cc482cc9bcdacabe898ba14211",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xef10",
+     "digest": "94bf90147395d99064c6de90e9a73f5ab9d302050861ee327635f0ec46961e3d",
+     "raw": false
+    },
+    {
+     "rva": "0x4220",
+     "digest": "9aa4dba5d73c5733fb155e9305aed217927f9cad92d21d64dd39e57f7e136161",
+     "raw": false
+    }
+   ],
+   "domain": "Two valid sides. Actual short and full draws, overwritten and generated tangents, numeric overlay or a nonempty animation pool. Observed threading/lock calls are modeled. The short RNG code is behaviorally verified but not counted."
+  },
+  "0x426700": {
+   "body": 832,
+   "span": 832,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e56e4d432c4aff14ab9f234d1a9a3a122268787576a5f4377869586a01c861d1",
+   "body_sha256": "e56e4d432c4aff14ab9f234d1a9a3a122268787576a5f4377869586a01c861d1",
+   "symbol": "?f_426700@Arc@@QAEHPBUSettings@@@Z",
+   "pdb_length": 832,
+   "fields": [
+    [
+     16,
+     "rel32",
+     "0x417710",
+     "?f_417710@Configured@@QAEHPBUSettings@@@Z",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     81,
+     "rel32",
+     "0x401960",
+     "?f_401960@Rng@@QAEGXZ",
+     0
+    ],
+    [
+     99,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     109,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     154,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     172,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     197,
+     "abs32",
+     "0x5aa414",
+     "__real@43a00000",
+     0
+    ],
+    [
+     205,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     246,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     262,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     284,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     302,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     320,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     371,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     391,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     417,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     422,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     456,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     461,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     485,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     497,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     505,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     517,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     525,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     535,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     569,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     574,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     602,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     614,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     622,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     634,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     642,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     730,
+     "rel32",
+     "0x407ba0",
+     "?f_407ba0@VectorLine@@QAEXHHPBUVec@@000@Z",
+     0
+    ],
+    [
+     741,
+     "rel32",
+     "0x404cf0",
+     "?f_404cf0@Object@@QAEXXZ",
+     0
+    ],
+    [
+     783,
+     "abs32",
+     "0x5d1aa4",
+     "_drop_sides",
+     68
+    ],
+    [
+     808,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xf250",
+     "digest": "fb3ef9f44f43a1d0b19411cefa19d9b7084855d8130dd2144ed17424844f5c2b",
+     "raw": false
+    },
+    {
+     "rva": "0xf5a0",
+     "digest": "cd2dc12aa1e427d02e0011d3645234b8d50f1f6359a008056812032c785250ba",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xf250",
+     "digest": "fb3ef9f44f43a1d0b19411cefa19d9b7084855d8130dd2144ed17424844f5c2b",
+     "raw": false
+    },
+    {
+     "rva": "0x3ee0",
+     "digest": "357ae9a25a8f0739a767d8717a225c0aae999c41d9262714ce2fb0cbe306bb0c",
+     "raw": false
+    }
+   ],
+   "domain": "Two valid sides. Actual short and full draws, overwritten and generated tangents, numeric overlay or a nonempty animation pool. Observed threading/lock calls are modeled. The short RNG code is behaviorally verified but not counted."
+  },
+  "0x42b330": {
+   "body": 832,
+   "span": 832,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "ae11a34767c77b61acb6d9c4ff4e016c33dfbdddf1bc88dfc5cb2991ed983c46",
+   "body_sha256": "ae11a34767c77b61acb6d9c4ff4e016c33dfbdddf1bc88dfc5cb2991ed983c46",
+   "symbol": "?f_42b330@Arc@@QAEHPBUSettings@@@Z",
+   "pdb_length": 832,
+   "fields": [
+    [
+     16,
+     "rel32",
+     "0x417710",
+     "?f_417710@Configured@@QAEHPBUSettings@@@Z",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     81,
+     "rel32",
+     "0x401960",
+     "?f_401960@Rng@@QAEGXZ",
+     0
+    ],
+    [
+     99,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     109,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     154,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     172,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     197,
+     "abs32",
+     "0x5aa414",
+     "__real@43a00000",
+     0
+    ],
+    [
+     205,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     246,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     262,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     284,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     302,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     320,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     371,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     391,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     417,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     422,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     456,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     461,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     485,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     497,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     505,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     517,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     525,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     535,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     569,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     574,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     602,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     614,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     622,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     634,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     642,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     730,
+     "rel32",
+     "0x407ba0",
+     "?f_407ba0@VectorLine@@QAEXHHPBUVec@@000@Z",
+     0
+    ],
+    [
+     741,
+     "rel32",
+     "0x404cf0",
+     "?f_404cf0@Object@@QAEXXZ",
+     0
+    ],
+    [
+     783,
+     "abs32",
+     "0x5d1aa4",
+     "_drop_sides",
+     68
+    ],
+    [
+     808,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xf8d0",
+     "digest": "96902e884b178b2935a918df1f1a62df6e153afb36d0bd2e2d7d6606bf4f758a",
+     "raw": false
+    },
+    {
+     "rva": "0xfc20",
+     "digest": "0daf71f4f02a8ca915e1867d540c8e13ad788c32f0e1684ad632f2d98cd20e46",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xf8d0",
+     "digest": "96902e884b178b2935a918df1f1a62df6e153afb36d0bd2e2d7d6606bf4f758a",
+     "raw": false
+    },
+    {
+     "rva": "0x8930",
+     "digest": "895ad768391e22b6279fb3a6ce99e44c86a3f8118308caabe5999ef9b7aef18e",
+     "raw": false
+    }
+   ],
+   "domain": "Two valid sides. Actual short and full draws, overwritten and generated tangents, numeric overlay or a nonempty animation pool. Observed threading/lock calls are modeled. The short RNG code is behaviorally verified but not counted."
+  }
+ }
+}

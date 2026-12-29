@@ -1,0 +1,423 @@
+{
+ "module": "drive",
+ "report": "drive-1",
+ "ordinary": "portable-drive",
+ "source_sha256": "6e4edc87c82f1051bfc40d172a5b6cbcf77ac41de787c36da60f4cc3d59427dc",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 26880,
+  "length": 344,
+  "symbol": 920,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 26880,
+  "length": 344,
+  "symbol": 920,
+  "wrong_pdb": 1
+ },
+ "test": "drive_suite",
+ "observed": {
+  "cases": 233472,
+  "invocations": 700416,
+  "failures": 0,
+  "roots": 114
+ },
+ "entries": {
+  "0x4080e0": {
+   "body": 10,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "89b0a19d17c556707813e8e286c06a68f0b4b51d485e41460d3608303921d480",
+   "body_sha256": "5895146ffa53bb41b21bd7051ce2486192f47550f035f704179227ac9cf28941",
+   "symbol": "?f_4080e0@MessageHandle@@QAEXXZ",
+   "pdb_length": 10,
+   "fields": [
+    [
+     5,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xcca0",
+     "digest": "2c5a858cc92d46aa707b0c62dc616163bf866cc5c53cd7abd1342cb867ec4fff",
+     "raw": false
+    },
+    {
+     "rva": "0xcff0",
+     "digest": "08a8f9b7303000073fa5c447eb3e6643d8d28da9ff31321fa797c3233ef751b2",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcca0",
+     "digest": "2c5a858cc92d46aa707b0c62dc616163bf866cc5c53cd7abd1342cb867ec4fff",
+     "raw": false
+    },
+    {
+     "rva": "0x3120",
+     "digest": "2d6a0308b1227c5126f1d8adb224bf3dff35a4e0ecfd3a2675ad933e4f88bb8e",
+     "raw": false
+    }
+   ],
+   "domain": "Active, missing, stale and indirect handles. Finite object trees, only documented leaf actions, no renderer."
+  },
+  "0x409d60": {
+   "body": 59,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "3576e61884f69d601cf76f66df03a56e5a674343463338078f933cd2f3358417",
+   "body_sha256": "eade0d2bab2023a87c40fb581725bf0161c22c87063fee837ee3b4c29eae64a5",
+   "symbol": "?f_409d60@PageSignals@@QAEXXZ",
+   "pdb_length": 59,
+   "fields": [
+    [
+     13,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     39,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xccc0",
+     "digest": "0d837445d3f65932ca843fce4a4d81386ddc3af9a5f1222c5aec2641104a9733",
+     "raw": false
+    },
+    {
+     "rva": "0xd010",
+     "digest": "c03133a5fd860d06742b7c18e93d04da575a0c9a571681b3064fe2a3bc057385",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xccc0",
+     "digest": "0d837445d3f65932ca843fce4a4d81386ddc3af9a5f1222c5aec2641104a9733",
+     "raw": false
+    },
+    {
+     "rva": "0x6f50",
+     "digest": "766a6e9a89957bbbadd8dc8a0ef716e57bee4d78d2809787ce9a8a801b69850d",
+     "raw": false
+    }
+   ],
+   "domain": "Negative/zero counts, positive lists up to 512 entries. Real action and child lookups."
+  },
+  "0x40a460": {
+   "body": 10,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "8d6fb8d33c9e54739a36adda03f2913365d6b9dfb5b7d232a526a44fa8889411",
+   "body_sha256": "1a9c58ab03682a990ed854f7acdcf1a5e30b954d076a5486f39a1d732b663197",
+   "symbol": "?f_40a460@MessageHandle@@QAEXXZ",
+   "pdb_length": 10,
+   "fields": [
+    [
+     5,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xccb0",
+     "digest": "24783d4eb228e1d3c5df59ab3683e332420921c06cc97ebedd88613af7395192",
+     "raw": false
+    },
+    {
+     "rva": "0xd000",
+     "digest": "e159ea108959af94b9500b040f48b03a692829310091d7f4dedea70d965174dc",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xccb0",
+     "digest": "24783d4eb228e1d3c5df59ab3683e332420921c06cc97ebedd88613af7395192",
+     "raw": false
+    },
+    {
+     "rva": "0x6f40",
+     "digest": "d574037a31909363b56df47a8fa50506e890c56ea469d58be7f1ca6e35f76bd2",
+     "raw": false
+    }
+   ],
+   "domain": "Active, missing, stale and indirect handles. Finite object trees, only documented leaf actions, no renderer."
+  },
+  "0x4315b0": {
+   "body": 45,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "113ff5559f44c5ae188be9b80b94ca63935e82934dc3b8f98a26151aa9270aef",
+   "body_sha256": "16ff18aa7ede170ae7a26bcba95c6c7d9d5397a98d8a401956d26b3130fb9545",
+   "symbol": "?f_4315b0@IndexedSignals@@QAEXH@Z",
+   "pdb_length": 45,
+   "fields": [
+    [
+     24,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xcd00",
+     "digest": "ff22b6b0d7f88a67213e5ebd3c8ac77d33b3716e0891961bf06d31131d9f8d6f",
+     "raw": false
+    },
+    {
+     "rva": "0xd050",
+     "digest": "1eab68b1efa7433aae422f2f2823c1a9eed0ac3b9b5fb7c55bdfb49de3fdf6d4",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcd00",
+     "digest": "ff22b6b0d7f88a67213e5ebd3c8ac77d33b3716e0891961bf06d31131d9f8d6f",
+     "raw": false
+    },
+    {
+     "rva": "0x2dd0",
+     "digest": "e63f4946db95658ee852197655b0c74f16900404f3b3dab608fbfc4068a3deba",
+     "raw": false
+    }
+   ],
+   "domain": "Negative index and valid slots 0..31; no assertion for out-of-range positive indices."
+  },
+  "0x5346e0": {
+   "body": 93,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "e8f9b53d469ef73eeca071c3fb156c7a141e45e43a774e2e27b17851ca6d9065",
+   "body_sha256": "2f2877b837e2dcc7d96c9d6d133e401023917f2993b62880730fc12225263587",
+   "symbol": "?f_5346e0@StatusSignals@@QAEXXZ",
+   "pdb_length": 93,
+   "fields": [
+    [
+     16,
+     "abs32",
+     "0x6386b0",
+     "_status_handles",
+     0
+    ],
+    [
+     21,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     29,
+     "abs32",
+     "0x6386b4",
+     "_status_handles",
+     4
+    ],
+    [
+     34,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     42,
+     "abs32",
+     "0x6386b8",
+     "_status_handles",
+     8
+    ],
+    [
+     47,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     53,
+     "abs32",
+     "0x6386b0",
+     "_status_handles",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x6386b4",
+     "_status_handles",
+     4
+    ],
+    [
+     73,
+     "abs32",
+     "0x6386b8",
+     "_status_handles",
+     8
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xcd30",
+     "digest": "06226922a0566e4340e1d043f47b19a77c2b345a5467a4d01fdbd43dfac2841b",
+     "raw": false
+    },
+    {
+     "rva": "0xd080",
+     "digest": "6a338fbc3a0e0b2cb19ed3615a46009d13d1e89f073a0b4ebe614b47c7bdb1fe",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcd30",
+     "digest": "a5dae36a1d15a5ee3e2bdc6f640fa6cdcaef29614406b30540d51b43cca7f8a9",
+     "raw": false
+    },
+    {
+     "rva": "0x12d0",
+     "digest": "9279849e3fd0df75b676d37f74f5c9c7456e70df4d073cf4f34a31123306f982",
+     "raw": false
+    }
+   ],
+   "domain": "Active, missing, stale and indirect handles. Finite object trees, only documented leaf actions, no renderer."
+  },
+  "0x534740": {
+   "body": 93,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "cb371525a65940c6416e6299c4e331e2213fe299a3d2bf156299862e28934ec7",
+   "body_sha256": "004c13330752a1f5873aa7f319ff379112ff82bb33d754a559063251ea1ac140",
+   "symbol": "?f_534740@StatusSignals@@QAEXXZ",
+   "pdb_length": 93,
+   "fields": [
+    [
+     16,
+     "abs32",
+     "0x6386b0",
+     "_status_handles",
+     0
+    ],
+    [
+     21,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     29,
+     "abs32",
+     "0x6386b4",
+     "_status_handles",
+     4
+    ],
+    [
+     34,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     42,
+     "abs32",
+     "0x6386b8",
+     "_status_handles",
+     8
+    ],
+    [
+     47,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     53,
+     "abs32",
+     "0x6386b0",
+     "_status_handles",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x6386b4",
+     "_status_handles",
+     4
+    ],
+    [
+     73,
+     "abs32",
+     "0x6386b8",
+     "_status_handles",
+     8
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xcd90",
+     "digest": "04a3f5ed82abd21ada2eeeeaf3d3ebe49c7c4d8c032ff3a8f98f42eb2ac7581a",
+     "raw": false
+    },
+    {
+     "rva": "0xd0e0",
+     "digest": "6fa3b6c1896fb311eaa0e93d2cb7f8476406150d08070d9a17d1291ff4538f2a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcd90",
+     "digest": "f84fbce057d20ccdbb2b9cf683a009b1de726c3420aa3499e30d9f020fa218a7",
+     "raw": false
+    },
+    {
+     "rva": "0x4460",
+     "digest": "eaa690f94f761baa3ac9113df64d01394f7bf333b9a67e17d9c3daca80adddf9",
+     "raw": false
+    }
+   ],
+   "domain": "Active, missing, stale and indirect handles. Finite object trees, only documented leaf actions, no renderer."
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "module": "cards",
+ "report": "cards-1",
+ "ordinary": "portable-cards",
+ "source_sha256": "74831e75f97dd0b3c8224bdaf69792600af6cd6fbb669776c2f73bfbafc10ad0",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 27808,
+  "length": 348,
+  "symbol": 930,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 27808,
+  "length": 348,
+  "symbol": 930,
+  "wrong_pdb": 1
+ },
+ "test": "cards_suite",
+ "observed": {
+  "cases": 241152,
+  "invocations": 723456,
+  "failures": 0,
+  "roots": 120
+ },
+ "entries": {
+  "0x4dcd90": {
+   "body": 449,
+   "span": 464,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "9557935f0a46401d4d9ed816521245fea7cb7781814779db21f0803fcc648865",
+   "body_sha256": "8d554d28e16297a21c17727e217c8c623591ce5ec1f7bf2f3471b58fd9caa48e",
+   "symbol": "?f_4dcd90@DropWatch@@QAEPAUHandle@@PAU2@PBUVec@@HPBUCardRef@@@Z",
+   "pdb_length": 449,
+   "fields": [
+    [
+     54,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     246,
+     "rel32",
+     "0x4bd660",
+     "?advance@Object@@QAEHXZ",
+     0
+    ],
+    [
+     262,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     434,
+     "rel32",
+     "0x4c1c20",
+     "?f_4c1c20@Bank@@QAEHPAUObject@@H@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xd100",
+     "digest": "78d3101a89524b1f9bd3f8b99e4b2b4b4180107b4b201ca57613745fb148e6f2",
+     "raw": false
+    },
+    {
+     "rva": "0xd440",
+     "digest": "f8ddf74fa4377ba600200ad70f3dff09320b0930406958c5d8c4b66be1035fc4",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xd100",
+     "digest": "78d3101a89524b1f9bd3f8b99e4b2b4b4180107b4b201ca57613745fb148e6f2",
+     "raw": false
+    },
+    {
+     "rva": "0x53a0",
+     "digest": "0edd4fb608e4e678132242a4ae0c418e73a9899ad7e828adb67538dd14ed7d6a",
+     "raw": false
+    }
+   ],
+   "domain": "Preallocated normal pool, valid indirect input, actual numeric template update and full lookup. Reference lock/thread endpoints. Names and display unused."
+  }
+ }
+}

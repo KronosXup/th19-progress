@@ -1,0 +1,401 @@
+{
+ "module": "wk_chargefx",
+ "report": "wk_chargefx-1",
+ "ordinary": "portable-wk_chargefx",
+ "source_sha256": "50cce40c9283db7cb1be816accb1c619ad7ff4f0e6d043c15aa01595d9c59604",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 24352,
+  "length": 244,
+  "symbol": 844,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 24352,
+  "length": 244,
+  "symbol": 844,
+  "wrong_pdb": 1
+ },
+ "test": "wk_chargefx_suite",
+ "observed": {
+  "cases": 154752,
+  "invocations": 464256,
+  "failures": 0,
+  "roots": 81
+ },
+ "entries": {
+  "0x4251f0": {
+   "body": 405,
+   "span": 416,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "fc3db22fd08d75e879d06828c2650d242d804aa55a329131b69461b4c7ab396b",
+   "body_sha256": "cb74442bd63c9e183b3a2582983d58beba78006eff341e9780c7a1f8cadba599",
+   "symbol": "?f_4251f0@ChargeVisual@@QAEHPBUVec@@@Z",
+   "pdb_length": 405,
+   "fields": [
+    [
+     46,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     87,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     348,
+     "abs32",
+     "0x5aa520",
+     "__real@c2c80000",
+     0
+    ],
+    [
+     358,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     366,
+     "abs32",
+     "0x5aa478",
+     "__real@447a0000",
+     0
+    ],
+    [
+     371,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     379,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     391,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0xadd0",
+     "digest": "799620ce42d9cfbc73ddc8dd468712d0346b72911f706d7b765b3040807b8b00",
+     "raw": false
+    },
+    {
+     "rva": "0xb120",
+     "digest": "88410ff1bd0bade0afef134648d06d127fa6b7a6ecf559a444d1adba68e26826",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xadd0",
+     "digest": "799620ce42d9cfbc73ddc8dd468712d0346b72911f706d7b765b3040807b8b00",
+     "raw": false
+    },
+    {
+     "rva": "0x5a80",
+     "digest": "61e25358dc4d083c5a2e40f03e84bbc805eb5c50d08b66dd0d55f609a7f79aae",
+     "raw": false
+    }
+   ],
+   "domain": "Bounded animation pools, numeric programs, actual list and RNG helpers. OS thread and SRW lock primitives modeled on the original side. No lock contention or device rendering."
+  },
+  "0x425390": {
+   "body": 385,
+   "span": 400,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "c26a3273a5701b93dcec794082ed12a16fc1cd9d65bd452edd765fc47c025640",
+   "body_sha256": "a8241d33ba7b611c3f096fb648a8fe04fc8dbccb40c09935f833cdee5062ff84",
+   "symbol": "?f_425390@ChargeVisual@@QAEHXZ",
+   "pdb_length": 385,
+   "fields": [
+    [
+     43,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     84,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     321,
+     "abs32",
+     "0x5aa520",
+     "__real@c2c80000",
+     0
+    ],
+    [
+     331,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     339,
+     "abs32",
+     "0x5aa478",
+     "__real@447a0000",
+     0
+    ],
+    [
+     344,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     352,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     364,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0xaf70",
+     "digest": "1e6d94c3854fb930c7c404a27b5675121dd1a3149a74fb99815382a3af70363e",
+     "raw": false
+    },
+    {
+     "rva": "0xb2c0",
+     "digest": "fd610f94731809e32caca2e6ade39301f5e0930eeea92b1271849a1d775fc6cc",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xaf70",
+     "digest": "1e6d94c3854fb930c7c404a27b5675121dd1a3149a74fb99815382a3af70363e",
+     "raw": false
+    },
+    {
+     "rva": "0x3150",
+     "digest": "d07e990d3bf5e48c9f7fbc1be1317d7a62b1f3749eeba810adae89cf5c77de45",
+     "raw": false
+    }
+   ],
+   "domain": "Bounded animation pools, numeric programs, actual list and RNG helpers. OS thread and SRW lock primitives modeled on the original side. No lock contention or device rendering."
+  },
+  "0x426140": {
+   "body": 535,
+   "span": 544,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "335855141c4de7e9b848886945255e5c5a2b13018c03cf2d7c6cbdf06aaeb38a",
+   "body_sha256": "e68fa71abc6fd2a3b099fe9ac70231be8bb6cc3de9c4978277e205c74bd7eb02",
+   "symbol": "?f_426140@ChargeCluster@@QAEHXZ",
+   "pdb_length": 535,
+   "fields": [
+    [
+     22,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     114,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     123,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     156,
+     "rel32",
+     "0x4cb710",
+     "?flag_tree@Manager@@QAEXPAUObject@@@Z",
+     0
+    ],
+    [
+     206,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     339,
+     "abs32",
+     "0x5aa344",
+     "__real@42200000",
+     0
+    ],
+    [
+     347,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0xb180",
+     "digest": "ea070271a406bacfb5f23b12684eeab6b690f28a1c8fe5b713eede11fd18dcd9",
+     "raw": false
+    },
+    {
+     "rva": "0xb4d0",
+     "digest": "30731e7a42dec4bf6c7f981dd05938df8ba80c0a42522283ddd718514f0c4eaa",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xb180",
+     "digest": "ea070271a406bacfb5f23b12684eeab6b690f28a1c8fe5b713eede11fd18dcd9",
+     "raw": false
+    },
+    {
+     "rva": "0x5860",
+     "digest": "a999e79a920992aed5a774ea7ac53db49003a69e96ab5dd2ac836455dff03e7a",
+     "raw": false
+    }
+   ],
+   "domain": "Bounded animation pools, numeric programs, actual list and RNG helpers. OS thread and SRW lock primitives modeled on the original side. No lock contention or device rendering."
+  },
+  "0x50db70": {
+   "body": 387,
+   "span": 400,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "1cd70787a91fdc918c8ef3e79a53bb188942e7ec43a005fd626013179b6f4618",
+   "body_sha256": "5fc1105bcea6aba8a1fccca1d37e350371f8610cc8153181b97738114215b032",
+   "symbol": "?f_50db70@AttackActivation@@QAEHH@Z",
+   "pdb_length": 387,
+   "fields": [
+    [
+     5,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     101,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     172,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     192,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     207,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     212,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     237,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0xaa30",
+     "digest": "6d3aa61a1686f9d7bd4a9039416e3271efde2e1c3942756f10f5e2472811dec0",
+     "raw": false
+    },
+    {
+     "rva": "0xad80",
+     "digest": "908c796896e8a9fa2654813db4a4158aca9a483f27b5b4c2b3e4efb71abfd245",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xaa30",
+     "digest": "6d3aa61a1686f9d7bd4a9039416e3271efde2e1c3942756f10f5e2472811dec0",
+     "raw": false
+    },
+    {
+     "rva": "0x3fd0",
+     "digest": "1c5f4cbce1439def78fee350ea546ea813bcfe933c6fb8234c49065c3b99022b",
+     "raw": false
+    }
+   ],
+   "domain": "Bounded animation pools, numeric programs, actual list and RNG helpers. OS thread and SRW lock primitives modeled on the original side. No lock contention or device rendering."
+  }
+ }
+}

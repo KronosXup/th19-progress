@@ -1,0 +1,275 @@
+{
+ "module": "items",
+ "report": "items-1",
+ "ordinary": "portable-items",
+ "source_sha256": "edc0dd336558b1ed669ea1c4438e62117b603d64524fd910316ed6508306e3d5",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 23904,
+  "length": 288,
+  "symbol": 820,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 23904,
+  "length": 288,
+  "symbol": 820,
+  "wrong_pdb": 1
+ },
+ "test": "pickup_suite",
+ "observed": {
+  "cases": 196608,
+  "invocations": 589824,
+  "failures": 0,
+  "roots": 96
+ },
+ "entries": {
+  "0x5208e0": {
+   "body": 127,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "f2b147db3e1b51c3ed56bfbf4ea5ecb6fa3a889fdddb0f16d1295d7f8cef5d62",
+   "body_sha256": "791a73314a529f083526792efa742299422958c44a7b66581d68071e491fd969",
+   "symbol": "?f_5208e0@RewardEntry@@QAEXXZ",
+   "pdb_length": 127,
+   "fields": [
+    [
+     20,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xb8c0",
+     "digest": "561a4efedf3a24bba30725c3063eafdeb5b992eeff38c0042f70489bf5409df3",
+     "raw": false
+    },
+    {
+     "rva": "0xbc00",
+     "digest": "561a4efedf3a24bba30725c3063eafdeb5b992eeff38c0042f70489bf5409df3",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xb8c0",
+     "digest": "561a4efedf3a24bba30725c3063eafdeb5b992eeff38c0042f70489bf5409df3",
+     "raw": false
+    },
+    {
+     "rva": "0x3c30",
+     "digest": "988a0c9fa327b03eb61e0a8a79b3cf300d1359935dd5b1ec4e1e697bb3aa88b3",
+     "raw": false
+    }
+   ],
+   "domain": "Current entry linked to a valid owner or unowned, with valid, stale or zero effect handles. Separate return list."
+  },
+  "0x520960": {
+   "body": 254,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "03bb9e0b7f48044de74d2855edaa5372bdf79595a84b43369e3462c2064e37bb",
+   "body_sha256": "9ad48cc6c67691bcdd433b9424100df9ca34d5314cae1fcd21d482af06f18429",
+   "symbol": "?f_520960@RewardEntry@@QAEHXZ",
+   "pdb_length": 254,
+   "fields": [
+    [
+     117,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     135,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     140,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     192,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     217,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     222,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     238,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     243,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xb940",
+     "digest": "67b30b46a877f16cdbcd09ead09e95309749332e5381ec7206bdde0c826ab786",
+     "raw": false
+    },
+    {
+     "rva": "0xbc80",
+     "digest": "f9c696d2b1a68e5e58f8a824cd4e94aa47a99baceba23f28c97be27c3e089c04",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xb940",
+     "digest": "67b30b46a877f16cdbcd09ead09e95309749332e5381ec7206bdde0c826ab786",
+     "raw": false
+    },
+    {
+     "rva": "0x13b0",
+     "digest": "8d6a585710310dea9d5b0ac7afd32147064dbff5bb2146282de82b063743725a",
+     "raw": false
+    }
+   ],
+   "domain": "Item script 94, controlled numeric templates and one through three available slots. Valid notification identifiers only. Observed thread/lock services."
+  },
+  "0x520ad0": {
+   "body": 40,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "6908cb564efac612c7cf7a25d05a1691751b41ce23a7c2ccd0257eeafb354ba2",
+   "body_sha256": "92f5a7c0071480c5c9664d72130ff53d86de7f5f1752d92454ff1952d4ec2a69",
+   "symbol": "?f_520ad0@@YAHPAURewardPool@@@Z",
+   "pdb_length": 40,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     34,
+     "rel32",
+     "0x520b70",
+     "?submit@RewardPool@@QAEHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xbd80",
+     "digest": "b6dc47f60aded27ade1a51f5782e3944848d4f6e5b4809d49769d9d41901d9f8",
+     "raw": false
+    },
+    {
+     "rva": "0xc0d0",
+     "digest": "f11ae85fde2d957620a166a9b74755d2377bea89eb4df0710e202d60aeee219c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xbd80",
+     "digest": "b6dc47f60aded27ade1a51f5782e3944848d4f6e5b4809d49769d9d41901d9f8",
+     "raw": false
+    },
+    {
+     "rva": "0x1380",
+     "digest": "6964f420a34d57d5548b865ad8a0aedc41fe42206bd294a30067bd0a6fc361ff",
+     "raw": false
+    }
+   ],
+   "domain": "Layer selection and submission only, with and without pause."
+  },
+  "0x520b00": {
+   "body": 40,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "78e7395afd724dc008bd5acc6ef93c2b8ba556a35f4ae6522cc530140d741ffa",
+   "body_sha256": "d3d784c3aaedd8b0bc9c415be9771af208d585087f7b365b7d82554a46ad5f63",
+   "symbol": "?f_520b00@@YAHPAURewardPool@@@Z",
+   "pdb_length": 40,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     34,
+     "rel32",
+     "0x520b70",
+     "?submit@RewardPool@@QAEHH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0xbdb0",
+     "digest": "6c2498d31eff8a321177a9c0ac1676c07bc82329dd462aa27bce13d040201e63",
+     "raw": false
+    },
+    {
+     "rva": "0xc100",
+     "digest": "4ae4a55bd1ab7d7f8157b0c14bdf603c33d713c87421aea24ef5578f9d676b4e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xbdb0",
+     "digest": "6c2498d31eff8a321177a9c0ac1676c07bc82329dd462aa27bce13d040201e63",
+     "raw": false
+    },
+    {
+     "rva": "0x3b90",
+     "digest": "5a6c2c8275ffda66f23f15813c57e8b481a7067e863bcecff537e3fae1ae62b9",
+     "raw": false
+    }
+   ],
+   "domain": "Layer selection, visibility, vertical threshold, alpha and submission arguments. No physical renderer."
+  }
+ }
+}

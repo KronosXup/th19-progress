@@ -1,0 +1,137 @@
+{
+ "module": "wk_cooldown",
+ "report": "wk_cooldown-1",
+ "ordinary": "portable-wk_cooldown",
+ "source_sha256": "e5c92461a9aa4c00af8d14ca87ab5b0a56ffeafcaea43351423d10985d8a35c1",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 29664,
+  "length": 264,
+  "symbol": 964,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 29664,
+  "length": 264,
+  "symbol": 964,
+  "wrong_pdb": 1
+ },
+ "test": "wk_cooldown_suite",
+ "observed": {
+  "cases": 155736,
+  "invocations": 467208,
+  "failures": 0,
+  "roots": 86
+ },
+ "entries": {
+  "0x544dd0": {
+   "body": 347,
+   "span": 352,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "8e7ce18730565aee8e7cd81d6788ef0464476fb6f68fbdaa3a9b3dcd56fae9bc",
+   "body_sha256": "2ea81dd148b82fda14658078e52bbac72d5966aef8a2d4508ece17bcd90c8aa8",
+   "symbol": "?f_544dd0@ChargeCooldown@@QAEXXZ",
+   "pdb_length": 347,
+   "fields": [
+    [
+     211,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     231,
+     "abs32",
+     "0x5aa520",
+     "__real@c2c80000",
+     0
+    ],
+    [
+     241,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     249,
+     "abs32",
+     "0x5aa478",
+     "__real@447a0000",
+     0
+    ],
+    [
+     254,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     262,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     274,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     283,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     288,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     337,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 216,
+   "ordinary": [
+    {
+     "rva": "0xbe60",
+     "digest": "2ef79a8b609380ae9ec8fd289555f897f1d0f457f1d5118e38922cfa7d17386d",
+     "raw": false
+    },
+    {
+     "rva": "0xc1b0",
+     "digest": "0fbc683a6572a4b9cf35056ceb431e4b5b6403544d4c729de4e7d87005b588a3",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xbe60",
+     "digest": "d7278d4d2a7a670ce10f1e2159430f5b5080fb782de7f1ef64b854c85b596027",
+     "raw": false
+    },
+    {
+     "rva": "0x3ec0",
+     "digest": "bebc2868257af524196150320f27cb6b2e61a7c51e833cb4eb49263abebf966d",
+     "raw": false
+    }
+   ],
+   "domain": "Bounded owner and pool, original clocks and notification queue. Numeric programs only. OS thread and SRW boundary. Queue effects without audio output."
+  }
+ }
+}

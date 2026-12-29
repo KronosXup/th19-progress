@@ -1,0 +1,141 @@
+{
+ "module": "navigator",
+ "report": "navigator-1",
+ "ordinary": "portable-navigator",
+ "source_sha256": "5d10daf1252c42c3c5bce3e1e78eac46fc45cb81d7ec8e7c4024d1d08c2c587a",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 5728,
+  "length": 80,
+  "symbol": 68,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 5728,
+  "length": 80,
+  "symbol": 68,
+  "wrong_pdb": 1
+ },
+ "test": "navigator_suite",
+ "observed": {
+  "cases": 86028,
+  "invocations": 258084,
+  "failures": 0,
+  "roots": 28
+ },
+ "entries": {
+  "0x40e5a0": {
+   "body": 39,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "279e78128ffad5e64e25c74fcc5738637c3d82be99fc92422c270376f2493f48",
+   "body_sha256": "61e41149d7d7573144bd337e114d7b5989a07f872072eef16ccc214aab8734f3",
+   "symbol": "?f_40e5a0@Navigator@@QAEPAU1@I@Z",
+   "pdb_length": 39,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x5a8458",
+     "_standard_table",
+     0
+    ],
+    [
+     25,
+     "rel32",
+     "0x46338c",
+     "_release_storage",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x2050",
+     "digest": "d5b93ba80245554d499df65d53314b0e4bc9cdebdb2c67263a4b08ed86e043c7",
+     "raw": false
+    },
+    {
+     "rva": "0x23a0",
+     "digest": "29c04de7ba6b423f11367f450d22b8df9f0a769ffcfd1f20d75cddf852ba52d8",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2050",
+     "digest": "0e76d928fe4659050cd8b21ab03a01f59037f3459e2019abb655520e9695bfaa",
+     "raw": false
+    },
+    {
+     "rva": "0x1be0",
+     "digest": "e1dfb1d7043ce0ef74854f72b5b039c512350b6743578a7d52ae00ac133a8068",
+     "raw": false
+    }
+   ],
+   "domain": "Dispatch-table reset and conditional sized release. Deallocation is an observed boundary. No memory is actually released."
+  },
+  "0x40e700": {
+   "body": 212,
+   "span": 224,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "89d1b0b047f34bd0fef71013116bd37280efb90053b82bc06ca2479a738c8322",
+   "body_sha256": "94339c1b8e7b109b5c76df1e63eb070993dbe42aea26d9625593901c1db395f5",
+   "symbol": "?f_40e700@Navigator@@QAEPAU1@XZ",
+   "pdb_length": 212,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x5a8458",
+     "_standard_table",
+     0
+    ],
+    [
+     13,
+     "rel32",
+     "0x40e640",
+     "?f_40e640@TrackBank@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     24,
+     "rel32",
+     "0x40e640",
+     "?f_40e640@TrackBank@@QAEPAU1@XZ",
+     0
+    ]
+   ],
+   "cases": 6,
+   "ordinary": [
+    {
+     "rva": "0x1f70",
+     "digest": "745791db9b44ccf7d6e24490f8d257beaba19efc53c44050ad5ef5cffc18f402",
+     "raw": false
+    },
+    {
+     "rva": "0x22c0",
+     "digest": "a93f6e7a66df07a72348a4aa9d85aa777eda35d08059a0b2cb174e77661a4a82",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1f70",
+     "digest": "745791db9b44ccf7d6e24490f8d257beaba19efc53c44050ad5ef5cffc18f402",
+     "raw": false
+    },
+    {
+     "rva": "0x1b00",
+     "digest": "71b71b5adb2d61e835cb0bfc49a69b59db616640d78e9b215d42e46b3b78fc66",
+     "raw": false
+    }
+   ],
+   "domain": "Regular path. Initializes two banks with the actual C++ loop. 40E640 has a PDB extent mismatch, so the callee remains uncredited. All four dispatch addresses checked; unrelated virtual slot not executed."
+  }
+ }
+}

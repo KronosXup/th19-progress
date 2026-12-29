@@ -1,0 +1,218 @@
+{
+ "module": "projectile",
+ "report": "projectile-1",
+ "ordinary": "portable-projectile",
+ "source_sha256": "cf1a3b4d2a0d3083af09e86f101b1a6ed6fe948ce43eaa914c10674d7f879309",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 12992,
+  "length": 156,
+  "symbol": 72,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 12992,
+  "length": 156,
+  "symbol": 72,
+  "wrong_pdb": 1
+ },
+ "test": "projectile_suite",
+ "observed": {
+  "cases": 94594,
+  "invocations": 283782,
+  "failures": 0,
+  "roots": 44
+ },
+ "entries": {
+  "0x40e130": {
+   "body": 33,
+   "span": 48,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "8edaa42dd42d1ad3a98dd3c1912c664933d76c250b693e511cb2ba6debf05bea",
+   "body_sha256": "a2c15e422010d3037451f491a02a6d7f080a353d86cbadc9236f4403730f4a79",
+   "symbol": "?f_40e130@Timer@@QAEHH@Z",
+   "pdb_length": 33,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x34a0",
+     "digest": "8edaa42dd42d1ad3a98dd3c1912c664933d76c250b693e511cb2ba6debf05bea",
+     "raw": true
+    },
+    {
+     "rva": "0x37f0",
+     "digest": "8edaa42dd42d1ad3a98dd3c1912c664933d76c250b693e511cb2ba6debf05bea",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x34a0",
+     "digest": "8edaa42dd42d1ad3a98dd3c1912c664933d76c250b693e511cb2ba6debf05bea",
+     "raw": true
+    },
+    {
+     "rva": "0x2190",
+     "digest": "8edaa42dd42d1ad3a98dd3c1912c664933d76c250b693e511cb2ba6debf05bea",
+     "raw": true
+    }
+   ],
+   "domain": "Nonzero signed periods and no division overflow. Previous and current frame equality tested separately."
+  },
+  "0x40e250": {
+   "body": 12,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "403812fd5d09d9dee42c1134ebeff93dbc00ad84b6b24adafd3ef1307967b37a",
+   "body_sha256": "76e38175882f6b805b3e2d55707aea69c697116741aabee81c070dd8e8d8b525",
+   "symbol": "?f_40e250@Pair@@QAEPAU1@MM@Z",
+   "pdb_length": 12,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x3510",
+     "digest": "403812fd5d09d9dee42c1134ebeff93dbc00ad84b6b24adafd3ef1307967b37a",
+     "raw": true
+    },
+    {
+     "rva": "0x3860",
+     "digest": "403812fd5d09d9dee42c1134ebeff93dbc00ad84b6b24adafd3ef1307967b37a",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x3510",
+     "digest": "403812fd5d09d9dee42c1134ebeff93dbc00ad84b6b24adafd3ef1307967b37a",
+     "raw": true
+    },
+    {
+     "rva": "0x2180",
+     "digest": "403812fd5d09d9dee42c1134ebeff93dbc00ad84b6b24adafd3ef1307967b37a",
+     "raw": true
+    }
+   ],
+   "domain": "Pair assignment, including NaN payloads and signed zero. Internal register convention verified."
+  },
+  "0x40e260": {
+   "body": 56,
+   "span": 64,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "9369c4f81c3e062daedac3e12d1121301f8d63ddb0762b318428222037e8dcce",
+   "body_sha256": "e66a03b4c836545ab7bca3a4da542fa3cf1e444df740312100f5b28a9fd3406e",
+   "symbol": "?f_40e260@Timer@@QAEXM@Z",
+   "pdb_length": 56,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x34d0",
+     "digest": "9369c4f81c3e062daedac3e12d1121301f8d63ddb0762b318428222037e8dcce",
+     "raw": true
+    },
+    {
+     "rva": "0x3820",
+     "digest": "9369c4f81c3e062daedac3e12d1121301f8d63ddb0762b318428222037e8dcce",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x34d0",
+     "digest": "9369c4f81c3e062daedac3e12d1121301f8d63ddb0762b318428222037e8dcce",
+     "raw": true
+    },
+    {
+     "rva": "0x1210",
+     "digest": "9369c4f81c3e062daedac3e12d1121301f8d63ddb0762b318428222037e8dcce",
+     "raw": true
+    }
+   ],
+   "domain": "Finite binary32 input in range of a signed 32-bit frame, including negative values."
+  },
+  "0x40e2f0": {
+   "body": 11,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "c4af80467928047756fa297030bbe47cc5dc799164d929988856cc5e02ab4a41",
+   "body_sha256": "f90f8d87161c47c8426f616258990b623012038e946b21dd80cc8cab39f8f172",
+   "symbol": "?f_40e2f0@PointOwner@@QAEXMM@Z",
+   "pdb_length": 11,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x3520",
+     "digest": "c4af80467928047756fa297030bbe47cc5dc799164d929988856cc5e02ab4a41",
+     "raw": true
+    },
+    {
+     "rva": "0x3870",
+     "digest": "c4af80467928047756fa297030bbe47cc5dc799164d929988856cc5e02ab4a41",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x3520",
+     "digest": "c4af80467928047756fa297030bbe47cc5dc799164d929988856cc5e02ab4a41",
+     "raw": true
+    },
+    {
+     "rva": "0x1200",
+     "digest": "c4af80467928047756fa297030bbe47cc5dc799164d929988856cc5e02ab4a41",
+     "raw": true
+    }
+   ],
+   "domain": "Two values at +0x4c/+0x50. No inference about other fields."
+  },
+  "0x40e300": {
+   "body": 43,
+   "span": 48,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "8daa59a3fa0d131a5bf9b0bfc497fe72dc8b1e6b03f886365731d3e3ec8bb632",
+   "body_sha256": "8b6bc38d0106b8864607cb4cd6e1098a2c28de7de3a6dc1d71b1080883a61415",
+   "symbol": "?f_40e300@Queue@@QAEXPAUNode@@@Z",
+   "pdb_length": 43,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x3570",
+     "digest": "8daa59a3fa0d131a5bf9b0bfc497fe72dc8b1e6b03f886365731d3e3ec8bb632",
+     "raw": true
+    },
+    {
+     "rva": "0x38c0",
+     "digest": "8daa59a3fa0d131a5bf9b0bfc497fe72dc8b1e6b03f886365731d3e3ec8bb632",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x3570",
+     "digest": "8daa59a3fa0d131a5bf9b0bfc497fe72dc8b1e6b03f886365731d3e3ec8bb632",
+     "raw": true
+    },
+    {
+     "rva": "0x2100",
+     "digest": "8daa59a3fa0d131a5bf9b0bfc497fe72dc8b1e6b03f886365731d3e3ec8bb632",
+     "raw": true
+    }
+   ],
+   "domain": "Insertion after a sentinel. Preserves the new node’s existing next reference when originally empty."
+  }
+ }
+}

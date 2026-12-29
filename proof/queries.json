@@ -1,0 +1,142 @@
+{
+ "module": "queries",
+ "report": "queries-1",
+ "ordinary": "portable-queries",
+ "source_sha256": "3352d39ff4449b7b8f50be9b13806b0045b02f705dce168b79d45d7d63d84e38",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 2752,
+  "length": 32,
+  "symbol": 10,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 2752,
+  "length": 32,
+  "symbol": 10,
+  "wrong_pdb": 1
+ },
+ "test": "query_suite",
+ "observed": {
+  "cases": 32768,
+  "invocations": 98304,
+  "failures": 0,
+  "roots": 13
+ },
+ "entries": {
+  "0x50bdb0": {
+   "body": 127,
+   "span": 128,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "143b6ba695380b99f09d1e2c7cd9c57fa3831ee8b59a6609f0a24969c6f0db96",
+   "body_sha256": "a783b9c363bfc9d512123d60d6f943bf0a23f3afe421ab36bfd0d687ea2f931f",
+   "symbol": "?f_50bdb0@EnemyManager@@QAEXPAUEnemy@@@Z",
+   "pdb_length": 127,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1af0",
+     "digest": "143b6ba695380b99f09d1e2c7cd9c57fa3831ee8b59a6609f0a24969c6f0db96",
+     "raw": true
+    },
+    {
+     "rva": "0x1e40",
+     "digest": "143b6ba695380b99f09d1e2c7cd9c57fa3831ee8b59a6609f0a24969c6f0db96",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1af0",
+     "digest": "143b6ba695380b99f09d1e2c7cd9c57fa3831ee8b59a6609f0a24969c6f0db96",
+     "raw": true
+    },
+    {
+     "rva": "0x10d0",
+     "digest": "143b6ba695380b99f09d1e2c7cd9c57fa3831ee8b59a6609f0a24969c6f0db96",
+     "raw": true
+    }
+   ],
+   "domain": "Bounded enemy list. Test includes detached nodes, current node, linked neighbors and separate owner tail."
+  },
+  "0x521b70": {
+   "body": 230,
+   "span": 240,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "73e337bd6257243d91fbe8776d7e564aedda556fdab161ede2ae68f9a9c950d1",
+   "body_sha256": "50fdc8d834bb14662f1f8030a512ae908780a82dee4993e8093f22e7d8c0af0b",
+   "symbol": "?f_521b70@PickupList@@QAEPAUItem@@PBUPoint@@M@Z",
+   "pdb_length": 230,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1b70",
+     "digest": "73e337bd6257243d91fbe8776d7e564aedda556fdab161ede2ae68f9a9c950d1",
+     "raw": true
+    },
+    {
+     "rva": "0x1ec0",
+     "digest": "73e337bd6257243d91fbe8776d7e564aedda556fdab161ede2ae68f9a9c950d1",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1b70",
+     "digest": "73e337bd6257243d91fbe8776d7e564aedda556fdab161ede2ae68f9a9c950d1",
+     "raw": true
+    },
+    {
+     "rva": "0x1670",
+     "digest": "73e337bd6257243d91fbe8776d7e564aedda556fdab161ede2ae68f9a9c950d1",
+     "raw": true
+    }
+   ],
+   "domain": "Four saved cursors, finite radii and positions. Equal distances retain the earlier item."
+  },
+  "0x54fad0": {
+   "body": 206,
+   "span": 208,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "30bf97e0cec704aa5545cf4636691629065370de034b6938ad688ee41bbbe0a1",
+   "body_sha256": "7e06216627da3bff63e9e64b06e9fbbc05a5103ca920c4d5cc8904968f799fd4",
+   "symbol": "?f_54fad0@EffectList@@QAEPAUEffectRef@@I@Z",
+   "pdb_length": 206,
+   "fields": [],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1c60",
+     "digest": "30bf97e0cec704aa5545cf4636691629065370de034b6938ad688ee41bbbe0a1",
+     "raw": true
+    },
+    {
+     "rva": "0x1fb0",
+     "digest": "30bf97e0cec704aa5545cf4636691629065370de034b6938ad688ee41bbbe0a1",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1c60",
+     "digest": "30bf97e0cec704aa5545cf4636691629065370de034b6938ad688ee41bbbe0a1",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "30bf97e0cec704aa5545cf4636691629065370de034b6938ad688ee41bbbe0a1",
+     "raw": true
+    }
+   ],
+   "domain": "Short acyclic chains, null ID and duplicate identifiers, four cursor levels."
+  }
+ }
+}

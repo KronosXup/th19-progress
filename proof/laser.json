@@ -1,0 +1,440 @@
+{
+ "module": "laser",
+ "report": "laser-1",
+ "ordinary": "portable-laser",
+ "source_sha256": "45a3c87254d12a2bf354567a3b3cfd70449fbb96288590da81276966c81fdb3d",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 15424,
+  "length": 216,
+  "symbol": 98,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 15424,
+  "length": 216,
+  "symbol": 98,
+  "wrong_pdb": 1
+ },
+ "test": "laser_suite",
+ "observed": {
+  "cases": 126194,
+  "invocations": 378582,
+  "failures": 0,
+  "roots": 63
+ },
+ "entries": {
+  "0x415980": {
+   "body": 29,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "3ad61c787dcec1ee0754f8760f22f84bb682f783bc07b02c27030b6d3693a58c",
+   "body_sha256": "7d2fef43cf4fb928bc881637f65b58f06c2c90fb9efa2cabf0dc0dd1d6af5838",
+   "symbol": "?f_415980@Laser@@QAEXI@Z",
+   "pdb_length": 29,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x44a0",
+     "digest": "3ad61c787dcec1ee0754f8760f22f84bb682f783bc07b02c27030b6d3693a58c",
+     "raw": true
+    },
+    {
+     "rva": "0x47f0",
+     "digest": "3ad61c787dcec1ee0754f8760f22f84bb682f783bc07b02c27030b6d3693a58c",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x44a0",
+     "digest": "3ad61c787dcec1ee0754f8760f22f84bb682f783bc07b02c27030b6d3693a58c",
+     "raw": true
+    },
+    {
+     "rva": "0x12c0",
+     "digest": "3ad61c787dcec1ee0754f8760f22f84bb682f783bc07b02c27030b6d3693a58c",
+     "raw": true
+    }
+   ]
+  },
+  "0x415bf0": {
+   "body": 99,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "68925cc3ed3ea882692c824ed35418c45e56348bc430fb98d10c16fd74feeabb",
+   "body_sha256": "f34bc0c67ddc14994ac2eb721f92b93e4cb6f09bc61a0fe6021917c71b35439e",
+   "symbol": "?f_415bf0@LaserTimeline@@QAEXH@Z",
+   "pdb_length": 99,
+   "fields": [
+    [
+     35,
+     "abs32",
+     "0x596da0",
+     "_speed_slots",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x5aa22c",
+     "__real@3f7d70a4",
+     0
+    ],
+    [
+     65,
+     "abs32",
+     "0x5aa234",
+     "__real@3f8147ae",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x44f0",
+     "digest": "c2a199c106fafdfa3a0edf10d3826e07cf2fa3a9856adb5ee8a5603309c1ce0b",
+     "raw": false
+    },
+    {
+     "rva": "0x4840",
+     "digest": "47d6b87ed3eb73b524c8fde8dba6cc23e20594a8216e0d727d65ab0e3b5f5487",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x44f0",
+     "digest": "c2a199c106fafdfa3a0edf10d3826e07cf2fa3a9856adb5ee8a5603309c1ce0b",
+     "raw": false
+    },
+    {
+     "rva": "0x26a0",
+     "digest": "47d6b87ed3eb73b524c8fde8dba6cc23e20594a8216e0d727d65ab0e3b5f5487",
+     "raw": false
+    }
+   ],
+   "domain": "Finite speeds, non-overflowing signed deltas, near-one interval and null speed slot."
+  },
+  "0x415dc0": {
+   "body": 36,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "4610e0b675c156895862313c9f4e4e1fa5e747cf67db71dea52ecb5d312f3568",
+   "body_sha256": "88326c76468db0e81d29aefbca672bccbcc5a7c7ae159e2cca3a3d891cc64053",
+   "symbol": "?f_415dc0@Laser@@QAEXH@Z",
+   "pdb_length": 36,
+   "fields": [
+    [
+     22,
+     "abs32",
+     "0x5d1a60",
+     "_laser_sides",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x44c0",
+     "digest": "3987e03ea66f7f228e9f55095b2b4a91c9dc448a11a091844e1fab66fc346465",
+     "raw": false
+    },
+    {
+     "rva": "0x4810",
+     "digest": "c3286b279f4bec43043fd0a0176a365a19e9808e55ecfae23d721924dd4279e2",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x44c0",
+     "digest": "3987e03ea66f7f228e9f55095b2b4a91c9dc448a11a091844e1fab66fc346465",
+     "raw": false
+    },
+    {
+     "rva": "0x2670",
+     "digest": "c3286b279f4bec43043fd0a0176a365a19e9808e55ecfae23d721924dd4279e2",
+     "raw": false
+    }
+   ],
+   "domain": "Player index zero or one. Verify assignment using the actual linked side base."
+  },
+  "0x415df0": {
+   "body": 80,
+   "span": 80,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "ec999411c6e888f1203c4ab6d05dba837b0027e3142a11a6ff6edafe4b110f1f",
+   "body_sha256": "ec999411c6e888f1203c4ab6d05dba837b0027e3142a11a6ff6edafe4b110f1f",
+   "symbol": "?f_415df0@LaserController@@QAEXPAULaser@@@Z",
+   "pdb_length": 80,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x4610",
+     "digest": "ec999411c6e888f1203c4ab6d05dba837b0027e3142a11a6ff6edafe4b110f1f",
+     "raw": true
+    },
+    {
+     "rva": "0x4960",
+     "digest": "ec999411c6e888f1203c4ab6d05dba837b0027e3142a11a6ff6edafe4b110f1f",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x4610",
+     "digest": "ec999411c6e888f1203c4ab6d05dba837b0027e3142a11a6ff6edafe4b110f1f",
+     "raw": true
+    },
+    {
+     "rva": "0x1200",
+     "digest": "ec999411c6e888f1203c4ab6d05dba837b0027e3142a11a6ff6edafe4b110f1f",
+     "raw": true
+    }
+   ]
+  },
+  "0x530ba0": {
+   "body": 44,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "11cfc245240b4e8c9a73daf2c508d8fa417effe043d10db37721257e1370d579",
+   "body_sha256": "c9ebdb6fc2fad153a552227935754d7de6bd4b3cd52e2b88c8f4abb542d38833",
+   "symbol": "?f_530ba0@@YIXH@Z",
+   "pdb_length": 44,
+   "fields": [
+    [
+     11,
+     "abs32",
+     "0x5d1a74",
+     "_laser_sides",
+     20
+    ],
+    [
+     21,
+     "abs32",
+     "0x5d1a20",
+     "_laser_pool",
+     0
+    ],
+    [
+     27,
+     "rel32",
+     "0x40d340",
+     "?drop@LaserPool@@QAEXPAX@Z",
+     0
+    ],
+    [
+     34,
+     "abs32",
+     "0x5d1a74",
+     "_laser_sides",
+     20
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x4960",
+     "digest": "45b798ea2222815b50deb83433c313b2084fc6f852149aaf17f99e032fa67e25",
+     "raw": false
+    },
+    {
+     "rva": "0x4cb0",
+     "digest": "341b9870b4162d231c5cd4ac965024fa0aabf3cd32c3c59eecaa5cfe98177e9e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4960",
+     "digest": "3be0ff8b6eafa46f847d3e70e5cf79f06051ce553b3ff65289065edf7e2cecba",
+     "raw": false
+    },
+    {
+     "rva": "0x25c0",
+     "digest": "848255a907039b4f70c789857c94006e3131928ef958a3fe429a3403dd17cacf",
+     "raw": false
+    }
+   ],
+   "domain": "Two validated sides, absent and active managers."
+  },
+  "0x530bd0": {
+   "body": 130,
+   "span": 144,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "dfd87f2a6e3d00818f2dbd440f6e525ecbf216d5d2f3fe2b157deae15de17aaa",
+   "body_sha256": "9d6072061c143675196d7243f8ae98acd82c4dfcc0e80ec9f5f0054dac90df24",
+   "symbol": "?f_530bd0@LaserController@@QAEHHH@Z",
+   "pdb_length": 130,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x4660",
+     "digest": "dfd87f2a6e3d00818f2dbd440f6e525ecbf216d5d2f3fe2b157deae15de17aaa",
+     "raw": true
+    },
+    {
+     "rva": "0x49b0",
+     "digest": "dfd87f2a6e3d00818f2dbd440f6e525ecbf216d5d2f3fe2b157deae15de17aaa",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x4660",
+     "digest": "dfd87f2a6e3d00818f2dbd440f6e525ecbf216d5d2f3fe2b157deae15de17aaa",
+     "raw": true
+    },
+    {
+     "rva": "0x1120",
+     "digest": "dfd87f2a6e3d00818f2dbd440f6e525ecbf216d5d2f3fe2b157deae15de17aaa",
+     "raw": true
+    }
+   ]
+  },
+  "0x530c60": {
+   "body": 181,
+   "span": 192,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "e245c9e1ea1d276b7900d133ab42dfd3d18ef335c3b93d7c0324e8f9c1a91a6c",
+   "body_sha256": "3e60fcf7dcd0e2c6f575d96f81e0b4c9e7a70a840830fe320a1c7ccb5d6c1f2a",
+   "symbol": "?f_530c60@LaserController@@QAEHPBUVec@@MHH@Z",
+   "pdb_length": 181,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x46f0",
+     "digest": "e245c9e1ea1d276b7900d133ab42dfd3d18ef335c3b93d7c0324e8f9c1a91a6c",
+     "raw": true
+    },
+    {
+     "rva": "0x4a40",
+     "digest": "e245c9e1ea1d276b7900d133ab42dfd3d18ef335c3b93d7c0324e8f9c1a91a6c",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x46f0",
+     "digest": "e245c9e1ea1d276b7900d133ab42dfd3d18ef335c3b93d7c0324e8f9c1a91a6c",
+     "raw": true
+    },
+    {
+     "rva": "0x2500",
+     "digest": "e245c9e1ea1d276b7900d133ab42dfd3d18ef335c3b93d7c0324e8f9c1a91a6c",
+     "raw": true
+    }
+   ],
+   "domain": "Tested caller supplies a zero mode, a finite radius in XMM2 and a 32-bit signal flag. Callbacks may redirect traversal."
+  },
+  "0x530d20": {
+   "body": 198,
+   "span": 208,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "8b4be5c413ea1d6e7ed2dc5cca849bd51fafd35931a60855797ef7b94ca57447",
+   "body_sha256": "66799cd8da312b7c520dfc2a3fe22b10e27df7f85ccaa7034f398c56700e0a82",
+   "symbol": "?f_530d20@LaserController@@QAEHXZ",
+   "pdb_length": 198,
+   "fields": [],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x47b0",
+     "digest": "8b4be5c413ea1d6e7ed2dc5cca849bd51fafd35931a60855797ef7b94ca57447",
+     "raw": true
+    },
+    {
+     "rva": "0x4b00",
+     "digest": "8b4be5c413ea1d6e7ed2dc5cca849bd51fafd35931a60855797ef7b94ca57447",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x47b0",
+     "digest": "8b4be5c413ea1d6e7ed2dc5cca849bd51fafd35931a60855797ef7b94ca57447",
+     "raw": true
+    },
+    {
+     "rva": "0x1050",
+     "digest": "8b4be5c413ea1d6e7ed2dc5cca849bd51fafd35931a60855797ef7b94ca57447",
+     "raw": true
+    }
+   ]
+  },
+  "0x530eb0": {
+   "body": 69,
+   "span": 80,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "9d9127e8fe66d3b2464ddb99568c638a677ff94e70ba1888c6ddcbb95066b720",
+   "body_sha256": "f6fe5414666ddc3985c59b262c919c6e21e8a7904dedb145771aeed9815b0873",
+   "symbol": "?f_530eb0@@YAHPBULaserReference@@H@Z",
+   "pdb_length": 69,
+   "fields": [
+    [
+     27,
+     "abs32",
+     "0x5c6654",
+     "_laser_styles",
+     4
+    ],
+    [
+     57,
+     "abs32",
+     "0x5c6654",
+     "_laser_styles",
+     4
+    ]
+   ],
+   "cases": 4080,
+   "ordinary": [
+    {
+     "rva": "0x4990",
+     "digest": "5afa3ab838a19f77db4498e9bb0a6819faf0328c0f5080a182bb17c9725c09cd",
+     "raw": false
+    },
+    {
+     "rva": "0x4ce0",
+     "digest": "cde60a91c1a180594f8708871e5ff763a3f437f356e152629ad55530db18195d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4990",
+     "digest": "5afa3ab838a19f77db4498e9bb0a6819faf0328c0f5080a182bb17c9725c09cd",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "cde60a91c1a180594f8708871e5ff763a3f437f356e152629ad55530db18195d",
+     "raw": false
+    }
+   ],
+   "domain": "48 styles, 17 variants and 5 fields per variant. All 4080 combinations covered. Numeric records only."
+  }
+ }
+}

@@ -1,0 +1,1250 @@
+{
+ "module": "effect_init",
+ "report": "effect_init-1",
+ "ordinary": "portable-effect_init",
+ "source_sha256": "1db83a8fe041a1929712e95d27eb06b5b6c52ea2f1fcef6c10f69b6d6440b4db",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 5664,
+  "length": 32,
+  "symbol": 260,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 5664,
+  "length": 32,
+  "symbol": 260,
+  "wrong_pdb": 1
+ },
+ "test": "effects_probe",
+ "observed": {
+  "cases": 65536,
+  "invocations": 196608,
+  "failures": 0,
+  "roots": 8
+ },
+ "entries": {
+  "0x4d7440": {
+   "body": 87,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "051906a069cf4348aabd11d894131ff5a4a6a23c8f69e1713509abf2048667be",
+   "body_sha256": "b09b3ce0931a8eff69addc5c6549ca53694f7641246d68da3c5953391d834f9d",
+   "symbol": "?f_4d7440@@YGPAXIH@Z",
+   "pdb_length": 88,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     9,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     22,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     37,
+     "rel32",
+     "0x47a4d0",
+     "_reserve",
+     0
+    ],
+    [
+     42,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     49,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     74,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     83,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x13e0",
+     "digest": "903818b4929ad43e88d8bb961e2cd93dce50c3558df7b09402cb67bedea72bd2",
+     "raw": false
+    },
+    {
+     "rva": "0x1730",
+     "digest": "93b18b226ea9fce01d89acf9a9ce7cb9dc4375f2dbba61f54b5bf1e6ca987b9b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x13e0",
+     "digest": "c4044fd8128aed027259aad54265b1db73830a9e2527b983855fce69e2a95410",
+     "raw": false
+    },
+    {
+     "rva": "0x1ab0",
+     "digest": "197981cde2e64795ee1f8cc96644736e5a0326121754101722deb9207554c00f",
+     "raw": false
+    }
+   ],
+   "domain": "single live private allocation, successful lock and bounded nonzero allocation sizes"
+  },
+  "0x4d74a0": {
+   "body": 87,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f00ecb81366ee58145c949c69066e13c7dc08a2b9fc0b027ec5436b4dbe43908",
+   "body_sha256": "38298019aa6a199c9b4a70ca01f6f88b79da0804d318c477a05bc9f389e5cb00",
+   "symbol": "?f_4d74a0@@YGXPAX@Z",
+   "pdb_length": 88,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     15,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     28,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     42,
+     "rel32",
+     "0x47a4db",
+     "_release",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     52,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     74,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     83,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x1440",
+     "digest": "abbb4264526f2f1d180b31924f51c6f55ff89f80da74970ad396a2c41e350889",
+     "raw": false
+    },
+    {
+     "rva": "0x1790",
+     "digest": "756e3bdaa09a29e2818cbf84164ae776d011033a5597baba3a0f2f6d574c6c39",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1440",
+     "digest": "d70be170d78ab961993eae63c184fba88d1afc4104703dd603eb89f68d128eb5",
+     "raw": false
+    },
+    {
+     "rva": "0x1520",
+     "digest": "66c976b14e4dce09633b5448e899ae9bb4461ffb88fbecc41c72f7a83a942586",
+     "raw": false
+    }
+   ],
+   "domain": "single live private allocation, successful lock and bounded nonzero allocation sizes"
+  },
+  "0x4d9880": {
+   "body": 209,
+   "span": 224,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "60fba49a10c5e18e7bdfa7d6d57b94b1675b686ddda98c1c93d120dc240514f5",
+   "body_sha256": "15fa661e95bc6bc702e3c91d4df76a0c26176e545e67c8f55b08e44f48acb451",
+   "symbol": "?f_4d9880@@YAHPAUObject@@@Z",
+   "pdb_length": 210,
+   "fields": [
+    [
+     9,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     24,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     41,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     61,
+     "rel32",
+     "0x47a4d0",
+     "_reserve",
+     0
+    ],
+    [
+     66,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     73,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     92,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ],
+    [
+     188,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     196,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     205,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x14a0",
+     "digest": "8c63d05c3964abf4aeae616d9588b917739fe2b111f09a40bf81595ff29b8954",
+     "raw": false
+    },
+    {
+     "rva": "0x17f0",
+     "digest": "31a031a2de1a720f6f2bac7d33451aee4392dde64825a672c116cf637e331570",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x14a0",
+     "digest": "aee85e6ae62ce1dfd1458bf967938e67bb73972b33fe5fb35ebb4a07cd2aa8a3",
+     "raw": false
+    },
+    {
+     "rva": "0x19d0",
+     "digest": "31463d6f584cb081a5dd7a504d92cbafac15ce4b54f14961622cb2ae3289952a",
+     "raw": false
+    }
+   ],
+   "domain": "single live private allocation, successful lock and bounded nonzero allocation sizes"
+  },
+  "0x4da930": {
+   "body": 443,
+   "span": 448,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "8fdec75fc1c071a3e7ed132d3071b52df9367cd8bcfafa37fe2f3f40a0ab7cab",
+   "body_sha256": "d78234bcb69110446a0f8ce8e2587f495e52603fbf26d9991b300f1d1abb305d",
+   "symbol": "?f_4da930@@YAHPAUObject@@PBUPosition@@@Z",
+   "pdb_length": 444,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     23,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     62,
+     "rel32",
+     "0x47a4d0",
+     "_reserve",
+     0
+    ],
+    [
+     67,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     74,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     96,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ],
+    [
+     110,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     122,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     142,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     147,
+     "abs32",
+     "0x5c6648",
+     "_rng4",
+     16
+    ],
+    [
+     171,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     183,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     191,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     203,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     211,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     422,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     430,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     439,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x1580",
+     "digest": "31553f68dbd2badc1ef244e22856933ab0e53f3acbc5f20166098060ac59fee1",
+     "raw": false
+    },
+    {
+     "rva": "0x18d0",
+     "digest": "d2c6e526c8b68dd7c47a645eb598a3f03c8053c4c8f469cff436d78e7faa9e05",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1580",
+     "digest": "bddb59f4eb825de7ea851c186fb6479b62446da49ad37cfcb5d3a4926857348c",
+     "raw": false
+    },
+    {
+     "rva": "0x1360",
+     "digest": "e3a7aefad04c53f817b3de688616e176b7815929bd1a8e95480345d253c2bf37",
+     "raw": false
+    }
+   ],
+   "domain": "single live private allocation, successful lock and bounded nonzero allocation sizes"
+  },
+  "0x4daaf0": {
+   "body": 526,
+   "span": 528,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "d6b40fa3ac2bc87868b74b1debd97cf2b84d4701a56f60598ae9867e79e376ad",
+   "body_sha256": "98ec0b13cdedba84c00426ad29f597aea005d5ef970da41f475baf5c6a6d141a",
+   "symbol": "?f_4daaf0@@YAHPAUObject@@PBUPosition@@H@Z",
+   "pdb_length": 527,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     23,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     62,
+     "rel32",
+     "0x47a4d0",
+     "_reserve",
+     0
+    ],
+    [
+     67,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     74,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     93,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ],
+    [
+     110,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     118,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     142,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     160,
+     "abs32",
+     "0x5aa418",
+     "__real@43a40000",
+     0
+    ],
+    [
+     169,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     192,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     212,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     217,
+     "abs32",
+     "0x5c6648",
+     "_rng4",
+     16
+    ],
+    [
+     241,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     253,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     261,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     273,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     281,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     493,
+     "rel32",
+     "0x4048f0",
+     "?fade@Object@@QAEXHHEE@Z",
+     0
+    ],
+    [
+     505,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     513,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     522,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x1740",
+     "digest": "5408868f1cd8697318c5df28a9a14561a5449658042d44c73548ae87ab5cfefb",
+     "raw": false
+    },
+    {
+     "rva": "0x1a90",
+     "digest": "210450ba3996d5bc5d1f73fb29d17dd49c7290e47f9f1081a29e99de9f77ca65",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1740",
+     "digest": "02849934deb153514bcf8f7d7bb268f05fdfc99404c9a42728e497d73b713529",
+     "raw": false
+    },
+    {
+     "rva": "0x17c0",
+     "digest": "ec01eb64a249251bcf8a3e661385c6b1bb0146258ed70164600d34e172ce0cb2",
+     "raw": false
+    }
+   ],
+   "domain": "single live private allocation, successful lock and bounded nonzero allocation sizes"
+  },
+  "0x4dafd0": {
+   "body": 400,
+   "span": 416,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "7980592d800c82245253862d0acc771064a61879057a7224bcc5cee02f241181",
+   "body_sha256": "5e86f0d4f113211fe3042dbaf8f36bfd59b7d6a4d88c8a50d431337faf7859d9",
+   "symbol": "?f_4dafd0@@YAHPAUObject@@PBUPosition@@@Z",
+   "pdb_length": 401,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     23,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     61,
+     "rel32",
+     "0x47a4d0",
+     "_reserve",
+     0
+    ],
+    [
+     66,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     73,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     92,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ],
+    [
+     100,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     105,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     125,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     130,
+     "abs32",
+     "0x5c6648",
+     "_rng4",
+     16
+    ],
+    [
+     154,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     166,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     174,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     186,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     194,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     379,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     387,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     396,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x1950",
+     "digest": "3b3929b9d6c96e1164dcd8463294641d832632a90ff79b981b01b604790c6b14",
+     "raw": false
+    },
+    {
+     "rva": "0x1ca0",
+     "digest": "6a6fadb6f278250eb8c77a086b6376e9e1396554952c1e9298a43f2c7622f823",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1950",
+     "digest": "2ad2073a5797ca34f4f9170fe3a008fd172f686d59fc97d725d8d84fb28e8c28",
+     "raw": false
+    },
+    {
+     "rva": "0x11c0",
+     "digest": "785ec40167e29808bf178003b6829be264843741d5d6336cb2e3f7a1725db507",
+     "raw": false
+    }
+   ],
+   "domain": "single live private allocation, successful lock and bounded nonzero allocation sizes"
+  },
+  "0x4dc010": {
+   "body": 568,
+   "span": 576,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "5c5e6b602a73cb8527b3b9d38bff161848448315ffea86a7b4f7c3c6849e4da0",
+   "body_sha256": "d866f43586744f317815f28bb5c0f4e5a56b2151403b37f8a449168c9b4178cd",
+   "symbol": "?f_4dc010@@YAHPAUObject@@PBUPosition@@@Z",
+   "pdb_length": 569,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     25,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     42,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     62,
+     "rel32",
+     "0x47a4d0",
+     "_reserve",
+     0
+    ],
+    [
+     69,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     77,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     99,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ],
+    [
+     113,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     125,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     145,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     150,
+     "abs32",
+     "0x5c6648",
+     "_rng4",
+     16
+    ],
+    [
+     174,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     186,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     194,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     206,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     214,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     547,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     555,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     564,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x1af0",
+     "digest": "d926084b909b8f8f266490fcf5d885c49215f3a62bc2e7539cc1e1535594c1c9",
+     "raw": false
+    },
+    {
+     "rva": "0x1e40",
+     "digest": "d58848c5588c1ce247fb3e610ae62a234235b0b6a601f293efc9b7a0093a3855",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1af0",
+     "digest": "43d52b39f07d4c7ef71b7b506371201f706a892bf672eaac9c61f4c96e87d2c6",
+     "raw": false
+    },
+    {
+     "rva": "0x1580",
+     "digest": "2a2ebf6b96298f8e8f006454f7bf4f3391055148453288d42a9aa422528e9237",
+     "raw": false
+    }
+   ],
+   "domain": "single live private allocation, successful lock and bounded nonzero allocation sizes"
+  },
+  "0x4dc510": {
+   "body": 437,
+   "span": 448,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "912fcd21b62018fb6ad5f5fb3203db5cdb5e323aae050696af14fbe8d5ac8ee4",
+   "body_sha256": "3e2478141f983baf13f5707f60cecdeec13978aaec31beb50cefdd3c6fe57687",
+   "symbol": "?f_4dc510@@YAHPAUObject@@PBUPosition@@H@Z",
+   "pdb_length": 438,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     23,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     61,
+     "rel32",
+     "0x47a4d0",
+     "_reserve",
+     0
+    ],
+    [
+     66,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     73,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     92,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ],
+    [
+     103,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     114,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     134,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     139,
+     "abs32",
+     "0x5c6648",
+     "_rng4",
+     16
+    ],
+    [
+     163,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     183,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     195,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     203,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     343,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     360,
+     "abs32",
+     "0x5aa2f8",
+     "__real@41200000",
+     0
+    ],
+    [
+     416,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     424,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     433,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 8192,
+   "ordinary": [
+    {
+     "rva": "0x1d30",
+     "digest": "ed0fa938ec7c1c37f3f0470d3a0f5d566ab579a62abb1233ee345dc37be292ba",
+     "raw": false
+    },
+    {
+     "rva": "0x2080",
+     "digest": "b316d556585d329dd214f4a85a42196c4905fbc15a4045881a14934fef239f6a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1d30",
+     "digest": "bb317cefea9fcdacc62e555d5cac9618ce3e9298db9ed4c604caafc3d34b9dc7",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "3b7b76647bd435528ccc39cf7bb89784d6aa7d89acb3a27ac588e187b1216570",
+     "raw": false
+    }
+   ],
+   "domain": "single live private allocation, successful lock and bounded nonzero allocation sizes"
+  }
+ }
+}

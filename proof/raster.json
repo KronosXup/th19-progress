@@ -1,0 +1,555 @@
+{
+ "module": "raster",
+ "report": "raster-1",
+ "ordinary": "portable-raster",
+ "source_sha256": "ed417f369648e6b5fd3ed3b615dba49eed578d685d98d1c91fe8c2c71a26d217",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 19872,
+  "length": 260,
+  "symbol": 1040,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 19872,
+  "length": 260,
+  "symbol": 1040,
+  "wrong_pdb": 1
+ },
+ "test": "materials_suite",
+ "observed": {
+  "cases": 190784,
+  "invocations": 572352,
+  "failures": 0,
+  "roots": 70
+ },
+ "entries": {
+  "0x405030": {
+   "body": 47,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "ec4881e88adccf9df4ce816c073b68fc6a8940292bae7aab3b52eddaefd9d58f",
+   "body_sha256": "3d78728c2c3d582a42f065e4368bab4b0cc872d8570231874096d0abfa8bd5eb",
+   "symbol": "?f_405030@Anm@@QAEPAUTexture@@H@Z",
+   "pdb_length": 48,
+   "fields": [
+    [
+     43,
+     "rel32",
+     "0x4027a0",
+     "_out_of_range",
+     0
+    ]
+   ],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x4880",
+     "digest": "f77eba1096f29450c8fec4e7c39d68e83ee4c9fadca72153ab0439255a6bee35",
+     "raw": false
+    },
+    {
+     "rva": "0x4bd0",
+     "digest": "9aa548506bd53408c668b8c7f70cab30928ffa929bd052a26dc389a6a59a0de6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4880",
+     "digest": "9aa548506bd53408c668b8c7f70cab30928ffa929bd052a26dc389a6a59a0de6",
+     "raw": false
+    },
+    {
+     "rva": "0x2270",
+     "digest": "80fc417dc75a781f1e2bcc3a23790fa690c664a7feda7d34b687abea861d1fc5",
+     "raw": false
+    }
+   ],
+   "domain": "Valid upper six-bit resource index and full byte surface index. Invalid values stop at the error endpoint in the auxiliary test."
+  },
+  "0x4c6210": {
+   "body": 610,
+   "span": 624,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "ea92f087ce7564160a5ffc97c03363c926e9de48d62ff8e21c8d98b1eada4a14",
+   "body_sha256": "d807f0f3c1dd1db7f27568f705e59c9d91c79311aec220935c7d06680ded0005",
+   "symbol": "?f_4c6210@Anm@@QAEHPAUDrawItem@@PAUStageVertex@@H@Z",
+   "pdb_length": 611,
+   "fields": [
+    [
+     63,
+     "rel32",
+     "0x4ca360",
+     "?f_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     350,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     392,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     445,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     462,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     481,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     501,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     531,
+     "rel32",
+     "0x4c9dc0",
+     "?f_4c9dc0@Anm@@QAEXPAUDrawItem@@@Z",
+     0
+    ],
+    [
+     556,
+     "rel32",
+     "0x4ca0e0",
+     "?apply_stage@Anm@@QAEXE@Z",
+     0
+    ],
+    [
+     562,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     606,
+     "rel32",
+     "0x4027a0",
+     "_out_of_range",
+     0
+    ]
+   ],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x5080",
+     "digest": "cc744b89206c3d1c1982bc6b50d50e39f7df6724cf4e0b7dda1dfe5da771a900",
+     "raw": false
+    },
+    {
+     "rva": "0x53d0",
+     "digest": "c9d807a445e83e16a7a4ba874bf5d99e4a0a12b747c164e7be7a02f84be575b5",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x5080",
+     "digest": "2e0c684681d24c7291c76d338d0ab9276fb7262771c96ac1e550320bd27507d9",
+     "raw": false
+    },
+    {
+     "rva": "0x1870",
+     "digest": "c17780b39807a08a20a641fd9c785aa50f7b17765997f0d8fb816b266b3c9788",
+     "raw": false
+    }
+   ],
+   "domain": "Live local records and finite positions. Device requests observed without executing a renderer. External index error is a separately checked boundary."
+  },
+  "0x4c9dc0": {
+   "body": 755,
+   "span": 800,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f02ccf93fd5a5e6a0eff8e992f82e9cf77cde2ec6341667cfbbb35a178b63f39",
+   "body_sha256": "01c529bb140b7c6f5031c30669645bd6a2c339671791bdddfe6ba328998b2ad2",
+   "symbol": "?f_4c9dc0@Anm@@QAEXPAUDrawItem@@@Z",
+   "pdb_length": 796,
+   "fields": [
+    [
+     29,
+     "rel32",
+     "0x4ca360",
+     "?f_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     46,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     64,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     85,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     106,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     127,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     166,
+     "abs32",
+     "0x4ca0b4",
+     "?f_4c9dc0@Anm@@QAEXPAUDrawItem@@@Z",
+     756
+    ],
+    [
+     171,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     196,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     214,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     239,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     257,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     282,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     311,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     333,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     355,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     373,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     395,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     413,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     437,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     455,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     473,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     508,
+     "rel32",
+     "0x4ca360",
+     "?f_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     527,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     568,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     602,
+     "rel32",
+     "0x4ca360",
+     "?f_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     647,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     681,
+     "rel32",
+     "0x4ca360",
+     "?f_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     726,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     756,
+     "abs32",
+     "0x4c9f72",
+     "?f_4c9dc0@Anm@@QAEXPAUDrawItem@@@Z",
+     434
+    ],
+    [
+     760,
+     "abs32",
+     "0x4c9e6a",
+     "?f_4c9dc0@Anm@@QAEXPAUDrawItem@@@Z",
+     170
+    ],
+    [
+     764,
+     "abs32",
+     "0x4c9e83",
+     "?f_4c9dc0@Anm@@QAEXPAUDrawItem@@@Z",
+     195
+    ],
+    [
+     768,
+     "abs32",
+     "0x4c9eae",
+     "?f_4c9dc0@Anm@@QAEXPAUDrawItem@@@Z",
+     238
+    ],
+    [
+     772,
+     "abs32",
+     "0x4c9ed9",
+     "?f_4c9dc0@Anm@@QAEXPAUDrawItem@@@Z",
+     281
+    ],
+    [
+     776,
+     "abs32",
+     "0x4c9ef6",
+     "?f_4c9dc0@Anm@@QAEXPAUDrawItem@@@Z",
+     310
+    ],
+    [
+     780,
+     "abs32",
+     "0x4c9ef2",
+     "?f_4c9dc0@Anm@@QAEXPAUDrawItem@@@Z",
+     306
+    ],
+    [
+     784,
+     "abs32",
+     "0x4c9f0c",
+     "?f_4c9dc0@Anm@@QAEXPAUDrawItem@@@Z",
+     332
+    ],
+    [
+     788,
+     "abs32",
+     "0x4c9f22",
+     "?f_4c9dc0@Anm@@QAEXPAUDrawItem@@@Z",
+     354
+    ],
+    [
+     792,
+     "abs32",
+     "0x4c9f4a",
+     "?f_4c9dc0@Anm@@QAEXPAUDrawItem@@@Z",
+     394
+    ]
+   ],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x4930",
+     "digest": "b8136e7a76dc0bce8aea8f4f26b1993f177f6e2e234f2b0bf5ca8f82a126c546",
+     "raw": false
+    },
+    {
+     "rva": "0x4c80",
+     "digest": "a5c036126ba55a3aa8c04f285816e9c14fe90ec4acb8c1e6ccf3bba58d5482fb",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4930",
+     "digest": "e9441e09f523c9ef8095ee4d7dc7d8233d3a5646a4e84c7692b3d6312a62bb1a",
+     "raw": false
+    },
+    {
+     "rva": "0x2c20",
+     "digest": "4bd6f7b58b17cad75c7a7c081a0b1a5f31067ce956148d8931d6a4e85645725e",
+     "raw": false
+    }
+   ],
+   "domain": "Live local records and finite positions. Device requests observed without executing a renderer. External index error is a separately checked boundary."
+  },
+  "0x4ca410": {
+   "body": 30,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "7c3ed4944a8b18bacc0fef6a6f473fcca338d8ad34e582b53be069baf983aae6",
+   "body_sha256": "107285725842ac1e42c126c4a5886b0dcd5db26a427777029d819e78138e91dc",
+   "symbol": "?f_4ca410@@YAHPAUDrawItem@@@Z",
+   "pdb_length": 30,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     22,
+     "rel32",
+     "0x4c5fa0",
+     "?f_4c5fa0@Anm@@QAEHPAUDrawItem@@PAUStageVertex@@H@Z",
+     0
+    ]
+   ],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x5350",
+     "digest": "2c6c05c1dc557eff46ced11500a533e8cfffa0f4ff85460fffd3fd2f23244e78",
+     "raw": false
+    },
+    {
+     "rva": "0x56a0",
+     "digest": "c2bc80d62995981d4fb6d43fe141a53602587a725e59449fa3425863529ab690",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x5350",
+     "digest": "2a68f60eb07557573841e7858117524a881a0722d5b3e698d79c010bd33190e1",
+     "raw": false
+    },
+    {
+     "rva": "0x17f0",
+     "digest": "dcb624e347a9f69f3d2f40c7100b93d708c595712290f921eb5fd91fcd7b25c8",
+     "raw": false
+    }
+   ],
+   "domain": "Live local records and finite positions. Device requests observed without executing a renderer. External index error is a separately checked boundary."
+  }
+ }
+}

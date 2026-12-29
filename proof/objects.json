@@ -1,0 +1,173 @@
+{
+ "module": "objects",
+ "report": "objects-1",
+ "ordinary": "portable-objects",
+ "source_sha256": "e46fd04341ee599f9646e90f84026af6f7e7baa77206526585a44fee45711aea",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 1664,
+  "length": 28,
+  "symbol": 40,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 1664,
+  "length": 28,
+  "symbol": 40,
+  "wrong_pdb": 1
+ },
+ "test": "objects_probe",
+ "observed": {
+  "cases": 40960,
+  "invocations": 122880,
+  "failures": 0,
+  "roots": 10
+ },
+ "entries": {
+  "0x4cb260": {
+   "body": 32,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "9d2754f3be4ac43d8bfb03cbdc1a12690075f034d3fdadfc965a373b5744546e",
+   "body_sha256": "9d2754f3be4ac43d8bfb03cbdc1a12690075f034d3fdadfc965a373b5744546e",
+   "symbol": "?f_4cb260@Object@@QAEXPAUBank@@H@Z",
+   "pdb_length": 32,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4c1c20",
+     "?f_4c1c20@Bank@@QAEHPAUObject@@H@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1ae0",
+     "digest": "3aea681401ea31734e92620131780a42e3a9a17c38e32c329fd75d51f65dc4d3",
+     "raw": false
+    },
+    {
+     "rva": "0x1e30",
+     "digest": "3aea681401ea31734e92620131780a42e3a9a17c38e32c329fd75d51f65dc4d3",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1ae0",
+     "digest": "3aea681401ea31734e92620131780a42e3a9a17c38e32c329fd75d51f65dc4d3",
+     "raw": false
+    },
+    {
+     "rva": "0x1220",
+     "digest": "87bb76c9901e04a88c9b0d673e3c377f554945b476364877a5b217580fecad1f",
+     "raw": false
+    }
+   ],
+   "domain": "valid resource indices and empty or present bank"
+  },
+  "0x4cb280": {
+   "body": 37,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "baf94b5ba193aaa1bf16e2827640e6d77d0bad5a37adfbacef27d267c001bcbf",
+   "body_sha256": "ee7825ab34415af1a06ff8fd9ef9a38915370a9b5f2429e454231fd8a3659a4f",
+   "symbol": "?f_4cb280@Object@@QAEXH@Z",
+   "pdb_length": 37,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     29,
+     "rel32",
+     "0x4c1c20",
+     "?f_4c1c20@Bank@@QAEHPAUObject@@H@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1b00",
+     "digest": "88d5fa0368336d689cb5c8cff48f374d4bf0482799f174e4aa02b080f664988f",
+     "raw": false
+    },
+    {
+     "rva": "0x1e50",
+     "digest": "36f898f2683751473b8829ea53886847fafddcd6c79b58de5cba3144565ab6d6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1b00",
+     "digest": "88d5fa0368336d689cb5c8cff48f374d4bf0482799f174e4aa02b080f664988f",
+     "raw": false
+    },
+    {
+     "rva": "0x13b0",
+     "digest": "c64e8c15413bc8c7ffd6aa404460e34f4378c7c7a067097c78b9c4d7d445885c",
+     "raw": false
+    }
+   ],
+   "domain": "valid resource indices and empty or present bank"
+  },
+  "0x4cb500": {
+   "body": 17,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "ba3fe4f5c9320eb8662b2d61e49807348f11618d6cb510c3aad0957109282b93",
+   "body_sha256": "7f1ccfc593f1cb9972f9378c984afa146b55f395b2dcc4a9b9794288e8a90779",
+   "symbol": "?f_4cb500@Handle@@QAEXH@Z",
+   "pdb_length": 17,
+   "fields": [
+    [
+     9,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Anm@@QAEXUHandle@@H@Z",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x1b90",
+     "digest": "c82af33e5dde8d9ac35c12f7dde3ee2e87e241d82a30566c565727ae1bdbade7",
+     "raw": false
+    },
+    {
+     "rva": "0x1ee0",
+     "digest": "c82af33e5dde8d9ac35c12f7dde3ee2e87e241d82a30566c565727ae1bdbade7",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1b90",
+     "digest": "c82af33e5dde8d9ac35c12f7dde3ee2e87e241d82a30566c565727ae1bdbade7",
+     "raw": false
+    },
+    {
+     "rva": "0x1200",
+     "digest": "6a37e56877b0ee57c93e3158a0482a2eb9d5999dd6ee565e78244cbf3dc69dfc",
+     "raw": false
+    }
+   ],
+   "domain": "inactive script, defined callback vector only, 4cb7a0 remains unmatched"
+  }
+ }
+}
