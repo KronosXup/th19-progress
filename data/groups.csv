@@ -132,3 +132,4 @@ wk_deck_queue,wk_deck_queue-1,126,21,71,34,92,4,293,wk_deck_queue_suite,243456,0
 wk_angles,wk_angles-1,56,30,18,8,48,3,115,wk_angles_suite,115970,0
 wk_exlink,wk_exlink-1,133,13,86,34,99,1,377,wk_exwave_suite,184768,0
 wk_wave_roles,wk_wave_roles-1,133,14,89,30,103,4,2556,wk_exwave_suite,184768,0
+wk_effect_calls,wk_effect_calls-1,129,21,80,28,101,9,1690,wk_effect_calls_suite,245152,0

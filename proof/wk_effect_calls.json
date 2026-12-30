@@ -1,0 +1,645 @@
+{
+ "module": "wk_effect_calls",
+ "report": "wk_effect_calls-1",
+ "ordinary": "portable-wk_effect_calls",
+ "source_sha256": "15866fa4f59c2cfc977d0c1d5412c7cbafba56578af108ef72b26b439cc404e3",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 32384,
+  "length": 404,
+  "symbol": 1028,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 32384,
+  "length": 404,
+  "symbol": 1028,
+  "wrong_pdb": 1
+ },
+ "test": "wk_effect_calls_suite",
+ "observed": {
+  "cases": 245152,
+  "invocations": 735456,
+  "failures": 0,
+  "roots": 129
+ },
+ "entries": {
+  "0x40a490": {
+   "body": 46,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "7c31d375cb506df36d90850fb7137ba615141d433c1d168e753d6c77c5abf874",
+   "body_sha256": "850cb989ce0cd199c1e314a80241c03e781f7cd03e7c79570b3aeecd2b0d86a6",
+   "symbol": "?f_40a490@Bank@@QAE?AUHandle@@HHPBUVec@@MHPAPAUObject@@@Z",
+   "pdb_length": 46,
+   "fields": [
+    [
+     34,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xda90",
+     "digest": "925a6b242fd9811b0b1f12461a45692b22d38a243f52b9c4919d25f6eb659f6c",
+     "raw": false
+    },
+    {
+     "rva": "0xddd0",
+     "digest": "925a6b242fd9811b0b1f12461a45692b22d38a243f52b9c4919d25f6eb659f6c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xda90",
+     "digest": "925a6b242fd9811b0b1f12461a45692b22d38a243f52b9c4919d25f6eb659f6c",
+     "raw": false
+    },
+    {
+     "rva": "0x7a50",
+     "digest": "625c033038f1a77a46b0c91b6e654430af1d77c46eda75afa607361957a3e278",
+     "raw": false
+    }
+   ],
+   "domain": "Real animation creation, linked handle and numeric VM. OS thread identity and locks supplied. No graphical output."
+  },
+  "0x40ff30": {
+   "body": 41,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "bfb8b87323440fb1da7e2461fa5305df807a6b3dfd7b1a926e237dbf46b0c25f",
+   "body_sha256": "53a1fe2200b6ca01acd0fc2ff8ad9f5502d52b94a0179521c82f30085fd0bc22",
+   "symbol": "?f_40ff30@Bank@@QAE?AUHandle@@HHHPAPAUObject@@@Z",
+   "pdb_length": 41,
+   "fields": [
+    [
+     29,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xda30",
+     "digest": "5e4a6aac2c476965c8dcfad7f6a1a86669a126b0d32bd7117cd2d10487cc599e",
+     "raw": false
+    },
+    {
+     "rva": "0xdd70",
+     "digest": "5e4a6aac2c476965c8dcfad7f6a1a86669a126b0d32bd7117cd2d10487cc599e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xda30",
+     "digest": "5e4a6aac2c476965c8dcfad7f6a1a86669a126b0d32bd7117cd2d10487cc599e",
+     "raw": false
+    },
+    {
+     "rva": "0x78c0",
+     "digest": "e9f8aa1d916af8b8a458b44bebf7b83f5c5d34002bb1b4a43d7bb2786fdaf69e",
+     "raw": false
+    }
+   ],
+   "domain": "Real animation creation, linked handle and numeric VM. OS thread identity and locks supplied. No graphical output."
+  },
+  "0x40ff60": {
+   "body": 44,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "7a29096bd3b36f1c9f892f912a87ebf4148d2b09c1a2611075d8203c5e4fed27",
+   "body_sha256": "7ea9cb3771ba5c5a8300c9f48850d98d5333e0671d5bd067421c8b5ade7fa782",
+   "symbol": "?f_40ff60@Bank@@QAE?AUHandle@@HHPBUVec@@MHPAPAUObject@@@Z",
+   "pdb_length": 44,
+   "fields": [
+    [
+     32,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xda60",
+     "digest": "c4320906544fbffcbee55860d4133753b4c5159a9aeea873f54bc8f72655b1b2",
+     "raw": false
+    },
+    {
+     "rva": "0xdda0",
+     "digest": "c4320906544fbffcbee55860d4133753b4c5159a9aeea873f54bc8f72655b1b2",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xda60",
+     "digest": "c4320906544fbffcbee55860d4133753b4c5159a9aeea873f54bc8f72655b1b2",
+     "raw": false
+    },
+    {
+     "rva": "0x3410",
+     "digest": "afacbad2e5ab37ad634c86cc14f023c6a8a86b2aaef585a90d0e52e03fae5979",
+     "raw": false
+    }
+   ],
+   "domain": "Real animation creation, linked handle and numeric VM. OS thread identity and locks supplied. No graphical output."
+  },
+  "0x410850": {
+   "body": 105,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "30b4e628e4f980e19ae4fe6c3ba78648b76da93183fa3b5374584619b4f705d4",
+   "body_sha256": "f3870f6760572bf75d1267eb11fe7ac44ded41700dee3a3ad231e55e46d67fc1",
+   "symbol": "?f_410850@SecondaryResources@@QAEXMM@Z",
+   "pdb_length": 105,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     17,
+     "abs32",
+     "0x5d1a34",
+     "_secondary_resources",
+     0
+    ],
+    [
+     25,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     87,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0xdc40",
+     "digest": "22dbc1c42f2ac7e8ca1d8acc651795b7d7791581c912c9dd8417e1b8a54fced0",
+     "raw": false
+    },
+    {
+     "rva": "0xdf80",
+     "digest": "d733d81b0bd3720e968fe64d79b49ad2a4a35a57a988bcf012ee1c3b1b5c66be",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xdc40",
+     "digest": "22dbc1c42f2ac7e8ca1d8acc651795b7d7791581c912c9dd8417e1b8a54fced0",
+     "raw": false
+    },
+    {
+     "rva": "0x7820",
+     "digest": "5e54352ce96815a2562cc808811c6aaf8eda10d5db102fc520584286cb304bb9",
+     "raw": false
+    }
+   ],
+   "domain": "Real animation creation, linked handle and numeric VM. OS thread identity and locks supplied. No graphical output."
+  },
+  "0x4167f0": {
+   "body": 61,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "36c2c2d930e84fbd28ce3283f09c6edb736b76b89a860d0d19c52cb6788b73ab",
+   "body_sha256": "996ab08e3453a1f9f82a74a3eaa58bae1d0c6cc0c46481962df6d8c352dd294d",
+   "symbol": "?f_4167f0@SlotDisplay@@QAEXH@Z",
+   "pdb_length": 61,
+   "fields": [
+    [
+     40,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0xdd60",
+     "digest": "dee5b084495129c270c9f60ed356c3f12f62b3b72090d19e146f161dd18590e7",
+     "raw": false
+    },
+    {
+     "rva": "0xe0a0",
+     "digest": "dee5b084495129c270c9f60ed356c3f12f62b3b72090d19e146f161dd18590e7",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xdd60",
+     "digest": "dee5b084495129c270c9f60ed356c3f12f62b3b72090d19e146f161dd18590e7",
+     "raw": false
+    },
+    {
+     "rva": "0x3340",
+     "digest": "c958e4df88b07835113d525dde4a32922d52435ec30b8e0fc38fefa1ccca86f4",
+     "raw": false
+    }
+   ],
+   "domain": "Real animation creation, linked handle and numeric VM. OS thread identity and locks supplied. No graphical output. Valid slots 0, 4, 5 and 6."
+  },
+  "0x4dcbd0": {
+   "body": 443,
+   "span": 448,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "bad0e9dea2f2cfc549341f8e3002123d8fd9c5c819124a429dade607e107bf4c",
+   "body_sha256": "c306e28d40d4c666addd828e6b18068008d0b6ad5e88e92604ff24e8ea5584d3",
+   "symbol": "?f_4dcbd0@DropWatch@@QAEPAUHandle@@PAU2@PBUVec@@HPBUCardRecord@@@Z",
+   "pdb_length": 443,
+   "fields": [
+    [
+     44,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     53,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     246,
+     "rel32",
+     "0x4bd660",
+     "?advance@Object@@QAEHXZ",
+     0
+    ],
+    [
+     271,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     430,
+     "rel32",
+     "0x4c1c20",
+     "?f_4c1c20@Bank@@QAEHPAUObject@@H@Z",
+     0
+    ]
+   ],
+   "cases": 2144,
+   "ordinary": [
+    {
+     "rva": "0xcf40",
+     "digest": "35db3a08ddebee9f60e2df97ac4f0421ada65f668f209fb92aa636ab7a71289a",
+     "raw": false
+    },
+    {
+     "rva": "0xd280",
+     "digest": "2f52e2625b01d604325c33f531adbbd89774ff364e676f72bbe754d85f34a0cb",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xcf40",
+     "digest": "35db3a08ddebee9f60e2df97ac4f0421ada65f668f209fb92aa636ab7a71289a",
+     "raw": false
+    },
+    {
+     "rva": "0x1b70",
+     "digest": "6b977773894517f53db45306a64f575f876dcd91ecac621691116993e8a85b24",
+     "raw": false
+    }
+   ],
+   "domain": "Real animation creation, linked handle and numeric VM. OS thread identity and locks supplied. No graphical output. Successful registration only, including slot 65535. 395 of 443 bytes executed. 48 bytes for invalidated handles and unsuccessful lookups checked statically only."
+  },
+  "0x4e0b20": {
+   "body": 316,
+   "span": 320,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "294449aed345f5fc61f27553dd0095e15fca699e0d524679236f4fa51b8531c7",
+   "body_sha256": "521ef59703507da57e96798324cc5177de870d1defaef44d35370a08297a0246",
+   "symbol": "?f_4e0b20@CardMenu@@QAEHPBUVec@@H@Z",
+   "pdb_length": 316,
+   "fields": [
+    [
+     50,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     59,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     92,
+     "rel32",
+     "0x4cb710",
+     "?flag_tree@Manager@@QAEXPAUObject@@@Z",
+     0
+    ],
+    [
+     112,
+     "abs32",
+     "0x5c5644",
+     "_catalog",
+     4
+    ],
+    [
+     125,
+     "abs32",
+     "0x5c5b64",
+     "_catalog",
+     1316
+    ],
+    [
+     132,
+     "abs32",
+     "0x5c5b20",
+     "_catalog",
+     1248
+    ],
+    [
+     143,
+     "abs32",
+     "0x5c5640",
+     "_catalog",
+     0
+    ],
+    [
+     150,
+     "abs32",
+     "0x5d1a80",
+     "_drop_sides",
+     32
+    ],
+    [
+     165,
+     "rel32",
+     "0x4dcbd0",
+     "?f_4dcbd0@DropWatch@@QAEPAUHandle@@PAU2@PBUVec@@HPBUCardRecord@@@Z",
+     0
+    ],
+    [
+     226,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     277,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     302,
+     "rel32",
+     "0x4e09f0",
+     "?f_4e09f0@CardMenu@@QAEHHPBUVec@@@Z",
+     0
+    ]
+   ],
+   "cases": 608,
+   "ordinary": [
+    {
+     "rva": "0xd490",
+     "digest": "88f6d733cb585d1f21325db5652bdfeaf40af5ae0f34595bf58a3045149401c7",
+     "raw": false
+    },
+    {
+     "rva": "0xd7d0",
+     "digest": "6075be4165503bfec9c09e1611491de39dd25109761c6b244c674f2243a0759d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xd490",
+     "digest": "88f6d733cb585d1f21325db5652bdfeaf40af5ae0f34595bf58a3045149401c7",
+     "raw": false
+    },
+    {
+     "rva": "0x19f0",
+     "digest": "af5f5b8eebbe7ccf6fbe176cc591915dcccf52ea4e6f5cdb6d8e6fef8d89aac9",
+     "raw": false
+    }
+   ],
+   "domain": "Real animation creation, linked handle and numeric VM. OS thread identity and locks supplied. No graphical output. Fixed valid catalog. 309 of 316 bytes executed. Seven-byte missing-ID fallback checked statically only."
+  },
+  "0x4e0c60": {
+   "body": 332,
+   "span": 336,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "567f57ecbf07af5ee017c964cf37cb64252c6bda595012991152454c9351591f",
+   "body_sha256": "2c288a9ff062cc83060166c0cb5b16bedfcfa2dc85c124656b4f4497901dfcf3",
+   "symbol": "?f_4e0c60@CardMenu@@QAEHPBUVec@@MMH@Z",
+   "pdb_length": 332,
+   "fields": [
+    [
+     135,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     178,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     187,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     220,
+     "rel32",
+     "0x4cb710",
+     "?flag_tree@Manager@@QAEXPAUObject@@@Z",
+     0
+    ],
+    [
+     248,
+     "abs32",
+     "0x5d1a80",
+     "_drop_sides",
+     32
+    ],
+    [
+     260,
+     "rel32",
+     "0x4dcd90",
+     "?f_4dcd90@DropWatch@@QAEPAUHandle@@PAU2@PBUVec@@HPBUCardRef@@@Z",
+     0
+    ],
+    [
+     278,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+     0
+    ]
+   ],
+   "cases": 1120,
+   "ordinary": [
+    {
+     "rva": "0xd5d0",
+     "digest": "729964ef576f5c5fb7ef2b14db32fe9888378fa3fd20c11c69ff7e6828ead908",
+     "raw": false
+    },
+    {
+     "rva": "0xd910",
+     "digest": "081a4d47561d7af38cdb442d851dbd4c863f7eab052f786fe89db07a8f72eb2e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xd5d0",
+     "digest": "729964ef576f5c5fb7ef2b14db32fe9888378fa3fd20c11c69ff7e6828ead908",
+     "raw": false
+    },
+    {
+     "rva": "0x52c0",
+     "digest": "d4adbcbee61508406daec6b57cf3b45ce4c65b67627146ef226b2e0e4edda6c5",
+     "raw": false
+    }
+   ],
+   "domain": "Real animation creation, linked handle and numeric VM. OS thread identity and locks supplied. No graphical output."
+  },
+  "0x4e0db0": {
+   "body": 302,
+   "span": 304,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "1cff6a6dbd98472321de600bf97ffdb547460974a4e8f77f13a9868c1cc482cb",
+   "body_sha256": "433f0948572e8ea1fd102cc73ab55f15b3164acf4d9ee20e1655cac232c2f7b9",
+   "symbol": "?f_4e0db0@CardMenu@@QAEHXZ",
+   "pdb_length": 302,
+   "fields": [
+    [
+     11,
+     "abs32",
+     "0x62f4e8",
+     "_page_width",
+     0
+    ],
+    [
+     130,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     136,
+     "abs32",
+     "0x62f4e8",
+     "_page_width",
+     0
+    ],
+    [
+     197,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     206,
+     "abs32",
+     "0x62f4e8",
+     "_page_width",
+     0
+    ],
+    [
+     242,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0xd720",
+     "digest": "7f40fcdfd752c04d4b8b3de55e249191b2e21f44915c6b741d33858f770008f6",
+     "raw": false
+    },
+    {
+     "rva": "0xda60",
+     "digest": "f9ad33eecdb8039bf18d93da99b997b10d605ef54dda48d1bda81db50cc130ca",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xd720",
+     "digest": "7f40fcdfd752c04d4b8b3de55e249191b2e21f44915c6b741d33858f770008f6",
+     "raw": false
+    },
+    {
+     "rva": "0x18c0",
+     "digest": "a703521b5e3bac0ad5f7fee5e658947f89af2bc155a84ff375bd7b068acd168e",
+     "raw": false
+    }
+   ],
+   "domain": "Real animation creation, linked handle and numeric VM. OS thread identity and locks supplied. No graphical output."
+  }
+ }
+}
