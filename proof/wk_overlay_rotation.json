@@ -1,0 +1,411 @@
+{
+ "module": "wk_overlay_rotation",
+ "report": "wk_overlay_rotation-1",
+ "ordinary": "portable-wk_overlay_rotation",
+ "source_sha256": "499ad39ba97ec4e41481afcb8fb891550da9e3d2c6c5df637a091008e991c6f2",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 28576,
+  "length": 332,
+  "symbol": 1308,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 28576,
+  "length": 332,
+  "symbol": 1308,
+  "wrong_pdb": 1
+ },
+ "test": "wk_overlay_rotation_counted_suite",
+ "observed": {
+  "cases": 213312,
+  "invocations": 639936,
+  "failures": 0,
+  "roots": 95
+ },
+ "entries": {
+  "0x4c8780": {
+   "body": 1199,
+   "span": 1200,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "483202e6c688096be37a5080c4b322531b54e49186b6d6367af6f744eb54135b",
+   "body_sha256": "173a6e2557fc490e085324c899558c70d7f8b299703676f9fce085080265a06b",
+   "symbol": "?f_4c8780@Anm@@QAEXPAUDrawItem@@PAUVec@@111@Z",
+   "pdb_length": 1199,
+   "fields": [
+    [
+     42,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     109,
+     "rel32",
+     "0x404ae0",
+     "?f_404ae0@DrawItem@@QAEPAUVec@@XZ",
+     0
+    ],
+    [
+     181,
+     "rel32",
+     "0x404a70",
+     "?normalized@Math@@YAMM@Z",
+     0
+    ],
+    [
+     196,
+     "rel32",
+     "0x404a70",
+     "?normalized@Math@@YAMM@Z",
+     0
+    ],
+    [
+     211,
+     "rel32",
+     "0x404a70",
+     "?normalized@Math@@YAMM@Z",
+     0
+    ],
+    [
+     237,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     261,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     301,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     314,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     365,
+     "rel32",
+     "0x47a070",
+     "_runtime_sin",
+     0
+    ],
+    [
+     388,
+     "rel32",
+     "0x47a0c0",
+     "_runtime_cos",
+     0
+    ],
+    [
+     427,
+     "abs32",
+     "0x5963c0",
+     "_anchor_x",
+     0
+    ],
+    [
+     453,
+     "abs32",
+     "0x5963f0",
+     "_anchor_y",
+     0
+    ],
+    [
+     601,
+     "abs32",
+     "0x62eeb0",
+     "_text_scale",
+     0
+    ],
+    [
+     608,
+     "abs32",
+     "0x5aa650",
+     "__xmm@3f0000003f0000003f0000003f000000",
+     0
+    ],
+    [
+     636,
+     "abs32",
+     "0x62eeb0",
+     "_text_scale",
+     0
+    ],
+    [
+     757,
+     "rel32",
+     "0x404050",
+     "?f_404050@DrawItem@@QAEPAUVec@@PAU2@@Z",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x7ca0",
+     "digest": "91f7565f5d6930cf35f662a9f0f7759085de2c7db2aa6e28530b4bc965631d3a",
+     "raw": false
+    },
+    {
+     "rva": "0x7fe0",
+     "digest": "f2170648dcac345a45bc95dad269ae37b4d8f9f15993cef46b25a3f207486ba9",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x7ca0",
+     "digest": "ed8d9c87ac94e9fe45e60ee7075086073da5d4dccf68563e3b1f4c49c28e1e2e",
+     "raw": false
+    },
+    {
+     "rva": "0x1e10",
+     "digest": "f9b7bd58184942ebb539cbd9ec32c95b240dd48e532929f60f309af66e0e5513",
+     "raw": false
+    }
+   ],
+   "domain": "Real inherited orientation and material transformation. Finite angles, portable trig and device boundaries."
+  },
+  "0x4ca2e0": {
+   "body": 106,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "b379b111bf4822c16adeefadd8e5872cb6209ff8296902eafc4872edef92a721",
+   "body_sha256": "0d345ded5dcfb9678bcd928cb7b94cd49e00c950eb79c502459f5b75fed552f8",
+   "symbol": "?f_4ca2e0@DrawItem@@QAEXPAUVec@@@Z",
+   "pdb_length": 124,
+   "fields": [
+    [
+     21,
+     "abs32",
+     "0x4ca34c",
+     "?f_4ca2e0@DrawItem@@QAEXPAUVec@@@Z",
+     108
+    ],
+    [
+     43,
+     "rel32",
+     "0x4c8d30",
+     "?f_4c8d30@Anm@@QAEXPAUDrawItem@@PAUVec@@111@Z",
+     0
+    ],
+    [
+     70,
+     "rel32",
+     "0x4c8780",
+     "?f_4c8780@Anm@@QAEXPAUDrawItem@@PAUVec@@111@Z",
+     0
+    ],
+    [
+     97,
+     "rel32",
+     "0x4c8d30",
+     "?f_4c8d30@Anm@@QAEXPAUDrawItem@@PAUVec@@111@Z",
+     0
+    ],
+    [
+     108,
+     "abs32",
+     "0x4ca2f9",
+     "?f_4ca2e0@DrawItem@@QAEXPAUVec@@@Z",
+     25
+    ],
+    [
+     112,
+     "abs32",
+     "0x4ca314",
+     "?f_4ca2e0@DrawItem@@QAEXPAUVec@@@Z",
+     52
+    ],
+    [
+     116,
+     "abs32",
+     "0x4ca32f",
+     "?f_4ca2e0@DrawItem@@QAEXPAUVec@@@Z",
+     79
+    ],
+    [
+     120,
+     "abs32",
+     "0x4ca32f",
+     "?f_4ca2e0@DrawItem@@QAEXPAUVec@@@Z",
+     79
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x8150",
+     "digest": "1ab7e2d5ea3b1668dddacc285e6861301a26c0c87a69cb1ad9af2e9cb4c2ebe4",
+     "raw": false
+    },
+    {
+     "rva": "0x8490",
+     "digest": "59f407522de89eac38648127b006398b796c6086872caf91d0f059be557f1786",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x8150",
+     "digest": "1ab7e2d5ea3b1668dddacc285e6861301a26c0c87a69cb1ad9af2e9cb4c2ebe4",
+     "raw": false
+    },
+    {
+     "rva": "0x1ca0",
+     "digest": "fa852c25222f1ad69e926859633b4fa98c3fce662447ed5a10fe98beac59f9f7",
+     "raw": false
+    }
+   ],
+   "domain": "Four selector slots in the 128-byte interval, 106 executed instruction bytes. Both preparation calls execute, ordinary preparation still unmatched."
+  },
+  "0x50fe60": {
+   "body": 391,
+   "span": 400,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "493cbf40092d6d230eefb224659fcee0afd95143d5995432b5e737334e2256fc",
+   "body_sha256": "199826319a7940fb181f3bbf8a87805e9933d1a4c9ba8673242f13819ff55486",
+   "symbol": "?f_50fe60@OverlayPanel@@QAEXPAUDrawItem@@@Z",
+   "pdb_length": 391,
+   "fields": [
+    [
+     32,
+     "rel32",
+     "0x4caed0",
+     "?find_child@Handle@@QAEPAUDrawItem@@HH@Z",
+     0
+    ],
+    [
+     140,
+     "rel32",
+     "0x404050",
+     "?f_404050@DrawItem@@QAEPAUVec@@PAU2@@Z",
+     0
+    ],
+    [
+     148,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     165,
+     "abs32",
+     "0x62eeb0",
+     "_text_scale",
+     0
+    ],
+    [
+     173,
+     "abs32",
+     "0x62eeb0",
+     "_text_scale",
+     0
+    ],
+    [
+     210,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     229,
+     "abs32",
+     "0x5aa1f0",
+     "__real@3e000000",
+     0
+    ],
+    [
+     237,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     247,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     261,
+     "abs32",
+     "0x5aa33c",
+     "__real@42100000",
+     0
+    ],
+    [
+     287,
+     "abs32",
+     "0x5aa1f0",
+     "__real@3e000000",
+     0
+    ],
+    [
+     295,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     303,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x8f60",
+     "digest": "637e931a9bbcba8ab12c341aae7a060460c900b38c9190d5d94b1233466ac2d9",
+     "raw": false
+    },
+    {
+     "rva": "0x92a0",
+     "digest": "4eb9468c8cade4df848f275f336973dce4ba925dba0ce1861969eacb539170fd",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x8f60",
+     "digest": "637e931a9bbcba8ab12c341aae7a060460c900b38c9190d5d94b1233466ac2d9",
+     "raw": false
+    },
+    {
+     "rva": "0x3af0",
+     "digest": "e86a1b24d3261e6b1b6a355f3300ac051bf2a2aa8533df8b27218c649869e8ef",
+     "raw": false
+    }
+   ],
+   "domain": "Finite parent transforms, real handle tree. The overlay draw callback is behavioral only."
+  }
+ }
+}

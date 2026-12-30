@@ -1,0 +1,320 @@
+{
+ "module": "wk_recycle_objects",
+ "report": "wk_recycle_objects-1",
+ "ordinary": "portable-wk_recycle_objects",
+ "source_sha256": "e3f172d678a49da363323a2733b6b9b812cd9dd454e14f29fabbc013f966057d",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 41056,
+  "length": 480,
+  "symbol": 1254,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 41056,
+  "length": 480,
+  "symbol": 1254,
+  "wrong_pdb": 1
+ },
+ "test": "wk_recycle_objects_suite",
+ "observed": {
+  "cases": 256928,
+  "invocations": 770784,
+  "failures": 0,
+  "roots": 156
+ },
+ "entries": {
+  "0x4f4ee0": {
+   "body": 579,
+   "span": 592,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "953c88319631054d8242bce7640f3d99e03f3189fe425d06d69d5f2632b58bfa",
+   "body_sha256": "7307058735a2ebf067d3beb1ef2d6fd03867499ea4817c0b577cb49d3d160cba",
+   "symbol": "?f_4f4ee0@RetiredEffect@@QAEXXZ",
+   "pdb_length": 579,
+   "fields": [
+    [
+     574,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x102c0",
+     "digest": "f19b66d5938d70c6e8f366920c04c1a7443f778bceecb0d8d50c07514389b95c",
+     "raw": false
+    },
+    {
+     "rva": "0x10600",
+     "digest": "f19b66d5938d70c6e8f366920c04c1a7443f778bceecb0d8d50c07514389b95c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x102c0",
+     "digest": "f19b66d5938d70c6e8f366920c04c1a7443f778bceecb0d8d50c07514389b95c",
+     "raw": false
+    },
+    {
+     "rva": "0x20a0",
+     "digest": "f30188127b66fcbef688d082147839bb59ca3e34ec9b36842041d444fa7bcbe1",
+     "raw": false
+    }
+   ],
+   "domain": "Actual object, spare queue, both timer initialization and reset paths, and animation cleanup. No frame or device output."
+  },
+  "0x51b3d0": {
+   "body": 168,
+   "span": 176,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "8c6881a0d7832285d24a07ad7f7a1da585f15c434a94743d439a094a9c459ec7",
+   "body_sha256": "d156fa8e340575e8ed3c66f1d8052d3c7b31a3db4bc53004440ded8e9f88be57",
+   "symbol": "?f_51b3d0@AttachedSprite@@QAEXXZ",
+   "pdb_length": 169,
+   "fields": [
+    [
+     84,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     93,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     98,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     111,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     123,
+     "rel32",
+     "0x4633ed",
+     "_release_actor_record",
+     0
+    ],
+    [
+     128,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     133,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     147,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     155,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     164,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0x10140",
+     "digest": "603af64c2be13ea142c4d8f84b8fb4433f1007bebd12cfceadec85ce36995ebf",
+     "raw": false
+    },
+    {
+     "rva": "0x10480",
+     "digest": "9648ed4fec44c4fd22fb27815783129a420caff078e037bf99ac2731c1b1a15e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x10140",
+     "digest": "7ecf20005f3eda0a4a979bf7720d4d6beb8f3dbe848e007319cc781a8de9bcc4",
+     "raw": false
+    },
+    {
+     "rva": "0x6750",
+     "digest": "056c4aa78f49a163a08baffcb770d1ca517cf44a77ea55c55295bea9527f0c72",
+     "raw": false
+    }
+   ],
+   "domain": "Real detach, animation disposal and release. OS thread, uncontended mutex and CRT ownership boundary modeled. Final 24 bytes statically checked only. No unwind or host heap."
+  },
+  "0x51c7f0": {
+   "body": 207,
+   "span": 208,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "12475b07188784a9aa4b665774c21839e429fa2926bfcf89be0890602df762de",
+   "body_sha256": "9926581fdfe0ec48c77eaf07ab4d1e255618e70612b8df304ae2e728007cd37e",
+   "symbol": "?f_51c7f0@ActorSprite@@QAEXXZ",
+   "pdb_length": 208,
+   "fields": [
+    [
+     84,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     90,
+     "abs32",
+     "0x5d1a90",
+     "_drop_sides",
+     48
+    ],
+    [
+     110,
+     "abs32",
+     "0x5d1acc",
+     "_drop_sides",
+     108
+    ],
+    [
+     116,
+     "rel32",
+     "0x520240",
+     "?lookup@ActorPool@@QAEPAUActorRecord@@I@Z",
+     0
+    ],
+    [
+     127,
+     "rel32",
+     "0x520320",
+     "?release_live@ActorRecord@@QAEXXZ",
+     0
+    ],
+    [
+     132,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     137,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     150,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     162,
+     "rel32",
+     "0x4633ed",
+     "_release_actor_record",
+     0
+    ],
+    [
+     167,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     172,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     186,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     194,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     203,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0x101f0",
+     "digest": "53188177fda2b5045920c8a32f064f223dbbc0abc2e41dee018dc93324dee384",
+     "raw": false
+    },
+    {
+     "rva": "0x10530",
+     "digest": "7d6846f04a12e1cafebfa89cbdc68c74caa496f5e8d33de8ae93691b13fe361e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x101f0",
+     "digest": "f0c9059e4e5cdee5e12e10b8f4d210bcabe60913f8e7ff60535d76721c5f04c6",
+     "raw": false
+    },
+    {
+     "rva": "0x1920",
+     "digest": "4eec95f14c52260354d2144f46bb0d49cd553899591cfae79a62a240de6583d5",
+     "raw": false
+    }
+   ],
+   "domain": "Real detach, animation disposal and release. OS thread, uncontended mutex and CRT ownership boundary modeled. Final 24 bytes statically checked only. No unwind or host heap."
+  }
+ }
+}

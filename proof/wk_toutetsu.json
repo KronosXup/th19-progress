@@ -1,0 +1,291 @@
+{
+ "module": "wk_toutetsu",
+ "report": "wk_toutetsu-1",
+ "ordinary": "portable-wk_toutetsu",
+ "source_sha256": "09e577eb7f2d5c79e0ffc4552a45ef5496e903e4c923360ebc010e4acc9ee409",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 57024,
+  "length": 424,
+  "symbol": 1840,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 57024,
+  "length": 424,
+  "symbol": 1840,
+  "wrong_pdb": 1
+ },
+ "test": "wk_toutetsu_suite",
+ "observed": {
+  "cases": 187584,
+  "invocations": 562752,
+  "failures": 0,
+  "roots": 136
+ },
+ "entries": {
+  "0x425520": {
+   "body": 843,
+   "span": 848,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "4d279c98d2e4bc1b73571ca41633f98eae6b1153897d1e907feacb213f4f8f23",
+   "body_sha256": "1a3deba343104af7e19d40e5f9cdbe330c981e642351ef3e852dc037d483246b",
+   "symbol": "?f_425520@ToutetsuWave@@QAEHXZ",
+   "pdb_length": 843,
+   "fields": [
+    [
+     26,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     43,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     71,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     81,
+     "abs32",
+     "0x59f2d8",
+     "_prices_toutetsu",
+     0
+    ],
+    [
+     128,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     135,
+     "abs32",
+     "0x59f2d8",
+     "_prices_toutetsu",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     261,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     266,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     286,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     291,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     315,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     327,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     335,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     347,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     355,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     365,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     389,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     394,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     418,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     436,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     448,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     493,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     528,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     599,
+     "rel32",
+     "0x402c30",
+     "?f_402c30@FloatLine@@QAEMXZ",
+     0
+    ],
+    [
+     633,
+     "rel32",
+     "0x4ee770",
+     "?erase_at@DropView@@QAEPAUFieldShot@@PBUVec@@MHHH@Z",
+     0
+    ],
+    [
+     656,
+     "rel32",
+     "0x530c60",
+     "?f_530c60@LaserController@@QAEHPBUVec@@MHH@Z",
+     0
+    ],
+    [
+     692,
+     "rel32",
+     "0x5200f0",
+     "?create_circle@ActorPool@@QAEPAIPAIPBUVec@@MMHH@Z",
+     0
+    ],
+    [
+     716,
+     "abs32",
+     "0x5d1a90",
+     "_drop_sides",
+     48
+    ],
+    [
+     721,
+     "rel32",
+     "0x520240",
+     "?lookup@ActorPool@@QAEPAUActorRecord@@I@Z",
+     0
+    ],
+    [
+     737,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     830,
+     "rel32",
+     "0x50d640",
+     "?f_50d640@EXOwner@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x12ed0",
+     "digest": "3f10622dc3b13299324a2374ec0e081c8b6762ae1a99d0b39ecec3b8f36735fe",
+     "raw": false
+    },
+    {
+     "rva": "0x13210",
+     "digest": "82b41bd759b2b98e06f0fd05d3c1e69cab169e75aac5e638e422e67a612a5d06",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x12ed0",
+     "digest": "caff9ef05165ad8a4c41ef304316036810710084e30760cb1c6c9aa28e43817a",
+     "raw": false
+    },
+    {
+     "rva": "0x4790",
+     "digest": "75971a12e7135d5b185297f5671d7826370ba91a8626f46a4aa25f0ceb72f685",
+     "raw": false
+    }
+   ],
+   "domain": "EX update, four price levels. Original 4EE770 used throughout. Generation requests, child actions, target callbacks and OS mutex calls monitored or modeled. No erasure implementation credit."
+  }
+ }
+}

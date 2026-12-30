@@ -1,0 +1,383 @@
+{
+ "module": "wk_gauge_rows",
+ "report": "wk_gauge_rows-1",
+ "ordinary": "portable-wk_gauge_rows",
+ "source_sha256": "59f4d1d739fc76ba6f2f7282e4c103bb5b7cfb6935812ed4b9523563e498f0f8",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 39104,
+  "length": 468,
+  "symbol": 1204,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 39104,
+  "length": 468,
+  "symbol": 1204,
+  "wrong_pdb": 1
+ },
+ "test": "wk_gauge_rows_suite",
+ "observed": {
+  "cases": 254880,
+  "invocations": 764640,
+  "failures": 0,
+  "roots": 153
+ },
+ "entries": {
+  "0x5141c0": {
+   "body": 297,
+   "span": 304,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "1428f91acb6ef7400c138eda8b0059b0e13d4e1e6817a2776995003a75afbb57",
+   "body_sha256": "bc9d18f2ae2a85e04bb15b7cc6b673f5fd1cc76f74d29e7a6e115247cbd63a5f",
+   "symbol": "?f_5141c0@TriggerRow@@QAEXXZ",
+   "pdb_length": 297,
+   "fields": [
+    [
+     69,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     181,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     286,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xf600",
+     "digest": "ecc3e2f4c592e9b6cd073b70cc4febba93db2d33f160b6a8fb3492bb7a5f47ac",
+     "raw": false
+    },
+    {
+     "rva": "0xf940",
+     "digest": "ecc3e2f4c592e9b6cd073b70cc4febba93db2d33f160b6a8fb3492bb7a5f47ac",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xf600",
+     "digest": "ecc3e2f4c592e9b6cd073b70cc4febba93db2d33f160b6a8fb3492bb7a5f47ac",
+     "raw": false
+    },
+    {
+     "rva": "0x1a80",
+     "digest": "a0593db431cf4957d89cb9d51fff27c26928262317067935a85e4f2f2ab819a3",
+     "raw": false
+    }
+   ],
+   "domain": "Both sides, real child signals, immediate animation update and selection. Frame rendering and sound output excluded."
+  },
+  "0x5142f0": {
+   "body": 757,
+   "span": 768,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "158ef5ebd0c510b9b0183e06c0f21d95a45626f59fb32ea31156df6ac71cf1b0",
+   "body_sha256": "114d7d29011075d5018e8e05d46af0bd2365fa780434475e6e42fe63c1c0a930",
+   "symbol": "?f_5142f0@TriggerRow@@QAEXXZ",
+   "pdb_length": 757,
+   "fields": [
+    [
+     85,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     151,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     179,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     187,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     200,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     210,
+     "abs32",
+     "0x5aa418",
+     "__real@43a40000",
+     0
+    ],
+    [
+     265,
+     "abs32",
+     "0x5d1a34",
+     "_secondary_resources",
+     0
+    ],
+    [
+     281,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     291,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     299,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     329,
+     "rel32",
+     "0x4cb420",
+     "?hide_recursive@Object@@QAEXXZ",
+     0
+    ],
+    [
+     387,
+     "rel32",
+     "0x5141c0",
+     "?f_5141c0@TriggerRow@@QAEXXZ",
+     0
+    ],
+    [
+     394,
+     "rel32",
+     "0x515200",
+     "?f_515200@TriggerRow@@QAEXXZ",
+     0
+    ],
+    [
+     440,
+     "abs32",
+     "0x5d1a8c",
+     "_drop_sides",
+     44
+    ],
+    [
+     483,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     494,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     504,
+     "abs32",
+     "0x5aa40c",
+     "__real@43980000",
+     0
+    ],
+    [
+     535,
+     "abs32",
+     "0x5aa414",
+     "__real@43a00000",
+     0
+    ],
+    [
+     602,
+     "abs32",
+     "0x5d1a50",
+     "_scene",
+     0
+    ],
+    [
+     628,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     669,
+     "abs32",
+     "0x5aa414",
+     "__real@43a00000",
+     0
+    ],
+    [
+     677,
+     "abs32",
+     "0x5aa40c",
+     "__real@43980000",
+     0
+    ],
+    [
+     685,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     696,
+     "abs32",
+     "0x5d1a8c",
+     "_drop_sides",
+     44
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xf960",
+     "digest": "1a099e46242fd126be3c730d7b6dd95aef8c5de875d947e8abc3b57ee8e7c129",
+     "raw": false
+    },
+    {
+     "rva": "0xfca0",
+     "digest": "fb3a6e6fff009773d84e87381d58a8d6c0b03df6eb364e564c17a1f41b5cd74b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xf960",
+     "digest": "1a099e46242fd126be3c730d7b6dd95aef8c5de875d947e8abc3b57ee8e7c129",
+     "raw": false
+    },
+    {
+     "rva": "0x5d00",
+     "digest": "ab26356883b417b0472492406642cf384fb8d0d368c87c8631ba79d278cb9e3e",
+     "raw": false
+    }
+   ],
+   "domain": "Life and gauge rows both execute; successful pool allocation, thread identity and uncontended locks modeled. Offsets 307 through 308 are static only."
+  },
+  "0x515200": {
+   "body": 344,
+   "span": 352,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "253db28cf02b70c10f6237295c06712a48103683dd566e275e1aeab7e8327e13",
+   "body_sha256": "8e69b0dbed9ba8ce0285e1c2912d72968ff8c421376d539b0ddcf662291e2f1a",
+   "symbol": "?f_515200@TriggerRow@@QAEXXZ",
+   "pdb_length": 344,
+   "fields": [
+    [
+     69,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     78,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     140,
+     "abs32",
+     "0x5d1a7c",
+     "_drop_sides",
+     28
+    ],
+    [
+     166,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     233,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     292,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     325,
+     "rel32",
+     "0x4cb7a0",
+     "?f_4cb7a0@Manager@@QAEXUHandle@@H@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xf800",
+     "digest": "c5facaf3154b5f548aca4eca6572c62303cc9326202e12c61ea77d566bf057e5",
+     "raw": false
+    },
+    {
+     "rva": "0xfb40",
+     "digest": "858c705922a6128d3dfd36e5811b5215c303344207a2129c4cb9b2fbcf95684e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xf800",
+     "digest": "c5facaf3154b5f548aca4eca6572c62303cc9326202e12c61ea77d566bf057e5",
+     "raw": false
+    },
+    {
+     "rva": "0x1920",
+     "digest": "94c980f5f551e26b191413aff0ae96b26f73c4c8db0a061c1135e54740c9de01",
+     "raw": false
+    }
+   ],
+   "domain": "Original model restrictions retained: thread, lock and release boundaries; controlled numeric scripts. No direct operating-system calls observed in the selected samples."
+  }
+ }
+}

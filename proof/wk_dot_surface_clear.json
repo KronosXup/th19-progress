@@ -1,0 +1,88 @@
+{
+ "module": "wk_dot_surface_clear",
+ "report": "wk_dot_surface_clear-1",
+ "ordinary": "portable-wk_dot_surface_clear",
+ "source_sha256": "9643fc011b917831bdffe12ab7ffb0206f195df389d899b0bd55b37eebf80f75",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 29088,
+  "length": 344,
+  "symbol": 1314,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 29088,
+  "length": 344,
+  "symbol": 1314,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_surface_clear_suite",
+ "observed": {
+  "cases": 215104,
+  "invocations": 645312,
+  "failures": 0,
+  "roots": 98
+ },
+ "entries": {
+  "0x4cb160": {
+   "body": 121,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "c1ddfabe856d15135b080f985c2741f18bd97e097d4434afbb5413740f11178b",
+   "body_sha256": "43c3ab05a6211c80ec360f7cb7db28f11db52917ab5ab36c617176ca2e3f9c84",
+   "symbol": "?f_4cb160@Surface@@QAEXXZ",
+   "pdb_length": 121,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     78,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ],
+    [
+     113,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0x9210",
+     "digest": "d633a6843a0b3d806be0b846a98d4d9fa0bd353df9992cadf18ec78eea395879",
+     "raw": false
+    },
+    {
+     "rva": "0x9550",
+     "digest": "3a3731dc69583a12f62df6d1765573d74fc6b7138d8449766f7a194aba34d6b3",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x9210",
+     "digest": "32ae745176363390803c74199ad48e82e67f6ccb7d6696377a97fde280fb186a",
+     "raw": false
+    },
+    {
+     "rva": "0x4900",
+     "digest": "fd62c72d8ebd451d520c6965a40bd7c3cb36a9936e07c2fd8ef400056153fd3a",
+     "raw": false
+    }
+   ],
+   "domain": "D3D9 level-0 COM adapter; bounded nonnegative aligned/unaligned pitches, null level and zero/positive transfers, canaries. Stock reference CRT and separately compiled candidate byte fill execute; only the caller receives credit."
+  }
+ }
+}

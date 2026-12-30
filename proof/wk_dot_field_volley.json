@@ -1,0 +1,123 @@
+{
+ "module": "wk_dot_field_volley",
+ "report": "wk_dot_field_volley-1",
+ "ordinary": "portable-wk_dot_field_volley",
+ "source_sha256": "aac39ac3c64139ba2d86f58b109f7fd55f53bcedb9efbf705f5ad0aa94b47063",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 2464,
+  "length": 16,
+  "symbol": 58,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 2464,
+  "length": 16,
+  "symbol": 58,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_field_volley_suite",
+ "observed": {
+  "cases": 816,
+  "invocations": 2448,
+  "failures": 0,
+  "roots": 4
+ },
+ "entries": {
+  "0x4f1340": {
+   "body": 273,
+   "span": 288,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "c1ec6ecad8443547a90f14820fd18ba2916af176254ae4452896780f9f013ee3",
+   "body_sha256": "45a13cab8d2632b44af4d0edbe92f75cf592275eddd53f543c1341b9fdae0381",
+   "symbol": "?f_4f1340@DropView@@QAEHABUFieldVolley@@@Z",
+   "pdb_length": 273,
+   "fields": [
+    [
+     79,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     87,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     94,
+     "rel32",
+     "0x407490",
+     "?direction_atan@@YAMMM@Z",
+     0
+    ],
+    [
+     154,
+     "rel32",
+     "0x4f3910",
+     "?emit_one@DropView@@QAEHABUFieldVolley@@HHM@Z",
+     0
+    ],
+    [
+     226,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     234,
+     "abs32",
+     "0x5aa478",
+     "__real@447a0000",
+     0
+    ],
+    [
+     242,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     258,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x1bda0",
+     "digest": "089ad05b6769cc05dc1fe137ee2878c5e20edb58bf2a381657557d02cd94fd43",
+     "raw": false
+    },
+    {
+     "rva": "0x1c100",
+     "digest": "15b8599a24bb52fadb9b45cea6d6e974a8f1752177e65f3fe53434b6e78bec92",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1bda0",
+     "digest": "089ad05b6769cc05dc1fe137ee2878c5e20edb58bf2a381657557d02cd94fd43",
+     "raw": false
+    },
+    {
+     "rva": "0x13b0",
+     "digest": "40e2348625dbd67431d00b2105eeb072e38069fc02ddc2d4c2124aa6e74f0ed0",
+     "raw": false
+    }
+   ],
+   "domain": "Actual owned field acquisition: continue after protected-space recycling, stop on true empty pool, both sides and ordinary live patterns, tested colors/VM/child split. Child spawn body is modeled/uncredited, full 8 parent references match."
+  }
+ }
+}

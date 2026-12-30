@@ -1,0 +1,76 @@
+#include "state.h"
+#include "checks.h"
+extern "C" {
+int _fltused;
+const Matrix identity = {{{1, 0, 0, 0}, {0, 1, 0, 0}, {0, 0, 1, 0}, {0, 0, 0, 1}}};
+__declspec(dllexport) const Record *template_at(const Scripts *records, unsigned index) {
+    return records->originals + index;
+}
+}
+extern "C" {
+void *__cdecl clear_bytes(void *dst, int value, unsigned count) {
+    auto *bytes = static_cast<volatile unsigned char *>(dst);
+    for (unsigned i = 0; i < count; ++i) {
+        bytes[i] = static_cast<unsigned char>(value);
+    }
+    return dst;
+}
+}
+extern "C" {
+__declspec(noreturn) void __cdecl __std_terminate() { __fastfail(7); }
+__declspec(noreturn) void __cdecl __CxxFrameHandler3() { __fastfail(7); }
+}
+
+#include <vadefs.h>
+extern "C" {
+extern const char null_resource[]="@ANM_NULL_RESOURCE@",version_mismatch[]="@ANM_VERSION_MISMATCH@",resource_name_format[]="%s",texture_missing[]="@ANM_TEXTURE_MISSING@";
+int resource_log;
+unsigned char *(__cdecl *read_encoded_file)(const char*,unsigned*,int);
+int (__cdecl *format_resource_args)(char*,unsigned,const char*,void*);
+void (__cdecl *write_resource_args)(int*,const char*,void*);
+int __cdecl format_resource_path(char*out,const char *fmt,...) { char *ap; __crt_va_start(ap,fmt);int result=format_resource_args(out,260,fmt,ap);__crt_va_end(ap);return result; }
+void __cdecl report_resource_failure(int*channel,const char *fmt,...) { char *ap;__crt_va_start(ap,fmt);write_resource_args(channel,fmt,ap);__crt_va_end(ap); }
+}
+extern "C" {extern const char archive_name_format[]="%s";void *(__cdecl *acquire_resource_array)(unsigned,unsigned,int);Record *(__cdecl *create_templates)(unsigned);}
+// Split an ordinary Windows resource path into the filename and extensionless key.
+// Both fields are narrow strings; invalid-length input follows the CRT error boundary.
+static bool path_separator(char c) { return c=='/' || c=='\\'; }
+static bool ascii_letter(char c) {return (c>='A'&&c<='Z')||(c>='a'&&c<='z');}
+static void copy_key(char *dest,const char *first,const char *end){
+    if(end-first>=260){dest[0]=0;return;}
+    while(first!=end) *dest++=*first++;
+    *dest=0;
+}
+void archive_key_parts(const char *path,char *name,char *stem){
+    const char *start=path;
+    if(ascii_letter(start[0])&&start[1]==':')start+=2;
+    else if(path_separator(start[0])&&path_separator(start[1])) {
+        const char *host=start+2;
+        while(*host&&!path_separator(*host))++host;
+        start=host;
+    }
+    const char *last=start,*end=start;
+    while(*end){if(path_separator(*end))last=end+1;++end;}
+    copy_key(name,last,end);
+    const char *after=last;while(after<end&&*after!=':') ++after;
+    const char *dot=after;
+    if(after-last>1 && !(after-last==2 && last[0]=='.' && last[1]=='.')){
+        for(const char *c=last+1;c<after;++c)if(*c=='.')dot=c;
+    }
+    copy_key(stem,last,dot);
+}
+
+
+extern "C" {GraphicsSystem graphics;ScreenSize viewport_size;}
+#include "texture_api.h"
+extern "C" {
+MakeTexture d3dx_create_texture;
+const unsigned animation_format_size[9]={4,4,4,4,4,4,4,4,4};
+const GraphicsFormat animation_d3d_format[9]={GraphicsFormat::unknown,GraphicsFormat::argb8,GraphicsFormat::argb8,GraphicsFormat::argb8,GraphicsFormat::argb8,GraphicsFormat::argb8,GraphicsFormat::argb8,GraphicsFormat::argb8,GraphicsFormat::argb8};
+}
+
+struct TextureLevel; extern "C" {long (__stdcall *d3dx_load_surface_memory)(TextureLevel*,void const*,void const*,void const*,unsigned,void const*,unsigned,unsigned,void*);}
+
+
+extern "C" {void (__cdecl *resource_note)(int,const char*);}
+extern "C" {float magnification;float animation_speed;int (__cdecl *execute_script_commands)(Record*);}

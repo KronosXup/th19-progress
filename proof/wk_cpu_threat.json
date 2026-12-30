@@ -1,0 +1,207 @@
+{
+ "module": "wk_cpu_threat",
+ "report": "wk_cpu_threat-1",
+ "ordinary": "portable-wk_cpu_threat",
+ "source_sha256": "1e56050d4da652a5a9a41bb4d1d5e3834c7e00a0ca89c79fb909ab4cf75bee23",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 10560,
+  "length": 96,
+  "symbol": 170,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 10560,
+  "length": 96,
+  "symbol": 170,
+  "wrong_pdb": 1
+ },
+ "test": "wk_cpu_hit_suite",
+ "observed": {
+  "cases": 93324,
+  "invocations": 279972,
+  "failures": 0,
+  "roots": 31
+ },
+ "entries": {
+  "0x4f9530": {
+   "body": 726,
+   "span": 736,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "50c09be538028618ce9519241093fb37d424f128fc91830ee0f6da40ddea177b",
+   "body_sha256": "bcc3778ab3a3be5bc57986ebf66f44463073b97747c1b129dc23fcdd52c84237",
+   "symbol": "?f_4f9530@Navigator@@QAEPAUTracked@@XZ",
+   "pdb_length": 726,
+   "fields": [
+    [
+     13,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     23,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     162,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     204,
+     "rel32",
+     "0x407490",
+     "?heading_to@@YAMMM@Z",
+     0
+    ],
+    [
+     220,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     243,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     276,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     292,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     325,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     357,
+     "abs32",
+     "0x5aa4a0",
+     "__real@47c80000",
+     0
+    ],
+    [
+     399,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     407,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     418,
+     "abs32",
+     "0x5aa2e8",
+     "__real@40c00000",
+     0
+    ],
+    [
+     450,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     475,
+     "rel32",
+     "0x4d3720",
+     "?ray_contact@@YAHPAM0PBUVec@@M1M@Z",
+     0
+    ],
+    [
+     508,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     554,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     611,
+     "rel32",
+     "0x4d3580",
+     "?segment_distance@@YAMPBUVec@@MM0PAU1@@Z",
+     0
+    ],
+    [
+     627,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     664,
+     "abs32",
+     "0x5aa4a0",
+     "__real@47c80000",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x3cd0",
+     "digest": "706072175dd2e95647a5d09ea6cb508a444b99f9ceafc08d02a8d0bd9b620620",
+     "raw": false
+    },
+    {
+     "rva": "0x4020",
+     "digest": "1e79ea463441d27e620f9e9b32f2f9c5c9decf956ba2a96949d1acf0dadf81c0",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3cd0",
+     "digest": "fd095dc1b00ec0b94cd835f3c2427dcdff8c28bfc6e9773846792c13b3bd321b",
+     "raw": false
+    },
+    {
+     "rva": "0x22c0",
+     "digest": "fc79bcb109ffefdeddaf56ca955cd76ceb8f1382c8c882d7f7a6089247f2496b",
+     "raw": false
+    }
+   ],
+   "domain": "Two tracked-object lists with direct tests of beam endpoints, angular and radial thresholds. Zero modeled services in the selected path. CPU movement itself uses thread and lock models and remains unmatched."
+  }
+ }
+}

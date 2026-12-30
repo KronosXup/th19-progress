@@ -1,0 +1,208 @@
+{
+ "module": "wk_trail_views",
+ "report": "wk_trail_views-1",
+ "ordinary": "portable-wk_trail_views",
+ "source_sha256": "93fcddc660a049732d9eb952118a52857bfbe509cad01d01f2da0572e2679f20",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 22944,
+  "length": 308,
+  "symbol": 1140,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 22944,
+  "length": 308,
+  "symbol": 1140,
+  "wrong_pdb": 1
+ },
+ "test": "wk_trail_views_suite",
+ "observed": {
+  "cases": 209472,
+  "invocations": 628416,
+  "failures": 0,
+  "roots": 89
+ },
+ "entries": {
+  "0x404230": {
+   "body": 115,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f7a8441ef291d32cc78cecc08e7e2295a6922e8bc38e1cfd88025eacbd4b9beb",
+   "body_sha256": "eb7694af0b16d5d29bc1a0c92ffc8a59327ff1977ab529c0944a3c208f0de70e",
+   "symbol": "?f_404230@DrawItem@@QAEPAUVec@@PAU2@@Z",
+   "pdb_length": 115,
+   "fields": [
+    [
+     102,
+     "rel32",
+     "0x404050",
+     "?f_404050@DrawItem@@QAEPAUVec@@PAU2@@Z",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0x7330",
+     "digest": "21665e03135e63664b4c45f3e9cfc56d7e3831795933ef2fcf5145f297165e9e",
+     "raw": false
+    },
+    {
+     "rva": "0x7670",
+     "digest": "21665e03135e63664b4c45f3e9cfc56d7e3831795933ef2fcf5145f297165e9e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x7330",
+     "digest": "21665e03135e63664b4c45f3e9cfc56d7e3831795933ef2fcf5145f297165e9e",
+     "raw": false
+    },
+    {
+     "rva": "0x2f20",
+     "digest": "ec4c21af661fe7f63028c80d49743f58c691c0f32ea09a5023b690e3d2f64773",
+     "raw": false
+    }
+   ],
+   "domain": "Finite hierarchy up to five nodes, including rotations. Portable sine/cosine in 404050. No claim on its machine code."
+  },
+  "0x4daf00": {
+   "body": 162,
+   "span": 176,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "871c0bcce08642adec8ea029332f26d7fbbaee24cc4c804adfc5a44bc8a746a4",
+   "body_sha256": "2e7cc52d88c6c837abaa75f76e8fb5bef47ce9c2b907d408c0847aec112e9d8e",
+   "symbol": "?f_4daf00@@YAHPAUDrawItem@@@Z",
+   "pdb_length": 162,
+   "fields": [
+    [
+     11,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     28,
+     "rel32",
+     "0x4c9dc0",
+     "?f_4c9dc0@Anm@@QAEXPAUDrawItem@@@Z",
+     0
+    ],
+    [
+     126,
+     "rel32",
+     "0x404050",
+     "?f_404050@DrawItem@@QAEPAUVec@@PAU2@@Z",
+     0
+    ],
+    [
+     150,
+     "rel32",
+     "0x4c3f40",
+     "?f_4c3f40@@YGHHPBUVec@@PBUPoint@ColorPoint@@PBI@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x7b20",
+     "digest": "3a33a0975ed26c6cdcb840febe6ca2d119fbb3e277854d22b527b5efce43c573",
+     "raw": false
+    },
+    {
+     "rva": "0x7e60",
+     "digest": "d2030a3297386f026f2acc43315ef6e68f84fc720e98c76d7aec70fe5962f86e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x7b20",
+     "digest": "602c4b006b286a62fcff7d512b6defd5fec36d61e176e5de2b0ff0902df28ecb",
+     "raw": false
+    },
+    {
+     "rva": "0x17f0",
+     "digest": "111e81f5b4e99a16f6765fe6f2023506e8ac0aef9c98c2b6eb83e7c5ed60a86c",
+     "raw": false
+    }
+   ],
+   "domain": "Draw one colored polyline. Finite source vertices and projected positions, graphics device boundary, separately verified release and signal entries."
+  },
+  "0x4dc440": {
+   "body": 162,
+   "span": 176,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "a38136294f815ddbf808bf9dae1e87b6ad2f7397cc3c20a4cfd20dacb3836947",
+   "body_sha256": "c2ec42257d9061546e57f9422b2638aea42c01ac84ca99a31bd50154fc31c964",
+   "symbol": "?f_4dc440@@YAHPAUDrawItem@@@Z",
+   "pdb_length": 162,
+   "fields": [
+    [
+     11,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     28,
+     "rel32",
+     "0x4c9dc0",
+     "?f_4c9dc0@Anm@@QAEXPAUDrawItem@@@Z",
+     0
+    ],
+    [
+     126,
+     "rel32",
+     "0x404050",
+     "?f_404050@DrawItem@@QAEPAUVec@@PAU2@@Z",
+     0
+    ],
+    [
+     150,
+     "rel32",
+     "0x4c3f40",
+     "?f_4c3f40@@YGHHPBUVec@@PBUPoint@ColorPoint@@PBI@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x7bd0",
+     "digest": "c687ea4b1f4b0be197ed4f0cd083a917038e3e8e732fb1f4667543b70543548c",
+     "raw": false
+    },
+    {
+     "rva": "0x7f10",
+     "digest": "ffb7b865f58d6e447cc0a9cf677cf7a259f8afa1e0595a783e03fe34ed3aef03",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x7bd0",
+     "digest": "395daf628ba16f4470dfcf03a9140be0d964b5a2c32bc4d9872478d21de25e58",
+     "raw": false
+    },
+    {
+     "rva": "0x3940",
+     "digest": "556eed33cbdcefed753b12c4962b8c2ac6f251d7e163ff70f280c1e1f999bb0f",
+     "raw": false
+    }
+   ],
+   "domain": "Draw one colored polyline. Finite source vertices and projected positions, graphics device boundary, separately verified release and signal entries."
+  }
+ }
+}

@@ -1,0 +1,55 @@
+#pragma once
+struct Vec;
+struct FieldShot;
+struct FieldQueue : HookQueue<FieldShot> {
+    Hook<FieldShot> *cursor[4];
+    int depth;
+    inline Hook<FieldShot> *first() {
+        if (cursor[depth]&&++depth>=4)depth=3;
+        auto *node=head.edges.next;
+        if(node)cursor[depth]=node->edges.next;
+        else cursor[depth]=nullptr;
+        return node;
+    }
+    inline Hook<FieldShot> *next() {
+        auto *node=cursor[depth];
+        if(node)cursor[depth]=node->edges.next;
+        return node;
+    }
+};
+struct DropView {
+    u8 header[0x14];
+    FieldShot *first[6],*last[6];
+    int visited;
+    u8 before_generations[0x813768-0x48];
+    Handle generations[2001];
+    FieldQueue available;
+    FieldQueue shots;
+    int count,cleared;
+    int collected,removed;
+    __declspec(noinline) FieldShot *support_40e0d0();
+    inline FieldShot *next_shot() {
+        auto *node=shots.next();
+        return node?node->object:nullptr;
+    }
+    Bank *items;
+    __declspec(dllexport) int f_4f4c30();
+    u8 to_bonus[8];
+    int doubled;
+    int side;
+    DropSide *owner;
+    __declspec(dllexport) void support_40e070();
+    __declspec(dllexport) FieldShot *support_40e0a0();
+    __declspec(noinline) Bank *support_40e210() const;
+    __declspec(dllexport) Handle *support_40dd00(Handle *out,int slot) const;
+    __declspec(dllexport) void support_40dd20(int slot,unsigned value);
+    FieldShot *erase_sector(const Vec *,float,float,int,int,int,int);
+    __declspec(dllexport) FieldShot *erase_at(const Vec *,float,int,int,int);
+    int erase_rect(const Vec *, const Vec *, float heading, int option, int behavior);
+};
+struct ScreenFlash {
+    unsigned header[17];
+    int side;
+    void initialize();
+    void register_tasks(int kind, int frames, int first, int second, int spare, int layer);
+};

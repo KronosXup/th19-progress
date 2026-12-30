@@ -1,0 +1,474 @@
+{
+ "module": "wk_side_requests",
+ "report": "wk_side_requests-1",
+ "ordinary": "portable-wk_side_requests",
+ "source_sha256": "22d29f2d4f9cd0345e599cf3572ee9556521f7dcd048a0835c623bc9bcb7f75a",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 43392,
+  "length": 508,
+  "symbol": 1332,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 43392,
+  "length": 508,
+  "symbol": 1332,
+  "wrong_pdb": 1
+ },
+ "test": "wk_side_requests_suite",
+ "observed": {
+  "cases": 261536,
+  "invocations": 784608,
+  "failures": 0,
+  "roots": 161
+ },
+ "entries": {
+  "0x40f090": {
+   "body": 12,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "e708fc94b7ab31c67de3b259e82224118c5c4157a786efafef09effbbdd2fd62",
+   "body_sha256": "dcfe4ea7cdbbd840bb443c671878e664c0108d8161c98f933441f9b2b92aebd2",
+   "symbol": "?f_40f090@RoleMeter@@QAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 12,
+   "fields": [],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0xf120",
+     "digest": "e708fc94b7ab31c67de3b259e82224118c5c4157a786efafef09effbbdd2fd62",
+     "raw": true
+    },
+    {
+     "rva": "0xf460",
+     "digest": "e708fc94b7ab31c67de3b259e82224118c5c4157a786efafef09effbbdd2fd62",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xf120",
+     "digest": "e708fc94b7ab31c67de3b259e82224118c5c4157a786efafef09effbbdd2fd62",
+     "raw": true
+    },
+    {
+     "rva": "0x45e0",
+     "digest": "e708fc94b7ab31c67de3b259e82224118c5c4157a786efafef09effbbdd2fd62",
+     "raw": true
+    }
+   ],
+   "domain": "Slot 10 tail transfer. Checked to target entry for three EX types. Neither downstream generation nor the entire script dispatcher receives credit."
+  },
+  "0x4d09b0": {
+   "body": 380,
+   "span": 384,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f5bb4fa1b81ff8e63d92d74331225a59abf6dab9163603ef19613b1ec4053664",
+   "body_sha256": "fa47a9a2e9d413eba2223a321f5c039a77d31fe10e845c1552d81303015f081b",
+   "symbol": "?f_4d09b0@Bank@@QAEPAUHandle@@PAU2@HPAUObject@@I@Z",
+   "pdb_length": 381,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x57682d",
+     "__ehhandler$?f_4d09b0@Bank@@QAEPAUHandle@@PAU2@HPAUObject@@I@Z",
+     0
+    ],
+    [
+     22,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     41,
+     "abs32",
+     "0x62aec8",
+     "_creation_guard",
+     0
+    ],
+    [
+     48,
+     "abs32",
+     "0x62aec8",
+     "_creation_guard",
+     0
+    ],
+    [
+     53,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     70,
+     "abs32",
+     "0x62aef4",
+     "_creation_guard",
+     44
+    ],
+    [
+     94,
+     "rel32",
+     "0x4cacd0",
+     "?take@Manager@@QAEPAUObject@@XZ",
+     0
+    ],
+    [
+     124,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     148,
+     "rel32",
+     "0x403d90",
+     "?f_403d90@Bank@@QAEXPAUObject@@H@Z",
+     0
+    ],
+    [
+     231,
+     "rel32",
+     "0x405560",
+     "?f_405560@Object@@QAEPAUVec@@PAU2@@Z",
+     0
+    ],
+    [
+     278,
+     "rel32",
+     "0x4bd660",
+     "?advance@Object@@QAEHXZ",
+     0
+    ],
+    [
+     313,
+     "rel32",
+     "0x4cbf30",
+     "?f_4cbf30@Group@@QAEPAUHandle@@PAU2@PAUObject@@@Z",
+     0
+    ],
+    [
+     322,
+     "abs32",
+     "0x62aec8",
+     "_creation_guard",
+     0
+    ],
+    [
+     327,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     359,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     367,
+     "abs32",
+     "0x62aef4",
+     "_creation_guard",
+     44
+    ],
+    [
+     376,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x9d30",
+     "digest": "4bb29518f81ce1a684985d69b36ab39da7b42acb42b7ac83373277f499cb8227",
+     "raw": false
+    },
+    {
+     "rva": "0xa070",
+     "digest": "1c5cea82cc38a6d7c7b65e9c3631b0674975a232edf728fb1b1c62f9c21993f0",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x9d30",
+     "digest": "478a2d2625460aa8e1f51f4b761590b92f85e7d9b1e4c3697503135e9a2f700b",
+     "raw": false
+    },
+    {
+     "rva": "0x83f0",
+     "digest": "0a03bcda7a7d65e2229fe2f579ce7ab3ee17094c914d3d2b716d3d40b50b6ecc",
+     "raw": false
+    }
+   ],
+   "domain": "Real numeric animation, finite controlled slot queues, thread and uncontended locks modeled. Rendering and sound out of scope. Unrotated parents. Last 24 bytes for exceptions are static only."
+  },
+  "0x4e3df0": {
+   "body": 104,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "8947df7442e18050f36d197b7d17d15e70d7e9076ce81e85633b34873a3a2017",
+   "body_sha256": "ab49f9e99151c4627feaa7431c3f490adbc815d303a1c82ced252b1cc02cedc1",
+   "symbol": "?f_4e3df0@@YAHXZ",
+   "pdb_length": 104,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5d1a30",
+     "_selector",
+     0
+    ],
+    [
+     35,
+     "abs32",
+     "0x62c484",
+     "_segment_bank",
+     0
+    ],
+    [
+     41,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     78,
+     "abs32",
+     "0x62c484",
+     "_segment_bank",
+     0
+    ],
+    [
+     84,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x10ab0",
+     "digest": "21ae0aaedaaea2631f2747673f298b51d5fe0a5d9f26a70dbe4d631d9cca31b9",
+     "raw": false
+    },
+    {
+     "rva": "0x10df0",
+     "digest": "dcf2854dc1d2ee9a9ca19e932ae07c0075b026f91a829f14da3b87244ed1e047",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x10ab0",
+     "digest": "21ae0aaedaaea2631f2747673f298b51d5fe0a5d9f26a70dbe4d631d9cca31b9",
+     "raw": false
+    },
+    {
+     "rva": "0x6d60",
+     "digest": "fba85ef07b259d91059e2147acf2ef978d6d1d8a9371e2698a35a877f1b599c9",
+     "raw": false
+    }
+   ],
+   "domain": "Real numeric animation, finite controlled slot queues, thread and uncontended locks modeled. Rendering and sound out of scope."
+  },
+  "0x530f60": {
+   "body": 196,
+   "span": 208,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e4e703db0b205b641619a7c012b4dbec21cec044cf06c8724b2c75e3e4ad6d36",
+   "body_sha256": "f6f56f24657e13a85f2ebc97db88f0973dafe800ccb59cbaa35a0fac88434f91",
+   "symbol": "?f_530f60@@YAHPAUCursorTask@@@Z",
+   "pdb_length": 196,
+   "fields": [
+    [
+     36,
+     "rel32",
+     "0x405530",
+     "?f_405530@Bank@@QAEPAUHandle@@PAU2@HHHH@Z",
+     0
+    ],
+    [
+     67,
+     "abs32",
+     "0x5aa454",
+     "__real@43f00000",
+     0
+    ],
+    [
+     75,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     82,
+     "abs32",
+     "0x5d1a34",
+     "_secondary_resources",
+     0
+    ],
+    [
+     102,
+     "abs32",
+     "0x5aa434",
+     "__real@43c40000",
+     0
+    ],
+    [
+     117,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     160,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0xe2c0",
+     "digest": "76f2dbed7ee38b05a4aa37da1d64e666e0a5c179acf5358a949d699ac559f5f1",
+     "raw": false
+    },
+    {
+     "rva": "0xe600",
+     "digest": "248c5e5b8d85e362a28dadfc5bbe5abebbc20bf5a75c46bc5fc80af7d0451d38",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xe2c0",
+     "digest": "76f2dbed7ee38b05a4aa37da1d64e666e0a5c179acf5358a949d699ac559f5f1",
+     "raw": false
+    },
+    {
+     "rva": "0x5d80",
+     "digest": "faa6994a3e553dd257e0c19205ba6be9a409f7f0469f7a7eb3235a04d2be965c",
+     "raw": false
+    }
+   ],
+   "domain": "Real numeric animation, finite controlled slot queues, thread and uncontended locks modeled. Rendering and sound out of scope."
+  },
+  "0x531080": {
+   "body": 195,
+   "span": 208,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "ac91936df5597c9f7fe67786cd28ccc702af0d9c4071c36edf9cb8a60397f696",
+   "body_sha256": "c579d4f60392d2a2e50d2c29cb2364dc6e78b223d8ab360d71905035367a682e",
+   "symbol": "?f_531080@CursorTask@@QAEHXZ",
+   "pdb_length": 195,
+   "fields": [
+    [
+     35,
+     "rel32",
+     "0x405530",
+     "?f_405530@Bank@@QAEPAUHandle@@PAU2@HHHH@Z",
+     0
+    ],
+    [
+     66,
+     "abs32",
+     "0x5aa454",
+     "__real@43f00000",
+     0
+    ],
+    [
+     74,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     81,
+     "abs32",
+     "0x5d1a34",
+     "_secondary_resources",
+     0
+    ],
+    [
+     101,
+     "abs32",
+     "0x5aa434",
+     "__real@43c40000",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     159,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0xe1f0",
+     "digest": "b1d2bd728cf6e9cec0f63ac9f22151d62541d152d7c941b9ac7992d93ecda151",
+     "raw": false
+    },
+    {
+     "rva": "0xe530",
+     "digest": "387adf3852b1a6f643f1d3a346240d1a6d3ea38f55df57f43c3b7323303a9449",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xe1f0",
+     "digest": "b1d2bd728cf6e9cec0f63ac9f22151d62541d152d7c941b9ac7992d93ecda151",
+     "raw": false
+    },
+    {
+     "rva": "0x1490",
+     "digest": "91ccc222414eb86b75f169ddc4aba6abe9be0d670261b6924a9556947a1c430b",
+     "raw": false
+    }
+   ],
+   "domain": "Real numeric animation, finite controlled slot queues, thread and uncontended locks modeled. Rendering and sound out of scope."
+  }
+ }
+}

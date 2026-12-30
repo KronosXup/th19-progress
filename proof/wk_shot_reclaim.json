@@ -1,0 +1,158 @@
+{
+ "module": "wk_shot_reclaim",
+ "report": "wk_shot_reclaim-1",
+ "ordinary": "portable-wk_shot_reclaim",
+ "source_sha256": "b85731263d3434add9e38b8bb18a746d6f236599cb6d5c39344af65204d015d5",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 73728,
+  "length": 576,
+  "symbol": 2400,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 73728,
+  "length": 576,
+  "symbol": 2400,
+  "wrong_pdb": 1
+ },
+ "test": "wk_shot_reclaim_suite",
+ "observed": {
+  "cases": 240448,
+  "invocations": 721344,
+  "failures": 0,
+  "roots": 171
+ },
+ "entries": {
+  "0x54f020": {
+   "body": 288,
+   "span": 304,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2cbe68dea7040c4fdf177c53cef2b00b3ed7bbfbf80b9d6c4244a813e0d6e93d",
+   "body_sha256": "72c6b9916397b5515acce966d26455d5d699dafa843523929adae0f2347b9793",
+   "symbol": "?f_54f020@AttackSlot@@QAEXXZ",
+   "pdb_length": 289,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?f_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     57,
+     "abs32",
+     "0x5d1a90",
+     "_drop_sides",
+     48
+    ],
+    [
+     62,
+     "rel32",
+     "0x520240",
+     "?lookup@ActorPool@@QAEPAUActorRecord@@I@Z",
+     0
+    ],
+    [
+     73,
+     "rel32",
+     "0x520320",
+     "?release_live@ActorRecord@@QAEXXZ",
+     0
+    ],
+    [
+     215,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     220,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     233,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     245,
+     "rel32",
+     "0x4633ed",
+     "_release_actor_record",
+     0
+    ],
+    [
+     250,
+     "abs32",
+     "0x62ad48",
+     "_allocation_guard",
+     0
+    ],
+    [
+     255,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     267,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     275,
+     "abs32",
+     "0x62ad74",
+     "_allocation_guard",
+     44
+    ],
+    [
+     284,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 640,
+   "ordinary": [
+    {
+     "rva": "0x10da0",
+     "digest": "0050ee37f1d7c94855164d5042440105eb53b468b8fb59982c671ad9dc4390cf",
+     "raw": false
+    },
+    {
+     "rva": "0x11100",
+     "digest": "6847249e126a6b275624ca43f507a7ed847307575855a95e2c507c8c4cb28373",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x10da0",
+     "digest": "c7194ba723f2232dace298580c4109b502e25892e9a391869543c9acc2e791d3",
+     "raw": false
+    },
+    {
+     "rva": "0x7c60",
+     "digest": "af13d912d7fce79275e74cc6fcf5d29c687991d592409820f4d184706fec4776",
+     "raw": false
+    }
+   ],
+   "domain": "Release existing shot and display, unlink actor and return to free list or heap. Check both lock-error calls at the exception boundary. Single owner, OS and allocation model, no unwinding or concurrent workers."
+  }
+ }
+}

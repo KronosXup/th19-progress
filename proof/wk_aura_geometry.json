@@ -1,0 +1,436 @@
+{
+ "module": "wk_aura_geometry",
+ "report": "wk_aura_geometry-1",
+ "ordinary": "portable-wk_aura_geometry",
+ "source_sha256": "6f2ffcc9edf341bbfb3ed1a950f781c0232125d45d1897a3e59cb9f9b6bcc26c",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 12160,
+  "length": 100,
+  "symbol": 184,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 12160,
+  "length": 100,
+  "symbol": 184,
+  "wrong_pdb": 1
+ },
+ "test": "wk_aura_star_suite",
+ "observed": {
+  "cases": 66176,
+  "invocations": 198528,
+  "failures": 0,
+  "roots": 36
+ },
+ "entries": {
+  "0x41cb00": {
+   "body": 114,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "14874c05091c20883c00b61b50b63a48d44f6c6f11f426b4c1679b631109d524",
+   "body_sha256": "2c15da1531610c30cfa12cd765ba79c7489d588a8c6ba1ff7f6f7eafdd6c6258",
+   "symbol": "?f_41cb00@OrinAura@@QAEHPBUPoint@@MMM@Z",
+   "pdb_length": 114,
+   "fields": [
+    [
+     26,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x4d2c30",
+     "?f_4d2c30@@YA_NMMMMMMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x4c50",
+     "digest": "f69327b822a72c07eb54e089226466250a95cf44fe42a27ec0a0f7315a1ce55f",
+     "raw": false
+    },
+    {
+     "rva": "0x4fa0",
+     "digest": "2f55f20dec2e957072c5ec1f50dad0a7e49797a5615d793780f42f1a7f575d26",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4c50",
+     "digest": "f69327b822a72c07eb54e089226466250a95cf44fe42a27ec0a0f7315a1ce55f",
+     "raw": false
+    },
+    {
+     "rva": "0x3e90",
+     "digest": "193bad75dc6eebcce0f3602a75b1cc36de0fd659e60c1b13dfef77363e1ef716",
+     "raw": false
+    }
+   ],
+   "domain": "Finite polygon, star and segment geometry. Both outcomes, actual bounds and point alias cases."
+  },
+  "0x42e500": {
+   "body": 122,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "c07a4a54e94a0b29afdd172372ab021ae9b759967a6229b452d652905c93ad07",
+   "body_sha256": "d9bba75a4105c1a349c2a17f53ffc496e143efb999fd057bbf47911d4872acdb",
+   "symbol": "?f_42e500@PL18Aura@@QAEHPBUPoint@@MMM@Z",
+   "pdb_length": 122,
+   "fields": [
+    [
+     108,
+     "rel32",
+     "0x4d18b0",
+     "?f_4d18b0@@YA_NMMMMHMMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x5180",
+     "digest": "a5e43d0cb37adf97c330acb0008f8358157cd7fe68d4fb6e1792b9be8555bc13",
+     "raw": false
+    },
+    {
+     "rva": "0x54d0",
+     "digest": "a5e43d0cb37adf97c330acb0008f8358157cd7fe68d4fb6e1792b9be8555bc13",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x5180",
+     "digest": "a5e43d0cb37adf97c330acb0008f8358157cd7fe68d4fb6e1792b9be8555bc13",
+     "raw": false
+    },
+    {
+     "rva": "0x3a60",
+     "digest": "06bf5f846d3a3ef85365d82887aad1908c67d1cf6e11b9e54ba533e6df834f49",
+     "raw": false
+    }
+   ],
+   "domain": "Finite polygon, star and segment geometry. Both outcomes, actual bounds and point alias cases."
+  },
+  "0x4d1e00": {
+   "body": 610,
+   "span": 624,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "87278de123cc6333223d5fc6d4df584cd679514053cc9e62578e89eac11d98fa",
+   "body_sha256": "57b065367c3de27882bcd3044319462e0d5d8e5c467b7c6b40fe7aade3db4a3b",
+   "symbol": "?f_4d1e00@@YA_NMMMMHMMMMM@Z",
+   "pdb_length": 610,
+   "fields": [
+    [
+     118,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     126,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     149,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     196,
+     "rel32",
+     "0x404450",
+     "?wave_sin@@YAMM@Z",
+     0
+    ],
+    [
+     211,
+     "rel32",
+     "0x404420",
+     "?wave_cos@@YAMM@Z",
+     0
+    ],
+    [
+     271,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     332,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     381,
+     "rel32",
+     "0x404450",
+     "?wave_sin@@YAMM@Z",
+     0
+    ],
+    [
+     396,
+     "rel32",
+     "0x404420",
+     "?wave_cos@@YAMM@Z",
+     0
+    ],
+    [
+     571,
+     "rel32",
+     "0x4d3ae0",
+     "?intersects@@YA_NMMMMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x1f70",
+     "digest": "a75d5bf3124ff666fa0ab371893d7e1121e1a4651611f279bfabb0e57c67b11e",
+     "raw": false
+    },
+    {
+     "rva": "0x22c0",
+     "digest": "69569694a8a0c63fdce8b3496114eafb67df0c53835da88556a9d1f50d33a292",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1f70",
+     "digest": "a75d5bf3124ff666fa0ab371893d7e1121e1a4651611f279bfabb0e57c67b11e",
+     "raw": false
+    },
+    {
+     "rva": "0x1fa0",
+     "digest": "74b275f2634c231b86e29ed7645e3668b4042979e9e7219c7647ea67223d28a5",
+     "raw": false
+    }
+   ],
+   "domain": "Finite polygon, star and segment geometry. Both outcomes, actual bounds and point alias cases."
+  },
+  "0x4d2070": {
+   "body": 603,
+   "span": 608,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "b0b4cebf79a833bc1f8264282520bd57b2fc79dbb97a3c9a690631a9f967b8de",
+   "body_sha256": "8d48e43c0834af73d29846ac4d86ba9451416f73c03dd8f6f1708a2f9b4f752d",
+   "symbol": "?f_4d2070@@YA_NMMMMHMMM@Z",
+   "pdb_length": 603,
+   "fields": [
+    [
+     118,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     126,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     149,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     196,
+     "rel32",
+     "0x404450",
+     "?wave_sin@@YAMM@Z",
+     0
+    ],
+    [
+     211,
+     "rel32",
+     "0x404420",
+     "?wave_cos@@YAMM@Z",
+     0
+    ],
+    [
+     271,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     332,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     381,
+     "rel32",
+     "0x404450",
+     "?wave_sin@@YAMM@Z",
+     0
+    ],
+    [
+     396,
+     "rel32",
+     "0x404420",
+     "?wave_cos@@YAMM@Z",
+     0
+    ],
+    [
+     564,
+     "rel32",
+     "0x4d3ae0",
+     "?intersects@@YA_NMMMMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x2210",
+     "digest": "728406029db8b20082ee9a064c84cc565c598363b5a702c96cb5f6183198ab8a",
+     "raw": false
+    },
+    {
+     "rva": "0x2560",
+     "digest": "ed2bf1db69e9d4dd7dcb80ad1292cc6aae5ad8ead3e179ed45ad0d7383c4672f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2210",
+     "digest": "728406029db8b20082ee9a064c84cc565c598363b5a702c96cb5f6183198ab8a",
+     "raw": false
+    },
+    {
+     "rva": "0x36f0",
+     "digest": "b5f9fd5791070ed8646b9f3f1847ffd8b6e94c0bc560e2efadd2a27ef7d7c2ea",
+     "raw": false
+    }
+   ],
+   "domain": "All 2,048 star tests rerun in a fresh instance. The prior empty block trace remains separate."
+  },
+  "0x4d5db0": {
+   "body": 92,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "4a81330d65cdda44c249d98a9e17e44fce2d7794a9abf88552f949c76a7ef5d9",
+   "body_sha256": "15a98e4e877b95b97db6b884c785bc8d90f7c78a35b93ab64d0126e66dbd4066",
+   "symbol": "?f_4d5db0@@YAXPAUPoint@@PBU1@M@Z",
+   "pdb_length": 92,
+   "fields": [
+    [
+     21,
+     "rel32",
+     "0x404450",
+     "?wave_sin@@YAMM@Z",
+     0
+    ],
+    [
+     36,
+     "rel32",
+     "0x404420",
+     "?wave_cos@@YAMM@Z",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x2d80",
+     "digest": "09d517d5dc78c6cff2d8f5a48025b2888b7560d5e1d4d47387882300ec32a2a5",
+     "raw": false
+    },
+    {
+     "rva": "0x30d0",
+     "digest": "09d517d5dc78c6cff2d8f5a48025b2888b7560d5e1d4d47387882300ec32a2a5",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2d80",
+     "digest": "09d517d5dc78c6cff2d8f5a48025b2888b7560d5e1d4d47387882300ec32a2a5",
+     "raw": false
+    },
+    {
+     "rva": "0x10f0",
+     "digest": "971bf4edd89bc54c6eb42a8767dce29ad863c1a69e4eeaf2bb1a34f0748398dd",
+     "raw": false
+    }
+   ],
+   "domain": "Finite polygon, star and segment geometry. Both outcomes, actual bounds and point alias cases."
+  },
+  "0x4e7870": {
+   "body": 107,
+   "span": 112,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "249179cf42b83d87aa3b1d1728718716a5d6eca7f2e0a0508a82b5c7dc659cdd",
+   "body_sha256": "54b09b181cd991d3f5567df908183f4fbc45b7c6003ba19f0c83fefaa009f2d1",
+   "symbol": "?f_4e7870@AuraController@@QAEHPBUPoint@@MMM@Z",
+   "pdb_length": 107,
+   "fields": [],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x4d00",
+     "digest": "249179cf42b83d87aa3b1d1728718716a5d6eca7f2e0a0508a82b5c7dc659cdd",
+     "raw": true
+    },
+    {
+     "rva": "0x5050",
+     "digest": "249179cf42b83d87aa3b1d1728718716a5d6eca7f2e0a0508a82b5c7dc659cdd",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x4d00",
+     "digest": "249179cf42b83d87aa3b1d1728718716a5d6eca7f2e0a0508a82b5c7dc659cdd",
+     "raw": true
+    },
+    {
+     "rva": "0x2d40",
+     "digest": "249179cf42b83d87aa3b1d1728718716a5d6eca7f2e0a0508a82b5c7dc659cdd",
+     "raw": true
+    }
+   ],
+   "domain": "Two concrete slot-8 targets in each image and two original slot-9 dependencies bound at call time. Active timers imply live roles. Only the specified movement and beam fragments were tested."
+  }
+ }
+}

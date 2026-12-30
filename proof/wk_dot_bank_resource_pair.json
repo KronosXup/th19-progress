@@ -1,0 +1,353 @@
+{
+ "module": "wk_dot_bank_resource_pair",
+ "report": "wk_dot_bank_resource_pair-1",
+ "ordinary": "portable-wk_dot_bank_resource_pair",
+ "source_sha256": "5467a13edd9b0463023c204bac25a55766c14e404e4d5148b697f4337c2732f5",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 14304,
+  "length": 140,
+  "symbol": 92,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 14304,
+  "length": 140,
+  "symbol": 92,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_bank_resource_pair_suite",
+ "observed": {
+  "cases": 69514,
+  "invocations": 208542,
+  "failures": 0,
+  "roots": 37
+ },
+ "entries": {
+  "0x4ce490": {
+   "body": 729,
+   "span": 736,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "8cde5a986c43a071fba9b5847fa04f54e4b6a932563c3128278e999a9728eae4",
+   "body_sha256": "8c9f5b9e9bd5a43cfcb6d48c93aff497036867a4bfd06c16ed518648f288b134",
+   "symbol": "?f_4ce490@Manager@@QAEPAUScripts@@PAU2@@Z",
+   "pdb_length": 729,
+   "fields": [
+    [
+     77,
+     "rel32",
+     "0x4cdd60",
+     "?load_chunk@Manager@@QAEHPAUScripts@@HHHPAUResourceChunk@@@Z",
+     0
+    ],
+    [
+     218,
+     "rel32",
+     "0x404cf0",
+     "?f_404cf0@Record@@QAEXXZ",
+     0
+    ],
+    [
+     251,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ],
+    [
+     264,
+     "rel32",
+     "0x404cf0",
+     "?f_404cf0@Record@@QAEXXZ",
+     0
+    ],
+    [
+     677,
+     "rel32",
+     "0x4bd660",
+     "?advance@Record@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 486,
+   "ordinary": [
+    {
+     "rva": "0x4870",
+     "digest": "31cdabbb29f4160d99150e0526bd5de485f25eb968c8ae114e0001b710e0b28f",
+     "raw": false
+    },
+    {
+     "rva": "0x4bc0",
+     "digest": "b1bdc02f1d7f61f689a98de02aa44e58b19604fac4786789d8029c4b514e86a9",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4870",
+     "digest": "b1bdc02f1d7f61f689a98de02aa44e58b19604fac4786789d8029c4b514e86a9",
+     "raw": false
+    },
+    {
+     "rva": "0x1080",
+     "digest": "85ba4b48ecf16edc0d734c9ba374127fa81de29b99d2f5662862836289092e91",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native resource pump and typed packed ANM decoder, four texture modes and full bounded state; file, graphics, clear and VM entry modeled explicitly; no complete decoder match claimed."
+  },
+  "0x4ce770": {
+   "body": 256,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "13f031116a81e1bcffd1b0c4e4c629bf1c1a5fbb4098214254847ab19d7ee761",
+   "body_sha256": "13f031116a81e1bcffd1b0c4e4c629bf1c1a5fbb4098214254847ab19d7ee761",
+   "symbol": "?f_4ce770@Manager@@QAEHPAUScripts@@HPAUResourceChunk@@@Z",
+   "pdb_length": 256,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     35,
+     "abs32",
+     "0x5966d4",
+     "_null_resource",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x62b06c",
+     "_resource_log",
+     0
+    ],
+    [
+     45,
+     "rel32",
+     "0x4d6ce0",
+     "_report_resource_failure",
+     0
+    ],
+    [
+     63,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ],
+    [
+     79,
+     "abs32",
+     "0x596710",
+     "_version_mismatch",
+     0
+    ],
+    [
+     114,
+     "abs32",
+     "0x596730",
+     "_resource_name_format",
+     0
+    ],
+    [
+     120,
+     "rel32",
+     "0x403ae0",
+     "_format_resource_path",
+     0
+    ],
+    [
+     139,
+     "rel32",
+     "0x4d6760",
+     "?read@Store@@SAPAEPBDPAIH@Z",
+     0
+    ],
+    [
+     158,
+     "abs32",
+     "0x596738",
+     "_texture_missing",
+     0
+    ],
+    [
+     163,
+     "abs32",
+     "0x62b06c",
+     "_resource_log",
+     0
+    ],
+    [
+     168,
+     "rel32",
+     "0x4d6ce0",
+     "_report_resource_failure",
+     0
+    ],
+    [
+     187,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ],
+    [
+     246,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ]
+   ],
+   "cases": 420,
+   "ordinary": [
+    {
+     "rva": "0x3380",
+     "digest": "884c19850640002711899e65eb3fcdde6736efae712ceabb885fe69020e75fa1",
+     "raw": false
+    },
+    {
+     "rva": "0x36d0",
+     "digest": "0b319f1ae72fd1ea125b7b6517b3f41d78bd74e4545b5609674bb92a1d892673",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3380",
+     "digest": "c06c5b4dd11b06d3d8e4bde6e127c61dc3892e1e82e9b83851e8845c4d245a47",
+     "raw": false
+    },
+    {
+     "rva": "0x20a0",
+     "digest": "710774caf78a51b0602a28e08453e90bc0a78a98040aad96861da876043cb9b2",
+     "raw": false
+    }
+   ],
+   "domain": "Actual external texture pre-read, seven paths including failure and embedded skip, bounded format/read/log interfaces; archive caller separately verified."
+  },
+  "0x4cfcd0": {
+   "body": 50,
+   "span": 64,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "55c200624ca8c8f012f7066627d9bddc4f2b41bd9055f82a3b2cf5ce6d4d4a41",
+   "body_sha256": "7d090e7ec1028a16660fdefc8315da3bff5441509b764980475371f79fc10485",
+   "symbol": "?f_4cfcd0@@YAXQAIABUPixel8332@@AAI@Z",
+   "pdb_length": 50,
+   "fields": [],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x38c0",
+     "digest": "55c200624ca8c8f012f7066627d9bddc4f2b41bd9055f82a3b2cf5ce6d4d4a41",
+     "raw": true
+    },
+    {
+     "rva": "0x3c10",
+     "digest": "55c200624ca8c8f012f7066627d9bddc4f2b41bd9055f82a3b2cf5ce6d4d4a41",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x38c0",
+     "digest": "55c200624ca8c8f012f7066627d9bddc4f2b41bd9055f82a3b2cf5ce6d4d4a41",
+     "raw": true
+    },
+    {
+     "rva": "0x1040",
+     "digest": "55c200624ca8c8f012f7066627d9bddc4f2b41bd9055f82a3b2cf5ce6d4d4a41",
+     "raw": true
+    }
+   ],
+   "domain": "A8R3G3B2 integer accumulator: channel sums, count and null/zero alpha, no external service."
+  },
+  "0x4cfd10": {
+   "body": 58,
+   "span": 64,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "88fbb470137c4534389511f466d8a2b270850eab4e19030d91afbc75d377b02f",
+   "body_sha256": "92280c848416a4e19ffc14a03990184df832941563cc67746a932a2ccfcee98f",
+   "symbol": "?f_4cfd10@@YAXQAIABUPixel4444@@AAI@Z",
+   "pdb_length": 58,
+   "fields": [],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x3880",
+     "digest": "88fbb470137c4534389511f466d8a2b270850eab4e19030d91afbc75d377b02f",
+     "raw": true
+    },
+    {
+     "rva": "0x3bd0",
+     "digest": "88fbb470137c4534389511f466d8a2b270850eab4e19030d91afbc75d377b02f",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x3880",
+     "digest": "88fbb470137c4534389511f466d8a2b270850eab4e19030d91afbc75d377b02f",
+     "raw": true
+    },
+    {
+     "rva": "0x2060",
+     "digest": "88fbb470137c4534389511f466d8a2b270850eab4e19030d91afbc75d377b02f",
+     "raw": true
+    }
+   ],
+   "domain": "A4R4G4B4 integer accumulator: actual state, count and null/zero alpha, no external service."
+  },
+  "0x4cfd50": {
+   "body": 49,
+   "span": 64,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "6f28a83b69f0017487279c8a61b52e0bb5ca13de3808f55f30a46e0a44511df8",
+   "body_sha256": "685b0fdde4580bb5a25d5ec4b7e3ccaefe39e724da02db215952ab049549ef98",
+   "symbol": "?f_4cfd50@@YAXQAIABUPixel1555@@AAI@Z",
+   "pdb_length": 49,
+   "fields": [],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x3840",
+     "digest": "6f28a83b69f0017487279c8a61b52e0bb5ca13de3808f55f30a46e0a44511df8",
+     "raw": true
+    },
+    {
+     "rva": "0x3b90",
+     "digest": "6f28a83b69f0017487279c8a61b52e0bb5ca13de3808f55f30a46e0a44511df8",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x3840",
+     "digest": "6f28a83b69f0017487279c8a61b52e0bb5ca13de3808f55f30a46e0a44511df8",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "6f28a83b69f0017487279c8a61b52e0bb5ca13de3808f55f30a46e0a44511df8",
+     "raw": true
+    }
+   ],
+   "domain": "A1R5G5B5 integer accumulator: actual state, count and null/zero alpha, no external service."
+  }
+ }
+}

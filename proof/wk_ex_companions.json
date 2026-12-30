@@ -1,0 +1,554 @@
+{
+ "module": "wk_ex_companions",
+ "report": "wk_ex_companions-1",
+ "ordinary": "portable-wk_ex_companions",
+ "source_sha256": "59a6c642c266dd830ee343234b769934587a9d4e1b2e638b1a7e9ed319e8bf78",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 55328,
+  "length": 420,
+  "symbol": 1776,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 55328,
+  "length": 420,
+  "symbol": 1776,
+  "wrong_pdb": 1
+ },
+ "test": "wk_ex_companions_suite",
+ "observed": {
+  "cases": 186816,
+  "invocations": 560448,
+  "failures": 0,
+  "roots": 135
+ },
+ "entries": {
+  "0x41d1b0": {
+   "body": 891,
+   "span": 896,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "9ecaefe316ef35f5dfa2e76b362c7c768f8c1e6fe1d08364c8a9b118a520a281",
+   "body_sha256": "3a689a3f152c06a513507336d972a4870ec19de0bd9286b190613cad2060eea4",
+   "symbol": "?f_41d1b0@OrinWave@@QAEHXZ",
+   "pdb_length": 891,
+   "fields": [
+    [
+     25,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     43,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     71,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     81,
+     "abs32",
+     "0x59e720",
+     "_prices_orin",
+     0
+    ],
+    [
+     128,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     135,
+     "abs32",
+     "0x59e720",
+     "_prices_orin",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     278,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     283,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     303,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     308,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     332,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     344,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     352,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     364,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     372,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     380,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     392,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     402,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     433,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     438,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     462,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     480,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     492,
+     "abs32",
+     "0x5aa3c8",
+     "__real@43200000",
+     0
+    ],
+    [
+     581,
+     "rel32",
+     "0x54f990",
+     "?f_54f990@AttackPool@@QAEHHHH@Z",
+     0
+    ],
+    [
+     593,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     668,
+     "rel32",
+     "0x50d640",
+     "?f_50d640@EXOwner@@QAEHXZ",
+     0
+    ],
+    [
+     712,
+     "rel32",
+     "0x54f990",
+     "?f_54f990@AttackPool@@QAEHHHH@Z",
+     0
+    ],
+    [
+     724,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     879,
+     "rel32",
+     "0x50d640",
+     "?f_50d640@EXOwner@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x12700",
+     "digest": "ea0b9243f10245a7848e522736e9a9922597cee85c9f15370347dc714306a066",
+     "raw": false
+    },
+    {
+     "rva": "0x12a40",
+     "digest": "550cc1807d584df7d2c0e9b2d3fe0e40b169a0cfd2ea79c3519a2583237f998f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x12700",
+     "digest": "ea0b9243f10245a7848e522736e9a9922597cee85c9f15370347dc714306a066",
+     "raw": false
+    },
+    {
+     "rva": "0xa9d0",
+     "digest": "1d271779277adfcb37a64bf221ae1e3cbe7d33067e3e9d3f7ad51295821996ef",
+     "raw": false
+    }
+   ],
+   "domain": "Real EX update via slot 11, four price levels and controlled replay. Request slot 10, child updates, 54E960 and OS lock/heap models remain bounded."
+  },
+  "0x42a3b0": {
+   "body": 1024,
+   "span": 1024,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "96613d5dbc25aa25d0f307ca7c187e5c6c2ba2371b0f64376117064b8cc6e54d",
+   "body_sha256": "96613d5dbc25aa25d0f307ca7c187e5c6c2ba2371b0f64376117064b8cc6e54d",
+   "symbol": "?f_42a3b0@EXWave@@QAEHXZ",
+   "pdb_length": 1024,
+   "fields": [
+    [
+     43,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     53,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     76,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     86,
+     "abs32",
+     "0x59f9e0",
+     "_prices_pl15",
+     0
+    ],
+    [
+     106,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     138,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     145,
+     "abs32",
+     "0x59f9e0",
+     "_prices_pl15",
+     0
+    ],
+    [
+     269,
+     "abs32",
+     "0x5d1aa0",
+     "_drop_sides",
+     64
+    ],
+    [
+     276,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     283,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     288,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     308,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     313,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     337,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     349,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     357,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     369,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     377,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     387,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     443,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     448,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     472,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     484,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     503,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     515,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     553,
+     "abs32",
+     "0x5aa530",
+     "__real@c3160000",
+     0
+    ],
+    [
+     574,
+     "abs32",
+     "0x5aa3b8",
+     "__real@43160000",
+     0
+    ],
+    [
+     637,
+     "abs32",
+     "0x5aa440",
+     "__real@43e00000",
+     0
+    ],
+    [
+     752,
+     "rel32",
+     "0x54f990",
+     "?f_54f990@AttackPool@@QAEHHHH@Z",
+     0
+    ],
+    [
+     764,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     853,
+     "rel32",
+     "0x50d640",
+     "?f_50d640@EXOwner@@QAEHXZ",
+     0
+    ],
+    [
+     897,
+     "rel32",
+     "0x54f990",
+     "?f_54f990@AttackPool@@QAEHHHH@Z",
+     0
+    ],
+    [
+     918,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     1012,
+     "rel32",
+     "0x50d640",
+     "?f_50d640@EXOwner@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x12ad0",
+     "digest": "2ac7634e1f45b0980e4c82a146064ce8534c1e33e4d065b8b0e114397744768b",
+     "raw": false
+    },
+    {
+     "rva": "0x12e10",
+     "digest": "20e4ebb67a8f805455d1b993f8d8312bc667ba4e5f0f240694e97cf8c6af2283",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x12ad0",
+     "digest": "2ac7634e1f45b0980e4c82a146064ce8534c1e33e4d065b8b0e114397744768b",
+     "raw": false
+    },
+    {
+     "rva": "0x9a50",
+     "digest": "8c82832470d242918ccebb83eb7f8b924176040dc8268ee92c70f2909acb0509",
+     "raw": false
+    }
+   ],
+   "domain": "Real EX update via slot 11, four price levels and controlled replay. Request slot 10, child updates, 54E960 and OS lock/heap models remain bounded."
+  }
+ }
+}

@@ -1,0 +1,292 @@
+{
+ "module": "wk_dot_field_lifecycle",
+ "report": "wk_dot_field_lifecycle-1",
+ "ordinary": "portable-wk_dot_field_lifecycle",
+ "source_sha256": "ba62333a72f90d6af1d37a392b32668995e48c3a312e02858e8e2671853726df",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 1888,
+  "length": 12,
+  "symbol": 42,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 1888,
+  "length": 12,
+  "symbol": 42,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_field_lifecycle_suite",
+ "observed": {
+  "cases": 432,
+  "invocations": 1296,
+  "failures": 0,
+  "roots": 3
+ },
+ "entries": {
+  "0x4f4950": {
+   "body": 52,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "a870fcafa7173ca01d00edcd47130c0d2b57ff6d84e17d5a2a50304179fdb8c3",
+   "body_sha256": "b147f933019bbc390e23193ad4b094a5f8c559163210a574cb9220e1b9a580cb",
+   "symbol": "?f_4f4950@@YAHPAUDropView@@@Z",
+   "pdb_length": 52,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     48,
+     "rel32",
+     "0x4f4c30",
+     "?f_4f4c30@DropView@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 144,
+   "ordinary": [
+    {
+     "rva": "0x1bb90",
+     "digest": "d70ee818777fab2024c5473ca8f3679c1200166ea427368d3e97dfe747486b56",
+     "raw": false
+    },
+    {
+     "rva": "0x1bef0",
+     "digest": "0c41329e923b18980a7a315883ba3b22c07baca2b8464acc2e3aea7013aad030",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1bb90",
+     "digest": "d70ee818777fab2024c5473ca8f3679c1200166ea427368d3e97dfe747486b56",
+     "raw": false
+    },
+    {
+     "rva": "0x10c0",
+     "digest": "a16defdcab35c9ea634bd9530c3b1dc5a25632fd697104a7962b8a925947230a",
+     "raw": false
+    }
+   ],
+   "domain": "Frame pause bits and count, real traversal. Direct neutral bounds plus independent prediction, correction, omitted-counter adverse test."
+  },
+  "0x4f4c30": {
+   "body": 676,
+   "span": 688,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "44a6978073542187b3b38e9889d402c382fe8dc06a4adcccbe70369218a7c44a",
+   "body_sha256": "261e7f02aa2b529aa0ef3fe2ba1ca87686d93a36cca487c9e2c80623c2d380c0",
+   "symbol": "?f_4f4c30@DropView@@QAEHXZ",
+   "pdb_length": 676,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     28,
+     "rel32",
+     "0x40e0d0",
+     "?support_40e0d0@DropView@@QAEPAUFieldShot@@XZ",
+     0
+    ],
+    [
+     134,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     208,
+     "rel32",
+     "0x4f5680",
+     "?step_motion@FieldShot@@QAEHXZ",
+     0
+    ],
+    [
+     232,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     238,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     305,
+     "rel32",
+     "0x4f5130",
+     "?test_contact@FieldShot@@QAEHH@Z",
+     0
+    ],
+    [
+     328,
+     "rel32",
+     "0x4f5130",
+     "?test_contact@FieldShot@@QAEHH@Z",
+     0
+    ],
+    [
+     391,
+     "rel32",
+     "0x4f5130",
+     "?test_contact@FieldShot@@QAEHH@Z",
+     0
+    ],
+    [
+     450,
+     "abs32",
+     "0x596da0",
+     "_speed_slots",
+     0
+    ],
+    [
+     477,
+     "abs32",
+     "0x5aa22c",
+     "__real@3f7d70a4",
+     0
+    ],
+    [
+     487,
+     "abs32",
+     "0x5aa234",
+     "__real@3f8147ae",
+     0
+    ],
+    [
+     509,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     576,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ]
+   ],
+   "cases": 144,
+   "ordinary": [
+    {
+     "rva": "0x1b8e0",
+     "digest": "256caea8ab451cae0dd6cf23e0089f8a1898616b795765c84618f083ae2c5ac2",
+     "raw": false
+    },
+    {
+     "rva": "0x1bc40",
+     "digest": "ac49a8782e7c4707c4c1b1bc85ea7b9489083b1541b3f00b7ca18034d8236129",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1b8e0",
+     "digest": "256caea8ab451cae0dd6cf23e0089f8a1898616b795765c84618f083ae2c5ac2",
+     "raw": false
+    },
+    {
+     "rva": "0x1100",
+     "digest": "bc8bde69597f2251e0dce6f3a3a49409024d0b53f59dbb508e172e68a87d63ed",
+     "raw": false
+    }
+   ],
+   "domain": "Six layers, nested traversal, pre-stepped/paused states and observed clock rates; separate live projectile motion, role contact and impact behaviors. No whole-match equivalence."
+  },
+  "0x4f55c0": {
+   "body": 180,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f736eda6282eb45bb84ce2f81071c786fdc4c4768999138a6f1292169be131a4",
+   "body_sha256": "b093ce1031abf4eb1fec5fe2aada2fe686be331acd6aae70241f18f6114bf411",
+   "symbol": "?f_4f55c0@FieldShot@@QAEHXZ",
+   "pdb_length": 180,
+   "fields": [
+    [
+     25,
+     "rel32",
+     "0x4f5680",
+     "?step_motion@FieldShot@@QAEHXZ",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     69,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     139,
+     "rel32",
+     "0x4f5130",
+     "?test_contact@FieldShot@@QAEHH@Z",
+     0
+    ],
+    [
+     161,
+     "rel32",
+     "0x4f5130",
+     "?test_contact@FieldShot@@QAEHH@Z",
+     0
+    ]
+   ],
+   "cases": 144,
+   "ordinary": [
+    {
+     "rva": "0x1b790",
+     "digest": "3ea19822554a829723ac1e1bfd685884ccf5e0ca8c7ea63d56d750e110a5886f",
+     "raw": false
+    },
+    {
+     "rva": "0x1baf0",
+     "digest": "da8b3592ae361ca9c998d4dab99351a64620c4b7360a44374575890230f958e2",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1b790",
+     "digest": "3ea19822554a829723ac1e1bfd685884ccf5e0ca8c7ea63d56d750e110a5886f",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "53d05d8e12a16ada9d05927d19c680df24c9cc2bb772996e115aec1b10831ccb",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native motion/size/role geometry and contact, bounded actor and animation allocation; real field update with modeled services, unsupported arbitrary commands excluded."
+  }
+ }
+}

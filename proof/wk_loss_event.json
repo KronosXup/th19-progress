@@ -1,0 +1,127 @@
+{
+ "module": "wk_loss_event",
+ "report": "wk_loss_event-1",
+ "ordinary": "portable-wk_loss_event",
+ "source_sha256": "1113ac85799668fc43f91a06505bebb594109caddf797faa4dfe2976a5990d04",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 41536,
+  "length": 488,
+  "symbol": 1260,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 41536,
+  "length": 488,
+  "symbol": 1260,
+  "wrong_pdb": 1
+ },
+ "test": "wk_loss_event_suite",
+ "observed": {
+  "cases": 257696,
+  "invocations": 773088,
+  "failures": 0,
+  "roots": 157
+ },
+ "entries": {
+  "0x40a6e0": {
+   "body": 21,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "70cd8fd686ad081572a58100909ede42b35b1b219c1d516e962af2bf0ffe62ba",
+   "body_sha256": "600b5709cda82690b1501dce801aae060b7fd8d1adbab40e6448ff98b5b745d0",
+   "symbol": "?f_40a6e0@Manager@@QAEXH@Z",
+   "pdb_length": 21,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0xee10",
+     "digest": "06e83ddfdf1bb65e3f0ffaf249704c701c8dbe8734013de5da8fde43e0faac78",
+     "raw": false
+    },
+    {
+     "rva": "0xf150",
+     "digest": "a26ba8e64c6b5bbf45987ebe4b3b0329686b5ae3147b0e166256e2beff7deedf",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xee10",
+     "digest": "691e6c58aca8bcfe3d41b59a0ab0966d6ccc2523bf2aad03ecdeff1f86bea1e6",
+     "raw": false
+    },
+    {
+     "rva": "0x95a0",
+     "digest": "fe5242238e7326354595b2787473d42075b58cd05178fe59831f1fb575316868",
+     "raw": false
+    }
+   ],
+   "domain": "Animation side selection with independent receiver and global pointer. No frame rendering or device output."
+  },
+  "0x537750": {
+   "body": 203,
+   "span": 208,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "7f38d3121e2591221f530aea8859da4c792738f3c8fcafea385991a51e6b0db0",
+   "body_sha256": "bd88a13a30c71f41472dc8507dfbfc4b8807aa2d0f9ea7683c6347e7899d54ce",
+   "symbol": "?f_537750@Profile@@QAEHH@Z",
+   "pdb_length": 203,
+   "fields": [
+    [
+     164,
+     "abs32",
+     "0x5d1a50",
+     "_scene",
+     0
+    ],
+    [
+     185,
+     "rel32",
+     "0x5141c0",
+     "?f_5141c0@TriggerRow@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xf8e0",
+     "digest": "6bbedc356b5ccb1f8f322c19bc589839e0e84cf94a1dbc351ad36802c259fea2",
+     "raw": false
+    },
+    {
+     "rva": "0xfc20",
+     "digest": "7c1bbd09697544523e207a651034198b6da174907227a7e39812e6206695cf60",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xf8e0",
+     "digest": "a4bdd35ae860c83e68007b1fd8aec3c86acd402711d466336828e69a87ef18c6",
+     "raw": false
+    },
+    {
+     "rva": "0x62c0",
+     "digest": "4e1231d65b5ff106885f000fd8def538ddd2f521cc99483435d616116e1ca1e6",
+     "raw": false
+    }
+   ],
+   "domain": "Life debit, bounded lives and scene-dependent display update. Numeric scripts only. Command 1036 traced to the debit return. Its intervening player code is not verified."
+  }
+ }
+}

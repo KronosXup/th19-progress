@@ -1,0 +1,144 @@
+{
+ "module": "wk_shot_spread",
+ "report": "wk_shot_spread-1",
+ "ordinary": "portable-wk_shot_spread",
+ "source_sha256": "7b55da1fc4d9c85df3e9a221b840801c9e0f1420745c67881a0cb9d6d11e9bbb",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 74048,
+  "length": 580,
+  "symbol": 2422,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 74048,
+  "length": 580,
+  "symbol": 2422,
+  "wrong_pdb": 1
+ },
+ "test": "wk_shot_reclaim_suite",
+ "observed": {
+  "cases": 240448,
+  "invocations": 721344,
+  "failures": 0,
+  "roots": 171
+ },
+ "entries": {
+  "0x54b9a0": {
+   "body": 150,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "11f2ba2b6ec9159fff174c58320348ef372ddc332e6075db3d29b38fec301e99",
+   "body_sha256": "008ef23a108f345f73b65dfddfb013cd1a2b2b4d8b488eafea2f8b27d44ed5a6",
+   "symbol": "?f_54b9a0@AttackSlot@@QAEHH@Z",
+   "pdb_length": 150,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     9,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     15,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     35,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     64,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     76,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     84,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     96,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     104,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     122,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0xb830",
+     "digest": "c1efd9ab353e0e339ac0e2bf4eaa698b4a96e21107987532cf12c9ce2ce9a72b",
+     "raw": false
+    },
+    {
+     "rva": "0xbb80",
+     "digest": "16b62b08b527d4ee674cec37bd59a20cee775250572ab85d35a3c054ff7f49e0",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xb830",
+     "digest": "ea428b8805d6d54d510bd0e67a896b6e56d78968ebcb6244640bd8c29e33de1a",
+     "raw": false
+    },
+    {
+     "rva": "0x8270",
+     "digest": "820edd98d9e907711bce47332a3ed9238fde4492f5760c621db7e5f326306e50",
+     "raw": false
+    }
+   ],
+   "domain": "Random horizontal offset and display stretch on the live shot. Normal, stale, vacant and four fallback lists. Existing OS lock and thread boundaries. 18 event issuers, scheduler and launch exercised separately."
+  }
+ }
+}

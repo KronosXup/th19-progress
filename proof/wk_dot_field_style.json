@@ -1,0 +1,193 @@
+{
+ "module": "wk_dot_field_style",
+ "report": "wk_dot_field_style-1",
+ "ordinary": "portable-wk_dot_field_style",
+ "source_sha256": "78fa188cbfcfc9320fe7394a6cfa3a8221ca27669314877b67f440e5c573ce74",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 3296,
+  "length": 20,
+  "symbol": 94,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 3296,
+  "length": 20,
+  "symbol": 94,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_field_style_suite",
+ "observed": {
+  "cases": 1488,
+  "invocations": 4464,
+  "failures": 0,
+  "roots": 5
+ },
+ "entries": {
+  "0x4f11a0": {
+   "body": 384,
+   "span": 416,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "7f46d7bce88eab4545516733e5dbd071707392204e36eaf4f1984630eee91fdc",
+   "body_sha256": "148076c0320976c51e7e29e9d4d2b1b5067e0ae29f40b85ce5f161e21e4d825c",
+   "symbol": "?f_4f11a0@FieldShot@@QAEXHH@Z",
+   "pdb_length": 412,
+   "fields": [
+    [
+     41,
+     "abs32",
+     "0x5c6794",
+     "_trajectory_set",
+     324
+    ],
+    [
+     63,
+     "abs32",
+     "0x5c6798",
+     "_trajectory_set",
+     328
+    ],
+    [
+     74,
+     "rel32",
+     "0x404cf0",
+     "?support_404cf0@Object@@QAEXXZ",
+     0
+    ],
+    [
+     102,
+     "abs32",
+     "0x5c6650",
+     "_trajectory_set",
+     0
+    ],
+    [
+     116,
+     "rel32",
+     "0x4c19c0",
+     "?support_4c19c0@Bank@@QAEXPAUObject@@H@Z",
+     0
+    ],
+    [
+     133,
+     "abs32",
+     "0x5c67a4",
+     "_trajectory_set",
+     340
+    ],
+    [
+     183,
+     "rel32",
+     "0x4cb960",
+     "?support_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     198,
+     "abs32",
+     "0x5c679c",
+     "_trajectory_set",
+     332
+    ],
+    [
+     214,
+     "abs32",
+     "0x4f1320",
+     "?f_4f11a0@FieldShot@@QAEXHH@Z",
+     384
+    ],
+    [
+     255,
+     "abs32",
+     "0x598c20",
+     "_field_spaced_impacts",
+     0
+    ],
+    [
+     364,
+     "abs32",
+     "0x5c6660",
+     "_trajectory_set",
+     16
+    ],
+    [
+     384,
+     "abs32",
+     "0x4f127a",
+     "?f_4f11a0@FieldShot@@QAEXHH@Z",
+     218
+    ],
+    [
+     388,
+     "abs32",
+     "0x4f1294",
+     "?f_4f11a0@FieldShot@@QAEXHH@Z",
+     244
+    ],
+    [
+     392,
+     "abs32",
+     "0x4f12ae",
+     "?f_4f11a0@FieldShot@@QAEXHH@Z",
+     270
+    ],
+    [
+     396,
+     "abs32",
+     "0x4f12c2",
+     "?f_4f11a0@FieldShot@@QAEXHH@Z",
+     290
+    ],
+    [
+     400,
+     "abs32",
+     "0x4f12d2",
+     "?f_4f11a0@FieldShot@@QAEXHH@Z",
+     306
+    ],
+    [
+     404,
+     "abs32",
+     "0x4f12e2",
+     "?f_4f11a0@FieldShot@@QAEXHH@Z",
+     322
+    ],
+    [
+     408,
+     "abs32",
+     "0x4f12f2",
+     "?f_4f11a0@FieldShot@@QAEXHH@Z",
+     338
+    ]
+   ],
+   "cases": 672,
+   "ordinary": [
+    {
+     "rva": "0x1a8c0",
+     "digest": "bca4767309a5d4ff3916d859586115f7fc6de7f89ae1921b4038bd9303f0caec",
+     "raw": false
+    },
+    {
+     "rva": "0x1ac10",
+     "digest": "5a35f895f7027c5aac8f29c5ed30a1fd4ce01e7fd22fd36a23b9195625fd77e6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1a8c0",
+     "digest": "bca4767309a5d4ff3916d859586115f7fc6de7f89ae1921b4038bd9303f0caec",
+     "raw": false
+    },
+    {
+     "rva": "0x1100",
+     "digest": "029d2f9104934ccb3cc1374ae5b1e4f7ad568388eea6f5cb0a7e8d2f708fb8c8",
+     "raw": false
+    }
+   ],
+   "domain": "Actual change of projectile appearance by type/color, with real shot preparation and bank/VM; modeled allocation boundaries. Whole body and seven tail dispatch entries verified. All 48 valid types and palettes exercised; report dynamic branch subset separately. Unmatched pulse parent excluded from score."
+  }
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "module": "wk_live_launch",
+ "report": "wk_live_launch-1",
+ "ordinary": "portable-wk_live_launch",
+ "source_sha256": "92ab9d5e12dbde3153f61a2c02685695751d055811348d63a2a67c50ba806435",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 73120,
+  "length": 572,
+  "symbol": 2374,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 73120,
+  "length": 572,
+  "symbol": 2374,
+  "wrong_pdb": 1
+ },
+ "test": "wk_live_launch_suite",
+ "observed": {
+  "cases": 239936,
+  "invocations": 719808,
+  "failures": 0,
+  "roots": 171
+ },
+ "entries": {
+  "0x4bc9a0": {
+   "body": 536,
+   "span": 544,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "86680c62304601f48a14f5850a00c5f413b3fafb77cfb7851a8a0daa3f90315c",
+   "body_sha256": "5ef4f120aa54134d33c8cb84b0753e106c1b5c96bb408d006964edd3f3e5648a",
+   "symbol": "?f_4bc9a0@Object@@QAEXXZ",
+   "pdb_length": 536,
+   "fields": [
+    [
+     38,
+     "rel32",
+     "0x4037e0",
+     "?f_4037e0@VectorLine@@QAE?AUVec@@XZ",
+     0
+    ],
+    [
+     60,
+     "rel32",
+     "0x4037e0",
+     "?f_4037e0@VectorLine@@QAE?AUVec@@XZ",
+     0
+    ],
+    [
+     105,
+     "rel32",
+     "0x403410",
+     "?f_403410@ColorLine@@QAE?AUChannels@@XZ",
+     0
+    ],
+    [
+     164,
+     "rel32",
+     "0x403250",
+     "?f_403250@CountLine@@QAEHXZ",
+     0
+    ],
+    [
+     194,
+     "rel32",
+     "0x402dd0",
+     "?f_402dd0@SizeLine@@QAE?AUPair@@XZ",
+     0
+    ],
+    [
+     236,
+     "rel32",
+     "0x402dd0",
+     "?f_402dd0@SizeLine@@QAE?AUPair@@XZ",
+     0
+    ],
+    [
+     278,
+     "rel32",
+     "0x402dd0",
+     "?f_402dd0@SizeLine@@QAE?AUPair@@XZ",
+     0
+    ],
+    [
+     320,
+     "rel32",
+     "0x4037e0",
+     "?f_4037e0@VectorLine@@QAE?AUVec@@XZ",
+     0
+    ],
+    [
+     366,
+     "rel32",
+     "0x403000",
+     "?f_403000@RotationLine@@QAE?AUAngle@@XZ",
+     0
+    ],
+    [
+     406,
+     "rel32",
+     "0x403410",
+     "?f_403410@ColorLine@@QAE?AUChannels@@XZ",
+     0
+    ],
+    [
+     465,
+     "rel32",
+     "0x403250",
+     "?f_403250@CountLine@@QAEHXZ",
+     0
+    ],
+    [
+     491,
+     "rel32",
+     "0x402c30",
+     "?f_402c30@FloatLine@@QAEMXZ",
+     0
+    ],
+    [
+     519,
+     "rel32",
+     "0x402c30",
+     "?f_402c30@FloatLine@@QAEMXZ",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x49b0",
+     "digest": "7e290080d6dad0c03d36ab525720762eac8f7d860a2c8e5ea7e6eb03faee86c1",
+     "raw": false
+    },
+    {
+     "rva": "0x4d00",
+     "digest": "7e290080d6dad0c03d36ab525720762eac8f7d860a2c8e5ea7e6eb03faee86c1",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x49b0",
+     "digest": "7e290080d6dad0c03d36ab525720762eac8f7d860a2c8e5ea7e6eb03faee86c1",
+     "raw": false
+    },
+    {
+     "rva": "0x5170",
+     "digest": "2c67dbe9bde3c514ac5821d04b2ed524a9553093872be79c7c908aa7bcf00550",
+     "raw": false
+    }
+   ],
+   "domain": "Finite animation clocks, position, angles and color. The full channel update includes 402C30. The independent memory-order comparison covers seven numeric entries."
+  },
+  "0x4de910": {
+   "body": 337,
+   "span": 352,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "538a6a60a6647684cefb98fac4b2936eadf646826257d4df4425e807e5d073cb",
+   "body_sha256": "61c792f5a133d0342569b51152d990598a81682cd3bbd87f80bdcd2077ab73e6",
+   "symbol": "?f_4de910@Callback@route768@@QAEXPAUEvent@2@HHH@Z",
+   "pdb_length": 337,
+   "fields": [
+    [
+     86,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     112,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     260,
+     "rel32",
+     "0x54f150",
+     "?f_54f150@AttackPool@@QAEPAUAttackSlot@@XZ",
+     0
+    ],
+    [
+     290,
+     "rel32",
+     "0x54e960",
+     "?f_54e960@AttackSlot@@QAEHHHPBUVec@@PBXH@Z",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x134e0",
+     "digest": "ade1841593d76248d7ec7eef12414a893b51761035b884aea8ad814078c9aeed",
+     "raw": false
+    },
+    {
+     "rva": "0x13840",
+     "digest": "470dca10037bc3ca5c3f70a0baf451b291f47b5322ab42551318e827d798586f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x134e0",
+     "digest": "cd8e0ef4a7e1648e1abb42d42aeba87629636d162df14d7d4d5cc321c1b151b5",
+     "raw": false
+    },
+    {
+     "rva": "0x3450",
+     "digest": "73e38f258709fba956dc8cf7a073db2cf042218ca9c824396ba8c2c8ca09b151",
+     "raw": false
+    }
+   ],
+   "domain": "Dispatch to compiled shot, motion, region, animation and listener paths. Bounded rules and pool, selected initializers, C++ trigonometry and thread/lock boundary. Legacy EX argument fixtures are a separate ABI test. Failed construction and unhandled selectors remain outside this sample."
+  }
+ }
+}

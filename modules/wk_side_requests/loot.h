@@ -1,0 +1,94 @@
+#pragma once
+struct RewardPool;
+struct DropWatch;
+struct Profile;
+struct ActorPool;
+struct RetiredEffect;
+struct DropView {
+    u8 head[0x8156ac];
+    HookQueue<RetiredEffect> available;
+    u8 before_items[0x81570c-0x8156c0];
+    Bank *items;
+};
+struct FocusGate {
+    u8 before[0x4b78];
+    int available;
+};
+struct GaugeControl {
+    u8 prefix[0x18];
+    int active;
+};
+struct Player;
+struct DropSide {
+    DropView *view;
+    Player *player;
+    FocusGate *focus_gate;
+    RewardPool *rewards;
+    u8 b[12];
+    GaugeControl *control;
+    DropWatch *watch;
+    u8 c[4];
+    PanelOwner *panel;
+    Profile *profile;
+    ActorPool *actors;
+    u8 d[4];
+    struct RoleMeter *role_meter;
+};
+struct DropMeter {
+    u8 before[0x190];
+    int count;
+    int normalize();
+};
+struct RewardList;
+struct RewardNode {
+    void *value;
+    RewardNode *next, *previous;
+    RewardList *owner;
+    inline void unlink_edges();
+    void detach();
+};
+struct RewardList {
+    void push(RewardNode *n);
+    inline RewardNode *first();
+    inline RewardNode *next();
+    inline void end();
+    RewardNode head;
+    RewardNode *last;
+    RewardNode *scan[4];
+    int depth;
+    inline void erase(RewardNode *n);
+    inline void attach(RewardNode *n) {
+        if (head.next) {
+            n->next = head.next;
+            head.next->previous = n;
+        }
+        head.next = n;
+        n->previous = &head;
+        head.owner = this;
+        if (last == &head)
+            last = n;
+    }
+};
+struct RewardEntry : RewardNode {
+    RewardList *home;
+    Object first_vm, second_vm;
+    Handle effect;
+    __declspec(dllexport) void f_5208e0();
+    __declspec(dllexport) int f_520960();
+    __declspec(dllexport) int f_520a60();
+    Vec pos, velocity;
+    float speed, angle;
+    Clock lifetime;
+    u8 to_state[0xcc8 - 0xcb4];
+    int state, kind, original, unknown, flags, group, extra, notice_index, player;
+    DropSide *side;
+};
+static_assert(sizeof(DropSide) == 60 && __builtin_offsetof(DropSide, watch) == 32);
+static_assert(sizeof(RewardList) == 40 && sizeof(RewardEntry) == 0xcf0 &&
+              __builtin_offsetof(RewardEntry, lifetime) == 0xca0);
+extern "C" {
+extern DropMeter drop_meter;
+extern DropSide drop_sides[2];
+}
+
+extern "C" const int item_patterns[16][2];

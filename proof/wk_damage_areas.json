@@ -1,0 +1,330 @@
+{
+ "module": "wk_damage_areas",
+ "report": "wk_damage_areas-1",
+ "ordinary": "portable-wk_damage_areas",
+ "source_sha256": "e3eb4b089f1dfe17cd63e437fc6d96208d0d6b1181e8229256df297db5353d13",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 16192,
+  "length": 108,
+  "symbol": 248,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 16192,
+  "length": 108,
+  "symbol": 248,
+  "wrong_pdb": 1
+ },
+ "test": "wk_aura_star_suite",
+ "observed": {
+  "cases": 66176,
+  "invocations": 198528,
+  "failures": 0,
+  "roots": 36
+ },
+ "entries": {
+  "0x4d18b0": {
+   "body": 1027,
+   "span": 1040,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "6f9f2951328f52da2ba02ae188c854cecb4f7903ce1a83ba2a8f2a557575ad07",
+   "body_sha256": "2390e7d32c6ea820321ecd720ef0a0f613abd60b56af4000522f29a31fb03ab2",
+   "symbol": "?f_4d18b0@@YA_NMMMMHMMMMMM@Z",
+   "pdb_length": 1027,
+   "fields": [
+    [
+     26,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     39,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     60,
+     "abs32",
+     "0x5aa680",
+     "__xmm@7fffffff7fffffff7fffffff7fffffff",
+     0
+    ],
+    [
+     182,
+     "rel32",
+     "0x4d2070",
+     "?f_4d2070@@YA_NMMMMHMMM@Z",
+     0
+    ],
+    [
+     254,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     265,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     311,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     403,
+     "rel32",
+     "0x4d50d0",
+     "?rotate_four_points@@YAXPAUVertex@@PBU1@MH@Z",
+     0
+    ],
+    [
+     474,
+     "abs32",
+     "0x5aa1c0",
+     "__real@00000000",
+     0
+    ],
+    [
+     607,
+     "abs32",
+     "0x5aa1c0",
+     "__real@00000000",
+     0
+    ],
+    [
+     696,
+     "rel32",
+     "0x4d1e00",
+     "?f_4d1e00@@YA_NMMMMHMMMMM@Z",
+     0
+    ],
+    [
+     791,
+     "rel32",
+     "0x4d1e00",
+     "?f_4d1e00@@YA_NMMMMHMMMMM@Z",
+     0
+    ],
+    [
+     886,
+     "rel32",
+     "0x4d1e00",
+     "?f_4d1e00@@YA_NMMMMHMMMMM@Z",
+     0
+    ],
+    [
+     977,
+     "rel32",
+     "0x4d1e00",
+     "?f_4d1e00@@YA_NMMMMHMMMMM@Z",
+     0
+    ],
+    [
+     996,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ],
+    [
+     1016,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ]
+   ],
+   "cases": 1536,
+   "ordinary": [
+    {
+     "rva": "0x4e50",
+     "digest": "59e29aef8a0c208b83d58af733bfde94813bf80e3002192f5e9cb9f0acce645e",
+     "raw": false
+    },
+    {
+     "rva": "0x51a0",
+     "digest": "b126949d0d3ce58d97fb2f37ee771d4c27c97cfb0887b4a4996c810d19ec9a89",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4e50",
+     "digest": "b516f3e181b0bfac1f5e2f2196bbfc113f02e47b277bf2e1aac2df186aab0e8f",
+     "raw": false
+    },
+    {
+     "rva": "0x2260",
+     "digest": "006d37b07431f0b01c540d7938cb30359cfa07358b3107092c7542bce5251067",
+     "raw": false
+    }
+   ],
+   "domain": "Finite valid star and polygon box queries, four rotated corners, verified under the damage receiver. No independent credit for the unregistered dispatcher or its tail."
+  },
+  "0x4d22d0": {
+   "body": 969,
+   "span": 976,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "b134bfcd94ca22a44068f9c6245521dbe419d469849083393706a436c879f65c",
+   "body_sha256": "7223e610a5411527137d27e30153f8e07851cfb4601f3746f259e83c422bf07e",
+   "symbol": "?f_4d22d0@@YA_NMMMMHMMMMM@Z",
+   "pdb_length": 969,
+   "fields": [
+    [
+     26,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     39,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     60,
+     "abs32",
+     "0x5aa680",
+     "__xmm@7fffffff7fffffff7fffffff7fffffff",
+     0
+    ],
+    [
+     171,
+     "rel32",
+     "0x4d2a10",
+     "?f_4d2a10@@YA_NMMMMHMM@Z",
+     0
+    ],
+    [
+     240,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     251,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     297,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     389,
+     "rel32",
+     "0x4d50d0",
+     "?rotate_four_points@@YAXPAUVertex@@PBU1@MH@Z",
+     0
+    ],
+    [
+     460,
+     "abs32",
+     "0x5aa1c0",
+     "__real@00000000",
+     0
+    ],
+    [
+     593,
+     "abs32",
+     "0x5aa1c0",
+     "__real@00000000",
+     0
+    ],
+    [
+     671,
+     "rel32",
+     "0x4d27e0",
+     "?f_4d27e0@@YA_NMMMMHMMMM@Z",
+     0
+    ],
+    [
+     755,
+     "rel32",
+     "0x4d27e0",
+     "?f_4d27e0@@YA_NMMMMHMMMM@Z",
+     0
+    ],
+    [
+     839,
+     "rel32",
+     "0x4d27e0",
+     "?f_4d27e0@@YA_NMMMMHMMMM@Z",
+     0
+    ],
+    [
+     919,
+     "rel32",
+     "0x4d27e0",
+     "?f_4d27e0@@YA_NMMMMHMMMM@Z",
+     0
+    ],
+    [
+     938,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ],
+    [
+     958,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x2f90",
+     "digest": "f5ab1a02981d18ff41a4aad0f4ce28912771211d4ddb94ef66c5966aa0c63f42",
+     "raw": false
+    },
+    {
+     "rva": "0x32e0",
+     "digest": "6c429306f218d9eb1de52f53a5ff69f34b1d2506f15f7af7cb84258450d3d9e0",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2f90",
+     "digest": "9a9ecc15741d3eea79ad43cec2c3e39ef9809c1bf4e7bf10eb88329d13922aa9",
+     "raw": false
+    },
+    {
+     "rva": "0x1c20",
+     "digest": "997f6e391dfc07c99a6fbad4dad7fa7a362545fc668d5f275a0cf4897d4f10c8",
+     "raw": false
+    }
+   ],
+   "domain": "Finite valid star and polygon box queries, four rotated corners, verified under the damage receiver. No independent credit for the unregistered dispatcher or its tail."
+  }
+ }
+}

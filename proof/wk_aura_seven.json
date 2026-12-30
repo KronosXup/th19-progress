@@ -1,0 +1,148 @@
+{
+ "module": "wk_aura_seven",
+ "report": "wk_aura_seven-1",
+ "ordinary": "portable-wk_aura_seven",
+ "source_sha256": "e13e5de1557c8dc370d1697aa445f578808cd9fc4475ab935e55c8eff300de26",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 16992,
+  "length": 116,
+  "symbol": 260,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 16992,
+  "length": 116,
+  "symbol": 260,
+  "wrong_pdb": 1
+ },
+ "test": "wk_aura_seven_suite",
+ "observed": {
+  "cases": 69248,
+  "invocations": 207744,
+  "failures": 0,
+  "roots": 37
+ },
+ "entries": {
+  "0x419550": {
+   "body": 205,
+   "span": 208,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "74959bb7c30c711ad5fc49fc3f940ae03b4aa879831aa0e16effc1b07c96356f",
+   "body_sha256": "41756607ed428b81ceae5b050f0aeaf7c850f66da73cce4fa37764094e20a209",
+   "symbol": "?f_419550@Field@@QAEHPBUPoint@@M@Z",
+   "pdb_length": 205,
+   "fields": [
+    [
+     30,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     87,
+     "rel32",
+     "0x4d44e0",
+     "?f_4d44e0@@YA_NMMMMMMMM@Z",
+     0
+    ],
+    [
+     127,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     175,
+     "rel32",
+     "0x4d44e0",
+     "?f_4d44e0@@YA_NMMMMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x1560",
+     "digest": "2caffc37773453bb700e159d97048c6b97e6b7b1fdd6d9f5bbfb95ad3325f434",
+     "raw": false
+    },
+    {
+     "rva": "0x18b0",
+     "digest": "e83ca86a7932ec92f1cbb9d0f85273d211dab5b6d39e6590d29b0c786d1678ad",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1560",
+     "digest": "2caffc37773453bb700e159d97048c6b97e6b7b1fdd6d9f5bbfb95ad3325f434",
+     "raw": false
+    },
+    {
+     "rva": "0x2d00",
+     "digest": "6d96c28a7fe81d2e52453ffcc68e733a53c13a08f9ec0adcb742b3c3eb3aa832",
+     "raw": false
+    }
+   ],
+   "domain": "Finite valid point queries from both slot 7 call sites. No independent coverage credited for the caller or slot 9."
+  },
+  "0x41ca40": {
+   "body": 181,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "df93f184475231ded7345e4deda4d987da87290ea2c5225b12782470fee5c8d2",
+   "body_sha256": "afaba79adccb69f51a420a1c65b4a698f03d73edaca90d9ac116283c1c2e3048",
+   "symbol": "?f_41ca40@OrinAura@@QAEHPBUPoint@@M@Z",
+   "pdb_length": 181,
+   "fields": [
+    [
+     118,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     166,
+     "rel32",
+     "0x4d44e0",
+     "?f_4d44e0@@YA_NMMMMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 3072,
+   "ordinary": [
+    {
+     "rva": "0x4c60",
+     "digest": "7abdf6483bf16cf99cb7e3e1797368bebb69583a0fab78ac56bdad0e3720e28d",
+     "raw": false
+    },
+    {
+     "rva": "0x4fb0",
+     "digest": "45ec24c432c9c4e8a06535d596bc0cb76c90659b77e3662283e3073468727fe9",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4c60",
+     "digest": "7abdf6483bf16cf99cb7e3e1797368bebb69583a0fab78ac56bdad0e3720e28d",
+     "raw": false
+    },
+    {
+     "rva": "0x2bd0",
+     "digest": "73bee7101faed1005cd803e1fb0e1446955c3e9d9ac07fa0ce52df844708d682",
+     "raw": false
+    }
+   ],
+   "domain": "Finite valid point queries from both slot 7 call sites. No independent coverage credited for the caller or slot 9."
+  }
+ }
+}

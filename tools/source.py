@@ -63,6 +63,27 @@ def laser_input(ref, template):
     return text.encode()
 
 
+
+ANM_MESSAGES = (
+    ("NULL_RESOURCE", 0x5966d4, 59, "35f0773ee35798192f67c429f0a3b85abeb9a8d59eadbee3cec935bfda452ad0"),
+    ("VERSION_MISMATCH", 0x596710, 31, "b4b7bebc64ecd934af851bf1b95157c746426d6b8c151a64643163194e5b57d3"),
+    ("TEXTURE_MISSING", 0x596738, 67, "258250b638ae27b5b26e848c96ad99978592d41c5e99cc2aa321a8deebae25a3"),
+)
+
+
+def anm_input(ref, template):
+    # Recover the three diagnostic strings only from the verified local game.
+    for name, address, size, fingerprint in ANM_MESSAGES:
+        raw = ref.read(address, size)
+        require(raw.endswith(b"\0") and sha(raw) == fingerprint,
+                "animation diagnostic string identity")
+        marker = ("@ANM_" + name + "@").encode("ascii")
+        require(template.count(marker) == 1, "animation diagnostic template")
+        field = "".join(f"\\x{b:02x}" for b in raw[:-1]).encode("ascii")
+        template = template.replace(marker, field)
+    return template
+
+
 def gather(doc, ref=None):
     root = ROOT / doc["source"] if "source" in doc else ROOT / "modules" / doc["module"]
     data = {p.name: p.read_bytes() for p in root.iterdir() if p.is_file()}
@@ -70,6 +91,8 @@ def gather(doc, ref=None):
         require(ref is not None, doc["module"] + " needs --original for local input data")
     if "laser_data.inl.in" in data:
         data["laser_data.inl"] = laser_input(ref, data.pop("laser_data.inl.in").decode())
+    if "services.cpp.in" in data and doc["module"] == "wk_dot_bank_resource_pair":
+        data["services.cpp"] = anm_input(ref, data.pop("services.cpp.in"))
     if "services.cpp.in" in data:
         msg = ref.read(0x5987c4, 18)
         require(msg[-2:] == b"\n\0", "message length")

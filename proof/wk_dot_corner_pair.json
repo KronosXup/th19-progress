@@ -1,0 +1,104 @@
+{
+ "module": "wk_dot_corner_pair",
+ "report": "wk_dot_corner_pair-1",
+ "ordinary": "portable-wk_dot_corner_pair",
+ "source_sha256": "25dd33d512782689a3f70a272678c4bd6651fe762c335f3d14418a204b50c9d9",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 28832,
+  "length": 340,
+  "symbol": 1308,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 28832,
+  "length": 340,
+  "symbol": 1308,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_corner_pair_suite",
+ "observed": {
+  "cases": 214592,
+  "invocations": 643776,
+  "failures": 0,
+  "roots": 97
+ },
+ "entries": {
+  "0x4c8c30": {
+   "body": 56,
+   "span": 64,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "295ee892fe46ac2e9a498d690257ff8fc4cd098c72efb882a5f6bd0ccb972f04",
+   "body_sha256": "c50e5887d81a2a664ab8aa7582048aa82cb6fae9cf8ba128c85ab83f1ae46248",
+   "symbol": "?f_4c8c30@@YAXPAUVec@@MMMMMM@Z",
+   "pdb_length": 56,
+   "fields": [],
+   "cases": 640,
+   "ordinary": [
+    {
+     "rva": "0x9110",
+     "digest": "295ee892fe46ac2e9a498d690257ff8fc4cd098c72efb882a5f6bd0ccb972f04",
+     "raw": true
+    },
+    {
+     "rva": "0x9450",
+     "digest": "295ee892fe46ac2e9a498d690257ff8fc4cd098c72efb882a5f6bd0ccb972f04",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x9110",
+     "digest": "295ee892fe46ac2e9a498d690257ff8fc4cd098c72efb882a5f6bd0ccb972f04",
+     "raw": true
+    },
+    {
+     "rva": "0x4c50",
+     "digest": "295ee892fe46ac2e9a498d690257ff8fc4cd098c72efb882a5f6bd0ccb972f04",
+     "raw": true
+    }
+   ],
+   "domain": "Numerical x/y projection; no device calls. Source owner name inferred; zero static direct caller sites in original inventory. Values include signed zeros, subnormals, infinities and NaNs. Original and both candidates run independently."
+  },
+  "0x4c8c70": {
+   "body": 63,
+   "span": 64,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "e07fc2b3accabddc833dd75f473ea9c785932c124cca55ddc9d4501dcddee1d4",
+   "body_sha256": "cf3adda1a72c0fda32fbd3a982d0fd4770b706d54d57ff3291f470522854d192",
+   "symbol": "?f_4c8c70@DrawItem@@QAEPAUVec@@PAU2@MMMMMM@Z",
+   "pdb_length": 63,
+   "fields": [],
+   "cases": 640,
+   "ordinary": [
+    {
+     "rva": "0x9150",
+     "digest": "e07fc2b3accabddc833dd75f473ea9c785932c124cca55ddc9d4501dcddee1d4",
+     "raw": true
+    },
+    {
+     "rva": "0x9490",
+     "digest": "e07fc2b3accabddc833dd75f473ea9c785932c124cca55ddc9d4501dcddee1d4",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x9150",
+     "digest": "e07fc2b3accabddc833dd75f473ea9c785932c124cca55ddc9d4501dcddee1d4",
+     "raw": true
+    },
+    {
+     "rva": "0x1e10",
+     "digest": "e07fc2b3accabddc833dd75f473ea9c785932c124cca55ddc9d4501dcddee1d4",
+     "raw": true
+    }
+   ],
+   "domain": "Numerical x/y projection; no device calls. Source owner name inferred; zero static direct caller sites in original inventory. Values include signed zeros, subnormals, infinities and NaNs. Original and both candidates run independently."
+  }
+ }
+}

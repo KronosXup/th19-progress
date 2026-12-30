@@ -1,0 +1,37 @@
+
+inline DropObserver *DropWatch::last() {
+    DropObserver *p = &root;
+    while (p->next)
+        p = p->next;
+    return p;
+}
+DropListener *DropWatch::f_4dd3f0(DropListener *selected, int) {
+    auto *p = !selected ? last() : selected->link.previous;
+    for (int left = list_count; left; --left) {
+        if (!p || p == &root)
+            p = last();
+        auto *entry = p->receiver;
+        if (entry->flags & 8) {
+            if (selected == entry)
+                return nullptr;
+            return entry;
+        }
+        p = p->previous;
+    }
+    return nullptr;
+}
+
+int DropWatch::f_4dd490(Spirit *enemy, int value) {
+    for (auto *p = root.next; p; p = p->next) {
+        value = p->receiver->f_409920(enemy, value);
+        if (value < 0)
+            value = 0;
+    }
+    return value;
+}
+int DropWatch::f_4dd4d0(unsigned event) {
+    int result = 0;
+    for (auto *p = root.next; p; p = p->next)
+        result |= p->receiver->collect(event);
+    return result;
+}

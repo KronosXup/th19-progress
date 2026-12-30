@@ -1,0 +1,109 @@
+{
+ "module": "wk_curve_step",
+ "report": "wk_curve_step-1",
+ "ordinary": "portable-wk_curve_step",
+ "source_sha256": "a2e4ad47b2a2533b6b9c057734ddef320fb7e3baa3259c6f11994579d610ad3e",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 1728,
+  "length": 36,
+  "symbol": 34,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 1728,
+  "length": 36,
+  "symbol": 34,
+  "wrong_pdb": 1
+ },
+ "test": "wk_curve_step_probe",
+ "observed": {
+  "cases": 262144,
+  "invocations": 786432,
+  "failures": 0,
+  "roots": 16
+ },
+ "entries": {
+  "0x402c30": {
+   "body": 413,
+   "span": 416,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "cdb26ab01f97eff44e6c0fd35e82479fd3d9fda41fc1cfb8aad4d97a5bf28a79",
+   "body_sha256": "5e92219a4384daf93091cac2bc9961b8355ddb7c8dadbad81bce1c3d14edb09b",
+   "symbol": "?f_402c30@FloatLine@@QAEMXZ",
+   "pdb_length": 413,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4026c0",
+     "??ETimer@@QAEXH@Z",
+     0
+    ],
+    [
+     220,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     232,
+     "abs32",
+     "0x5aa2b8",
+     "__real@40400000",
+     0
+    ],
+    [
+     254,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     292,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     380,
+     "rel32",
+     "0x4d5e10",
+     "?f_4d5e10@@YAMHMM@Z",
+     0
+    ]
+   ],
+   "cases": 16384,
+   "ordinary": [
+    {
+     "rva": "0x1f40",
+     "digest": "b54f177bfdab7b21e8cdea8abf91040c0488aabd5f772fee1fa4a4dffbfd7d3f",
+     "raw": false
+    },
+    {
+     "rva": "0x2290",
+     "digest": "e9ca700906200b8cdf6da793c2d28f3c635c64268e72b173a4416180a8769e9c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1f40",
+     "digest": "b54f177bfdab7b21e8cdea8abf91040c0488aabd5f772fee1fa4a4dffbfd7d3f",
+     "raw": false
+    },
+    {
+     "rva": "0x29b0",
+     "digest": "61a6be4f8f0814fcdb462f6dee0abf36192c6449e8d5f5d6790053cb7ef407de",
+     "raw": false
+    }
+   ],
+   "domain": "Single-precision finite inputs, 32 curve IDs plus adjacent controls. Original animation caller exercises both pan and tilt. External math wrappers and the shared easing routine are separate."
+  }
+ }
+}

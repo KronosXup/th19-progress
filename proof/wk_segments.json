@@ -1,0 +1,176 @@
+{
+ "module": "wk_segments",
+ "report": "wk_segments-1",
+ "ordinary": "portable-wk_segments",
+ "source_sha256": "b994e7fa9a6dbd83a66d41d0babbfd76c3eaa0ab3126cb24ca190f9f8473991e",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 35392,
+  "length": 448,
+  "symbol": 1106,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 35392,
+  "length": 448,
+  "symbol": 1106,
+  "wrong_pdb": 1
+ },
+ "test": "wk_segments_suite",
+ "observed": {
+  "cases": 250656,
+  "invocations": 751968,
+  "failures": 0,
+  "roots": 144
+ },
+ "entries": {
+  "0x534860": {
+   "body": 192,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "ff06cfdfe235ae94959890c21c0c38adbc15e3ffdf4beefa9f35694c3b87b78f",
+   "body_sha256": "ff06cfdfe235ae94959890c21c0c38adbc15e3ffdf4beefa9f35694c3b87b78f",
+   "symbol": "?f_534860@@YGPAUHandle@@PAU1@HH@Z",
+   "pdb_length": 192,
+   "fields": [
+    [
+     34,
+     "abs32",
+     "0x62c484",
+     "_segment_bank",
+     0
+    ],
+    [
+     40,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     48,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     53,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     89,
+     "rel32",
+     "0x4d7440",
+     "?f_4d7440@Storage@@QAEPAXIPBD@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xeb50",
+     "digest": "888ea1a195b7d6a95c645a65847c0f3be9665f2a972cd664b028fa3259277b47",
+     "raw": false
+    },
+    {
+     "rva": "0xee90",
+     "digest": "672480cc7971bac8b16e42f92b17d921e177674ea520f9d47b38cb61fa4e2e6a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xeb50",
+     "digest": "888ea1a195b7d6a95c645a65847c0f3be9665f2a972cd664b028fa3259277b47",
+     "raw": false
+    },
+    {
+     "rva": "0x12d0",
+     "digest": "3c2ad56748b142863156febccbe2a3fd9b6c93ef7bfaa962b29e33bf698de994",
+     "raw": false
+    }
+   ],
+   "domain": "Successful animation allocation and lookup. Real point counts 2 to 146 and both active queues; OS locks, threads and heap services modeled. Null-handle branch at offset 63 is static-only (2 bytes)."
+  },
+  "0x534920": {
+   "body": 186,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "acc1ee159879ae3c6507096ed682158817394ab4a5eea07ecfddc507ea441f04",
+   "body_sha256": "1995c6001ae444e843142c13bc9bc0a2e250bc06f68a7fffcd58187a77c611b6",
+   "symbol": "?f_534920@@YGPAUHandle@@PAU1@HH@Z",
+   "pdb_length": 186,
+   "fields": [
+    [
+     35,
+     "abs32",
+     "0x62c484",
+     "_segment_bank",
+     0
+    ],
+    [
+     41,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     54,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     90,
+     "rel32",
+     "0x4d7440",
+     "?f_4d7440@Storage@@QAEPAXIPBD@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xec10",
+     "digest": "ece2191310095f4dd17a6a309bb79f9a81e7830ae20b416a7c57b861591bbcfb",
+     "raw": false
+    },
+    {
+     "rva": "0xef50",
+     "digest": "f509a4cb07f5502e07b60c9e400bcd6cd47325eaa7df7220047f605ca95a8fc5",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xec10",
+     "digest": "ece2191310095f4dd17a6a309bb79f9a81e7830ae20b416a7c57b861591bbcfb",
+     "raw": false
+    },
+    {
+     "rva": "0x5a40",
+     "digest": "6e6836a0902d5649da43177e78ecfd673d72410ea1e3c1118760a9230c070080",
+     "raw": false
+    }
+   ],
+   "domain": "Successful animation allocation and lookup. Real point counts 2 to 146 and both active queues; OS locks, threads and heap services modeled. Null-handle branch at offset 64 is static-only (2 bytes)."
+  }
+ }
+}

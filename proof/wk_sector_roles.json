@@ -1,0 +1,340 @@
+{
+ "module": "wk_sector_roles",
+ "report": "wk_sector_roles-1",
+ "ordinary": "portable-wk_sector_roles",
+ "source_sha256": "463710665ceb54f79b0c14c9ae60bd92d82cd4b91ba7d80c7738f6fe8f10a0ed",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 69152,
+  "length": 464,
+  "symbol": 2256,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 69152,
+  "length": 464,
+  "symbol": 2256,
+  "wrong_pdb": 1
+ },
+ "test": "wk_sector_roles_suite",
+ "observed": {
+  "cases": 205248,
+  "invocations": 615744,
+  "failures": 0,
+  "roots": 145
+ },
+ "entries": {
+  "0x4222d0": {
+   "body": 1075,
+   "span": 1088,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "4d1b1690515052d97c5dc346837e6cd2fbc626c7c67867455531ddabd195dafa",
+   "body_sha256": "1aab02b4d64c39671b51b1d44376f5add17813d5e6f0017508f4d7539629a2d8",
+   "symbol": "?f_4222d0@YachieWave@@QAEHXZ",
+   "pdb_length": 1075,
+   "fields": [
+    [
+     26,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     43,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     71,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     81,
+     "abs32",
+     "0x59ee28",
+     "_prices_yachie",
+     0
+    ],
+    [
+     128,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     135,
+     "abs32",
+     "0x59ee28",
+     "_prices_yachie",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     261,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     266,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     286,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     291,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     315,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     327,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     335,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     347,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     355,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     365,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     389,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     394,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     418,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     436,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     448,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     456,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     536,
+     "rel32",
+     "0x402c30",
+     "?f_402c30@FloatLine@@QAEMXZ",
+     0
+    ],
+    [
+     588,
+     "rel32",
+     "0x4ee640",
+     "?erase_sector@DropView@@QAEPAUFieldShot@@PBUVec@@MMHHHH@Z",
+     0
+    ],
+    [
+     616,
+     "rel32",
+     "0x530320",
+     "?f_530320@LaserController@@QAEHPBUVec@@MMHHH@Z",
+     0
+    ],
+    [
+     653,
+     "rel32",
+     "0x51f860",
+     "?create_sector@ActorPool@@QAEPAIPAIPBUVec@@MMHHH@Z",
+     0
+    ],
+    [
+     677,
+     "abs32",
+     "0x5d1a90",
+     "_drop_sides",
+     48
+    ],
+    [
+     682,
+     "rel32",
+     "0x520240",
+     "?lookup@ActorPool@@QAEPAUActorRecord@@I@Z",
+     0
+    ],
+    [
+     698,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     773,
+     "rel32",
+     "0x50d640",
+     "?f_50d640@EXOwner@@QAEHXZ",
+     0
+    ],
+    [
+     805,
+     "rel32",
+     "0x402c30",
+     "?f_402c30@FloatLine@@QAEMXZ",
+     0
+    ],
+    [
+     857,
+     "rel32",
+     "0x4ee640",
+     "?erase_sector@DropView@@QAEPAUFieldShot@@PBUVec@@MMHHHH@Z",
+     0
+    ],
+    [
+     885,
+     "rel32",
+     "0x530320",
+     "?f_530320@LaserController@@QAEHPBUVec@@MMHHH@Z",
+     0
+    ],
+    [
+     922,
+     "rel32",
+     "0x51f860",
+     "?create_sector@ActorPool@@QAEPAIPAIPBUVec@@MMHHH@Z",
+     0
+    ],
+    [
+     946,
+     "abs32",
+     "0x5d1a90",
+     "_drop_sides",
+     48
+    ],
+    [
+     951,
+     "rel32",
+     "0x520240",
+     "?lookup@ActorPool@@QAEPAUActorRecord@@I@Z",
+     0
+    ],
+    [
+     982,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     1062,
+     "rel32",
+     "0x50d640",
+     "?f_50d640@EXOwner@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x15270",
+     "digest": "30579203bc46848e8245ef818d9279fdd6b9288fa26a8cd7b10850da0d8dd635",
+     "raw": false
+    },
+    {
+     "rva": "0x155d0",
+     "digest": "38feb163225d69ba14493900d0526da6dbead84e021a1cefaee9fa7217243052",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x15270",
+     "digest": "b03bd67c7a4e1947dba8a83738d30a3cfe19cd2461105fc40ad227e9c74b76a0",
+     "raw": false
+    },
+    {
+     "rva": "0x5930",
+     "digest": "5695bad254f3a31c0a9a3c2e1db8ac78603d2e667c02d6f756ce8119fd910ef2",
+     "raw": false
+    }
+   ],
+   "domain": "EX sector, shared interpolation and six-sided erasure. Real original 4EE640 is a consumer. Slot 13 laser targets, slot 10 generation, child callbacks, finite pool and normal locks are observed boundaries."
+  }
+ }
+}

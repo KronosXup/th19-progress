@@ -1,0 +1,119 @@
+// The controller and its active Bomb are separate objects with separate clocks.
+// Only methods whose slots were observed are used through this interface.
+struct BombRuntime {
+    virtual BombRuntime *destroy(unsigned mode) = 0;
+    virtual int begin(int side) = 0;
+    virtual int update() = 0;
+    virtual int draw() = 0;
+    virtual int retire() = 0;
+
+    int duration;
+    Clock age;
+    Clock before_center;
+    Vec center;
+    Vec base;
+    float speed,heading,radius,increment,axis,ratio,phase,drag;
+    Vec delta;
+    unsigned movement_flags;
+    Handle main, emission;
+
+    __declspec(dllexport) int f_40d030();
+    inline int stop_emission();
+    inline void signal_main();
+    inline void release();
+};
+struct BombController {
+    u8 header[0x14];
+    BombRuntime *object;
+    int active;
+    Clock age;
+    int extra[2];
+    int side;
+    DropSide *context;
+};
+static_assert(__builtin_offsetof(BombRuntime, main) == 0x78 &&
+              __builtin_offsetof(BombRuntime, emission) == 0x7c);
+static_assert(__builtin_offsetof(BombController, age) == 0x1c &&
+              __builtin_offsetof(BombController, side) == 0x38 &&
+              __builtin_offsetof(Manager, pool) == 0x710);
+__declspec(dllexport) int __cdecl f_4eda90(void *receiver) {
+    auto *controller = static_cast<BombController *>(receiver);
+    if (controller->object) controller->object->draw();
+    return 1;
+}
+__declspec(dllexport) int __cdecl f_4edab0(void *receiver) {
+    auto *controller = static_cast<BombController *>(receiver);
+    animation->pool = controller->side;
+    if (controller->object && controller->object->update())
+        controller->object->retire();
+    controller->age++;
+    return 1;
+}
+inline void BombRuntime::release() {
+    destroy(0);
+    acquire(allocation_guard);
+    release_actor_record(this);
+    leave(&allocation_guard);
+}
+int BombRuntime::f_40d030() {
+    main.f_4cb3d0();
+    emission.f_4cb3d0();
+    if (this) release();
+    return 0;
+}
+inline int BombRuntime::stop_emission() {
+    emission.f_4cb3d0();
+    main.f_4cb3d0();
+    if (this) release();
+    return 0;
+}
+inline void BombRuntime::signal_main() {
+    animation->f_4cb830(emission, 1);
+    animation->f_4cb830(main, 1);
+}
+// Common type names here describe the observed virtual tables, not original source names.
+struct BombSharedStop : BombRuntime { __declspec(dllexport) int f_41ab30(); };
+struct BombReimuStop : BombRuntime { __declspec(dllexport) int f_53c410(); };
+struct BombMarisaStop : BombRuntime { __declspec(dllexport) int f_53d8b0(); };
+struct BombAunStop : BombRuntime { __declspec(dllexport) int f_53f9c0(); };
+int BombSharedStop::f_41ab30() { return stop_emission(); }
+int BombReimuStop::f_53c410() { return stop_emission(); }
+int BombMarisaStop::f_53d8b0() { return stop_emission(); }
+int BombAunStop::f_53f9c0() { return stop_emission(); }
+
+struct BombMamizouStop : BombRuntime {
+    u8 detail[0xfc - sizeof(BombRuntime)];
+    Handle follow[2];
+    __declspec(dllexport) int f_41f3e0();
+};
+struct BombSuikaStop : BombRuntime {
+    u8 detail[0x100 - sizeof(BombRuntime)];
+    Handle follow[2];
+    __declspec(dllexport) int f_4260b0();
+};
+struct BombSlot15Stop : BombRuntime {
+    u8 detail[0x104 - sizeof(BombRuntime)];
+    Handle follow[2];
+    __declspec(dllexport) int f_4298c0();
+};
+int BombMamizouStop::f_41f3e0() {
+    signal_main();
+    animation->f_4cb830(follow[0], 1);
+    animation->f_4cb830(follow[1], 1);
+    release();
+    return 0;
+}
+int BombSuikaStop::f_4260b0() {
+    signal_main();
+    animation->f_4cb830(follow[0], 1);
+    animation->f_4cb830(follow[1], 1);
+    release();
+    return 0;
+}
+int BombSlot15Stop::f_4298c0() {
+    signal_main();
+    animation->f_4cb830(follow[0], 1);
+    animation->f_4cb830(follow[1], 1);
+    release();
+    return 0;
+}

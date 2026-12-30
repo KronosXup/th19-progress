@@ -1,0 +1,323 @@
+{
+ "module": "wk_cpu_select",
+ "report": "wk_cpu_select-1",
+ "ordinary": "portable-wk_cpu_select",
+ "source_sha256": "2a9acb4905357fc92f19320bd58b5b1dca71b3aeb40bf207363c21d4256f705a",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 9088,
+  "length": 92,
+  "symbol": 130,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 9088,
+  "length": 92,
+  "symbol": 130,
+  "wrong_pdb": 1
+ },
+ "test": "navigator_suite",
+ "observed": {
+  "cases": 86028,
+  "invocations": 258084,
+  "failures": 0,
+  "roots": 28
+ },
+ "entries": {
+  "0x4f8930": {
+   "body": 790,
+   "span": 800,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "a7263f7d05480327cf645198af04b2bd4a52adb0a19fd532606855919a2d0d27",
+   "body_sha256": "ef5282a8267c03788659bb72760261bceca258a2084e3041a7ed771ab4c61bdd",
+   "symbol": "?f_4f8930@Navigator@@QAEPAUTracked@@XZ",
+   "pdb_length": 790,
+   "fields": [
+    [
+     13,
+     "abs32",
+     "0x5aa4a4",
+     "__real@4973a710",
+     0
+    ],
+    [
+     170,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     178,
+     "abs32",
+     "0x5aa368",
+     "__real@42800000",
+     0
+    ],
+    [
+     206,
+     "abs32",
+     "0x5aa2b8",
+     "__real@40400000",
+     0
+    ],
+    [
+     280,
+     "abs32",
+     "0x5aa4a4",
+     "__real@4973a710",
+     0
+    ],
+    [
+     298,
+     "abs32",
+     "0x5aa350",
+     "__real@42400000",
+     0
+    ],
+    [
+     377,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     410,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     418,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     463,
+     "abs32",
+     "0x5aa3f8",
+     "__real@43800000",
+     0
+    ],
+    [
+     485,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     545,
+     "abs32",
+     "0x5aa350",
+     "__real@42400000",
+     0
+    ],
+    [
+     567,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     600,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     608,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     647,
+     "abs32",
+     "0x5aa3f8",
+     "__real@43800000",
+     0
+    ],
+    [
+     669,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x2690",
+     "digest": "e6693cb2372b43d3961479fbd59f32c1bc1670808bef599deee29b12fde90ae0",
+     "raw": false
+    },
+    {
+     "rva": "0x29e0",
+     "digest": "b993abb0b8ee3c8a0d3d4ff1e8a58f70f4c1b7c367241a2e16bf14da6bd12c37",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2690",
+     "digest": "1550dc3ed6c962eb9d37597dd48031fd2b0dcd18a226f5e2d304c417a2b4806d",
+     "raw": false
+    },
+    {
+     "rva": "0x2190",
+     "digest": "ba50441c8eb51ee325fbe8c88479a1d265abde1e1ce6a98b8939220186ce7bb8",
+     "raw": false
+    }
+   ],
+   "domain": "Both target passes, flags, weighted distance, exclusions and ties. The dispatch fragment in 4FA3E0 checks slots 0 and 2. The entire CPUHit update is unverified."
+  },
+  "0x4f9810": {
+   "body": 678,
+   "span": 688,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "d1cbba8ba8f931be09340a0a6a054b575d94efd9806f601c24e6b6d449b431cd",
+   "body_sha256": "9f185c314e5c86256568572e2e907d95415c0375d2d02193fec462db19ba5fc1",
+   "symbol": "?f_4f9810@Navigator@@QAEPAUTracked@@XZ",
+   "pdb_length": 678,
+   "fields": [
+    [
+     13,
+     "abs32",
+     "0x5aa4a4",
+     "__real@4973a710",
+     0
+    ],
+    [
+     167,
+     "abs32",
+     "0x5aa4a4",
+     "__real@4973a710",
+     0
+    ],
+    [
+     185,
+     "abs32",
+     "0x5aa350",
+     "__real@42400000",
+     0
+    ],
+    [
+     265,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     298,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     306,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     351,
+     "abs32",
+     "0x5aa3f8",
+     "__real@43800000",
+     0
+    ],
+    [
+     373,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     433,
+     "abs32",
+     "0x5aa350",
+     "__real@42400000",
+     0
+    ],
+    [
+     455,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     488,
+     "rel32",
+     "0x47a640",
+     "_runtime_abs",
+     0
+    ],
+    [
+     496,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     535,
+     "abs32",
+     "0x5aa3f8",
+     "__real@43800000",
+     0
+    ],
+    [
+     557,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x23e0",
+     "digest": "a4cda301e788177a189d0414734d5dad5fcc7d89ecf2e1b03c8b036e37238a88",
+     "raw": false
+    },
+    {
+     "rva": "0x2730",
+     "digest": "e5e542d801027576b975e08e2177d1e9e915783a026c91317c7c374bfcc08bfc",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x23e0",
+     "digest": "3f704957e5b20d2271605c80e8c8ebd550a746b5c9e6da2d3be0342f539d38c0",
+     "raw": false
+    },
+    {
+     "rva": "0x1470",
+     "digest": "b9a33e43b6de574ff62d1c9e33b2820e53b32c058929335f6413b897cf0dbfc5",
+     "raw": false
+    }
+   ],
+   "domain": "Both target passes, flags, weighted distance, exclusions and ties. The dispatch fragment in 4FA3E0 checks slots 0 and 2. The entire CPUHit update is unverified."
+  }
+ }
+}

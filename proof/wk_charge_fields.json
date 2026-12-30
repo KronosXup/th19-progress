@@ -1,0 +1,211 @@
+{
+ "module": "wk_charge_fields",
+ "report": "wk_charge_fields-1",
+ "ordinary": "portable-wk_charge_fields",
+ "source_sha256": "44676ce7333d240c26e89fe31372afac06b7d1cf97c83ce1000d75f184537b0d",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 5376,
+  "length": 56,
+  "symbol": 74,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 5376,
+  "length": 56,
+  "symbol": 74,
+  "wrong_pdb": 1
+ },
+ "test": "wk_charge_fields_suite",
+ "observed": {
+  "cases": 64512,
+  "invocations": 193536,
+  "failures": 0,
+  "roots": 17
+ },
+ "entries": {
+  "0x41c9c0": {
+   "body": 123,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "969a063f9b66e0b97e42f35ddd0b364d591a01417d2c84b0027d6deb620c38a4",
+   "body_sha256": "2d5ff193635ceab8ca150d0f2b4df3a5d308e8e8045952e3bd1a082135b29942",
+   "symbol": "?f_41c9c0@OrinAura@@QAEHXZ",
+   "pdb_length": 123,
+   "fields": [
+    [
+     19,
+     "rel32",
+     "0x402c30",
+     "?advance@FloatLine@@QAEMXZ",
+     0
+    ],
+    [
+     31,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     36,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     56,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     75,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x2d20",
+     "digest": "083e716a81c6ce41d5e8dda27e86dd350630ccfafa545f2efbfb894d1c8c6f2c",
+     "raw": false
+    },
+    {
+     "rva": "0x3070",
+     "digest": "a98b73aac4ed0e8342ab3a061ba90b0d1556ee87de1b8bab1ab2f302e30d5227",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2d20",
+     "digest": "083e716a81c6ce41d5e8dda27e86dd350630ccfafa545f2efbfb894d1c8c6f2c",
+     "raw": false
+    },
+    {
+     "rva": "0x1710",
+     "digest": "d566ca685f846d64e06906efdbd6c5f18ef46ac4147df1bebf8dc7993c4a7127",
+     "raw": false
+    }
+   ],
+   "domain": "Actual aura coordinates, animation lookup and finite timers. Dispatch tests retain the original caller, slot 9 and the empty slot 4. Scalar interpolation and shared box test receive no separate credit."
+  },
+  "0x426360": {
+   "body": 359,
+   "span": 368,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "35a9c26f31cc316731d08d9dce7290c7df49401aa3ca276b5dd3acf0bdccd4af",
+   "body_sha256": "9ec1e6454e0b1de4edd6a849cbda8aa2729ac2faf2d42a28da9404714d230045",
+   "symbol": "?f_426360@ChargeCluster@@QAEHXZ",
+   "pdb_length": 359,
+   "fields": [
+    [
+     15,
+     "rel32",
+     "0x402c30",
+     "?advance@FloatLine@@QAEMXZ",
+     0
+    ],
+    [
+     24,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     67,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     114,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     136,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     211,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     234,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     276,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     286,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     346,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 2048,
+   "ordinary": [
+    {
+     "rva": "0x2bb0",
+     "digest": "a086a9ffc171c75c126a6858504e3d0910c149b44a0ea7a0dc275736d14b2f47",
+     "raw": false
+    },
+    {
+     "rva": "0x2f00",
+     "digest": "8f9927a870b36c898a44e36d9bc0803add52920535a435d52ef3cbe38aa0a580",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2bb0",
+     "digest": "a086a9ffc171c75c126a6858504e3d0910c149b44a0ea7a0dc275736d14b2f47",
+     "raw": false
+    },
+    {
+     "rva": "0x14c0",
+     "digest": "53f06c7c9e810cc6afa9e5b97fcd40cb583c7098607a757df0b0dcb52e9b9f13",
+     "raw": false
+    }
+   ],
+   "domain": "Actual aura coordinates, animation lookup and finite timers. Dispatch tests retain the original caller, slot 9 and the empty slot 4. Scalar interpolation and shared box test receive no separate credit."
+  }
+ }
+}

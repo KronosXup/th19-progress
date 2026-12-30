@@ -1,0 +1,407 @@
+{
+ "module": "wk_ribbon_views",
+ "report": "wk_ribbon_views-1",
+ "ordinary": "portable-wk_ribbon_views",
+ "source_sha256": "958c4148cada267c44cb00a11a24f53afd041d51e9e8ef6d00c977533f271ad4",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 24832,
+  "length": 316,
+  "symbol": 1226,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 24832,
+  "length": 316,
+  "symbol": 1226,
+  "wrong_pdb": 1
+ },
+ "test": "wk_ribbon_views_suite",
+ "observed": {
+  "cases": 210240,
+  "invocations": 630720,
+  "failures": 0,
+  "roots": 91
+ },
+ "entries": {
+  "0x4db170": {
+   "body": 733,
+   "span": 736,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "4f528898d57240cb8cbcfbaa45007d174dbfd59676cd06407fa3c63efad909ed",
+   "body_sha256": "67f53dee7bd35621003a1cb927082842472bfa74541413b7e7f9e397358d9239",
+   "symbol": "?f_4db170@@YAHPAUDrawItem@@@Z",
+   "pdb_length": 733,
+   "fields": [
+    [
+     40,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     98,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     105,
+     "abs32",
+     "0x5aa2b8",
+     "__real@40400000",
+     0
+    ],
+    [
+     113,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     121,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     141,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     146,
+     "abs32",
+     "0x5c6648",
+     "_rng4",
+     16
+    ],
+    [
+     170,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     198,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     225,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     236,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     252,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     257,
+     "abs32",
+     "0x5c6648",
+     "_rng4",
+     16
+    ],
+    [
+     280,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     299,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     310,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     326,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     331,
+     "abs32",
+     "0x5c6648",
+     "_rng4",
+     16
+    ],
+    [
+     354,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     366,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     386,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     413,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     429,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     563,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     723,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x7d90",
+     "digest": "85a87cf3062852a666f5b6834b0552dd866fffdc12d15264af8a9c64fc0cf884",
+     "raw": false
+    },
+    {
+     "rva": "0x80d0",
+     "digest": "f177f6ec2617a2726603db4c796ddf184394ebb49c36d212ef1d04c60b6b4c15",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x7d90",
+     "digest": "3d0637711a1323a4d5c1d3dd45aeb1606414ac3d1a57783168cf6fc783d5e499",
+     "raw": false
+    },
+    {
+     "rva": "0x3ac0",
+     "digest": "0521d7c5da8b8157dc8177e6e5946ab53efc760965fcdda96cd417e9e2d4709c",
+     "raw": false
+    }
+   ],
+   "domain": "Trail step array and update clock. Modeled system thread identifier and lock boundaries."
+  },
+  "0x4db450": {
+   "body": 197,
+   "span": 208,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2a1a60f2a987564cd40b6ed8a8041b058316c322bc5999ebf920cbff4b461dd2",
+   "body_sha256": "a9390d45fcba0b1d5bcc15e70aab434c4a66a8bc21f179ea980ba74ef0b2d271",
+   "symbol": "?f_4db450@@YAHPAUDrawItem@@@Z",
+   "pdb_length": 197,
+   "fields": [
+    [
+     5,
+     "abs32",
+     "0x62c70c",
+     "_graphics",
+     3020
+    ],
+    [
+     25,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     30,
+     "rel32",
+     "0x4ca360",
+     "?f_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     35,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     43,
+     "abs32",
+     "0x62c70c",
+     "_graphics",
+     3020
+    ],
+    [
+     63,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     82,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     91,
+     "rel32",
+     "0x4c6480",
+     "?draw_ribbon@Anm@@QAEHPAUDrawItem@@PAUTrailVertex@@H@Z",
+     0
+    ],
+    [
+     97,
+     "abs32",
+     "0x62c70c",
+     "_graphics",
+     3020
+    ],
+    [
+     108,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     113,
+     "rel32",
+     "0x4ca360",
+     "?f_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     118,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     126,
+     "abs32",
+     "0x62c70c",
+     "_graphics",
+     3020
+    ],
+    [
+     147,
+     "abs32",
+     "0x62c710",
+     "_graphics",
+     3024
+    ],
+    [
+     156,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     161,
+     "rel32",
+     "0x4ca360",
+     "?f_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     166,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     174,
+     "abs32",
+     "0x62c710",
+     "_graphics",
+     3024
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x8500",
+     "digest": "3b53a6d2523ffeed2e0bcfd88729984d5259bad1c5ec3c24c72991e6f5c33fcb",
+     "raw": false
+    },
+    {
+     "rva": "0x8840",
+     "digest": "8e0371e3f963df9c1bd215a8e9d4300b7acd48e42218297bf079847149506c50",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x8500",
+     "digest": "3b53a6d2523ffeed2e0bcfd88729984d5259bad1c5ec3c24c72991e6f5c33fcb",
+     "raw": false
+    },
+    {
+     "rva": "0x17f0",
+     "digest": "c2d955434eec355b8e8f220e6a00f9038e3067ab250f950dfe8cd6af68f8c7f7",
+     "raw": false
+    }
+   ],
+   "domain": "32 vertex callback. Numeric strip backend tested on finite rotations, D3DX imports and graphics device modeled. 4C6480 explicitly excluded."
+  }
+ }
+}

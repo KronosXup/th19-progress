@@ -1,0 +1,123 @@
+{
+ "module": "wk_cpu_registration",
+ "report": "wk_cpu_registration-1",
+ "ordinary": "portable-wk_cpu_registration",
+ "source_sha256": "25216eb6ecfe91010e76ef5d2fcb2fb759a2084f8c458817226337da995f9e49",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 13376,
+  "length": 184,
+  "symbol": 766,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 13376,
+  "length": 184,
+  "symbol": 766,
+  "wrong_pdb": 1
+ },
+ "test": "wk_cpu_registration_suite",
+ "observed": {
+  "cases": 113244,
+  "invocations": 339732,
+  "failures": 0,
+  "roots": 48
+ },
+ "entries": {
+  "0x4fb430": {
+   "body": 270,
+   "span": 272,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "5a87518b14a75770b62c1f53c829b77e8b0a23fd6e9d3a3e1544d93e929beab3",
+   "body_sha256": "d71caa548db413800acee2d212772407e86cd2e66247c90388eacf0f34e462f9",
+   "symbol": "?f_4fb430@@YIPAUCPUController@@H@Z",
+   "pdb_length": 270,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x57700d",
+     "__ehhandler$?f_4fb430@@YIPAUCPUController@@H@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     42,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     61,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     122,
+     "abs32",
+     "0x5a84c0",
+     "??_7CPUController@@6B@",
+     0
+    ],
+    [
+     206,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     218,
+     "rel32",
+     "0x4fb6f0",
+     "?f_4fb6f0@CPUController@@QAEHH@Z",
+     0
+    ],
+    [
+     228,
+     "rel32",
+     "0x402860",
+     "?release_cpu@@YGXPAUDisposable@@@Z",
+     0
+    ]
+   ],
+   "cases": 46,
+   "ordinary": [
+    {
+     "rva": "0x4440",
+     "digest": "2d9f7285b90c62a9011670643e0de35581b1901bb4273d05380a7061ce10a7a4",
+     "raw": false
+    },
+    {
+     "rva": "0x4790",
+     "digest": "6634fdd9a5a9a0543a4b9e312dfaead3e4e1c7f53af73271e1d2a8a15f5318f6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4440",
+     "digest": "ffa02ae7cd76cf8ae708495018d0423ec9658f2090ce204ecc380567af23ef04",
+     "raw": false
+    },
+    {
+     "rva": "0x1200",
+     "digest": "7dcd20f28d8c54c4cfb498258bd68d5758641d83764cd7cea7df02453bae4e69",
+     "raw": false
+    }
+   ],
+   "domain": "Non-null storage. Real navigation banks, two priority lists, both subjects and optional story initialization. OS locks and heap modeled. No update, draw, deallocation or exceptional unwind. The failure branch at offsets 226 through 250 is static-only."
+  }
+ }
+}
