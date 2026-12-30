@@ -56,7 +56,7 @@
 | --- | --- |
 | [entries.csv](../data/entries.csv) | 每个原版入口一行。address 为原映像虚拟地址，body 和 span 分别表示指令正文和完整区间长度，sha256 对应完整区间。proof 指向同名 JSON，ordinary 为空表示未纳入普通链接复查。 |
 | [groups.csv](../data/groups.csv) | 每个扩展组的独立编译结果。credited 仅统计归属于该组的入口。registered 包含未通过项和与其他组重复的入口。 |
-| [contexts.csv](../data/contexts.csv) | 7,861 个组内观测。相同入口在不同上下文中的结果保留多行，不能相加作为去重成绩。 |
+| [contexts.csv](../data/contexts.csv) | 7,901 个组内观测。相同入口在不同上下文中的结果保留多行，不能相加作为去重成绩。 |
 | [rejections.csv](../data/rejections.csv) | 主布局、普通链接或行为有差异的组内记录。首个不同字节以零为起点，空值表示没有该项字节观测。 |
 | [history.csv](../data/history.csv) | 历史静态未匹配记录，包含旧版本和重复出现的入口。 |
 | [checks.csv](../data/checks.csv) | 复核脚本摘要及已记录的调用量。无此字段时保留空值。 |

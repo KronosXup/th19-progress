@@ -1,0 +1,2259 @@
+{
+ "module": "wk_story_actions",
+ "report": "wk_story_actions-1",
+ "ordinary": "portable-wk_story_actions",
+ "source_sha256": "f4cc06f9c80ab845f476c023c4abac6b081096890c7d0443adf9a909599f6c83",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 10528,
+  "length": 156,
+  "symbol": 594,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 10528,
+  "length": 156,
+  "symbol": 594,
+  "wrong_pdb": 1
+ },
+ "test": "wk_story_actions_suite",
+ "observed": {
+  "cases": 111616,
+  "invocations": 334848,
+  "failures": 0,
+  "roots": 40
+ },
+ "entries": {
+  "0x4f77a0": {
+   "body": 747,
+   "span": 816,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "386f754ae7b2d216cb965f9e5fa44af58156d88999f7cf4841dc22f7d546325d",
+   "body_sha256": "875d1af616a48f9f89a205bbf9d2cb41d1bab841785431b157c54f084972d5ba",
+   "symbol": "?f_4f77a0@Stage6Story@@QAEXXZ",
+   "pdb_length": 816,
+   "fields": [
+    [
+     67,
+     "abs32",
+     "0x4f7a8c",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     748
+    ],
+    [
+     72,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     98,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     104,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     109,
+     "rel32",
+     "0x50e820",
+     "?f_50e820@Source@@QAEHXZ",
+     0
+    ],
+    [
+     121,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     140,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     153,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     160,
+     "rel32",
+     "0x50e6e0",
+     "?f_50e6e0@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     172,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     191,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     204,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     211,
+     "rel32",
+     "0x50e6e0",
+     "?f_50e6e0@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     223,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     239,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     265,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     280,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     285,
+     "rel32",
+     "0x40b2c0",
+     "?add_extra@Statistics@@QAEHH@Z",
+     0
+    ],
+    [
+     291,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     296,
+     "rel32",
+     "0x50e820",
+     "?f_50e820@Source@@QAEHXZ",
+     0
+    ],
+    [
+     308,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     324,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     350,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     359,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     378,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     387,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     406,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     419,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     426,
+     "rel32",
+     "0x50e6e0",
+     "?f_50e6e0@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     438,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     454,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     480,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     485,
+     "abs32",
+     "0x62b0c0",
+     "_score",
+     0
+    ],
+    [
+     497,
+     "rel32",
+     "0x40e4d0",
+     "?difficulty@StoryProgress@@QAEHXZ",
+     0
+    ],
+    [
+     513,
+     "abs32",
+     "0x4f7ab0",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     784
+    ],
+    [
+     519,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     526,
+     "rel32",
+     "0x50e6e0",
+     "?f_50e6e0@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     539,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     546,
+     "rel32",
+     "0x50e6e0",
+     "?f_50e6e0@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     559,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     566,
+     "rel32",
+     "0x50e6e0",
+     "?f_50e6e0@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     579,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     586,
+     "rel32",
+     "0x50e6e0",
+     "?f_50e6e0@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     598,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     612,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     634,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     639,
+     "abs32",
+     "0x62b0c0",
+     "_score",
+     0
+    ],
+    [
+     651,
+     "rel32",
+     "0x40e4d0",
+     "?difficulty@StoryProgress@@QAEHXZ",
+     0
+    ],
+    [
+     663,
+     "abs32",
+     "0x4f7ac0",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     800
+    ],
+    [
+     669,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     676,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     689,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     696,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     709,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     716,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     729,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     736,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     748,
+     "abs32",
+     "0x4f77e7",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     71
+    ],
+    [
+     752,
+     "abs32",
+     "0x4f7818",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     120
+    ],
+    [
+     756,
+     "abs32",
+     "0x4f784b",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     171
+    ],
+    [
+     760,
+     "abs32",
+     "0x4f787e",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     222
+    ],
+    [
+     764,
+     "abs32",
+     "0x4f78d3",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     307
+    ],
+    [
+     768,
+     "abs32",
+     "0x4f7906",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     358
+    ],
+    [
+     772,
+     "abs32",
+     "0x4f7922",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     386
+    ],
+    [
+     776,
+     "abs32",
+     "0x4f7955",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     437
+    ],
+    [
+     780,
+     "abs32",
+     "0x4f79f5",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     597
+    ],
+    [
+     784,
+     "abs32",
+     "0x4f79a5",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     517
+    ],
+    [
+     788,
+     "abs32",
+     "0x4f79b9",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     537
+    ],
+    [
+     792,
+     "abs32",
+     "0x4f79cd",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     557
+    ],
+    [
+     796,
+     "abs32",
+     "0x4f79e1",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     577
+    ],
+    [
+     800,
+     "abs32",
+     "0x4f7a3b",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     667
+    ],
+    [
+     804,
+     "abs32",
+     "0x4f7a4f",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     687
+    ],
+    [
+     808,
+     "abs32",
+     "0x4f7a63",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     707
+    ],
+    [
+     812,
+     "abs32",
+     "0x4f7a77",
+     "?f_4f77a0@Stage6Story@@QAEXXZ",
+     727
+    ]
+   ],
+   "cases": 1152,
+   "ordinary": [
+    {
+     "rva": "0x2610",
+     "digest": "5d5fa55c69bf3169fce65eb5139045d934cf286ce6bb2c6837de345ec90ef5e1",
+     "raw": false
+    },
+    {
+     "rva": "0x2960",
+     "digest": "010e00c07785e0f4b6ce3aa089e8ae5533a3b20a7dc57f73410065dd318e0dba",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2610",
+     "digest": "5d5fa55c69bf3169fce65eb5139045d934cf286ce6bb2c6837de345ec90ef5e1",
+     "raw": false
+    },
+    {
+     "rva": "0x16a0",
+     "digest": "3662039c028f237f26802ad6281ebd945713c5e8ff7b97761dcc164561988eaa",
+     "raw": false
+    }
+   ],
+   "domain": "Controller attack path and actual busy-list query. Slot 5 and 7 requests observed, not executed downstream. No full-stage or frame output."
+  },
+  "0x4f7b90": {
+   "body": 508,
+   "span": 560,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "a99c4b63bd37d597433ec84f962a3ffbf4ab433f56d52e439c629b4f0d72a5ce",
+   "body_sha256": "ed1cdf6632a74165b234b447f4fd25a33e7c24fbf7f7ad9ab856fabc10e0142f",
+   "symbol": "?f_4f7b90@Stage5Story@@QAEXXZ",
+   "pdb_length": 552,
+   "fields": [
+    [
+     67,
+     "abs32",
+     "0x4f7d8c",
+     "?f_4f7b90@Stage5Story@@QAEXXZ",
+     508
+    ],
+    [
+     72,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     91,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     104,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     109,
+     "rel32",
+     "0x50e820",
+     "?f_50e820@Source@@QAEHXZ",
+     0
+    ],
+    [
+     121,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     140,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     153,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     160,
+     "rel32",
+     "0x50e6e0",
+     "?f_50e6e0@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     172,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     188,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     214,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     229,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     234,
+     "rel32",
+     "0x40b2c0",
+     "?add_extra@Statistics@@QAEHH@Z",
+     0
+    ],
+    [
+     240,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     245,
+     "rel32",
+     "0x50e820",
+     "?f_50e820@Source@@QAEHXZ",
+     0
+    ],
+    [
+     257,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     273,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     299,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     308,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     327,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     340,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     347,
+     "rel32",
+     "0x50e6e0",
+     "?f_50e6e0@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     359,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     373,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     395,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     400,
+     "abs32",
+     "0x62b0c0",
+     "_score",
+     0
+    ],
+    [
+     412,
+     "rel32",
+     "0x40e4d0",
+     "?difficulty@StoryProgress@@QAEHXZ",
+     0
+    ],
+    [
+     424,
+     "abs32",
+     "0x4f7da8",
+     "?f_4f7b90@Stage5Story@@QAEXXZ",
+     536
+    ],
+    [
+     430,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     437,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     450,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     457,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     470,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     477,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     490,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     497,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     508,
+     "abs32",
+     "0x4f7bd7",
+     "?f_4f7b90@Stage5Story@@QAEXXZ",
+     71
+    ],
+    [
+     512,
+     "abs32",
+     "0x4f7c08",
+     "?f_4f7b90@Stage5Story@@QAEXXZ",
+     120
+    ],
+    [
+     516,
+     "abs32",
+     "0x4f7c3b",
+     "?f_4f7b90@Stage5Story@@QAEXXZ",
+     171
+    ],
+    [
+     520,
+     "abs32",
+     "0x4f7c90",
+     "?f_4f7b90@Stage5Story@@QAEXXZ",
+     256
+    ],
+    [
+     524,
+     "abs32",
+     "0x4f7cc3",
+     "?f_4f7b90@Stage5Story@@QAEXXZ",
+     307
+    ],
+    [
+     528,
+     "abs32",
+     "0x4f7c90",
+     "?f_4f7b90@Stage5Story@@QAEXXZ",
+     256
+    ],
+    [
+     532,
+     "abs32",
+     "0x4f7cf6",
+     "?f_4f7b90@Stage5Story@@QAEXXZ",
+     358
+    ],
+    [
+     536,
+     "abs32",
+     "0x4f7d3c",
+     "?f_4f7b90@Stage5Story@@QAEXXZ",
+     428
+    ],
+    [
+     540,
+     "abs32",
+     "0x4f7d50",
+     "?f_4f7b90@Stage5Story@@QAEXXZ",
+     448
+    ],
+    [
+     544,
+     "abs32",
+     "0x4f7d64",
+     "?f_4f7b90@Stage5Story@@QAEXXZ",
+     468
+    ],
+    [
+     548,
+     "abs32",
+     "0x4f7d78",
+     "?f_4f7b90@Stage5Story@@QAEXXZ",
+     488
+    ]
+   ],
+   "cases": 1152,
+   "ordinary": [
+    {
+     "rva": "0x23e0",
+     "digest": "2d4431ef2d22f30c241e41d033f5445281a8d31cabe2aac5a7b0a3fc651c16c4",
+     "raw": false
+    },
+    {
+     "rva": "0x2730",
+     "digest": "c063ee7a302816ad80e51448a4d3990cf47e683227c7ccfabf159ec6c72fb164",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x23e0",
+     "digest": "2d4431ef2d22f30c241e41d033f5445281a8d31cabe2aac5a7b0a3fc651c16c4",
+     "raw": false
+    },
+    {
+     "rva": "0x2160",
+     "digest": "6adb3870528dfdf4629dd8ce526f4b2c6b50215bfa3100c5b8bf245189b19ca8",
+     "raw": false
+    }
+   ],
+   "domain": "Controller attack path and actual busy-list query. Slot 5 and 7 requests observed, not executed downstream. No full-stage or frame output."
+  },
+  "0x4f7e80": {
+   "body": 497,
+   "span": 544,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "fc114f9f7ca687ace20f28d6d8a0ca73690c9fe7ebde1da0ee022005c5ec00de",
+   "body_sha256": "9fa50623561c36ccd330d89c67ae486c4522863bd1237262771a4b37b36606c3",
+   "symbol": "?f_4f7e80@Stage4Story@@QAEXXZ",
+   "pdb_length": 540,
+   "fields": [
+    [
+     67,
+     "abs32",
+     "0x4f8074",
+     "?f_4f7e80@Stage4Story@@QAEXXZ",
+     500
+    ],
+    [
+     72,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     91,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     104,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     109,
+     "rel32",
+     "0x50e820",
+     "?f_50e820@Source@@QAEHXZ",
+     0
+    ],
+    [
+     121,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     140,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     153,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     160,
+     "rel32",
+     "0x40b2c0",
+     "?add_extra@Statistics@@QAEHH@Z",
+     0
+    ],
+    [
+     166,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     171,
+     "rel32",
+     "0x50e820",
+     "?f_50e820@Source@@QAEHXZ",
+     0
+    ],
+    [
+     183,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     199,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     225,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     238,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     245,
+     "rel32",
+     "0x50e6e0",
+     "?f_50e6e0@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     257,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     272,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     288,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     314,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     327,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     334,
+     "rel32",
+     "0x50e6e0",
+     "?f_50e6e0@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     346,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     362,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     384,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     389,
+     "abs32",
+     "0x62b0c0",
+     "_score",
+     0
+    ],
+    [
+     401,
+     "rel32",
+     "0x40e4d0",
+     "?difficulty@StoryProgress@@QAEHXZ",
+     0
+    ],
+    [
+     413,
+     "abs32",
+     "0x4f808c",
+     "?f_4f7e80@Stage4Story@@QAEXXZ",
+     524
+    ],
+    [
+     419,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     426,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     439,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     446,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     459,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     466,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     479,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     486,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     500,
+     "abs32",
+     "0x4f7ec7",
+     "?f_4f7e80@Stage4Story@@QAEXXZ",
+     71
+    ],
+    [
+     504,
+     "abs32",
+     "0x4f7ef8",
+     "?f_4f7e80@Stage4Story@@QAEXXZ",
+     120
+    ],
+    [
+     508,
+     "abs32",
+     "0x4f7f36",
+     "?f_4f7e80@Stage4Story@@QAEXXZ",
+     182
+    ],
+    [
+     512,
+     "abs32",
+     "0x4f7f80",
+     "?f_4f7e80@Stage4Story@@QAEXXZ",
+     256
+    ],
+    [
+     516,
+     "abs32",
+     "0x4f7f8f",
+     "?f_4f7e80@Stage4Story@@QAEXXZ",
+     271
+    ],
+    [
+     520,
+     "abs32",
+     "0x4f7fd9",
+     "?f_4f7e80@Stage4Story@@QAEXXZ",
+     345
+    ],
+    [
+     524,
+     "abs32",
+     "0x4f8021",
+     "?f_4f7e80@Stage4Story@@QAEXXZ",
+     417
+    ],
+    [
+     528,
+     "abs32",
+     "0x4f8035",
+     "?f_4f7e80@Stage4Story@@QAEXXZ",
+     437
+    ],
+    [
+     532,
+     "abs32",
+     "0x4f8049",
+     "?f_4f7e80@Stage4Story@@QAEXXZ",
+     457
+    ],
+    [
+     536,
+     "abs32",
+     "0x4f805d",
+     "?f_4f7e80@Stage4Story@@QAEXXZ",
+     477
+    ]
+   ],
+   "cases": 1152,
+   "ordinary": [
+    {
+     "rva": "0x21c0",
+     "digest": "d658be754d37c6e33c7641b4a304a72762d7a766740cea5a8af3f68c885ca283",
+     "raw": false
+    },
+    {
+     "rva": "0x2510",
+     "digest": "f8ceea8c16d924e6c6b6066d9d26fa35ac7d71e961b7b5f85047b5b63d2a56de",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x21c0",
+     "digest": "d658be754d37c6e33c7641b4a304a72762d7a766740cea5a8af3f68c885ca283",
+     "raw": false
+    },
+    {
+     "rva": "0x1480",
+     "digest": "c0cd0a42eafa2491cd68c4bf552b3ad79c716c8d57a12680f229f33f66125e92",
+     "raw": false
+    }
+   ],
+   "domain": "Controller attack path and actual busy-list query. Slot 5 and 7 requests observed, not executed downstream. No full-stage or frame output."
+  },
+  "0x4f8160": {
+   "body": 408,
+   "span": 448,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "9d90bb06c7f1e1ba190f2eb1635f08b1a57c705af2d90e52f5d595b93af27970",
+   "body_sha256": "d8248be2b56885ce3e91227085c94228e0f29185d52d9cc4c4d5e50cd60dcf08",
+   "symbol": "?f_4f8160@Stage3Story@@QAEXXZ",
+   "pdb_length": 444,
+   "fields": [
+    [
+     67,
+     "abs32",
+     "0x4f82f8",
+     "?f_4f8160@Stage3Story@@QAEXXZ",
+     408
+    ],
+    [
+     72,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     91,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     104,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     109,
+     "rel32",
+     "0x50e820",
+     "?f_50e820@Source@@QAEHXZ",
+     0
+    ],
+    [
+     121,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     140,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     153,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     160,
+     "rel32",
+     "0x40b2c0",
+     "?add_extra@Statistics@@QAEHH@Z",
+     0
+    ],
+    [
+     166,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     171,
+     "rel32",
+     "0x50e820",
+     "?f_50e820@Source@@QAEHXZ",
+     0
+    ],
+    [
+     183,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     199,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     225,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     238,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     245,
+     "rel32",
+     "0x50e6e0",
+     "?f_50e6e0@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     257,
+     "rel32",
+     "0x40ea20",
+     "?elapsed@StoryState@@QAEHXZ",
+     0
+    ],
+    [
+     273,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     295,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     300,
+     "abs32",
+     "0x62b0c0",
+     "_score",
+     0
+    ],
+    [
+     312,
+     "rel32",
+     "0x40e4d0",
+     "?difficulty@StoryProgress@@QAEHXZ",
+     0
+    ],
+    [
+     324,
+     "abs32",
+     "0x4f830c",
+     "?f_4f8160@Stage3Story@@QAEXXZ",
+     428
+    ],
+    [
+     330,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     337,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     350,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     357,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     370,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     377,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     390,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     397,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     408,
+     "abs32",
+     "0x4f81a7",
+     "?f_4f8160@Stage3Story@@QAEXXZ",
+     71
+    ],
+    [
+     412,
+     "abs32",
+     "0x4f81d8",
+     "?f_4f8160@Stage3Story@@QAEXXZ",
+     120
+    ],
+    [
+     416,
+     "abs32",
+     "0x4f8216",
+     "?f_4f8160@Stage3Story@@QAEXXZ",
+     182
+    ],
+    [
+     420,
+     "abs32",
+     "0x4f81d8",
+     "?f_4f8160@Stage3Story@@QAEXXZ",
+     120
+    ],
+    [
+     424,
+     "abs32",
+     "0x4f8260",
+     "?f_4f8160@Stage3Story@@QAEXXZ",
+     256
+    ],
+    [
+     428,
+     "abs32",
+     "0x4f82a8",
+     "?f_4f8160@Stage3Story@@QAEXXZ",
+     328
+    ],
+    [
+     432,
+     "abs32",
+     "0x4f82bc",
+     "?f_4f8160@Stage3Story@@QAEXXZ",
+     348
+    ],
+    [
+     436,
+     "abs32",
+     "0x4f82d0",
+     "?f_4f8160@Stage3Story@@QAEXXZ",
+     368
+    ],
+    [
+     440,
+     "abs32",
+     "0x4f82e4",
+     "?f_4f8160@Stage3Story@@QAEXXZ",
+     388
+    ]
+   ],
+   "cases": 1152,
+   "ordinary": [
+    {
+     "rva": "0x2000",
+     "digest": "fa2b8d6e976bb8d8d8f574e257e6b1310159b8fafa15b6e9c4e293144a4f3bf8",
+     "raw": false
+    },
+    {
+     "rva": "0x2350",
+     "digest": "e8c545bae96d88edcc0c54462e7383d3d9fb7722e3c90b535f43698dbf77e4be",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2000",
+     "digest": "fa2b8d6e976bb8d8d8f574e257e6b1310159b8fafa15b6e9c4e293144a4f3bf8",
+     "raw": false
+    },
+    {
+     "rva": "0x1fa0",
+     "digest": "a2ae7b736f6752b69026e29d010ea910c5b926b027d537f14f831da1f20cbac3",
+     "raw": false
+    }
+   ],
+   "domain": "Controller attack path and actual busy-list query. Slot 5 and 7 requests observed, not executed downstream. No full-stage or frame output."
+  },
+  "0x4f83e0": {
+   "body": 598,
+   "span": 640,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "355e79a80bc037c0b90f75075f7328c9569f17aedf1cb76b0d59fb2b38411e8f",
+   "body_sha256": "4bfa3c203b09068388937b0d9f6d48d617cf7fcad90fbd9fb26748d6bfa19b72",
+   "symbol": "?f_4f83e0@Stage2Story@@QAEXXZ",
+   "pdb_length": 632,
+   "fields": [
+    [
+     67,
+     "abs32",
+     "0x4f8638",
+     "?f_4f83e0@Stage2Story@@QAEXXZ",
+     600
+    ],
+    [
+     130,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     142,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     147,
+     "rel32",
+     "0x50e820",
+     "?f_50e820@Source@@QAEHXZ",
+     0
+    ],
+    [
+     217,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     232,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     280,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     285,
+     "rel32",
+     "0x50e820",
+     "?f_50e820@Source@@QAEHXZ",
+     0
+    ],
+    [
+     352,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     378,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     390,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     397,
+     "rel32",
+     "0x50e6e0",
+     "?f_50e6e0@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     464,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     486,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     491,
+     "abs32",
+     "0x62b0c0",
+     "_score",
+     0
+    ],
+    [
+     502,
+     "rel32",
+     "0x40e4d0",
+     "?difficulty@StoryProgress@@QAEHXZ",
+     0
+    ],
+    [
+     514,
+     "abs32",
+     "0x4f8648",
+     "?f_4f83e0@Stage2Story@@QAEXXZ",
+     616
+    ],
+    [
+     520,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     527,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     540,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     547,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     560,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     567,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     580,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     587,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     600,
+     "abs32",
+     "0x4f8427",
+     "?f_4f83e0@Stage2Story@@QAEXXZ",
+     71
+    ],
+    [
+     604,
+     "abs32",
+     "0x4f847e",
+     "?f_4f83e0@Stage2Story@@QAEXXZ",
+     158
+    ],
+    [
+     608,
+     "abs32",
+     "0x4f8508",
+     "?f_4f83e0@Stage2Story@@QAEXXZ",
+     296
+    ],
+    [
+     612,
+     "abs32",
+     "0x4f8578",
+     "?f_4f83e0@Stage2Story@@QAEXXZ",
+     408
+    ],
+    [
+     616,
+     "abs32",
+     "0x4f85e6",
+     "?f_4f83e0@Stage2Story@@QAEXXZ",
+     518
+    ],
+    [
+     620,
+     "abs32",
+     "0x4f85fa",
+     "?f_4f83e0@Stage2Story@@QAEXXZ",
+     538
+    ],
+    [
+     624,
+     "abs32",
+     "0x4f860e",
+     "?f_4f83e0@Stage2Story@@QAEXXZ",
+     558
+    ],
+    [
+     628,
+     "abs32",
+     "0x4f8622",
+     "?f_4f83e0@Stage2Story@@QAEXXZ",
+     578
+    ]
+   ],
+   "cases": 1152,
+   "ordinary": [
+    {
+     "rva": "0x1d80",
+     "digest": "25ab0e6a903791060ada2c39b81f2dcf266d547aa5e723b80b84377d83dcb977",
+     "raw": false
+    },
+    {
+     "rva": "0x20d0",
+     "digest": "987ad1d583725aa04394212067493f0d266f81cec604e9c8323686376829d5c1",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1d80",
+     "digest": "25ab0e6a903791060ada2c39b81f2dcf266d547aa5e723b80b84377d83dcb977",
+     "raw": false
+    },
+    {
+     "rva": "0x1200",
+     "digest": "bd07f836db2343729492dee86f9c09051f8b568648f3c8fe66324286cd5c0d82",
+     "raw": false
+    }
+   ],
+   "domain": "Controller attack path and actual busy-list query. Slot 5 and 7 requests observed, not executed downstream. No full-stage or frame output."
+  },
+  "0x4f8720": {
+   "body": 482,
+   "span": 528,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e62d84b5aee0f9060eea4bbcea9f399de67dcd2c04a1d54b9d2aa59a32b62b12",
+   "body_sha256": "d64f66368775f8499575a89900fc87b35938633c805f66edbce8a47125e8aa86",
+   "symbol": "?f_4f8720@Stage1Story@@QAEXXZ",
+   "pdb_length": 516,
+   "fields": [
+    [
+     67,
+     "abs32",
+     "0x4f8904",
+     "?f_4f8720@Stage1Story@@QAEXXZ",
+     484
+    ],
+    [
+     130,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     142,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     147,
+     "rel32",
+     "0x50e820",
+     "?f_50e820@Source@@QAEHXZ",
+     0
+    ],
+    [
+     236,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     262,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     274,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     281,
+     "rel32",
+     "0x50e6e0",
+     "?f_50e6e0@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     348,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     370,
+     "rel32",
+     "0x40e9e0",
+     "??EStoryState@@QAEHH@Z",
+     0
+    ],
+    [
+     375,
+     "abs32",
+     "0x62b0c0",
+     "_score",
+     0
+    ],
+    [
+     386,
+     "rel32",
+     "0x40e4d0",
+     "?difficulty@StoryProgress@@QAEHXZ",
+     0
+    ],
+    [
+     398,
+     "abs32",
+     "0x4f8914",
+     "?f_4f8720@Stage1Story@@QAEXXZ",
+     500
+    ],
+    [
+     404,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     411,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     424,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     431,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     444,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     451,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     464,
+     "abs32",
+     "0x5d1ad4",
+     "_sides",
+     116
+    ],
+    [
+     471,
+     "rel32",
+     "0x50e740",
+     "?f_50e740@Source@@QAEHH@Z",
+     0
+    ],
+    [
+     484,
+     "abs32",
+     "0x4f8767",
+     "?f_4f8720@Stage1Story@@QAEXXZ",
+     71
+    ],
+    [
+     488,
+     "abs32",
+     "0x4f87be",
+     "?f_4f8720@Stage1Story@@QAEXXZ",
+     158
+    ],
+    [
+     492,
+     "abs32",
+     "0x4f87d4",
+     "?f_4f8720@Stage1Story@@QAEXXZ",
+     180
+    ],
+    [
+     496,
+     "abs32",
+     "0x4f8844",
+     "?f_4f8720@Stage1Story@@QAEXXZ",
+     292
+    ],
+    [
+     500,
+     "abs32",
+     "0x4f88b2",
+     "?f_4f8720@Stage1Story@@QAEXXZ",
+     402
+    ],
+    [
+     504,
+     "abs32",
+     "0x4f88c6",
+     "?f_4f8720@Stage1Story@@QAEXXZ",
+     422
+    ],
+    [
+     508,
+     "abs32",
+     "0x4f88da",
+     "?f_4f8720@Stage1Story@@QAEXXZ",
+     442
+    ],
+    [
+     512,
+     "abs32",
+     "0x4f88ee",
+     "?f_4f8720@Stage1Story@@QAEXXZ",
+     462
+    ]
+   ],
+   "cases": 1152,
+   "ordinary": [
+    {
+     "rva": "0x1b70",
+     "digest": "4dea1773ac8441026c06f035f267c9356ee7438dba350a48980bdf31e048b29b",
+     "raw": false
+    },
+    {
+     "rva": "0x1ec0",
+     "digest": "ddf457332edc517efa4d22369d6f4c18a0a987f8af11d1ef44d52a23730b2f1b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1b70",
+     "digest": "4dea1773ac8441026c06f035f267c9356ee7438dba350a48980bdf31e048b29b",
+     "raw": false
+    },
+    {
+     "rva": "0x1d90",
+     "digest": "5c23331ca2b3a7b793572f801d0798c073796d33f32e53a25b8a9b6a8d7f6a45",
+     "raw": false
+    }
+   ],
+   "domain": "Controller attack path and actual busy-list query. Slot 5 and 7 requests observed, not executed downstream. No full-stage or frame output."
+  },
+  "0x50e6e0": {
+   "body": 84,
+   "span": 96,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "f05f91dc4454d804147234d2543fd47dc35d4b8c1d7055d95b33f334c224db30",
+   "body_sha256": "7863c29da8ddc35434c72269ecbcc50feebaa397578681e603f69eebde268421",
+   "symbol": "?f_50e6e0@Source@@QAEHH@Z",
+   "pdb_length": 84,
+   "fields": [],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x15a0",
+     "digest": "f05f91dc4454d804147234d2543fd47dc35d4b8c1d7055d95b33f334c224db30",
+     "raw": true
+    },
+    {
+     "rva": "0x18f0",
+     "digest": "f05f91dc4454d804147234d2543fd47dc35d4b8c1d7055d95b33f334c224db30",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x15a0",
+     "digest": "f05f91dc4454d804147234d2543fd47dc35d4b8c1d7055d95b33f334c224db30",
+     "raw": true
+    },
+    {
+     "rva": "0x1cb0",
+     "digest": "f05f91dc4454d804147234d2543fd47dc35d4b8c1d7055d95b33f334c224db30",
+     "raw": true
+    }
+   ],
+   "domain": "Both sides, upper and lower clamp, wrap, verified call sites. Role notifications at virtual slots 5 to 7 are service boundaries."
+  },
+  "0x50e7d0": {
+   "body": 79,
+   "span": 80,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "404e7e1a1aca86fc07a10794bd28b83e91ce0d144bccfb354fe1acc47293e111",
+   "body_sha256": "46895591cc01680a6af55314add52cfc0f43dbddcf36bcd138601cd199eca72b",
+   "symbol": "?f_50e7d0@Source@@QAEHXZ",
+   "pdb_length": 79,
+   "fields": [],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x1690",
+     "digest": "404e7e1a1aca86fc07a10794bd28b83e91ce0d144bccfb354fe1acc47293e111",
+     "raw": true
+    },
+    {
+     "rva": "0x19e0",
+     "digest": "404e7e1a1aca86fc07a10794bd28b83e91ce0d144bccfb354fe1acc47293e111",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1690",
+     "digest": "404e7e1a1aca86fc07a10794bd28b83e91ce0d144bccfb354fe1acc47293e111",
+     "raw": true
+    },
+    {
+     "rva": "0x1c60",
+     "digest": "404e7e1a1aca86fc07a10794bd28b83e91ce0d144bccfb354fe1acc47293e111",
+     "raw": true
+    }
+   ],
+   "domain": "Both sides, upper and lower clamp, wrap, verified call sites. Role notifications at virtual slots 5 to 7 are service boundaries."
+  },
+  "0x50e820": {
+   "body": 79,
+   "span": 80,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "a4cf0971796c214e79ce7de3fb3d7ef8801eaf481786bc566dbbace4a25d26a5",
+   "body_sha256": "4210a48f219a371b75434e8fafecb413a0537d72e2b77b74d989696c37308e8f",
+   "symbol": "?f_50e820@Source@@QAEHXZ",
+   "pdb_length": 79,
+   "fields": [],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x16e0",
+     "digest": "a4cf0971796c214e79ce7de3fb3d7ef8801eaf481786bc566dbbace4a25d26a5",
+     "raw": true
+    },
+    {
+     "rva": "0x1a30",
+     "digest": "a4cf0971796c214e79ce7de3fb3d7ef8801eaf481786bc566dbbace4a25d26a5",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x16e0",
+     "digest": "a4cf0971796c214e79ce7de3fb3d7ef8801eaf481786bc566dbbace4a25d26a5",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "a4cf0971796c214e79ce7de3fb3d7ef8801eaf481786bc566dbbace4a25d26a5",
+     "raw": true
+    }
+   ],
+   "domain": "Both sides, upper and lower clamp, wrap, verified call sites. Role notifications at virtual slots 5 to 7 are service boundaries."
+  }
+ }
+}
