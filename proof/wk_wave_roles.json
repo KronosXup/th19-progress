@@ -1,0 +1,771 @@
+{
+ "module": "wk_wave_roles",
+ "report": "wk_wave_roles-1",
+ "ordinary": "portable-wk_wave_roles",
+ "source_sha256": "47f0865fa49ceb083bb9bebade86cc5a1603829325b690362e61a4fc1bb0393c",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 51488,
+  "length": 412,
+  "symbol": 1648,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 51488,
+  "length": 412,
+  "symbol": 1648,
+  "wrong_pdb": 1
+ },
+ "test": "wk_exwave_suite",
+ "observed": {
+  "cases": 184768,
+  "invocations": 554304,
+  "failures": 0,
+  "roots": 133
+ },
+ "entries": {
+  "0x424000": {
+   "body": 787,
+   "span": 800,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "6517cbf92ff653c5848381f4f04a62f807a744b06a87b52934cacb1524ddba78",
+   "body_sha256": "e45927b625a71d82230f63308468e73b974b1b26224324e6e053559683dcb9fb",
+   "symbol": "?f_424000@EXWave@@QAEHXZ",
+   "pdb_length": 787,
+   "fields": [
+    [
+     26,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     43,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     71,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     81,
+     "abs32",
+     "0x59f080",
+     "_prices_saki",
+     0
+    ],
+    [
+     128,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     135,
+     "abs32",
+     "0x59f080",
+     "_prices_saki",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     261,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     266,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     286,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     291,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     315,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     327,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     335,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     347,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     355,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     365,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     389,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     394,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     418,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     436,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     448,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     541,
+     "rel32",
+     "0x54f990",
+     "?f_54f990@AttackPool@@QAEHHHH@Z",
+     0
+    ],
+    [
+     553,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     628,
+     "rel32",
+     "0x50d640",
+     "?f_50d640@EXOwner@@QAEHXZ",
+     0
+    ],
+    [
+     673,
+     "rel32",
+     "0x54f990",
+     "?f_54f990@AttackPool@@QAEHHHH@Z",
+     0
+    ],
+    [
+     694,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     774,
+     "rel32",
+     "0x50d640",
+     "?f_50d640@EXOwner@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x11cd0",
+     "digest": "d39494c7f834906fcc11b156180f7d68ac25566aec208ba19ca787761465b117",
+     "raw": false
+    },
+    {
+     "rva": "0x12010",
+     "digest": "8f48f4e488ab0d543e3a4927bc09b38aa5ff6f47f07fe350fcbf43b90b9bc623",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x11cd0",
+     "digest": "d39494c7f834906fcc11b156180f7d68ac25566aec208ba19ca787761465b117",
+     "raw": false
+    },
+    {
+     "rva": "0x4c30",
+     "digest": "fadd2b1fea2f9720ee79a8308cd60d90ce00400ca276b2721a1433f791c48e39",
+     "raw": false
+    }
+   ],
+   "domain": "Full EX update for four supported level indexes. Real charge, clock, shot scheduling, slot acquisition and setup. Request slot 10, child callbacks, heap and OS calls remain modeled. No whole battle."
+  },
+  "0x426ba0": {
+   "body": 792,
+   "span": 800,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f915a996f04e0350ad8833e0b26ac30317c6e1a9f2e76d39571f1bb31909de69",
+   "body_sha256": "9ee777386a50bce254d229e03c4f31fcfcb2028be4514f11184604eb406bbb36",
+   "symbol": "?f_426ba0@EXWave@@QAEHXZ",
+   "pdb_length": 792,
+   "fields": [
+    [
+     26,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     43,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     71,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     81,
+     "abs32",
+     "0x59f530",
+     "_prices_suika",
+     0
+    ],
+    [
+     128,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     135,
+     "abs32",
+     "0x59f530",
+     "_prices_suika",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     261,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     266,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     286,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     291,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     315,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     327,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     335,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     347,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     355,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     365,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     389,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     394,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     418,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     436,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     448,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     541,
+     "rel32",
+     "0x54f990",
+     "?f_54f990@AttackPool@@QAEHHHH@Z",
+     0
+    ],
+    [
+     553,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     628,
+     "rel32",
+     "0x50d640",
+     "?f_50d640@EXOwner@@QAEHXZ",
+     0
+    ],
+    [
+     675,
+     "rel32",
+     "0x54f990",
+     "?f_54f990@AttackPool@@QAEHHHH@Z",
+     0
+    ],
+    [
+     696,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     779,
+     "rel32",
+     "0x50d640",
+     "?f_50d640@EXOwner@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x11ff0",
+     "digest": "fb9522319dd4487672e62ff6410c3033a6f8cd2e6bd9ba66465919956d961300",
+     "raw": false
+    },
+    {
+     "rva": "0x12330",
+     "digest": "f2bc248b8027fce6355f07dc669d3245ae8d4fce21c0625ada4f042739164663",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x11ff0",
+     "digest": "fb9522319dd4487672e62ff6410c3033a6f8cd2e6bd9ba66465919956d961300",
+     "raw": false
+    },
+    {
+     "rva": "0x4670",
+     "digest": "ffac5d0895f247a8ad97a2d55124321859ded11ada4c35f0b6610523cf42e8b1",
+     "raw": false
+    }
+   ],
+   "domain": "Full EX update for four supported level indexes. Real charge, clock, shot scheduling, slot acquisition and setup. Request slot 10, child callbacks, heap and OS calls remain modeled. No whole battle."
+  },
+  "0x42cb50": {
+   "body": 792,
+   "span": 800,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "af2fd228912b8acd70df06109ebd8390d306cf06f46e9b1979d7025d95aa0598",
+   "body_sha256": "460ab861fd2bb9ea79da9d9e55e5441ed86aabf187fa26721e83f74531d03354",
+   "symbol": "?f_42cb50@EXWave@@QAEHXZ",
+   "pdb_length": 792,
+   "fields": [
+    [
+     26,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     43,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     71,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     81,
+     "abs32",
+     "0x59fe90",
+     "_prices_pl17",
+     0
+    ],
+    [
+     128,
+     "abs32",
+     "0x62b250",
+     "_level_index",
+     0
+    ],
+    [
+     135,
+     "abs32",
+     "0x59fe90",
+     "_prices_pl17",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     261,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     266,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     286,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     291,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     315,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     327,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     335,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     347,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     355,
+     "abs32",
+     "0x5aa3ac",
+     "__real@430c0000",
+     0
+    ],
+    [
+     365,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     389,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     394,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     418,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     436,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     448,
+     "abs32",
+     "0x5aa3ec",
+     "__real@43600000",
+     0
+    ],
+    [
+     541,
+     "rel32",
+     "0x54f990",
+     "?f_54f990@AttackPool@@QAEHHHH@Z",
+     0
+    ],
+    [
+     553,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     628,
+     "rel32",
+     "0x50d640",
+     "?f_50d640@EXOwner@@QAEHXZ",
+     0
+    ],
+    [
+     675,
+     "rel32",
+     "0x54f990",
+     "?f_54f990@AttackPool@@QAEHHHH@Z",
+     0
+    ],
+    [
+     696,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     779,
+     "rel32",
+     "0x50d640",
+     "?f_50d640@EXOwner@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x12310",
+     "digest": "37226e6d8a6d1d279371369e6885801a3433efde2dba40cacd8326b1796ca460",
+     "raw": false
+    },
+    {
+     "rva": "0x12650",
+     "digest": "4a25f9bfa1ee2bace356be8f4e98ec786d8e9c0dea7ef1ffca8d130ac915931e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x12310",
+     "digest": "37226e6d8a6d1d279371369e6885801a3433efde2dba40cacd8326b1796ca460",
+     "raw": false
+    },
+    {
+     "rva": "0x4350",
+     "digest": "75e2073b524243cb8650801e8b9f3da3712aab099baae886bbbc5e307fb2f981",
+     "raw": false
+    }
+   ],
+   "domain": "Full EX update for four supported level indexes. Real charge, clock, shot scheduling, slot acquisition and setup. Request slot 10, child callbacks, heap and OS calls remain modeled. No whole battle."
+  },
+  "0x4ed580": {
+   "body": 185,
+   "span": 192,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "78a9b0ca01e1574e3109e4aefe8b68a60c1b9726a5eea2b67695688ab584a27a",
+   "body_sha256": "671f9e319c0c1fddef469a0e949592cfa085de5aa42f4098282d3ebfb860ce7f",
+   "symbol": "?f_4ed580@AreaBomb@@QAEHXZ",
+   "pdb_length": 185,
+   "fields": [],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0xf2b0",
+     "digest": "78a9b0ca01e1574e3109e4aefe8b68a60c1b9726a5eea2b67695688ab584a27a",
+     "raw": true
+    },
+    {
+     "rva": "0xf5f0",
+     "digest": "78a9b0ca01e1574e3109e4aefe8b68a60c1b9726a5eea2b67695688ab584a27a",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xf2b0",
+     "digest": "78a9b0ca01e1574e3109e4aefe8b68a60c1b9726a5eea2b67695688ab584a27a",
+     "raw": true
+    },
+    {
+     "rva": "0x2a60",
+     "digest": "78a9b0ca01e1574e3109e4aefe8b68a60c1b9726a5eea2b67695688ab584a27a",
+     "raw": true
+    }
+   ],
+   "domain": "Full charge-line setup with actual meter read and clock reset. No service used in this direct call."
+  }
+ }
+}
