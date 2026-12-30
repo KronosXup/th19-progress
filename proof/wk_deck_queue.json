@@ -1,0 +1,225 @@
+{
+ "module": "wk_deck_queue",
+ "report": "wk_deck_queue-1",
+ "ordinary": "portable-wk_deck_queue",
+ "source_sha256": "960df147d22f53576dbe0df7c4780cd03ea4cfb8dfb59a8315956828c8e48b72",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 28928,
+  "length": 368,
+  "symbol": 952,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 28928,
+  "length": 368,
+  "symbol": 952,
+  "wrong_pdb": 1
+ },
+ "test": "wk_deck_queue_suite",
+ "observed": {
+  "cases": 243456,
+  "invocations": 730368,
+  "failures": 0,
+  "roots": 126
+ },
+ "entries": {
+  "0x40fee0": {
+   "body": 74,
+   "span": 80,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "a7f8e4f26300e80b618b6bd75945558c34c05d51433f1e79f7df5444d6ad273e",
+   "body_sha256": "8f838ec488aae49ba52013d70b4a75892da7357983d2b8e7b6f8e5ae64a29340",
+   "symbol": "?f_40fee0@CreditQueue@@QAEIHTCreditArgument@@H@Z",
+   "pdb_length": 74,
+   "fields": [
+    [
+     8,
+     "rel32",
+     "0x40ff90",
+     "?reserve_index@CreditQueue@@QAEHXZ",
+     0
+    ],
+    [
+     42,
+     "rel32",
+     "0x506940",
+     "?instantiate@CreditQueue@@QAEPAUHandle@@PAU2@HPBUCredit@@PAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xda10",
+     "digest": "a9e49ab98718739f3a6341df88f28b78be6f0ff1ebdc116f2c060189abc1c40b",
+     "raw": false
+    },
+    {
+     "rva": "0xdd50",
+     "digest": "a9e49ab98718739f3a6341df88f28b78be6f0ff1ebdc116f2c060189abc1c40b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xda10",
+     "digest": "a9e49ab98718739f3a6341df88f28b78be6f0ff1ebdc116f2c060189abc1c40b",
+     "raw": false
+    },
+    {
+     "rva": "0x33f0",
+     "digest": "8cd0b2021b48e4a9e5e58853b37e383dad252409243f13f3ececcd9432b21f91",
+     "raw": false
+    }
+   ],
+   "domain": "Real slot search, creation, six effect initializers and numeric animation VM. Model boundaries are the operating system thread, locks and process heap. Valid kinds and a prepared object pool."
+  },
+  "0x410000": {
+   "body": 47,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "20f254638aa073652023a8ef9d862fed436fbabc17f7ac2ea70d352415a873d9",
+   "body_sha256": "ca6d092f9081c41ea99ab17260b80c4e603852bb5614e73365dedaaea175464e",
+   "symbol": "?f_410000@CreditQueue@@QAEIUHandle@@@Z",
+   "pdb_length": 47,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x40ff90",
+     "?reserve_index@CreditQueue@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xda60",
+     "digest": "2545eff5dec46a9929e70141ff35ae4eac61eb77748bb8d34443b2afb5d06ce6",
+     "raw": false
+    },
+    {
+     "rva": "0xdda0",
+     "digest": "2545eff5dec46a9929e70141ff35ae4eac61eb77748bb8d34443b2afb5d06ce6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xda60",
+     "digest": "2545eff5dec46a9929e70141ff35ae4eac61eb77748bb8d34443b2afb5d06ce6",
+     "raw": false
+    },
+    {
+     "rva": "0x7800",
+     "digest": "7863bb91119297404f27eb0cbacf1fb2e5e2555e05d75370386741fd13ed2a5e",
+     "raw": false
+    }
+   ],
+   "domain": "Real slot search and handle lookup, including wrap, stale entries, full ring and invalid previous index. No external services."
+  },
+  "0x4e09b0": {
+   "body": 51,
+   "span": 64,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "fc7a4c2d047aceccb466557077bdeebe621320e8cc6d5c11a867a3b5d90dbaf1",
+   "body_sha256": "80ccc3fd731b0ed262328c7ebd3fbfafbab3235afc2be9ccc995751f13d940ab",
+   "symbol": "?f_4e09b0@CardMenu@@QAEHH@Z",
+   "pdb_length": 51,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xd8d0",
+     "digest": "fc7a4c2d047aceccb466557077bdeebe621320e8cc6d5c11a867a3b5d90dbaf1",
+     "raw": true
+    },
+    {
+     "rva": "0xdc10",
+     "digest": "fc7a4c2d047aceccb466557077bdeebe621320e8cc6d5c11a867a3b5d90dbaf1",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xd8d0",
+     "digest": "fc7a4c2d047aceccb466557077bdeebe621320e8cc6d5c11a867a3b5d90dbaf1",
+     "raw": true
+    },
+    {
+     "rva": "0x1b60",
+     "digest": "fc7a4c2d047aceccb466557077bdeebe621320e8cc6d5c11a867a3b5d90dbaf1",
+     "raw": true
+    }
+   ],
+   "domain": "Active list of zero to 39 IDs, first match and fallback, including duplicates."
+  },
+  "0x4e0ee0": {
+   "body": 121,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "5112ca8df931798e2bba60fc82333d8ee1f58e2184137f422aa0ac8ec8b15832",
+   "body_sha256": "f6e88f422e219f4c604e13de418862f953fac2d95db171176dd5f239f06c694c",
+   "symbol": "?f_4e0ee0@CardMenu@@QAEHXZ",
+   "pdb_length": 121,
+   "fields": [
+    [
+     1,
+     "abs32",
+     "0x5d1a80",
+     "_drop_sides",
+     32
+    ],
+    [
+     43,
+     "abs32",
+     "0x5d1a80",
+     "_drop_sides",
+     32
+    ],
+    [
+     93,
+     "abs32",
+     "0x5d1a80",
+     "_drop_sides",
+     32
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xd910",
+     "digest": "e6252306b5a3a6eb717d3db36b478270bc1746440483a2cc74de59458a37c753",
+     "raw": false
+    },
+    {
+     "rva": "0xdc50",
+     "digest": "ada5ef0856b59e753d54a57d3cce1a06b337e3ee8e89fbd62add4dca675e76ff",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xd910",
+     "digest": "473a0ef6320929bccb5d048029fe58d581b16de5d5fe5f78fe716e461e2c8c32",
+     "raw": false
+    },
+    {
+     "rva": "0x51b0",
+     "digest": "f2358cbeae5ad4e4ecaa7a07037879f2d9f05f07f2b506602d14aef7f40e162a",
+     "raw": false
+    }
+   ],
+   "domain": "Consistent list length and nodes, up to 512. Both directions, empty and full lists."
+  }
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "module": "wk_angles",
+ "report": "wk_angles-1",
+ "ordinary": "portable-wk_angles",
+ "source_sha256": "f77ac2357d735bb8946d79e04027255ba4ca43205825d6d7a3a8669481b1d4bd",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 13824,
+  "length": 192,
+  "symbol": 84,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 13824,
+  "length": 192,
+  "symbol": 84,
+  "wrong_pdb": 1
+ },
+ "test": "wk_angles_suite",
+ "observed": {
+  "cases": 115970,
+  "invocations": 347910,
+  "failures": 0,
+  "roots": 56
+ },
+ "entries": {
+  "0x404390": {
+   "body": 36,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "b9b775f75ba06c79b4199493aa748ec1130cf088270ba158663f768b451f9e45",
+   "body_sha256": "eb96b8756a5f4fe38349a0d361b623a31f9e2c71c8ba35fd2dea827fd5d90a25",
+   "symbol": "?f_404390@@YAMM@Z",
+   "pdb_length": 36,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x47a1b0",
+     "_runtime_atan",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x44a0",
+     "digest": "130638497228338e223083cae89df8daa8ca5f491da03492a6d4d36866fc06ad",
+     "raw": false
+    },
+    {
+     "rva": "0x47f0",
+     "digest": "3be684bb35fc04a9b7041e2226dfb87f1045e7964842f199f6a7bef90e156369",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x44a0",
+     "digest": "3be684bb35fc04a9b7041e2226dfb87f1045e7964842f199f6a7bef90e156369",
+     "raw": false
+    },
+    {
+     "rva": "0x21d0",
+     "digest": "d1cdca6f7310d66e0fb25dfb4ec7c1096e9a2c21e401b42e5f99da000a6bc191",
+     "raw": false
+    }
+   ],
+   "domain": "Float unary adapter. Both original CRT startup paths and finite inputs, compared with separate C++ math services and binary32 reference. Does not cover CRT internals, the full animation VM or rendered view."
+  },
+  "0x4043c0": {
+   "body": 36,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "478a6958cd625fd07db1ae97aae86ef67d95afc4469b4722904788ea9df16c5a",
+   "body_sha256": "fa4b3c3d16d6c599047d9d045093e429d505574c233784069003591ffb9cc097",
+   "symbol": "?f_4043c0@@YAMM@Z",
+   "pdb_length": 36,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x47a160",
+     "_runtime_acos",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x44d0",
+     "digest": "e0b30e1270461785e5bc88adb8451a671215ef5a7918dee4c1916e9035ca9dc6",
+     "raw": false
+    },
+    {
+     "rva": "0x4820",
+     "digest": "dc4f280d48e18b43d7771582d783e210aaa93538daa1398eba66aceb866fb6fa",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x44d0",
+     "digest": "dc4f280d48e18b43d7771582d783e210aaa93538daa1398eba66aceb866fb6fa",
+     "raw": false
+    },
+    {
+     "rva": "0x3480",
+     "digest": "0689b57064a0b18bf40f6837532049a31e5b3ace818a9bbfd0eaaba3a31db61b",
+     "raw": false
+    }
+   ],
+   "domain": "Float unary adapter. Both original CRT startup paths and finite inputs, compared with separate C++ math services and binary32 reference. Does not cover CRT internals, the full animation VM or rendered view."
+  },
+  "0x4043f0": {
+   "body": 43,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f22039af7be2eff72bb3ee9a80c4c1a6410175a10c7d776584fa676fc164c049",
+   "body_sha256": "25ec049383bf653ebd9b70edab17793403f9ce5834e973e37f450f05814b8bbb",
+   "symbol": "?f_4043f0@@YAMM@Z",
+   "pdb_length": 43,
+   "fields": [
+    [
+     22,
+     "rel32",
+     "0x47a110",
+     "_runtime_tan",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x4500",
+     "digest": "1dd8568b839752b3a163f9f8910880e2b0cecaa5495c1855b7f45277df6c2e65",
+     "raw": false
+    },
+    {
+     "rva": "0x4850",
+     "digest": "bd3f0f6a162c100564390e73fb64d7969d44a6df2cd7b7cbc76a301664aa102e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4500",
+     "digest": "bd3f0f6a162c100564390e73fb64d7969d44a6df2cd7b7cbc76a301664aa102e",
+     "raw": false
+    },
+    {
+     "rva": "0x21a0",
+     "digest": "843ba8467b95c9a5f772fb4d314a3ecc07e7e25a22a2e8faa2aca25260061eec",
+     "raw": false
+    }
+   ],
+   "domain": "Float unary adapter. Both original CRT startup paths and finite inputs, compared with separate C++ math services and binary32 reference. Does not cover CRT internals, the full animation VM or rendered view."
+  }
+ }
+}

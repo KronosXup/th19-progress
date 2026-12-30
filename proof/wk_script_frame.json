@@ -1,0 +1,137 @@
+{
+ "module": "wk_script_frame",
+ "report": "wk_script_frame-1",
+ "ordinary": "portable-wk_script_frame",
+ "source_sha256": "cbbfb6f420c0cae87de435e7df87ef6c3d80f1953e137237e88c7dab4aae2987",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 9600,
+  "length": 152,
+  "symbol": 200,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 9600,
+  "length": 152,
+  "symbol": 200,
+  "wrong_pdb": 1
+ },
+ "test": "wk_script_frame_suite",
+ "observed": {
+  "cases": 222856,
+  "invocations": 668568,
+  "failures": 0,
+  "roots": 44
+ },
+ "entries": {
+  "0x5682d0": {
+   "body": 288,
+   "span": 288,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "48bf4d205788f552946eb4b16b0a308a2245baa58a40ae4bd01c450823220018",
+   "body_sha256": "48bf4d205788f552946eb4b16b0a308a2245baa58a40ae4bd01c450823220018",
+   "symbol": "?f_5682d0@Context@@QAEHHH@Z",
+   "pdb_length": 288,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x579d25",
+     "__ehhandler$?f_5682d0@Context@@QAEHHH@Z",
+     0
+    ],
+    [
+     23,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     44,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     75,
+     "rel32",
+     "0x411030",
+     "??0Frame@@QAE@XZ",
+     0
+    ],
+    [
+     82,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     89,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     108,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     195,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     265,
+     "rel32",
+     "0x56b140",
+     "?enter_section@Frame@@QAEHPAU1@HPAX@Z",
+     0
+    ]
+   ],
+   "cases": 480,
+   "ordinary": [
+    {
+     "rva": "0x4dd0",
+     "digest": "e4bc94f0e30e1d58561419f1667982dc0002d1e55f228a3bdfb1d52813557b69",
+     "raw": false
+    },
+    {
+     "rva": "0x5120",
+     "digest": "83063bf123a84b3da9c87d2147e79c3fe662dd7bcebe81fd36b4efc5fc8dba91",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4dd0",
+     "digest": "61c45c997e4fc04b884bf7b1a5f47e418d96bd8a91212cdd88a359bdb7380298",
+     "raw": false
+    },
+    {
+     "rva": "0x2170",
+     "digest": "2d94ecc5ae613f3405ef940fa4391ef4c16828059780ecf47a51a372208f33f2",
+     "raw": false
+    }
+   ],
+   "domain": "Actual PMR allocator and frame initialization, child insertion and script binding. Modeled bottom heap, thread identity and OS synchronization. Clean allocator, valid operands and controlled missing names. The release log call executes without producing output."
+  }
+ }
+}

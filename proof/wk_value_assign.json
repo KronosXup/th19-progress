@@ -1,0 +1,427 @@
+{
+ "module": "wk_value_assign",
+ "report": "wk_value_assign-1",
+ "ordinary": "portable-wk_value_assign-float",
+ "source_sha256": "2967cbd847f8d80ad78b51220cebb4c4f25f78708a38b078a93c0bb2d691794f",
+ "client_float": true,
+ "primary_checks": {
+  "byte": 8032,
+  "length": 276,
+  "symbol": 62,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 8032,
+  "length": 276,
+  "symbol": 62,
+  "wrong_pdb": 1
+ },
+ "test": "wk_value_assign_suite",
+ "observed": {
+  "cases": 188032,
+  "invocations": 564096,
+  "failures": 0,
+  "roots": 70
+ },
+ "entries": {
+  "0x435a90": {
+   "body": 35,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2d57e0b3d7c9952a509b5daff9d290a9b107d69929d1754f8126c5c4ca9d6f54",
+   "body_sha256": "323372dd243bcd5ce9dc355580e1d99565277e2bbe5c15ff2041ee9294d88c28",
+   "symbol": "?f_435a90@Value@tagged807@@QAEPAU12@PBU12@@Z",
+   "pdb_length": 35,
+   "fields": [
+    [
+     10,
+     "rel32",
+     "0x439e70",
+     "?kind@Value@tagged807@@QBEEXZ",
+     0
+    ],
+    [
+     24,
+     "rel32",
+     "0x438e40",
+     "?f_438e40@Value@tagged807@@QAEPAU12@PBU12@@Z",
+     0
+    ]
+   ],
+   "cases": 576,
+   "ordinary": [
+    {
+     "rva": "0x1f10",
+     "digest": "65d6d536440159f4985601c37ef880bdf19aaba7317039e04c57e6f7c5b1c33d",
+     "raw": false
+    },
+    {
+     "rva": "0x2260",
+     "digest": "8238206a2860c199812c74fc3f93a36afd2dc70fdc8a49910b5ca3c9cf3acb1e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1f10",
+     "digest": "8238206a2860c199812c74fc3f93a36afd2dc70fdc8a49910b5ca3c9cf3acb1e",
+     "raw": false
+    },
+    {
+     "rva": "0x1ae0",
+     "digest": "e75988cc174ec4a0db6e1001bb1e47262522e1b1da162ccc4febf2b84269ba2c",
+     "raw": false
+    }
+   ],
+   "domain": "Typed assignment. Actual tag and copy entry, modeled lower release and initialization. Tested valid source, self-assignment and mismatched tag."
+  },
+  "0x43da90": {
+   "body": 35,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "0dff530c5f0c056291016980ecd94717277540395a61b176a74960c3806d29db",
+   "body_sha256": "576f12fc7966cd31f73e0006e0ae4f4ae83f0ac1df6b689e8007ec8a81bbcf03",
+   "symbol": "?f_43da90@Value@tagged807@@QAEPAU12@PBU12@@Z",
+   "pdb_length": 35,
+   "fields": [
+    [
+     10,
+     "rel32",
+     "0x439e70",
+     "?kind@Value@tagged807@@QBEEXZ",
+     0
+    ],
+    [
+     24,
+     "rel32",
+     "0x438e40",
+     "?f_438e40@Value@tagged807@@QAEPAU12@PBU12@@Z",
+     0
+    ]
+   ],
+   "cases": 576,
+   "ordinary": [
+    {
+     "rva": "0x1f40",
+     "digest": "42f35f9a16dd42d815b9491791021d9655bf11b061f1844cde3433a0f5122f48",
+     "raw": false
+    },
+    {
+     "rva": "0x2290",
+     "digest": "0f937c6fed316148a1ad5584fe0d4aa9748a688c61abd771e1e08f59bff6b839",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1f40",
+     "digest": "0f937c6fed316148a1ad5584fe0d4aa9748a688c61abd771e1e08f59bff6b839",
+     "raw": false
+    },
+    {
+     "rva": "0x1260",
+     "digest": "519816aa0364c296a07f2454d197a77fe722efa692ec2bf1b9433b19b8090048",
+     "raw": false
+    }
+   ],
+   "domain": "Typed assignment. Actual tag and copy entry, modeled lower release and initialization. Tested valid source, self-assignment and mismatched tag."
+  },
+  "0x447d70": {
+   "body": 35,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "7546c2940eb09c421c06b6cdc4dc5b41e392ddd7532c93a6a4b319f55bfec143",
+   "body_sha256": "7552c1335192417a9078638e42b1f80884d4cd989406563dd775b96e7a891847",
+   "symbol": "?f_447d70@Value@tagged807@@QAEPAU12@PBU12@@Z",
+   "pdb_length": 35,
+   "fields": [
+    [
+     10,
+     "rel32",
+     "0x439e70",
+     "?kind@Value@tagged807@@QBEEXZ",
+     0
+    ],
+    [
+     24,
+     "rel32",
+     "0x438e40",
+     "?f_438e40@Value@tagged807@@QAEPAU12@PBU12@@Z",
+     0
+    ]
+   ],
+   "cases": 576,
+   "ordinary": [
+    {
+     "rva": "0x1f70",
+     "digest": "56a4a22b6c30dd03def6a67480a44b8a6a1a64f1aa073487e44039d89147ce30",
+     "raw": false
+    },
+    {
+     "rva": "0x22c0",
+     "digest": "cf0578ed5324bc0c7cf320504dec6d3824c35e7374118c26d164b3d4f24c9d51",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1f70",
+     "digest": "cf0578ed5324bc0c7cf320504dec6d3824c35e7374118c26d164b3d4f24c9d51",
+     "raw": false
+    },
+    {
+     "rva": "0x11a0",
+     "digest": "886d337c53d5cf236c34bf427cfc5b75488a7750c83d96bf54a80028fc3fc35b",
+     "raw": false
+    }
+   ],
+   "domain": "Typed assignment. Actual tag and copy entry, modeled lower release and initialization. Tested valid source, self-assignment and mismatched tag."
+  },
+  "0x448300": {
+   "body": 35,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "013d6c6b0bfbb3f11555b2b8206bc83721b62cc063a8eb3160ce750503fc2cfc",
+   "body_sha256": "735a26c9b426122860ecfb400164d57a21eafd2ceebdd4e219571fa8a3f0a1d6",
+   "symbol": "?f_448300@Value@tagged807@@QAEPAU12@PBU12@@Z",
+   "pdb_length": 35,
+   "fields": [
+    [
+     10,
+     "rel32",
+     "0x439e70",
+     "?kind@Value@tagged807@@QBEEXZ",
+     0
+    ],
+    [
+     24,
+     "rel32",
+     "0x438e40",
+     "?f_438e40@Value@tagged807@@QAEPAU12@PBU12@@Z",
+     0
+    ]
+   ],
+   "cases": 576,
+   "ordinary": [
+    {
+     "rva": "0x1fa0",
+     "digest": "633fde79e5d32ec53198da7e7a8c5efc4024a34f45c58b838c041d7697eee6a3",
+     "raw": false
+    },
+    {
+     "rva": "0x22f0",
+     "digest": "28c3020096a71aad66e2b08d1da71c3bf6dbbf0e25c7b3d310a7a805e7b8a6aa",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1fa0",
+     "digest": "28c3020096a71aad66e2b08d1da71c3bf6dbbf0e25c7b3d310a7a805e7b8a6aa",
+     "raw": false
+    },
+    {
+     "rva": "0x19b0",
+     "digest": "48f5fccd7148f28db17a3cfce7ed9238626774caa9c5247228537283dabf3245",
+     "raw": false
+    }
+   ],
+   "domain": "Typed assignment. Actual tag and copy entry, modeled lower release and initialization. Tested valid source, self-assignment and mismatched tag."
+  },
+  "0x448330": {
+   "body": 35,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "802bbcab4927e36564ec562fc9604236ee8abfe2cf5d69c6d96af2cf1c5b9fd5",
+   "body_sha256": "9171ecb8bfcb46860f795b1b2d64c3b0f4acab8ddcc62aa90ed65297ac1d19ad",
+   "symbol": "?f_448330@Value@tagged807@@QAEPAU12@PBU12@@Z",
+   "pdb_length": 35,
+   "fields": [
+    [
+     10,
+     "rel32",
+     "0x439e70",
+     "?kind@Value@tagged807@@QBEEXZ",
+     0
+    ],
+    [
+     24,
+     "rel32",
+     "0x438e40",
+     "?f_438e40@Value@tagged807@@QAEPAU12@PBU12@@Z",
+     0
+    ]
+   ],
+   "cases": 576,
+   "ordinary": [
+    {
+     "rva": "0x1fd0",
+     "digest": "93315fda9beb2ef07a4fb0222c60743b921db4188548846e9d332a002ae63450",
+     "raw": false
+    },
+    {
+     "rva": "0x2320",
+     "digest": "94d36e3ff9646adf32746cebf0bcde97b4f3402dca95133ba5cce1a07f4a2163",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1fd0",
+     "digest": "94d36e3ff9646adf32746cebf0bcde97b4f3402dca95133ba5cce1a07f4a2163",
+     "raw": false
+    },
+    {
+     "rva": "0x1170",
+     "digest": "2cf33865cff32f515f0230609e2c74c553133716c136c8f8474b8b0a0fba253a",
+     "raw": false
+    }
+   ],
+   "domain": "Typed assignment. Actual tag and copy entry, modeled lower release and initialization. Tested valid source, self-assignment and mismatched tag."
+  },
+  "0x449100": {
+   "body": 56,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "40f6d3600be00025fb50d079fbcbc21ab3adcabb27ed6cb119139fb682161b9d",
+   "body_sha256": "2bb2045a0b20cc0ea769ceb7e611f1813c6e0b980e0c41b15f30ab7885b63f92",
+   "symbol": "?f_449100@Value@tagged807@@QAEHXZ",
+   "pdb_length": 56,
+   "fields": [
+    [
+     6,
+     "rel32",
+     "0x439e60",
+     "?extents@Value@tagged807@@QAEPAIXZ",
+     0
+    ],
+    [
+     13,
+     "rel32",
+     "0x439e50",
+     "?dimensions@Value@tagged807@@QBEIXZ",
+     0
+    ],
+    [
+     22,
+     "rel32",
+     "0x439e70",
+     "?kind@Value@tagged807@@QBEEXZ",
+     0
+    ],
+    [
+     31,
+     "rel32",
+     "0x439e10",
+     "?address@Value@tagged807@@QAEPAXXZ",
+     0
+    ]
+   ],
+   "cases": 576,
+   "ordinary": [
+    {
+     "rva": "0x2000",
+     "digest": "0c9aa81a6cfeb01c2075ef0d5c4464be920f9ba64c53b59bade39ab7023462c1",
+     "raw": false
+    },
+    {
+     "rva": "0x2350",
+     "digest": "51ba1b899a111a166df1154b8edbe04b6e69c047141d796fed6047f383674c59",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2000",
+     "digest": "51ba1b899a111a166df1154b8edbe04b6e69c047141d796fed6047f383674c59",
+     "raw": false
+    },
+    {
+     "rva": "0x1970",
+     "digest": "9de2313c2ce6c397a01f91db455fac23deefefe5ae3e51570151c03ce0e60491",
+     "raw": false
+    }
+   ],
+   "domain": "Scalar read from a valid formatted object. Actual functions for extents, rank, tag and address."
+  },
+  "0x449270": {
+   "body": 56,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "eeafa08b799e343b12859033969b8b3a19992f3a7ade4d253976641aa7921ade",
+   "body_sha256": "8c2b3e80b6001e72c2be1e12d7ab1d207150bfb2f90e948b7c899284c84dcb7b",
+   "symbol": "?f_449270@Value@tagged807@@QAEEXZ",
+   "pdb_length": 56,
+   "fields": [
+    [
+     6,
+     "rel32",
+     "0x439e60",
+     "?extents@Value@tagged807@@QAEPAIXZ",
+     0
+    ],
+    [
+     13,
+     "rel32",
+     "0x439e50",
+     "?dimensions@Value@tagged807@@QBEIXZ",
+     0
+    ],
+    [
+     22,
+     "rel32",
+     "0x439e70",
+     "?kind@Value@tagged807@@QBEEXZ",
+     0
+    ],
+    [
+     31,
+     "rel32",
+     "0x439e10",
+     "?address@Value@tagged807@@QAEPAXXZ",
+     0
+    ]
+   ],
+   "cases": 576,
+   "ordinary": [
+    {
+     "rva": "0x2040",
+     "digest": "2454fb9e759197b6a84a7a9bfecdf9daa67bd74f52633ee0ffd276016a3695b8",
+     "raw": false
+    },
+    {
+     "rva": "0x2390",
+     "digest": "c998104bdab187f6571f21d92426e9457c0d9e5c63ed6f6e251de9f3d4e02bc7",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2040",
+     "digest": "c998104bdab187f6571f21d92426e9457c0d9e5c63ed6f6e251de9f3d4e02bc7",
+     "raw": false
+    },
+    {
+     "rva": "0x1130",
+     "digest": "816aa146c7003ea96cbd4b46009ec7d85b583b8299bb51db00cb71aee0305754",
+     "raw": false
+    }
+   ],
+   "domain": "Scalar read from a valid formatted object. Actual functions for extents, rank, tag and address."
+  }
+ }
+}

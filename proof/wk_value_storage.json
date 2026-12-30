@@ -1,0 +1,197 @@
+{
+ "module": "wk_value_storage",
+ "report": "wk_value_storage-1",
+ "ordinary": "portable-wk_value_storage",
+ "source_sha256": "a7fea12ce6db44c18f939a7f4330bef2ab88c542b76254cb3c76f222e378a769",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 7360,
+  "length": 168,
+  "symbol": 258,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 7360,
+  "length": 168,
+  "symbol": 258,
+  "wrong_pdb": 1
+ },
+ "test": "wk_value_storage_suite",
+ "observed": {
+  "cases": 93376,
+  "invocations": 280128,
+  "failures": 0,
+  "roots": 58
+ },
+ "entries": {
+  "0x43a670": {
+   "body": 165,
+   "span": 240,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "cc818c6f116ae557e409f58a462d04a2c27a908d476640b18e0e4fef91efa895",
+   "body_sha256": "c6a19f8e1cc0436670dec0c836404cd50772f68cf9f997f4a29fd351e63ec460",
+   "symbol": "?f_43a670@Value@script@@QAEXPBXEEIPBIE@Z",
+   "pdb_length": 235,
+   "fields": [
+    [
+     78,
+     "rel32",
+     "0x43a5b0",
+     "?f_43a5b0@Value@script@@QAEXPBII@Z",
+     0
+    ],
+    [
+     115,
+     "abs32",
+     "0x43a724",
+     "?f_43a670@Value@script@@QAEXPBXEEIPBIE@Z",
+     180
+    ],
+    [
+     122,
+     "abs32",
+     "0x43a718",
+     "?f_43a670@Value@script@@QAEXPBXEEIPBIE@Z",
+     168
+    ],
+    [
+     139,
+     "rel32",
+     "0x439350",
+     "?clone@Value@script@@QAEXPBXPAPAXI@Z",
+     0
+    ],
+    [
+     154,
+     "rel32",
+     "0x43a480",
+     "?store@Value@script@@QAEXPBX@Z",
+     0
+    ],
+    [
+     168,
+     "abs32",
+     "0x43a6f4",
+     "?f_43a670@Value@script@@QAEXPBXEEIPBIE@Z",
+     132
+    ],
+    [
+     172,
+     "abs32",
+     "0x43a6ee",
+     "?f_43a670@Value@script@@QAEXPBXEEIPBIE@Z",
+     126
+    ],
+    [
+     176,
+     "abs32",
+     "0x43a70e",
+     "?f_43a670@Value@script@@QAEXPBXEEIPBIE@Z",
+     158
+    ]
+   ],
+   "cases": 448,
+   "ordinary": [
+    {
+     "rva": "0x2840",
+     "digest": "62288062cb4f6e6f2fce1d628fd87ac0f2a0605aee0c567acaceb534ecd1e968",
+     "raw": false
+    },
+    {
+     "rva": "0x2b90",
+     "digest": "efea3e9427cf321ba2f9d0325905214607a8798ca054f6c97ad0355977764c6e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2840",
+     "digest": "6fe7a57befca3b00715e09e4f94f4d831d2e39f1d13165e85dedef7a212c7874",
+     "raw": false
+    },
+    {
+     "rva": "0x2020",
+     "digest": "e3cdeed74699668bed30410567dc2bcd5d2bd13d6c1be3d3a16acc8032e9a4e0",
+     "raw": false
+    }
+   ],
+   "domain": "Tagged values with valid dimension vectors and C++ storage. General deep-copy invocation observed at the call boundary. Virtual provider modeled."
+  },
+  "0x449140": {
+   "body": 88,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e6a25627f0947b247a90aa57fb0f2ec80a92f76e6b22fb06b2b77b9dd1124040",
+   "body_sha256": "b1a424e5a86d0c801e6930b591aae384ab7aa6eb3df28fc41305efc2b642ec17",
+   "symbol": "?f_449140@Value@script@@QAEPAXXZ",
+   "pdb_length": 88,
+   "fields": [
+    [
+     12,
+     "rel32",
+     "0x439e60",
+     "?extents@Value@script@@QAEPAIXZ",
+     0
+    ],
+    [
+     22,
+     "rel32",
+     "0x439e50",
+     "?dimensions@Value@script@@QBEIXZ",
+     0
+    ],
+    [
+     31,
+     "rel32",
+     "0x439e70",
+     "?kind@Value@script@@QBEEXZ",
+     0
+    ],
+    [
+     40,
+     "rel32",
+     "0x439e10",
+     "?address@Value@script@@QAEPAXXZ",
+     0
+    ],
+    [
+     68,
+     "rel32",
+     "0x448b40",
+     "?copy@IntTree@script@@QAEPAXPAXPBXPBIEII@Z",
+     0
+    ]
+   ],
+   "cases": 448,
+   "ordinary": [
+    {
+     "rva": "0x2a40",
+     "digest": "08b34ab52ee0198f89792b451036533b92f18534e6351296718d6f745aebd473",
+     "raw": false
+    },
+    {
+     "rva": "0x2d90",
+     "digest": "6f9b988c83f8b269503e8611ac329b745317bd8026055ee4bc695b2d3ead680e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2a40",
+     "digest": "6f9b988c83f8b269503e8611ac329b745317bd8026055ee4bc695b2d3ead680e",
+     "raw": false
+    },
+    {
+     "rva": "0x1f90",
+     "digest": "a1ffb2829d059def0de80e16373b46aa25a46e9e9346c21fcf7c0fc49a79e7b9",
+     "raw": false
+    }
+   ],
+   "domain": "Integer values with 0 to 3 dimensions. Actual recursive copy with a bounded virtual allocation provider."
+  }
+ }
+}

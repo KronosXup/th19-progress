@@ -1,0 +1,142 @@
+{
+ "module": "wk_vector_ops",
+ "report": "wk_vector_ops-1",
+ "ordinary": "portable-wk_vector_ops",
+ "source_sha256": "9c0d3a3565eb18b6290731b2a5cdba623924fbaad4102c7815d08a2a06040c94",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 5088,
+  "length": 68,
+  "symbol": 58,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 5088,
+  "length": 68,
+  "symbol": 58,
+  "wrong_pdb": 1
+ },
+ "test": "wk_vector_ops_suite",
+ "observed": {
+  "cases": 72704,
+  "invocations": 218112,
+  "failures": 0,
+  "roots": 22
+ },
+ "entries": {
+  "0x407350": {
+   "body": 50,
+   "span": 64,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "f9065321a73fefdeeb759a9a400f8ceb666cedff78ff3fcaf5e199589a8d9e5f",
+   "body_sha256": "c1ba6bb67f929674a9a3b1a9a2087c179fcaaaec60f31bb3c39a35d770a83ab3",
+   "symbol": "?f_407350@Triple@vec768@@QBE?AU12@M@Z",
+   "pdb_length": 50,
+   "fields": [],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x20d0",
+     "digest": "f9065321a73fefdeeb759a9a400f8ceb666cedff78ff3fcaf5e199589a8d9e5f",
+     "raw": true
+    },
+    {
+     "rva": "0x2420",
+     "digest": "f9065321a73fefdeeb759a9a400f8ceb666cedff78ff3fcaf5e199589a8d9e5f",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x20d0",
+     "digest": "f9065321a73fefdeeb759a9a400f8ceb666cedff78ff3fcaf5e199589a8d9e5f",
+     "raw": true
+    },
+    {
+     "rva": "0x1840",
+     "digest": "f9065321a73fefdeeb759a9a400f8ceb666cedff78ff3fcaf5e199589a8d9e5f",
+     "raw": true
+    }
+   ],
+   "domain": "Three-component division, finite nonzero divisor. XMM2 and hidden return checked through four retail call sites and an ordinary by-value C++ caller."
+  },
+  "0x411260": {
+   "body": 178,
+   "span": 192,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "e59d65b7acc989788e02e377a6ec9852ca29ce40a038db60d12d5b81840b6521",
+   "body_sha256": "8f6151de98a81cfbe6407881984e91dd59084bb88989f7a6b78eb0ff33eec3e5",
+   "symbol": "?f_411260@PositionTrack@vec768@@QAEPAU12@XZ",
+   "pdb_length": 178,
+   "fields": [],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x21c0",
+     "digest": "e59d65b7acc989788e02e377a6ec9852ca29ce40a038db60d12d5b81840b6521",
+     "raw": true
+    },
+    {
+     "rva": "0x2510",
+     "digest": "e59d65b7acc989788e02e377a6ec9852ca29ce40a038db60d12d5b81840b6521",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x21c0",
+     "digest": "e59d65b7acc989788e02e377a6ec9852ca29ce40a038db60d12d5b81840b6521",
+     "raw": true
+    },
+    {
+     "rva": "0x1f60",
+     "digest": "e59d65b7acc989788e02e377a6ec9852ca29ce40a038db60d12d5b81840b6521",
+     "raw": true
+    }
+   ],
+   "domain": "Initialize the 104-byte position track. Both adjacent methods execute through retail and compiled callers. Full write order, widths and restoration verified."
+  },
+  "0x413df0": {
+   "body": 65,
+   "span": 80,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "6e834d175c973a0793f2446d7f7dec15b38d8f39b3b1a8eb0538a1572f3f0cef",
+   "body_sha256": "d7b3849859aebfa0dc6150db10bcc6e551447ae48f7815e1747aff4fffd0009f",
+   "symbol": "?f_413df0@PointSample@vec768@@QAEPAU12@XZ",
+   "pdb_length": 65,
+   "fields": [],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x2140",
+     "digest": "6e834d175c973a0793f2446d7f7dec15b38d8f39b3b1a8eb0538a1572f3f0cef",
+     "raw": true
+    },
+    {
+     "rva": "0x2490",
+     "digest": "6e834d175c973a0793f2446d7f7dec15b38d8f39b3b1a8eb0538a1572f3f0cef",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2140",
+     "digest": "6e834d175c973a0793f2446d7f7dec15b38d8f39b3b1a8eb0538a1572f3f0cef",
+     "raw": true
+    },
+    {
+     "rva": "0x1750",
+     "digest": "6e834d175c973a0793f2446d7f7dec15b38d8f39b3b1a8eb0538a1572f3f0cef",
+     "raw": true
+    }
+   ],
+   "domain": "Initialize the 36-byte local sample. All nine writes, returned object address and entire arena verified."
+  }
+ }
+}

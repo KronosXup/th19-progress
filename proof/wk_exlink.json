@@ -1,0 +1,74 @@
+{
+ "module": "wk_exlink",
+ "report": "wk_exlink-1",
+ "ordinary": "portable-wk_exlink",
+ "source_sha256": "81ad9edc185ace971bd5c0c143947324f4d7b5a6fd1977b4add1b6f054ebe803",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 46304,
+  "length": 396,
+  "symbol": 1480,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 46304,
+  "length": 396,
+  "symbol": 1480,
+  "wrong_pdb": 1
+ },
+ "test": "wk_exwave_suite",
+ "observed": {
+  "cases": 184768,
+  "invocations": 554304,
+  "failures": 0,
+  "roots": 133
+ },
+ "entries": {
+  "0x42f020": {
+   "body": 377,
+   "span": 384,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "4a5c6af9272bd7f2766f7d672e3a1ac898f7b9bc913b9aff8020f70c12ac10fa",
+   "body_sha256": "021d94e606f4954aacaeaa92831f88e3a6f526b522a4e7ee68e15980f9625ea7",
+   "symbol": "?f_42f020@AttackSlot@@QAEPAU1@XZ",
+   "pdb_length": 377,
+   "fields": [
+    [
+     152,
+     "rel32",
+     "0x4111e0",
+     "?reset@Motion@@QAEPAU1@XZ",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x11330",
+     "digest": "f489d207b75f0732a4f6db09e783c93ae466da0575ada97d69f1c822ab0dcea2",
+     "raw": false
+    },
+    {
+     "rva": "0x11670",
+     "digest": "f489d207b75f0732a4f6db09e783c93ae466da0575ada97d69f1c822ab0dcea2",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x11330",
+     "digest": "f489d207b75f0732a4f6db09e783c93ae466da0575ada97d69f1c822ab0dcea2",
+     "raw": false
+    },
+    {
+     "rva": "0xa0e0",
+     "digest": "06503623b00d6278ef96669528b43a872fe5a97cf383f5b98d287081c961b8d5",
+     "raw": false
+    }
+   ],
+   "domain": "Initialize one real attack slot, including list links and motion defaults. The direct initializer requires no service. Earlier callers retain the heap, thread and request boundaries."
+  }
+ }
+}

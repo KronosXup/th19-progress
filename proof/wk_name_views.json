@@ -1,0 +1,550 @@
+{
+ "module": "wk_name_views",
+ "report": "wk_name_views-1",
+ "ordinary": "portable-wk_name_views",
+ "source_sha256": "22beefeb636b7a917d980984920f177b3b2a2ff161b680f3d6dbe3cb5df88ce7",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 6752,
+  "length": 168,
+  "symbol": 244,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 6752,
+  "length": 168,
+  "symbol": 244,
+  "wrong_pdb": 1
+ },
+ "test": "wk_name_views_suite",
+ "observed": {
+  "cases": 85120,
+  "invocations": 255360,
+  "failures": 0,
+  "roots": 47
+ },
+ "entries": {
+  "0x439e00": {
+   "body": 13,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "71d4150195063515a1c1698240ede17febe2a748c77f2b1500a5f3116d6082f6",
+   "body_sha256": "fbd15de126c48a5612a776e6b98a0bb4d187f8e163ae50534d5498abd35849e5",
+   "symbol": "?f_439e00@Value@script@@QBEEXZ",
+   "pdb_length": 13,
+   "fields": [],
+   "cases": 960,
+   "ordinary": [
+    {
+     "rva": "0x1f90",
+     "digest": "71d4150195063515a1c1698240ede17febe2a748c77f2b1500a5f3116d6082f6",
+     "raw": true
+    },
+    {
+     "rva": "0x22e0",
+     "digest": "71d4150195063515a1c1698240ede17febe2a748c77f2b1500a5f3116d6082f6",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1f90",
+     "digest": "71d4150195063515a1c1698240ede17febe2a748c77f2b1500a5f3116d6082f6",
+     "raw": true
+    },
+    {
+     "rva": "0x1d70",
+     "digest": "71d4150195063515a1c1698240ede17febe2a748c77f2b1500a5f3116d6082f6",
+     "raw": true
+    }
+   ],
+   "domain": "Typed storage, valid object, raw pointer result including indirect slots. No replacement services."
+  },
+  "0x439e10": {
+   "body": 22,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "0cf3d640bc2fc05db785c09a3b0cd941e9e0969f060fa1022e93fd23e58609f1",
+   "body_sha256": "e474e63c15df8f0ec11a6ffca0a649085622f9a3d368b7722895aa5bde14a43e",
+   "symbol": "?f_439e10@Value@script@@QAEPAXXZ",
+   "pdb_length": 22,
+   "fields": [],
+   "cases": 960,
+   "ordinary": [
+    {
+     "rva": "0x1fa0",
+     "digest": "0cf3d640bc2fc05db785c09a3b0cd941e9e0969f060fa1022e93fd23e58609f1",
+     "raw": true
+    },
+    {
+     "rva": "0x22f0",
+     "digest": "0cf3d640bc2fc05db785c09a3b0cd941e9e0969f060fa1022e93fd23e58609f1",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1fa0",
+     "digest": "0cf3d640bc2fc05db785c09a3b0cd941e9e0969f060fa1022e93fd23e58609f1",
+     "raw": true
+    },
+    {
+     "rva": "0x15a0",
+     "digest": "0cf3d640bc2fc05db785c09a3b0cd941e9e0969f060fa1022e93fd23e58609f1",
+     "raw": true
+    }
+   ],
+   "domain": "Typed storage, valid object, raw pointer result including indirect slots. No replacement services."
+  },
+  "0x439e30": {
+   "body": 25,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "7e93833487983d260fd6672077658959456aacd5e84306c158feb5bb838a857a",
+   "body_sha256": "709286db097a439f7175f4ac258d1576b1e85a9fc04f2185737b1cb8a6f0cf0e",
+   "symbol": "?f_439e30@Value@script@@QAEPAXXZ",
+   "pdb_length": 25,
+   "fields": [],
+   "cases": 960,
+   "ordinary": [
+    {
+     "rva": "0x1fc0",
+     "digest": "7e93833487983d260fd6672077658959456aacd5e84306c158feb5bb838a857a",
+     "raw": true
+    },
+    {
+     "rva": "0x2310",
+     "digest": "7e93833487983d260fd6672077658959456aacd5e84306c158feb5bb838a857a",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1fc0",
+     "digest": "7e93833487983d260fd6672077658959456aacd5e84306c158feb5bb838a857a",
+     "raw": true
+    },
+    {
+     "rva": "0x1d50",
+     "digest": "7e93833487983d260fd6672077658959456aacd5e84306c158feb5bb838a857a",
+     "raw": true
+    }
+   ],
+   "domain": "Typed storage, valid object, raw pointer result including indirect slots. No replacement services."
+  },
+  "0x439e50": {
+   "body": 4,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "613a169476a9140ebe925ba7baaf304de8980b592316dc21e3f10f9cca3ffa1e",
+   "body_sha256": "f9ab56c764100f6de974a6afa5ca5ea00146ab6bd602328393ec5e4228c34b90",
+   "symbol": "?f_439e50@Value@script@@QBEIXZ",
+   "pdb_length": 4,
+   "fields": [],
+   "cases": 960,
+   "ordinary": [
+    {
+     "rva": "0x1fe0",
+     "digest": "613a169476a9140ebe925ba7baaf304de8980b592316dc21e3f10f9cca3ffa1e",
+     "raw": true
+    },
+    {
+     "rva": "0x2330",
+     "digest": "613a169476a9140ebe925ba7baaf304de8980b592316dc21e3f10f9cca3ffa1e",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1fe0",
+     "digest": "613a169476a9140ebe925ba7baaf304de8980b592316dc21e3f10f9cca3ffa1e",
+     "raw": true
+    },
+    {
+     "rva": "0x1590",
+     "digest": "613a169476a9140ebe925ba7baaf304de8980b592316dc21e3f10f9cca3ffa1e",
+     "raw": true
+    }
+   ],
+   "domain": "Typed storage, valid object, raw pointer result including indirect slots. No replacement services."
+  },
+  "0x439e60": {
+   "body": 11,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "ed2a17c65dcd3880c68497675fbd8b5d7897771d5a8bf79cb29acee44b12344c",
+   "body_sha256": "2e2888ab34987310699cc0df7caa0aa90810f25b9649a05cbbd8467330b3836a",
+   "symbol": "?f_439e60@Value@script@@QAEPAIXZ",
+   "pdb_length": 11,
+   "fields": [],
+   "cases": 960,
+   "ordinary": [
+    {
+     "rva": "0x1ff0",
+     "digest": "ed2a17c65dcd3880c68497675fbd8b5d7897771d5a8bf79cb29acee44b12344c",
+     "raw": true
+    },
+    {
+     "rva": "0x2340",
+     "digest": "ed2a17c65dcd3880c68497675fbd8b5d7897771d5a8bf79cb29acee44b12344c",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1ff0",
+     "digest": "ed2a17c65dcd3880c68497675fbd8b5d7897771d5a8bf79cb29acee44b12344c",
+     "raw": true
+    },
+    {
+     "rva": "0x1d40",
+     "digest": "ed2a17c65dcd3880c68497675fbd8b5d7897771d5a8bf79cb29acee44b12344c",
+     "raw": true
+    }
+   ],
+   "domain": "Typed storage, valid object, raw pointer result including indirect slots. No replacement services."
+  },
+  "0x449040": {
+   "body": 36,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "ee933b4ee699e1db7606f2325006502e9b8fdceae41aa12390b7afffc574fe83",
+   "body_sha256": "38b68c68227972974092b17a7412624130505a37756ac9cb60170f111227a587",
+   "symbol": "?f_449040@Value@script@@QAEPAXXZ",
+   "pdb_length": 36,
+   "fields": [
+    [
+     4,
+     "rel32",
+     "0x439e70",
+     "?f_439e70@Value@script@@QBEEXZ",
+     0
+    ],
+    [
+     15,
+     "rel32",
+     "0x439e50",
+     "?f_439e50@Value@script@@QBEIXZ",
+     0
+    ],
+    [
+     28,
+     "rel32",
+     "0x439e30",
+     "?f_439e30@Value@script@@QAEPAXXZ",
+     0
+    ]
+   ],
+   "cases": 960,
+   "ordinary": [
+    {
+     "rva": "0x2010",
+     "digest": "ab96335a9cb9aa8f5d5d6c1b96bf7f6d9a6ba6f250fd20619245d061574fe777",
+     "raw": false
+    },
+    {
+     "rva": "0x2360",
+     "digest": "ab96335a9cb9aa8f5d5d6c1b96bf7f6d9a6ba6f250fd20619245d061574fe777",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2010",
+     "digest": "ab96335a9cb9aa8f5d5d6c1b96bf7f6d9a6ba6f250fd20619245d061574fe777",
+     "raw": false
+    },
+    {
+     "rva": "0x1550",
+     "digest": "dd559fa6b0f61e38d451da6108f0b688b05822672f1c96af1da463a0a7af16c8",
+     "raw": false
+    }
+   ],
+   "domain": "Typed storage, valid object, raw pointer result including indirect slots. No replacement services."
+  },
+  "0x449070": {
+   "body": 36,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "738247582120d839d721e86852e661df237eba8b3c7bd18203c8c5503b97d35b",
+   "body_sha256": "a48ca2cf4727cf3a0c013cc3c35766ee68ab5fae129be0623ee2064d4ffb5369",
+   "symbol": "?f_449070@Value@script@@QAEPAXXZ",
+   "pdb_length": 36,
+   "fields": [
+    [
+     4,
+     "rel32",
+     "0x439e70",
+     "?f_439e70@Value@script@@QBEEXZ",
+     0
+    ],
+    [
+     15,
+     "rel32",
+     "0x439e50",
+     "?f_439e50@Value@script@@QBEIXZ",
+     0
+    ],
+    [
+     28,
+     "rel32",
+     "0x439e30",
+     "?f_439e30@Value@script@@QAEPAXXZ",
+     0
+    ]
+   ],
+   "cases": 960,
+   "ordinary": [
+    {
+     "rva": "0x2040",
+     "digest": "2b67d1eb17203f67c6fe4aef0bb2391f6dadfb0f8129b732d754e18682270423",
+     "raw": false
+    },
+    {
+     "rva": "0x2390",
+     "digest": "2b67d1eb17203f67c6fe4aef0bb2391f6dadfb0f8129b732d754e18682270423",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2040",
+     "digest": "2b67d1eb17203f67c6fe4aef0bb2391f6dadfb0f8129b732d754e18682270423",
+     "raw": false
+    },
+    {
+     "rva": "0x1cd0",
+     "digest": "fe6631eabd5d2539f80ce8ec521fdbfab9d5e83f2cd8c2d30d13536042b30257",
+     "raw": false
+    }
+   ],
+   "domain": "Typed storage, valid object, raw pointer result including indirect slots. No replacement services."
+  },
+  "0x4490a0": {
+   "body": 36,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "de9529eb9c963a536fc8276b8719bbba5bcfae44d0af9a8b566c4b3aeffb8baf",
+   "body_sha256": "5389bd69e291f2a65c96043103832afd4e1eb41bb17996c8ea842a6faa87a346",
+   "symbol": "?f_4490a0@Value@script@@QAEPAXXZ",
+   "pdb_length": 36,
+   "fields": [
+    [
+     4,
+     "rel32",
+     "0x439e70",
+     "?f_439e70@Value@script@@QBEEXZ",
+     0
+    ],
+    [
+     15,
+     "rel32",
+     "0x439e50",
+     "?f_439e50@Value@script@@QBEIXZ",
+     0
+    ],
+    [
+     28,
+     "rel32",
+     "0x439e30",
+     "?f_439e30@Value@script@@QAEPAXXZ",
+     0
+    ]
+   ],
+   "cases": 960,
+   "ordinary": [
+    {
+     "rva": "0x2070",
+     "digest": "49f0cde851167a029e3d68b792378f38ba0bdc1179b0bc231401f6b3853b642b",
+     "raw": false
+    },
+    {
+     "rva": "0x23c0",
+     "digest": "49f0cde851167a029e3d68b792378f38ba0bdc1179b0bc231401f6b3853b642b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2070",
+     "digest": "49f0cde851167a029e3d68b792378f38ba0bdc1179b0bc231401f6b3853b642b",
+     "raw": false
+    },
+    {
+     "rva": "0x1520",
+     "digest": "acbe90109b364e248de57bccf8cc0f4d338f143d2327a43ee2c4f55a56f275fa",
+     "raw": false
+    }
+   ],
+   "domain": "Typed storage, valid object, raw pointer result including indirect slots. No replacement services."
+  },
+  "0x4490d0": {
+   "body": 35,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "af8fa7624ae6870e00a1857be1e0460146cc1a1770da3e86ba8aa2f4387d91ae",
+   "body_sha256": "bff119ef47fb0f1ca508245eca072b74caca93cc0fc18eec5958a8d3beb79f23",
+   "symbol": "?f_4490d0@Value@script@@QAEPAXXZ",
+   "pdb_length": 35,
+   "fields": [
+    [
+     4,
+     "rel32",
+     "0x439e70",
+     "?f_439e70@Value@script@@QBEEXZ",
+     0
+    ],
+    [
+     15,
+     "rel32",
+     "0x439e50",
+     "?f_439e50@Value@script@@QBEIXZ",
+     0
+    ],
+    [
+     27,
+     "rel32",
+     "0x439e30",
+     "?f_439e30@Value@script@@QAEPAXXZ",
+     0
+    ]
+   ],
+   "cases": 960,
+   "ordinary": [
+    {
+     "rva": "0x20a0",
+     "digest": "21bdc005c7c10eec48855b219edbfbec9de2a03694317511d5487a6ec63ff16a",
+     "raw": false
+    },
+    {
+     "rva": "0x23f0",
+     "digest": "21bdc005c7c10eec48855b219edbfbec9de2a03694317511d5487a6ec63ff16a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x20a0",
+     "digest": "21bdc005c7c10eec48855b219edbfbec9de2a03694317511d5487a6ec63ff16a",
+     "raw": false
+    },
+    {
+     "rva": "0x1ca0",
+     "digest": "677ffde602b7fd88195e955b0bf57ad9ccb805b01872a2a3dedee7b683716e41",
+     "raw": false
+    }
+   ],
+   "domain": "Typed storage, valid object, raw pointer result including indirect slots. No replacement services."
+  },
+  "0x55e390": {
+   "body": 63,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "d5e9d8fd8e0adf10ef49d8ef2abc4f590138e87662c6558947991b12a43bfcbd",
+   "body_sha256": "d7bee2d4b90f2cd2f5f1e3af4615125a0146636504bc70afe9b90cd75631a1e0",
+   "symbol": "?f_55e390@Table@script_names@@QAEPAURecord@2@PBD@Z",
+   "pdb_length": 63,
+   "fields": [
+    [
+     26,
+     "rel32",
+     "0x47d37c",
+     "_compare_names",
+     0
+    ]
+   ],
+   "cases": 960,
+   "ordinary": [
+    {
+     "rva": "0x1f00",
+     "digest": "1764d014fdb475b28b173dfe7876923a8d84fa861eb2e600006c92c07f0e2ae4",
+     "raw": false
+    },
+    {
+     "rva": "0x2250",
+     "digest": "50f0fe0696c2884abbcc4aab801ae03720034f46e5db5a5510387e5352173437",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1f00",
+     "digest": "50f0fe0696c2884abbcc4aab801ae03720034f46e5db5a5510387e5352173437",
+     "raw": false
+    },
+    {
+     "rva": "0x1760",
+     "digest": "9823e15c71b529cf2782de00a15d9d1eafdde3708adb3b3ee4c80f1069103a71",
+     "raw": false
+    }
+   ],
+   "domain": "Valid terminated byte strings in original C locale. The actual comparison routines run on all sides."
+  },
+  "0x55e690": {
+   "body": 68,
+   "span": 80,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "da763e4ca0281d4e42b887adf182a69f171f122054f7193a1c7838b7e0787914",
+   "body_sha256": "94400c06350ef80b0480bb6d169e719346eb38dcaa6cdd2c2b58dccb50e3d2c1",
+   "symbol": "?f_55e690@Table@script_names@@QAEPAXPBD@Z",
+   "pdb_length": 68,
+   "fields": [
+    [
+     26,
+     "rel32",
+     "0x47d37c",
+     "_compare_names",
+     0
+    ]
+   ],
+   "cases": 960,
+   "ordinary": [
+    {
+     "rva": "0x1f40",
+     "digest": "59a92fcdfcefc2f786a81857e4a196d0ec843eb0d2ef0b147845ea9721da7668",
+     "raw": false
+    },
+    {
+     "rva": "0x2290",
+     "digest": "7dc510a1d63186e2b6b75f178d2ca0241f41aca19a69128972f86960b568118b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1f40",
+     "digest": "7dc510a1d63186e2b6b75f178d2ca0241f41aca19a69128972f86960b568118b",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "0934dd46821e83988bfbd6b99794819bbada79f1ae87f19019cd33685a0e9496",
+     "raw": false
+    }
+   ],
+   "domain": "Valid terminated byte strings in original C locale. The actual comparison routines run on all sides."
+  }
+ }
+}

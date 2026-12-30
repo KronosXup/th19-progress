@@ -1,0 +1,367 @@
+{
+ "module": "wk_contacts",
+ "report": "wk_contacts-1",
+ "ordinary": "portable-wk_contacts",
+ "source_sha256": "06767e5a0ebe16a35de00eaaa2bb95b61de2f495c906960db92ae1077e80a3d0",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 8768,
+  "length": 76,
+  "symbol": 134,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 8768,
+  "length": 76,
+  "symbol": 134,
+  "wrong_pdb": 1
+ },
+ "test": "wk_contacts_suite",
+ "observed": {
+  "cases": 60032,
+  "invocations": 180096,
+  "failures": 0,
+  "roots": 32
+ },
+ "entries": {
+  "0x417a60": {
+   "body": 110,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "9e7dcc39bb191da79e04c0841dc69b06bc57dc3d9dd4a5616e9532fade4dccaa",
+   "body_sha256": "774e0ee3bcdcd84ed3b51f4ce3404fca14286de6a7a8c88b8179354f485b69cc",
+   "symbol": "?f_417a60@MarisaAura@@QAEHPBUPoint@@MMM@Z",
+   "pdb_length": 110,
+   "fields": [
+    [
+     18,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     96,
+     "rel32",
+     "0x4d2c30",
+     "?f_4d2c30@@YA_NMMMMMMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 640,
+   "ordinary": [
+    {
+     "rva": "0x49b0",
+     "digest": "f187252f4d30c33226b794365fd32d3966c6af4064e224de1d188c9d666bca5b",
+     "raw": false
+    },
+    {
+     "rva": "0x4d00",
+     "digest": "d88482dcddc9d6cdb556c2ede02b02866187c2225544530d4b598b8cf3e89ce6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x49b0",
+     "digest": "f187252f4d30c33226b794365fd32d3966c6af4064e224de1d188c9d666bca5b",
+     "raw": false
+    },
+    {
+     "rva": "0x3ba0",
+     "digest": "b1509758dbb08ca79714aad590135b66b3dff6e1d4cfcab6eba94b3de081cb15",
+     "raw": false
+    }
+   ],
+   "domain": "Finite nonnegative extents and bounded angles. Real corner rotation and ellipse sampling. Compared exact arguments, all returned values and writes."
+  },
+  "0x419620": {
+   "body": 251,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "612af7ca4c2c16225542a17c32b69906e8db4df4cabe7fe950e6b3a76d3d0ce5",
+   "body_sha256": "ff5a66cd18ed5fa2d9aea5e388e8c6c2dd78474ba77d1e44e1be9b5b98ddab9a",
+   "symbol": "?f_419620@RanAura@@QAEHPBUPoint@@MMM@Z",
+   "pdb_length": 251,
+   "fields": [
+    [
+     33,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     112,
+     "rel32",
+     "0x4d2c30",
+     "?f_4d2c30@@YA_NMMMMMMMMMM@Z",
+     0
+    ],
+    [
+     146,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     217,
+     "rel32",
+     "0x4d2c30",
+     "?f_4d2c30@@YA_NMMMMMMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 640,
+   "ordinary": [
+    {
+     "rva": "0x4a20",
+     "digest": "41f31d87ee5605e2b5250609c33b7803fddf784623412f2248101b7ead3b87e2",
+     "raw": false
+    },
+    {
+     "rva": "0x4d70",
+     "digest": "bddfc1d1058ba404d964fe5f13d55733d78ab75ec4ffb8185b14804f74542338",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4a20",
+     "digest": "41f31d87ee5605e2b5250609c33b7803fddf784623412f2248101b7ead3b87e2",
+     "raw": false
+    },
+    {
+     "rva": "0x2210",
+     "digest": "bfa3a40f4c1e7f7940207faca27c47121fff561d997444656d03694c70a6cb57",
+     "raw": false
+    }
+   ],
+   "domain": "Finite nonnegative extents and bounded angles. Real corner rotation and ellipse sampling. Compared exact arguments, all returned values and writes."
+  },
+  "0x41a830": {
+   "body": 103,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "0609b9a7343afc3ebc0b55de648d8e19d917fa81c58ca9ba3ed687882de45b08",
+   "body_sha256": "b7af22d7d542b76b18da56b7960de98fd7798d902d2c5aea0aac308f5a223764",
+   "symbol": "?f_41a830@AunContact@@QAEHPBUPoint@@M@Z",
+   "pdb_length": 103,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     18,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     89,
+     "rel32",
+     "0x4d4020",
+     "?f_4d4020@@YA_NMMMMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 640,
+   "ordinary": [
+    {
+     "rva": "0x4b20",
+     "digest": "19e2b6ac37d2e7c1d2d2b2a05a48529bc4c40dcc09c04c6958a710f77768ce01",
+     "raw": false
+    },
+    {
+     "rva": "0x4e70",
+     "digest": "b77f6e4bb73eeea796d26a12e8fb037999993bf4496d249193faab44e0d4e642",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4b20",
+     "digest": "19e2b6ac37d2e7c1d2d2b2a05a48529bc4c40dcc09c04c6958a710f77768ce01",
+     "raw": false
+    },
+    {
+     "rva": "0x3a50",
+     "digest": "472e7b96b984f639dbf9dda87c2e192efcc8817dcc85a1df635d89a15dd602be",
+     "raw": false
+    }
+   ],
+   "domain": "Finite nonnegative extents and bounded angles. Real corner rotation and ellipse sampling. Compared exact arguments, all returned values and writes."
+  },
+  "0x41a8a0": {
+   "body": 125,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "a4626272a76a4cef097f2eda79bed17d3ed990066d6c44a90fcb54223fe9f369",
+   "body_sha256": "c213219aff42248353996512832ede254fda3f4ceec207dd3443713c18fee1b9",
+   "symbol": "?f_41a8a0@AunContact@@QAEHPBUPoint@@MMM@Z",
+   "pdb_length": 125,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     18,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     111,
+     "rel32",
+     "0x4d3c50",
+     "?f_4d3c50@@YA_NMMMMMMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 640,
+   "ordinary": [
+    {
+     "rva": "0x4b90",
+     "digest": "48939b853d1e9d02a29effd10357ef5779be6f9632ec8e04c1fd16c3f1ac2760",
+     "raw": false
+    },
+    {
+     "rva": "0x4ee0",
+     "digest": "fee113d2bb0d5d03712fe9886dec341fff30b3dc8a5633fb0fac34f12f49fa8b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4b90",
+     "digest": "48939b853d1e9d02a29effd10357ef5779be6f9632ec8e04c1fd16c3f1ac2760",
+     "raw": false
+    },
+    {
+     "rva": "0x2190",
+     "digest": "00ac958bf8896a30d298981277e732d4fa1418dce7c244727600a98dbaa46a66",
+     "raw": false
+    }
+   ],
+   "domain": "Finite nonnegative extents and bounded angles. Real corner rotation and ellipse sampling. Compared exact arguments, all returned values and writes."
+  },
+  "0x41e180": {
+   "body": 117,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "e3b5bcf2e868d8cf66ccdc688d2c75fd6bcb1ed2c0aeb3de82a104f00adfb9c9",
+   "body_sha256": "6a53f58536d133657c89c5308d0d9076fd2487e3b2d9d2c5356eb174af038e3a",
+   "symbol": "?f_41e180@MamizouAura@@QAEHPBUPoint@@MMM@Z",
+   "pdb_length": 117,
+   "fields": [
+    [
+     26,
+     "abs32",
+     "0x5aa2d4",
+     "__real@40800000",
+     0
+    ],
+    [
+     103,
+     "rel32",
+     "0x4d2c30",
+     "?f_4d2c30@@YA_NMMMMMMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 640,
+   "ordinary": [
+    {
+     "rva": "0x4930",
+     "digest": "ebd3c838ebd06152138dfc86e23f7194ae6cb7fdb852d3f97c833e3ef984bb24",
+     "raw": false
+    },
+    {
+     "rva": "0x4c80",
+     "digest": "49af81da8d0e022dff6da8078e436910d7ec68aad7dc9cd092bc1b7663da23e7",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4930",
+     "digest": "ebd3c838ebd06152138dfc86e23f7194ae6cb7fdb852d3f97c833e3ef984bb24",
+     "raw": false
+    },
+    {
+     "rva": "0x39d0",
+     "digest": "e84cfd96bf21326be9cfbc6c95fb32ca6f61f62547cb58d22ec99b413a8ecf27",
+     "raw": false
+    }
+   ],
+   "domain": "Finite nonnegative extents and bounded angles. Real corner rotation and ellipse sampling. Compared exact arguments, all returned values and writes."
+  },
+  "0x423970": {
+   "body": 117,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "0b1d1167617bc934babc3fa1c509b525bd993b6866cada61250c9bb0465400fb",
+   "body_sha256": "860a8cc07d7ca83dbb9ffa418fa841d0d1fffc5d5bd6b049b42fe80b2398a810",
+   "symbol": "?f_423970@SakiAura@@QAEHPBUPoint@@MMM@Z",
+   "pdb_length": 117,
+   "fields": [
+    [
+     103,
+     "rel32",
+     "0x4d3c50",
+     "?f_4d3c50@@YA_NMMMMMMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 640,
+   "ordinary": [
+    {
+     "rva": "0x4c10",
+     "digest": "ec2c2811e6c51b1e33fb09fa3b65ce553e0d1a05f68897054dc3dfb6d3345671",
+     "raw": false
+    },
+    {
+     "rva": "0x4f60",
+     "digest": "ec2c2811e6c51b1e33fb09fa3b65ce553e0d1a05f68897054dc3dfb6d3345671",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4c10",
+     "digest": "ec2c2811e6c51b1e33fb09fa3b65ce553e0d1a05f68897054dc3dfb6d3345671",
+     "raw": false
+    },
+    {
+     "rva": "0x3920",
+     "digest": "13cda1cd7c848c4068fe9bb96942c909fdfd057c0368afbd38b10b25ebc0d3bf",
+     "raw": false
+    }
+   ],
+   "domain": "Finite nonnegative extents and bounded angles. Real corner rotation and ellipse sampling. Compared exact arguments, all returned values and writes."
+  }
+ }
+}

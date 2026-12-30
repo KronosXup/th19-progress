@@ -1,0 +1,218 @@
+{
+ "module": "wk_spawn_clock",
+ "report": "wk_spawn_clock-1",
+ "ordinary": "portable-wk_spawn_clock",
+ "source_sha256": "4edbb868db1dbbc95881e4d9410a2127df907033b3183176e56c7cb3f78e94f2",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 9024,
+  "length": 148,
+  "symbol": 180,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 9024,
+  "length": 148,
+  "symbol": 180,
+  "wrong_pdb": 1
+ },
+ "test": "wk_spawn_clock_suite",
+ "observed": {
+  "cases": 222376,
+  "invocations": 667128,
+  "failures": 0,
+  "roots": 43
+ },
+ "entries": {
+  "0x508f20": {
+   "body": 260,
+   "span": 272,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e836b5c9bb45d9b4ac77d0e309257f9bc606c5c35e6f5c886f28be4ae1b6b929",
+   "body_sha256": "6f9a1a625db42c9cde3de50b389ae6742ba3448cdb77a8a09f8f29c3e6cf1bc9",
+   "symbol": "?f_508f20@SpawnContext@@QAEHXZ",
+   "pdb_length": 260,
+   "fields": [
+    [
+     52,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     57,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     94,
+     "rel32",
+     "0x5089d0",
+     "?refresh@Enemy@@QAEHXZ",
+     0
+    ],
+    [
+     109,
+     "abs32",
+     "0x5c6418",
+     "_motion_scale",
+     0
+    ],
+    [
+     148,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     164,
+     "abs32",
+     "0x5c6418",
+     "_motion_scale",
+     0
+    ],
+    [
+     180,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     185,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Anm@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     226,
+     "rel32",
+     "0x5089d0",
+     "?refresh@Enemy@@QAEHXZ",
+     0
+    ],
+    [
+     239,
+     "abs32",
+     "0x5c6418",
+     "_motion_scale",
+     0
+    ]
+   ],
+   "cases": 720,
+   "ordinary": [
+    {
+     "rva": "0x38b0",
+     "digest": "53e64706888cf5d58ccb07ec73bd7c0a437ba44deb8c0f6bb6e16bcd38db7145",
+     "raw": false
+    },
+    {
+     "rva": "0x3c00",
+     "digest": "7b7a06bf6000274834c36d67020b2979517524f9c84b2bacfa186fd6cdd0ff64",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x38b0",
+     "digest": "30d2aa62ace2778d4350f48c33ddc2704f5e1cc853e499b2cd4c2a607b7e1e61",
+     "raw": false
+    },
+    {
+     "rva": "0x15c0",
+     "digest": "e1cfff037ba920ac7ea0392cd2a165a0233823d0bf17334adaf6207527be0370",
+     "raw": false
+    }
+   ],
+   "domain": "Native animation lookup, controller, timer operations, frame scheduling and restart. Modeled contact provider, motion update and callback. Finite inputs and selected nonfinite time values; single primary script frame. Modeled animation selection and auxiliary effects."
+  },
+  "0x50d2e0": {
+   "body": 146,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "1de38620d2660a59cacee87dcf15de2f60e03a67e4e950df27ff0071e8508762",
+   "body_sha256": "aa3663d0c91a2114aabdd5912c7bb2d3fd7a861edf64df5f671c3f72c636f175",
+   "symbol": "?f_50d2e0@SpawnContext@@QAEHXZ",
+   "pdb_length": 146,
+   "fields": [
+    [
+     52,
+     "rel32",
+     "0x509030",
+     "?f_509030@Enemy@@QAEHXZ",
+     0
+    ],
+    [
+     65,
+     "abs32",
+     "0x5c6418",
+     "_motion_scale",
+     0
+    ],
+    [
+     93,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     109,
+     "abs32",
+     "0x5c6418",
+     "_motion_scale",
+     0
+    ],
+    [
+     114,
+     "rel32",
+     "0x509030",
+     "?f_509030@Enemy@@QAEHXZ",
+     0
+    ],
+    [
+     127,
+     "abs32",
+     "0x5c6418",
+     "_motion_scale",
+     0
+    ]
+   ],
+   "cases": 720,
+   "ordinary": [
+    {
+     "rva": "0x39c0",
+     "digest": "5b1212d51ed33b05b20296b850bcc51ddbe9e6f81777805d277a9de0a80c329d",
+     "raw": false
+    },
+    {
+     "rva": "0x3d10",
+     "digest": "c7918db1462990eccd14c4e598e100a3732158f361eb1a9955e527433099238e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x39c0",
+     "digest": "5b1212d51ed33b05b20296b850bcc51ddbe9e6f81777805d277a9de0a80c329d",
+     "raw": false
+    },
+    {
+     "rva": "0x14f0",
+     "digest": "99ae724bab5f0a384ab7c8830b1081b3ba676a113dac54df69f4c61888aa12e6",
+     "raw": false
+    }
+   ],
+   "domain": "Native animation lookup, controller, timer operations, frame scheduling and restart. Modeled contact provider, motion update and callback. Finite inputs and selected nonfinite time values; single primary script frame."
+  }
+ }
+}
