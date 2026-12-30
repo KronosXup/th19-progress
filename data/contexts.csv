@@ -10978,3 +10978,4 @@ wk_dot_bank_resource_pair,0x4ce770,256,256,mapped_only,mapped_only,420,tested
 wk_dot_bank_resource_pair,0x4cfcd0,50,64,raw,raw,1024,tested
 wk_dot_bank_resource_pair,0x4cfd10,58,64,raw,raw,1024,tested
 wk_dot_bank_resource_pair,0x4cfd50,49,64,raw,raw,1024,tested
+wk_dot_grid_device,0x4cfdd0,2000,2000,mapped_only,mapped_only,144,tested

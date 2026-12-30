@@ -1,0 +1,214 @@
+{
+ "module": "wk_dot_grid_device",
+ "report": "wk_dot_grid_device-1",
+ "ordinary": "portable-wk_dot_grid_device",
+ "source_sha256": "c9125d7d019dab098793b47ce6ff15d0b8122f9787d7477500adc4ba5234f38f",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 4000,
+  "length": 4,
+  "symbol": 42,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 4000,
+  "length": 4,
+  "symbol": 42,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_grid_device_suite",
+ "observed": {
+  "cases": 144,
+  "invocations": 432,
+  "failures": 0,
+  "roots": 1
+ },
+ "entries": {
+  "0x4cfdd0": {
+   "body": 2000,
+   "span": 2000,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "41a551efc907b5d7616092fea01b5a319fa3d17313ceb06dd6ed28c236a2a90d",
+   "body_sha256": "41a551efc907b5d7616092fea01b5a319fa3d17313ceb06dd6ed28c236a2a90d",
+   "symbol": "?f_4cfdd0@@YAXXZ",
+   "pdb_length": 2000,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     239,
+     "abs32",
+     "0x5c5580",
+     "_grid_colors",
+     0
+    ],
+    [
+     250,
+     "abs32",
+     "0x5c5588",
+     "_grid_colors",
+     8
+    ],
+    [
+     266,
+     "abs32",
+     "0x5c5598",
+     "_grid_colors",
+     24
+    ],
+    [
+     277,
+     "abs32",
+     "0x5c55a0",
+     "_grid_colors",
+     32
+    ],
+    [
+     293,
+     "abs32",
+     "0x5c55b0",
+     "_grid_colors",
+     48
+    ],
+    [
+     304,
+     "abs32",
+     "0x5c55b8",
+     "_grid_colors",
+     56
+    ],
+    [
+     318,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     326,
+     "abs32",
+     "0x5c55c8",
+     "_grid_colors",
+     72
+    ],
+    [
+     337,
+     "abs32",
+     "0x5c55d0",
+     "_grid_colors",
+     80
+    ],
+    [
+     353,
+     "abs32",
+     "0x5c5590",
+     "_grid_colors",
+     16
+    ],
+    [
+     369,
+     "abs32",
+     "0x5c5594",
+     "_grid_colors",
+     20
+    ],
+    [
+     385,
+     "abs32",
+     "0x5c55a8",
+     "_grid_colors",
+     40
+    ],
+    [
+     401,
+     "abs32",
+     "0x5c55ac",
+     "_grid_colors",
+     44
+    ],
+    [
+     417,
+     "abs32",
+     "0x5c55c0",
+     "_grid_colors",
+     64
+    ],
+    [
+     434,
+     "abs32",
+     "0x5c55c4",
+     "_grid_colors",
+     68
+    ],
+    [
+     452,
+     "abs32",
+     "0x5c55d8",
+     "_grid_colors",
+     88
+    ],
+    [
+     475,
+     "abs32",
+     "0x5c55dc",
+     "_grid_colors",
+     92
+    ],
+    [
+     530,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     548,
+     "abs32",
+     "0x5aa3f8",
+     "__real@43800000",
+     0
+    ],
+    [
+     1973,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ]
+   ],
+   "cases": 144,
+   "ordinary": [
+    {
+     "rva": "0x1090",
+     "digest": "39755adebe39529ed2bdde897cabdbde3de7c2201536b9cf010e8fa1d6be84ae",
+     "raw": false
+    },
+    {
+     "rva": "0x13e0",
+     "digest": "8f8fc6e3710a8dc5dac7ef5691c4d19372a11afe850cf968c2266523ef2a8129",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1090",
+     "digest": "dec2c50ac525d615c3d8c94efb5c01537b4a7cdeddb69829dd2a0fc8107063a1",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "119c4095d852988b5bfaf2b601f8b5c1f82e78438694bd6d5d8f612ecd52c301",
+     "raw": false
+    }
+   ],
+   "domain": "Valid D3D9 interfaces and writable mapped vertex storage, null lock result, all four typed COM boundaries; GPU and null created interface outside this bounded CPU fixture."
+  }
+ }
+}
