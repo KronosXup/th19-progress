@@ -1,0 +1,578 @@
+{
+ "module": "wk_card_views",
+ "report": "wk_card_views-1",
+ "ordinary": "portable-wk_card_views",
+ "source_sha256": "19ecf64a4c4854c3d2b112d8a12f767fb430d7b2264e91d7943d59ee25eb21a5",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 34624,
+  "length": 440,
+  "symbol": 1086,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 34624,
+  "length": 440,
+  "symbol": 1086,
+  "wrong_pdb": 1
+ },
+ "test": "wk_card_views_suite",
+ "observed": {
+  "cases": 249504,
+  "invocations": 748512,
+  "failures": 0,
+  "roots": 141
+ },
+ "entries": {
+  "0x409920": {
+   "body": 10,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "6df1a117ce05ed39b99075f6cff02bc4f35f9350d29123ce40858329bea5b16f",
+   "body_sha256": "d2eccf76a9155af4af98ac108dff81c9e3930aa6c7a7cf460f3c89c978b0c929",
+   "symbol": "?f_409920@DropListener@@UAEHPAUSpirit@@H@Z",
+   "pdb_length": 10,
+   "fields": [],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0xb1e0",
+     "digest": "6df1a117ce05ed39b99075f6cff02bc4f35f9350d29123ce40858329bea5b16f",
+     "raw": true
+    },
+    {
+     "rva": "0xb520",
+     "digest": "6df1a117ce05ed39b99075f6cff02bc4f35f9350d29123ce40858329bea5b16f",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xb1e0",
+     "digest": "6df1a117ce05ed39b99075f6cff02bc4f35f9350d29123ce40858329bea5b16f",
+     "raw": true
+    },
+    {
+     "rva": "0x3e00",
+     "digest": "6df1a117ce05ed39b99075f6cff02bc4f35f9350d29123ce40858329bea5b16f",
+     "raw": true
+    }
+   ],
+   "domain": "41 observed card types, real slot 10 and 11 callbacks, reverse traversal and damage limits. No simulated return."
+  },
+  "0x40cdb0": {
+   "body": 53,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "60280a0a8b2baf3f0ec3b4de27f3973a8154891f22b5c55e5901654539659bbe",
+   "body_sha256": "5524ac10b31d51d564669f06eb23b432ae4458e41fe3e6bda584a1ede98d6047",
+   "symbol": "?f_40cdb0@Object@@QAEXH@Z",
+   "pdb_length": 53,
+   "fields": [
+    [
+     23,
+     "abs32",
+     "0x596420",
+     "_actions",
+     0
+    ],
+    [
+     43,
+     "rel32",
+     "0x4bd660",
+     "?advance@Object@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xdfc0",
+     "digest": "273bff719805d0b8150367e7bc5b9f09e274ab2be3c57acce35170304f15ebb7",
+     "raw": false
+    },
+    {
+     "rva": "0xe300",
+     "digest": "473c055979bb72671ce32795769306bab9b34e43beacfd8ac16e733eae93fac9",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xdfc0",
+     "digest": "d9ecff1d0a68765269aac0451adcfdccf73418689ecd3e3667560ac0349e9cbb",
+     "raw": false
+    },
+    {
+     "rva": "0x3cd0",
+     "digest": "41d2812a195a98afa55bf3ca8c59c51328800429e5568cbe6a28d30eb6d5df09",
+     "raw": false
+    }
+   ],
+   "domain": "Numeric program with callbacks and immediate object update."
+  },
+  "0x4db750": {
+   "body": 128,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "4e90efbb4520b3e470972c61f050da23b4f12c1e2d54b678c6a8679731ed28a6",
+   "body_sha256": "4e90efbb4520b3e470972c61f050da23b4f12c1e2d54b678c6a8679731ed28a6",
+   "symbol": "?f_4db750@@YAHPAUObject@@@Z",
+   "pdb_length": 128,
+   "fields": [
+    [
+     35,
+     "rel32",
+     "0x4bd660",
+     "?advance@Object@@QAEHXZ",
+     0
+    ],
+    [
+     76,
+     "rel32",
+     "0x4bd660",
+     "?advance@Object@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xdde0",
+     "digest": "5bfdc8b9fef639de04cc12b6be2c75ab651d494eaff8679583d9a3cde2f64233",
+     "raw": false
+    },
+    {
+     "rva": "0xe120",
+     "digest": "5bfdc8b9fef639de04cc12b6be2c75ab651d494eaff8679583d9a3cde2f64233",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xdde0",
+     "digest": "5bfdc8b9fef639de04cc12b6be2c75ab651d494eaff8679583d9a3cde2f64233",
+     "raw": false
+    },
+    {
+     "rva": "0x62a0",
+     "digest": "3de10ef0ee172b0e838c474190b1f03eccfd5c8c8ae23b50cab8415bb2023ac4",
+     "raw": false
+    }
+   ],
+   "domain": "Panel callback on four initialized objects. No visual effects."
+  },
+  "0x4dcf60": {
+   "body": 450,
+   "span": 464,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "97992d7c95b5c83e604ef3eb9f0d30cb1538695439c15766b092bad829c8549e",
+   "body_sha256": "a3661de850043f9038c9617c02a63fa5efbc3bf2fe4d5e7e3fc1cf1929404050",
+   "symbol": "?f_4dcf60@DropWatch@@QAEXH@Z",
+   "pdb_length": 450,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     39,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     72,
+     "rel32",
+     "0x4cb710",
+     "?flag_tree@Manager@@QAEXPAUObject@@@Z",
+     0
+    ],
+    [
+     99,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     124,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     134,
+     "abs32",
+     "0x5aa464",
+     "__real@44200000",
+     0
+    ],
+    [
+     142,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     153,
+     "abs32",
+     "0x5aa35c",
+     "__real@42600000",
+     0
+    ],
+    [
+     186,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     275,
+     "rel32",
+     "0x4cb960",
+     "?f_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     284,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     292,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     303,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     315,
+     "rel32",
+     "0x4bd660",
+     "?advance@Object@@QAEHXZ",
+     0
+    ],
+    [
+     326,
+     "rel32",
+     "0x4caed0",
+     "?find_child@Handle@@QAEPAUObject@@HH@Z",
+     0
+    ],
+    [
+     332,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     358,
+     "rel32",
+     "0x4c1c20",
+     "?f_4c1c20@Bank@@QAEHPAUObject@@H@Z",
+     0
+    ],
+    [
+     382,
+     "rel32",
+     "0x4cb830",
+     "?f_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ]
+   ],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0xe880",
+     "digest": "5cf57e1e34e73be30463fb92e711d3a00adcfd94ac3582ff205d1994ff94ec58",
+     "raw": false
+    },
+    {
+     "rva": "0xebc0",
+     "digest": "208451305d87a3ca10df03816cfa9ff14f6dda5422b9a741797739154e51a521",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xe880",
+     "digest": "14b20837f3ce907118283f30f454228afa08979c945a63e149e328e829a98599",
+     "raw": false
+    },
+    {
+     "rva": "0x5cd0",
+     "digest": "293714aa430241734e6836448098a9069aef8df6c91d37560d4d938f3adf53f4",
+     "raw": false
+    }
+   ],
+   "domain": "Real icon creation and child lookup in valid nonconcurrent pool, no delayed templates. OS locks and thread identity modeled. Later failed lookup after allocation remains static-only at offsets 300 through 311."
+  },
+  "0x4dd3f0": {
+   "body": 110,
+   "span": 112,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "3d60b83f90e6229a2afd4016efcff583c47b33799899096a3ef63161d193a597",
+   "body_sha256": "50ec50c57a16abb3e76e5f27781304fa48571761cdde5f2db9529d9878f1cfe8",
+   "symbol": "?f_4dd3f0@DropWatch@@QAEPAUDropListener@@PAU2@H@Z",
+   "pdb_length": 110,
+   "fields": [],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0xe210",
+     "digest": "3d60b83f90e6229a2afd4016efcff583c47b33799899096a3ef63161d193a597",
+     "raw": true
+    },
+    {
+     "rva": "0xe550",
+     "digest": "3d60b83f90e6229a2afd4016efcff583c47b33799899096a3ef63161d193a597",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xe210",
+     "digest": "3d60b83f90e6229a2afd4016efcff583c47b33799899096a3ef63161d193a597",
+     "raw": true
+    },
+    {
+     "rva": "0x5c60",
+     "digest": "3d60b83f90e6229a2afd4016efcff583c47b33799899096a3ef63161d193a597",
+     "raw": true
+    }
+   ],
+   "domain": "41 observed card types, real slot 10 and 11 callbacks, reverse traversal and damage limits. No simulated return."
+  },
+  "0x4dd460": {
+   "body": 47,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "06e2981b700f6436612f20afc93ed21c704976a2d76dfa0fab35662d4d231440",
+   "body_sha256": "6ad2e5e3657c23daa5514931e7a2aaa920acb4a81c358364acd2fb978eb5ec3b",
+   "symbol": "?f_4dd460@DropWatch@@QAEHH@Z",
+   "pdb_length": 47,
+   "fields": [
+    [
+     11,
+     "rel32",
+     "0x4dd3f0",
+     "?f_4dd3f0@DropWatch@@QAEPAUDropListener@@PAU2@H@Z",
+     0
+    ],
+    [
+     28,
+     "rel32",
+     "0x4dd130",
+     "?f_4dd130@DropWatch@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0xe820",
+     "digest": "d8aa0c231c6442c4e1340f5d7b27c6b78b7e50cade1043a775de532295a4f772",
+     "raw": false
+    },
+    {
+     "rva": "0xeb60",
+     "digest": "d8aa0c231c6442c4e1340f5d7b27c6b78b7e50cade1043a775de532295a4f772",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xe820",
+     "digest": "d8aa0c231c6442c4e1340f5d7b27c6b78b7e50cade1043a775de532295a4f772",
+     "raw": false
+    },
+    {
+     "rva": "0x1e90",
+     "digest": "e2631dff34bf53b71f76576cf85283a6afe15321cdc7b1d8ea12234b1cb6e150",
+     "raw": false
+    }
+   ],
+   "domain": "Active selection rotation with real refresh and listener paths. Selected/hidden/full and missing handles."
+  },
+  "0x4dd490": {
+   "body": 57,
+   "span": 64,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "b67a5693505bf6ee10cacf5c58304a2f40f371316d16478edf0861197d80154a",
+   "body_sha256": "430588e703fe45de5ef591cad8a638a16e07298246d0411b45c0cf140f82383e",
+   "symbol": "?f_4dd490@DropWatch@@QAEHPAUSpirit@@H@Z",
+   "pdb_length": 57,
+   "fields": [],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0xe280",
+     "digest": "b67a5693505bf6ee10cacf5c58304a2f40f371316d16478edf0861197d80154a",
+     "raw": true
+    },
+    {
+     "rva": "0xe5c0",
+     "digest": "b67a5693505bf6ee10cacf5c58304a2f40f371316d16478edf0861197d80154a",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xe280",
+     "digest": "b67a5693505bf6ee10cacf5c58304a2f40f371316d16478edf0861197d80154a",
+     "raw": true
+    },
+    {
+     "rva": "0x5c20",
+     "digest": "b67a5693505bf6ee10cacf5c58304a2f40f371316d16478edf0861197d80154a",
+     "raw": true
+    }
+   ],
+   "domain": "41 observed card types, real slot 10 and 11 callbacks, reverse traversal and damage limits. No simulated return."
+  },
+  "0x4dd4d0": {
+   "body": 44,
+   "span": 48,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "d121d865d791fbdd8d644a390e88c7d14cf8d05ba06e2ce60d532d62ae1e1387",
+   "body_sha256": "cb6bb9a0139263114957689e189cee5b2341d455643b330f1cc21fc410358c4f",
+   "symbol": "?f_4dd4d0@DropWatch@@QAEHI@Z",
+   "pdb_length": 44,
+   "fields": [],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0xe2c0",
+     "digest": "d121d865d791fbdd8d644a390e88c7d14cf8d05ba06e2ce60d532d62ae1e1387",
+     "raw": true
+    },
+    {
+     "rva": "0xe600",
+     "digest": "d121d865d791fbdd8d644a390e88c7d14cf8d05ba06e2ce60d532d62ae1e1387",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xe2c0",
+     "digest": "d121d865d791fbdd8d644a390e88c7d14cf8d05ba06e2ce60d532d62ae1e1387",
+     "raw": true
+    },
+    {
+     "rva": "0x1e60",
+     "digest": "d121d865d791fbdd8d644a390e88c7d14cf8d05ba06e2ce60d532d62ae1e1387",
+     "raw": true
+    }
+   ],
+   "domain": "41 observed card types, real slot 10 and 11 callbacks, reverse traversal and damage limits. No simulated return."
+  },
+  "0x527e40": {
+   "body": 166,
+   "span": 176,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "531c8f937f8c39d14c948a0840cfe43fd87d01490f0b4d8c482234ea5e76179f",
+   "body_sha256": "c167b79b92164c57c33a5fc7d5c2c3c4979613bbfb8de59ad8ea262942b9e2f3",
+   "symbol": "?f_527e40@CurveBeam@@UAEHXZ",
+   "pdb_length": 166,
+   "fields": [
+    [
+     43,
+     "rel32",
+     "0x4bd660",
+     "?advance@Object@@QAEHXZ",
+     0
+    ],
+    [
+     54,
+     "rel32",
+     "0x4bd660",
+     "?advance@Object@@QAEHXZ",
+     0
+    ],
+    [
+     94,
+     "abs32",
+     "0x596da0",
+     "_speed_slots",
+     0
+    ],
+    [
+     115,
+     "abs32",
+     "0x5aa22c",
+     "__real@3f7d70a4",
+     0
+    ],
+    [
+     125,
+     "abs32",
+     "0x5aa234",
+     "__real@3f8147ae",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xafd0",
+     "digest": "73591783fd8c49385ea42f84834abd7b88cd262c86f3a7a691954982337da6df",
+     "raw": false
+    },
+    {
+     "rva": "0xb310",
+     "digest": "e44d2e39e069b571cd66c7d16b029017b092da00b3b9e3b43ea41ae3d60ad66e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xafd0",
+     "digest": "9c87a915d980b805136ae9e6095a2d19ba95b82fec2729df5f82d59256f88b7d",
+     "raw": false
+    },
+    {
+     "rva": "0x53f0",
+     "digest": "182ebc257d005893aa391eca5df153042c75e12bcb2e1325ce36f37eef8fe39c",
+     "raw": false
+    }
+   ],
+   "domain": "Real curve clock, animation objects and flags. Status and configure are observed service boundaries."
+  }
+ }
+}
