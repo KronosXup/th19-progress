@@ -1429,6 +1429,7 @@ wk_starts-1,0x54b9a0,operand typing | interval bytes,operand typing | interval b
 wk_starts-1,0x54c2f0,PDB length | body | operand typing | interval bytes,PDB length | body | operand typing | interval bytes,,
 wk_starts-1,0x54da60,PDB length | body | operand typing | interval bytes,PDB length | body | operand typing | interval bytes,,
 wk_story_actions-1,0x410040,PDB length | body | operand typing | interval bytes,PDB length | body | operand typing | interval bytes,,
+wk_story_setup-1,0x410040,PDB length | body | operand typing | interval bytes,PDB length | body | operand typing | interval bytes,,
 wk_stream-1,0x43f200,interval bytes,interval bytes,,
 wk_textio-1,0x401a80,next entry | PDB length | body | interval bytes,next entry | PDB length | body | interval bytes,,
 wk_textio-1,0x401ac0,PDB length | body | operand typing | interval bytes,PDB length | body | operand typing | interval bytes,,

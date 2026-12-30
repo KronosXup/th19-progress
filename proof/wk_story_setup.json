@@ -1,0 +1,808 @@
+{
+ "module": "wk_story_setup",
+ "report": "wk_story_setup-1",
+ "ordinary": "portable-wk_story_setup",
+ "source_sha256": "2d974b2663850379ca9a00b934839ad2c622deeba9a8b67f5ac135ebedd16a42",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 12832,
+  "length": 180,
+  "symbol": 750,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 12832,
+  "length": 180,
+  "symbol": 750,
+  "wrong_pdb": 1
+ },
+ "test": "wk_story_setup_suite",
+ "observed": {
+  "cases": 113152,
+  "invocations": 339456,
+  "failures": 0,
+  "roots": 46
+ },
+ "entries": {
+  "0x4f76e0": {
+   "body": 176,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "90cc9c2d7c5354165ab7d8cd0ae29cae70efc9e0a79f18fae5d2da72ad49455a",
+   "body_sha256": "66018120915ff2db5f554e88d6ff8dc362979bcfc47971e78f453c3898e45659",
+   "symbol": "?f_4f76e0@StoryStorage@@QAEPAUStage6Story@@XZ",
+   "pdb_length": 192,
+   "fields": [
+    [
+     14,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     27,
+     "abs32",
+     "0x5a846c",
+     "??_7Stage6Story@@6B@",
+     0
+    ],
+    [
+     33,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     76,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     88,
+     "abs32",
+     "0x4f7790",
+     "?f_4f76e0@StoryStorage@@QAEPAUStage6Story@@XZ",
+     176
+    ],
+    [
+     93,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     114,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     135,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     156,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     176,
+     "abs32",
+     "0x4f773c",
+     "?f_4f76e0@StoryStorage@@QAEPAUStage6Story@@XZ",
+     92
+    ],
+    [
+     180,
+     "abs32",
+     "0x4f7751",
+     "?f_4f76e0@StoryStorage@@QAEPAUStage6Story@@XZ",
+     113
+    ],
+    [
+     184,
+     "abs32",
+     "0x4f7766",
+     "?f_4f76e0@StoryStorage@@QAEPAUStage6Story@@XZ",
+     134
+    ],
+    [
+     188,
+     "abs32",
+     "0x4f777b",
+     "?f_4f76e0@StoryStorage@@QAEPAUStage6Story@@XZ",
+     155
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x33d0",
+     "digest": "0fd78fda3a41c25e89f800dd90624ffd3b272124e6c859254804f371f2993303",
+     "raw": false
+    },
+    {
+     "rva": "0x3720",
+     "digest": "d2fe40cfe3c009870ee869c74d976cb622c5d10c2caa23bdf413969d5935ecf4",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x33d0",
+     "digest": "0fd78fda3a41c25e89f800dd90624ffd3b272124e6c859254804f371f2993303",
+     "raw": false
+    },
+    {
+     "rva": "0x15c0",
+     "digest": "6191656af776814f7c3cd129a68794ee05d6f6137bc0450f706c458f70238a94",
+     "raw": false
+    }
+   ],
+   "domain": "Each constructor and its four difficulty cases. Compiler-emitted virtual pointer checked at the store and on dispatch, then exercised through slot 1. Destructor not counted. Callback boundaries of the later updates are unchanged."
+  },
+  "0x4f7ad0": {
+   "body": 176,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "a735270996feb2f793d34b311cd5e31236a5bee84444bf2dd7ef60f57456064b",
+   "body_sha256": "d6ffbacb2b91d013001aee7f94dafa150a6cc2b54f0458dc2a7bbad4bc9223ee",
+   "symbol": "?f_4f7ad0@StoryStorage@@QAEPAUStage5Story@@XZ",
+   "pdb_length": 192,
+   "fields": [
+    [
+     14,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     27,
+     "abs32",
+     "0x5a8478",
+     "??_7Stage5Story@@6B@",
+     0
+    ],
+    [
+     33,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     76,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     88,
+     "abs32",
+     "0x4f7b80",
+     "?f_4f7ad0@StoryStorage@@QAEPAUStage5Story@@XZ",
+     176
+    ],
+    [
+     93,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     114,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     135,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     156,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     176,
+     "abs32",
+     "0x4f7b2c",
+     "?f_4f7ad0@StoryStorage@@QAEPAUStage5Story@@XZ",
+     92
+    ],
+    [
+     180,
+     "abs32",
+     "0x4f7b41",
+     "?f_4f7ad0@StoryStorage@@QAEPAUStage5Story@@XZ",
+     113
+    ],
+    [
+     184,
+     "abs32",
+     "0x4f7b56",
+     "?f_4f7ad0@StoryStorage@@QAEPAUStage5Story@@XZ",
+     134
+    ],
+    [
+     188,
+     "abs32",
+     "0x4f7b6b",
+     "?f_4f7ad0@StoryStorage@@QAEPAUStage5Story@@XZ",
+     155
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x3310",
+     "digest": "775d32320f6b2d7ed02732c80873a8ed6aed38fe3393a85a138e8dfcb09e4b77",
+     "raw": false
+    },
+    {
+     "rva": "0x3660",
+     "digest": "67149ba432a0b00572cfc8540a8886565dc01f34bb803b15ec626638934f02a8",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3310",
+     "digest": "775d32320f6b2d7ed02732c80873a8ed6aed38fe3393a85a138e8dfcb09e4b77",
+     "raw": false
+    },
+    {
+     "rva": "0x1500",
+     "digest": "97736f38cea949d82fcd044793b3eacc13d1cb17f87f715e47400d370d1b302d",
+     "raw": false
+    }
+   ],
+   "domain": "Each constructor and its four difficulty cases. Compiler-emitted virtual pointer checked at the store and on dispatch, then exercised through slot 1. Destructor not counted. Callback boundaries of the later updates are unchanged."
+  },
+  "0x4f7dc0": {
+   "body": 176,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "52cf546be8f3f5eecbc35ff14d1fcac18b6fe491da7c14c77c3f5f6eed9f2bb6",
+   "body_sha256": "c81c701e22db75bcff810b716d5493d175f72f74bdcac83ce376e5d6655b2493",
+   "symbol": "?f_4f7dc0@StoryStorage@@QAEPAUStage4Story@@XZ",
+   "pdb_length": 192,
+   "fields": [
+    [
+     14,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     27,
+     "abs32",
+     "0x5a8484",
+     "??_7Stage4Story@@6B@",
+     0
+    ],
+    [
+     33,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     76,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     88,
+     "abs32",
+     "0x4f7e70",
+     "?f_4f7dc0@StoryStorage@@QAEPAUStage4Story@@XZ",
+     176
+    ],
+    [
+     93,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     114,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     135,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     156,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     176,
+     "abs32",
+     "0x4f7e1c",
+     "?f_4f7dc0@StoryStorage@@QAEPAUStage4Story@@XZ",
+     92
+    ],
+    [
+     180,
+     "abs32",
+     "0x4f7e31",
+     "?f_4f7dc0@StoryStorage@@QAEPAUStage4Story@@XZ",
+     113
+    ],
+    [
+     184,
+     "abs32",
+     "0x4f7e46",
+     "?f_4f7dc0@StoryStorage@@QAEPAUStage4Story@@XZ",
+     134
+    ],
+    [
+     188,
+     "abs32",
+     "0x4f7e5b",
+     "?f_4f7dc0@StoryStorage@@QAEPAUStage4Story@@XZ",
+     155
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x3250",
+     "digest": "613d2f5dfda2afac73c3073374f340b34c4685e7ff30087ca914b2399ee31098",
+     "raw": false
+    },
+    {
+     "rva": "0x35a0",
+     "digest": "7902b7c91aae7575c72e20639dc176e9cf12fb72e2f3a36b0e66b3b57a2a46b8",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3250",
+     "digest": "613d2f5dfda2afac73c3073374f340b34c4685e7ff30087ca914b2399ee31098",
+     "raw": false
+    },
+    {
+     "rva": "0x1440",
+     "digest": "a9231dfebaf4178d2b88f035b16cdddb77e23ba35e8367d192bb917ed5d85b0d",
+     "raw": false
+    }
+   ],
+   "domain": "Each constructor and its four difficulty cases. Compiler-emitted virtual pointer checked at the store and on dispatch, then exercised through slot 1. Destructor not counted. Callback boundaries of the later updates are unchanged."
+  },
+  "0x4f80a0": {
+   "body": 176,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "fe38755b84f6f0faa9a3e0e49b71e8c2aceb3139692c970fd808d82e4b7fc1e0",
+   "body_sha256": "f971ed530d5c645ec0dc232e42c2b92d53c995123acca11657cd18eda9ae3c41",
+   "symbol": "?f_4f80a0@StoryStorage@@QAEPAUStage3Story@@XZ",
+   "pdb_length": 192,
+   "fields": [
+    [
+     14,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     27,
+     "abs32",
+     "0x5a8490",
+     "??_7Stage3Story@@6B@",
+     0
+    ],
+    [
+     33,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     76,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     88,
+     "abs32",
+     "0x4f8150",
+     "?f_4f80a0@StoryStorage@@QAEPAUStage3Story@@XZ",
+     176
+    ],
+    [
+     93,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     114,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     135,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     156,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     176,
+     "abs32",
+     "0x4f80fc",
+     "?f_4f80a0@StoryStorage@@QAEPAUStage3Story@@XZ",
+     92
+    ],
+    [
+     180,
+     "abs32",
+     "0x4f8111",
+     "?f_4f80a0@StoryStorage@@QAEPAUStage3Story@@XZ",
+     113
+    ],
+    [
+     184,
+     "abs32",
+     "0x4f8126",
+     "?f_4f80a0@StoryStorage@@QAEPAUStage3Story@@XZ",
+     134
+    ],
+    [
+     188,
+     "abs32",
+     "0x4f813b",
+     "?f_4f80a0@StoryStorage@@QAEPAUStage3Story@@XZ",
+     155
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x3190",
+     "digest": "7dbccf48e6c117b56cf1f0306810a39ea46fd32110d7548aeca9f95d78031a10",
+     "raw": false
+    },
+    {
+     "rva": "0x34e0",
+     "digest": "6ec621e6d783e6ce4e06d792769dc0a30c3616e3b3038254a324b24a0513060d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3190",
+     "digest": "7dbccf48e6c117b56cf1f0306810a39ea46fd32110d7548aeca9f95d78031a10",
+     "raw": false
+    },
+    {
+     "rva": "0x1380",
+     "digest": "49f91ced9e34f47ba73637bfa1c9c9877d0d5a0719baa828b9e318075cfb476b",
+     "raw": false
+    }
+   ],
+   "domain": "Each constructor and its four difficulty cases. Compiler-emitted virtual pointer checked at the store and on dispatch, then exercised through slot 1. Destructor not counted. Callback boundaries of the later updates are unchanged."
+  },
+  "0x4f8320": {
+   "body": 176,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "16272293e6e4cc7c58306f318c460d7132178d6d7b6db25af7e6fe234e28c710",
+   "body_sha256": "00ad75bc3d04763b3b2532fd35bbd1256f61d206b7ad96e45525a02203ee31d5",
+   "symbol": "?f_4f8320@StoryStorage@@QAEPAUStage2Story@@XZ",
+   "pdb_length": 192,
+   "fields": [
+    [
+     14,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     27,
+     "abs32",
+     "0x5a849c",
+     "??_7Stage2Story@@6B@",
+     0
+    ],
+    [
+     33,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     76,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     88,
+     "abs32",
+     "0x4f83d0",
+     "?f_4f8320@StoryStorage@@QAEPAUStage2Story@@XZ",
+     176
+    ],
+    [
+     93,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     114,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     135,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     156,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     176,
+     "abs32",
+     "0x4f837c",
+     "?f_4f8320@StoryStorage@@QAEPAUStage2Story@@XZ",
+     92
+    ],
+    [
+     180,
+     "abs32",
+     "0x4f8391",
+     "?f_4f8320@StoryStorage@@QAEPAUStage2Story@@XZ",
+     113
+    ],
+    [
+     184,
+     "abs32",
+     "0x4f83a6",
+     "?f_4f8320@StoryStorage@@QAEPAUStage2Story@@XZ",
+     134
+    ],
+    [
+     188,
+     "abs32",
+     "0x4f83bb",
+     "?f_4f8320@StoryStorage@@QAEPAUStage2Story@@XZ",
+     155
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x30d0",
+     "digest": "d532e871a8eb072b7a0564adaa6c91e333275236ef993c074c9b99eedf6f2ca2",
+     "raw": false
+    },
+    {
+     "rva": "0x3420",
+     "digest": "e39c57f67c4d2a0887b9224474e52ddf30952c86de8132ee76de5394b64fd6f4",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x30d0",
+     "digest": "d532e871a8eb072b7a0564adaa6c91e333275236ef993c074c9b99eedf6f2ca2",
+     "raw": false
+    },
+    {
+     "rva": "0x12c0",
+     "digest": "6dc69af0a95f3ba0a06033c98c5766114644627de466915fc728a4f02402183e",
+     "raw": false
+    }
+   ],
+   "domain": "Each constructor and its four difficulty cases. Compiler-emitted virtual pointer checked at the store and on dispatch, then exercised through slot 1. Destructor not counted. Callback boundaries of the later updates are unchanged."
+  },
+  "0x4f8660": {
+   "body": 176,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "c991d5fb421acf4a5ea3015b40a1cd4181da6a1651186174a61f44cd919d2da1",
+   "body_sha256": "8a98c9a2254e91c49ed245937757be9cdbbd1b4fe3886016312b2ccaf610dbad",
+   "symbol": "?f_4f8660@StoryStorage@@QAEPAUStage1Story@@XZ",
+   "pdb_length": 192,
+   "fields": [
+    [
+     14,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     27,
+     "abs32",
+     "0x5a84a8",
+     "??_7Stage1Story@@6B@",
+     0
+    ],
+    [
+     33,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     76,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     88,
+     "abs32",
+     "0x4f8710",
+     "?f_4f8660@StoryStorage@@QAEPAUStage1Story@@XZ",
+     176
+    ],
+    [
+     93,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     114,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     135,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     156,
+     "abs32",
+     "0x5d1ac8",
+     "_sides",
+     104
+    ],
+    [
+     176,
+     "abs32",
+     "0x4f86bc",
+     "?f_4f8660@StoryStorage@@QAEPAUStage1Story@@XZ",
+     92
+    ],
+    [
+     180,
+     "abs32",
+     "0x4f86d1",
+     "?f_4f8660@StoryStorage@@QAEPAUStage1Story@@XZ",
+     113
+    ],
+    [
+     184,
+     "abs32",
+     "0x4f86e6",
+     "?f_4f8660@StoryStorage@@QAEPAUStage1Story@@XZ",
+     134
+    ],
+    [
+     188,
+     "abs32",
+     "0x4f86fb",
+     "?f_4f8660@StoryStorage@@QAEPAUStage1Story@@XZ",
+     155
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x3010",
+     "digest": "1a047ab716d0d1b40271bb2173c9668757956bf5d3b74aebbd461e87144af700",
+     "raw": false
+    },
+    {
+     "rva": "0x3360",
+     "digest": "963eb19c85bbfac58a2493add2d55f3c3c399cd1d9fad40f099139b08bc26a1e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3010",
+     "digest": "1a047ab716d0d1b40271bb2173c9668757956bf5d3b74aebbd461e87144af700",
+     "raw": false
+    },
+    {
+     "rva": "0x1200",
+     "digest": "75a71d5548177193f4e7d84379337f8890e4582cd7163239c2aac2d77c917f8e",
+     "raw": false
+    }
+   ],
+   "domain": "Each constructor and its four difficulty cases. Compiler-emitted virtual pointer checked at the store and on dispatch, then exercised through slot 1. Destructor not counted. Callback boundaries of the later updates are unchanged."
+  }
+ }
+}
