@@ -11792,3 +11792,11 @@ wk_dot_owner_seven_v2,0x5402e0,726,736,mapped_only,mapped_only,256,tested
 wk_dot_owner_seven_v2,0x5405c0,90,96,raw,raw,144,tested
 wk_dot_owner_seven_v2,0x541330,756,768,mapped_only,mapped_only,256,tested
 wk_dot_owner_seven_v2,0x541630,90,96,raw,raw,144,tested
+wk_dot_parent_eight,0x41a140,90,96,raw,raw,144,tested
+wk_dot_parent_eight,0x423e40,152,160,mapped_only,mapped_only,192,tested
+wk_dot_parent_eight,0x423ee0,11,16,raw,raw,192,tested
+wk_dot_parent_eight,0x423ef0,143,144,raw,raw,192,tested
+wk_dot_parent_eight,0x423f80,118,128,raw,raw,384,tested
+wk_dot_parent_eight,0x426a40,187,192,mapped_only,mapped_only,384,tested
+wk_dot_parent_eight,0x426b00,158,160,mapped_only,mapped_only,384,tested
+wk_dot_parent_eight,0x428730,1227,1232,mapped_only,mapped_only,256,tested

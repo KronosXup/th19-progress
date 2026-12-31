@@ -1,0 +1,919 @@
+{
+ "module": "wk_dot_parent_eight",
+ "report": "wk_dot_parent_eight-1",
+ "ordinary": "portable-wk_dot_parent_eight",
+ "source_sha256": "5fa9a7e7809e43e56c457764c9a381dc627f8ebe6d0e3e1b783185d98581cb62",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 4256,
+  "length": 32,
+  "symbol": 118,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 4256,
+  "length": 32,
+  "symbol": 118,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_parent_eight_suite",
+ "observed": {
+  "cases": 2128,
+  "invocations": 6384,
+  "failures": 0,
+  "roots": 8
+ },
+ "entries": {
+  "0x41a140": {
+   "body": 90,
+   "span": 96,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+   "body_sha256": "5080f629fd2d7e73e6a3317863cee11db30ea61e446ddcbc5a2d1edb9f89097f",
+   "symbol": "?retire_children@EXPL16Inf@@UAEHXZ",
+   "pdb_length": 90,
+   "fields": [],
+   "cases": 144,
+   "ordinary": [
+    {
+     "rva": "0x2bec0",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    },
+    {
+     "rva": "0x2c250",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2bec0",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    },
+    {
+     "rva": "0x1280",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native directly inherited 19-slot parent, independent original full 90正文/96 interval and 0 genuine references. Full actual instruction coverage; real RNG/notice/meter, native role factories, true shared spell slot, child cleanup and observed generation/shot boundaries. Distinct source group preserves previous19 native roots, prior160 comparison and sixteen earlier full helpers; no extra credit for old initializer or second copy. PL14 wave original1227/full1232, genuinely floating-point target clamp, normal runtime numerical boundaries. Incorrect natural notice44-to45 rejected."
+  },
+  "0x423e40": {
+   "body": 152,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "a26110e0556215e9c092a036d427690f3e6115e81b3fba8a75bdc38fe0d23d0f",
+   "body_sha256": "608e2d7b15f44f7a6b21f616699bec0ec56733c2741a363366c6334bcee6abe3",
+   "symbol": "?initialize@EXSakiInf@@UAEHH@Z",
+   "pdb_length": 152,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     23,
+     "rel32",
+     "0x417650",
+     "?initialize@ExtraAttackCharaBaseInf@@UAEHH@Z",
+     0
+    ],
+    [
+     36,
+     "abs32",
+     "0x5aa5f0",
+     "__xmm@00000014000000110000000f0000000c",
+     0
+    ],
+    [
+     67,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     73,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     120,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     129,
+     "rel32",
+     "0x4121a0",
+     "?configure_count@RoleMeter@@QAEXHH@Z",
+     0
+    ],
+    [
+     142,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x13160",
+     "digest": "ea67d1b65477231a0cbc6fd069eff59f71fb3d0972149f151c4ef0be047b4542",
+     "raw": false
+    },
+    {
+     "rva": "0x134d0",
+     "digest": "2a28414d17158504ae1eeba6b425e36bc0ab0b4367a0dca0ac9ded95adae91d1",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x13160",
+     "digest": "3ea9947d367ee0184fa015fb4b7c364745a62b2af5d9b6f31453656332a44abe",
+     "raw": false
+    },
+    {
+     "rva": "0x10a0",
+     "digest": "82099c19cdd42ad596124ac9b44804aae06124b3b3b44a8658e3c16b91f69511",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native directly inherited 19-slot parent, independent original full 152正文/160 interval and 8 genuine references. Full actual instruction coverage; real RNG/notice/meter, native role factories, true shared spell slot, child cleanup and observed generation/shot boundaries. Distinct source group preserves previous19 native roots, prior160 comparison and sixteen earlier full helpers; no extra credit for old initializer or second copy. PL14 wave original1227/full1232, genuinely floating-point target clamp, normal runtime numerical boundaries. Incorrect natural notice44-to45 rejected."
+  },
+  "0x423ee0": {
+   "body": 11,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "2e5d28a8d9bd638ba3b59a8e3b18fb6586355016e1fa3347aaedea2504d0cba2",
+   "body_sha256": "9ef2f443e5d5fe902b34fb98c75081a957d9ab89edb1c3fbf441767408ba6f90",
+   "symbol": "?special@EXPL16Inf@@UBE_NXZ",
+   "pdb_length": 11,
+   "fields": [],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x12bd0",
+     "digest": "2e5d28a8d9bd638ba3b59a8e3b18fb6586355016e1fa3347aaedea2504d0cba2",
+     "raw": true
+    },
+    {
+     "rva": "0x12f40",
+     "digest": "2e5d28a8d9bd638ba3b59a8e3b18fb6586355016e1fa3347aaedea2504d0cba2",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x12bd0",
+     "digest": "2e5d28a8d9bd638ba3b59a8e3b18fb6586355016e1fa3347aaedea2504d0cba2",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "2e5d28a8d9bd638ba3b59a8e3b18fb6586355016e1fa3347aaedea2504d0cba2",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native directly inherited 19-slot parent, independent original full 11正文/16 interval and 0 genuine references. Full actual instruction coverage; real RNG/notice/meter, native role factories, true shared spell slot, child cleanup and observed generation/shot boundaries. Distinct source group preserves previous19 native roots, prior160 comparison and sixteen earlier full helpers; no extra credit for old initializer or second copy. PL14 wave original1227/full1232, genuinely floating-point target clamp, normal runtime numerical boundaries. Incorrect natural notice44-to45 rejected."
+  },
+  "0x423ef0": {
+   "body": 143,
+   "span": 144,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "8cc43dfba0ad2f30822a36289e7decb5c78868528d0f6e21c81308dc905f50d1",
+   "body_sha256": "ca465ac212338ae7d8361718adfba22d11c97e27bf56638c043bbd1f68882d83",
+   "symbol": "?set_target@EXPL16Inf@@UAEHPBUVec@@@Z",
+   "pdb_length": 143,
+   "fields": [],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x12be0",
+     "digest": "8cc43dfba0ad2f30822a36289e7decb5c78868528d0f6e21c81308dc905f50d1",
+     "raw": true
+    },
+    {
+     "rva": "0x12f50",
+     "digest": "8cc43dfba0ad2f30822a36289e7decb5c78868528d0f6e21c81308dc905f50d1",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x12be0",
+     "digest": "8cc43dfba0ad2f30822a36289e7decb5c78868528d0f6e21c81308dc905f50d1",
+     "raw": true
+    },
+    {
+     "rva": "0x1010",
+     "digest": "8cc43dfba0ad2f30822a36289e7decb5c78868528d0f6e21c81308dc905f50d1",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native directly inherited 19-slot parent, independent original full 143正文/144 interval and 0 genuine references. Full actual instruction coverage; real RNG/notice/meter, native role factories, true shared spell slot, child cleanup and observed generation/shot boundaries. Distinct source group preserves previous19 native roots, prior160 comparison and sixteen earlier full helpers; no extra credit for old initializer or second copy. PL14 wave original1227/full1232, genuinely floating-point target clamp, normal runtime numerical boundaries. Incorrect natural notice44-to45 rejected."
+  },
+  "0x423f80": {
+   "body": 118,
+   "span": 128,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "7ae9ddd05b86a94ba7a86970058471459aac9bba6037edfb6fd0f24d106c58f0",
+   "body_sha256": "4a72b711ca0fcf3cbe5e7a5ba3fb9a28d4683776da19d2b30e5b27463131c4ec",
+   "symbol": "?begin_spell@EXSakiInf@@UAEHXZ",
+   "pdb_length": 118,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x2ccb0",
+     "digest": "7ae9ddd05b86a94ba7a86970058471459aac9bba6037edfb6fd0f24d106c58f0",
+     "raw": true
+    },
+    {
+     "rva": "0x2d040",
+     "digest": "7ae9ddd05b86a94ba7a86970058471459aac9bba6037edfb6fd0f24d106c58f0",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2ccb0",
+     "digest": "7ae9ddd05b86a94ba7a86970058471459aac9bba6037edfb6fd0f24d106c58f0",
+     "raw": true
+    },
+    {
+     "rva": "0x1140",
+     "digest": "7ae9ddd05b86a94ba7a86970058471459aac9bba6037edfb6fd0f24d106c58f0",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native directly inherited 19-slot parent, independent original full 118正文/128 interval and 0 genuine references. Full actual instruction coverage; real RNG/notice/meter, native role factories, true shared spell slot, child cleanup and observed generation/shot boundaries. Distinct source group preserves previous19 native roots, prior160 comparison and sixteen earlier full helpers; no extra credit for old initializer or second copy. PL14 wave original1227/full1232, genuinely floating-point target clamp, normal runtime numerical boundaries. Incorrect natural notice44-to45 rejected."
+  },
+  "0x426a40": {
+   "body": 187,
+   "span": 192,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "a870109de80706eb37383071107df48249c8f1be9fd479a88fad815a4688bac5",
+   "body_sha256": "d824eec67b2e645ebb5b178956f6ba53e52c9194ad49a2fdc2782fe734ca52b8",
+   "symbol": "?set_target@EXSuikaInf@@UAEHPBUVec@@@Z",
+   "pdb_length": 187,
+   "fields": [
+    [
+     87,
+     "abs32",
+     "0x5aa478",
+     "__real@447a0000",
+     0
+    ],
+    [
+     118,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     168,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     176,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x12df0",
+     "digest": "5a9fd0d76701fc165224da4ad3dbbba62c3dc0890c2e2ce5a217679644a9f24e",
+     "raw": false
+    },
+    {
+     "rva": "0x13160",
+     "digest": "5240fbaa130fe8ea1dffb25777d5c10946b40a6cf909f92309aa4e089b3c64ff",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x12df0",
+     "digest": "67cf1e1f9be92d5489d5c7e86422e77b6999901f13c61fb965746e77b3f086b0",
+     "raw": false
+    },
+    {
+     "rva": "0x11c0",
+     "digest": "2ba70fd0706ac0a731ad4671cc778bbf4e56565159d16dab9c7de6b55b0e074c",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native directly inherited 19-slot parent, independent original full 187正文/192 interval and 4 genuine references. Full actual instruction coverage; real RNG/notice/meter, native role factories, true shared spell slot, child cleanup and observed generation/shot boundaries. Distinct source group preserves previous19 native roots, prior160 comparison and sixteen earlier full helpers; no extra credit for old initializer or second copy. PL14 wave original1227/full1232, genuinely floating-point target clamp, normal runtime numerical boundaries. Incorrect natural notice44-to45 rejected."
+  },
+  "0x426b00": {
+   "body": 158,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f617e7d2ad403ca7895c8bf7b71065193abc3328f3868c11633b991532276d07",
+   "body_sha256": "6fb824bb19790c0d74f0b546a186ecf0d6fe8251eed13ff4b89a46dc9f785c54",
+   "symbol": "?begin_spell@EXSuikaInf@@UAEHXZ",
+   "pdb_length": 158,
+   "fields": [
+    [
+     81,
+     "abs32",
+     "0x5aa478",
+     "__real@447a0000",
+     0
+    ],
+    [
+     119,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     134,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     146,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x2c4e0",
+     "digest": "21cc2d22d21d2004c7804ee2507012b726a98a73024101e17c09b18e900d4241",
+     "raw": false
+    },
+    {
+     "rva": "0x2c870",
+     "digest": "91bf70d0d1182ab35703901e89ff30a270eb25e0bb03fb0c237fe56aa547ed1a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2c4e0",
+     "digest": "9a71189bdc77da8d488c83a52e59e219e52b6962d009dceae85743e34c49c130",
+     "raw": false
+    },
+    {
+     "rva": "0x12e0",
+     "digest": "04550345aafddd78dbf7369e433ec1e83cdcdb7fb07309c0825718262071b982",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native directly inherited 19-slot parent, independent original full 158正文/160 interval and 4 genuine references. Full actual instruction coverage; real RNG/notice/meter, native role factories, true shared spell slot, child cleanup and observed generation/shot boundaries. Distinct source group preserves previous19 native roots, prior160 comparison and sixteen earlier full helpers; no extra credit for old initializer or second copy. PL14 wave original1227/full1232, genuinely floating-point target clamp, normal runtime numerical boundaries. Incorrect natural notice44-to45 rejected."
+  },
+  "0x428730": {
+   "body": 1227,
+   "span": 1232,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "5bf9f08d9288ec83425267302168d6f2441efcca2b2f3cd2fb0379308a6b22d6",
+   "body_sha256": "1d95cdc9e72322f1069ec1ae97906d335d98918349f1f9739a56add497ce1aa9",
+   "symbol": "?advance_wave@EXPL14Inf@@UAEHXZ",
+   "pdb_length": 1227,
+   "fields": [
+    [
+     34,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     60,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     89,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     99,
+     "abs32",
+     "0x59f788",
+     "_prices_pl14",
+     0
+    ],
+    [
+     150,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     157,
+     "abs32",
+     "0x59f788",
+     "_prices_pl14",
+     0
+    ],
+    [
+     198,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     305,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     328,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     333,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     357,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     369,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     377,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     389,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     400,
+     "abs32",
+     "0x5aa2e8",
+     "__real@40c00000",
+     0
+    ],
+    [
+     408,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     416,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     443,
+     "rel32",
+     "0x47a070",
+     "_runtime_sin",
+     0
+    ],
+    [
+     466,
+     "rel32",
+     "0x47a0c0",
+     "_runtime_cos",
+     0
+    ],
+    [
+     497,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     507,
+     "abs32",
+     "0x5d1aa0",
+     "_drop_sides",
+     64
+    ],
+    [
+     537,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     621,
+     "abs32",
+     "0x5aa534",
+     "__real@c3180000",
+     0
+    ],
+    [
+     663,
+     "abs32",
+     "0x5aa3bc",
+     "__real@43180000",
+     0
+    ],
+    [
+     680,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     697,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     728,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     733,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     757,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     775,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     793,
+     "abs32",
+     "0x5aa350",
+     "__real@42400000",
+     0
+    ],
+    [
+     858,
+     "abs32",
+     "0x5aa520",
+     "__real@c2c80000",
+     0
+    ],
+    [
+     868,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     876,
+     "abs32",
+     "0x5aa478",
+     "__real@447a0000",
+     0
+    ],
+    [
+     881,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     889,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     901,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     978,
+     "rel32",
+     "0x54f990",
+     "?support_54f990@AttackPool@@QAEHHHH@Z",
+     0
+    ],
+    [
+     990,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     1065,
+     "rel32",
+     "0x50d640",
+     "?support_50d640@ExtraAttackCharaBaseInf@@QAEHXZ",
+     0
+    ],
+    [
+     1111,
+     "rel32",
+     "0x54f990",
+     "?support_54f990@AttackPool@@QAEHHHH@Z",
+     0
+    ],
+    [
+     1133,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     1214,
+     "rel32",
+     "0x50d640",
+     "?support_50d640@ExtraAttackCharaBaseInf@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x135c0",
+     "digest": "15aba30ecf4b0987bcdfdabbe2e2fdb70f151d658cf4289bf7dd0d040c7b564e",
+     "raw": false
+    },
+    {
+     "rva": "0x13930",
+     "digest": "b3e15ee32d22097c3fdcfcba05f18677c3f6d4cf55f67ac27b7a37f05cd02b5b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x135c0",
+     "digest": "067d5312b07c4b3b27319cced4130a9ebcc5ca732ab0242431140d021978e5af",
+     "raw": false
+    },
+    {
+     "rva": "0x1380",
+     "digest": "bfda47e25f6e29b218a2b47c5497f07eb014bb00054f0bc386d90e3d3a311fdc",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native directly inherited 19-slot parent, independent original full 1227正文/1232 interval and 43 genuine references. Full actual instruction coverage; real RNG/notice/meter, native role factories, true shared spell slot, child cleanup and observed generation/shot boundaries. Distinct source group preserves previous19 native roots, prior160 comparison and sixteen earlier full helpers; no extra credit for old initializer or second copy. PL14 wave original1227/full1232, genuinely floating-point target clamp, normal runtime numerical boundaries. Incorrect natural notice44-to45 rejected."
+  }
+ },
+ "native_entries": {
+  "0x41a140": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXPL16Inf@@",
+   "linked_vtable": "??_7EXPL16Inf@@6B@",
+   "pdb_name": "EXPL16Inf::retire_children",
+   "retail_type": ".?AVEXPL16Inf@@",
+   "retail_vtable": "0x5a9744",
+   "slot": 16,
+   "symbol": "?retire_children@EXPL16Inf@@UAEHXZ",
+   "pdb_length": 90,
+   "layout_rva": {
+    "primary": [
+     "0x2bec0",
+     "0x1280"
+    ],
+    "ordinary": [
+     "0x2bec0",
+     "0x2c250"
+    ]
+   }
+  },
+  "0x423e40": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXSakiInf@@",
+   "linked_vtable": "??_7EXSakiInf@@6B@",
+   "pdb_name": "EXSakiInf::initialize",
+   "retail_type": ".?AVEXSakiInf@@",
+   "retail_vtable": "0x5a938c",
+   "slot": 1,
+   "symbol": "?initialize@EXSakiInf@@UAEHH@Z",
+   "pdb_length": 152,
+   "layout_rva": {
+    "primary": [
+     "0x13160",
+     "0x10a0"
+    ],
+    "ordinary": [
+     "0x13160",
+     "0x134d0"
+    ]
+   }
+  },
+  "0x423ee0": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXPL16Inf@@",
+   "linked_vtable": "??_7EXPL16Inf@@6B@",
+   "pdb_name": "EXPL16Inf::special",
+   "retail_type": ".?AVEXPL16Inf@@",
+   "retail_vtable": "0x5a9744",
+   "slot": 8,
+   "symbol": "?special@EXPL16Inf@@UBE_NXZ",
+   "pdb_length": 11,
+   "layout_rva": {
+    "primary": [
+     "0x12bd0",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x12bd0",
+     "0x12f40"
+    ]
+   }
+  },
+  "0x423ef0": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXPL16Inf@@",
+   "linked_vtable": "??_7EXPL16Inf@@6B@",
+   "pdb_name": "EXPL16Inf::set_target",
+   "retail_type": ".?AVEXPL16Inf@@",
+   "retail_vtable": "0x5a9744",
+   "slot": 3,
+   "symbol": "?set_target@EXPL16Inf@@UAEHPBUVec@@@Z",
+   "pdb_length": 143,
+   "layout_rva": {
+    "primary": [
+     "0x12be0",
+     "0x1010"
+    ],
+    "ordinary": [
+     "0x12be0",
+     "0x12f50"
+    ]
+   }
+  },
+  "0x423f80": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXSakiInf@@",
+   "linked_vtable": "??_7EXSakiInf@@6B@",
+   "pdb_name": "EXSakiInf::begin_spell",
+   "retail_type": ".?AVEXSakiInf@@",
+   "retail_vtable": "0x5a938c",
+   "slot": 4,
+   "symbol": "?begin_spell@EXSakiInf@@UAEHXZ",
+   "pdb_length": 118,
+   "layout_rva": {
+    "primary": [
+     "0x2ccb0",
+     "0x1140"
+    ],
+    "ordinary": [
+     "0x2ccb0",
+     "0x2d040"
+    ]
+   }
+  },
+  "0x426a40": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXSuikaInf@@",
+   "linked_vtable": "??_7EXSuikaInf@@6B@",
+   "pdb_name": "EXSuikaInf::set_target",
+   "retail_type": ".?AVEXSuikaInf@@",
+   "retail_vtable": "0x5a9504",
+   "slot": 3,
+   "symbol": "?set_target@EXSuikaInf@@UAEHPBUVec@@@Z",
+   "pdb_length": 187,
+   "layout_rva": {
+    "primary": [
+     "0x12df0",
+     "0x11c0"
+    ],
+    "ordinary": [
+     "0x12df0",
+     "0x13160"
+    ]
+   }
+  },
+  "0x426b00": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXSuikaInf@@",
+   "linked_vtable": "??_7EXSuikaInf@@6B@",
+   "pdb_name": "EXSuikaInf::begin_spell",
+   "retail_type": ".?AVEXSuikaInf@@",
+   "retail_vtable": "0x5a9504",
+   "slot": 4,
+   "symbol": "?begin_spell@EXSuikaInf@@UAEHXZ",
+   "pdb_length": 158,
+   "layout_rva": {
+    "primary": [
+     "0x2c4e0",
+     "0x12e0"
+    ],
+    "ordinary": [
+     "0x2c4e0",
+     "0x2c870"
+    ]
+   }
+  },
+  "0x428730": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXPL14Inf@@",
+   "linked_vtable": "??_7EXPL14Inf@@6B@",
+   "pdb_name": "EXPL14Inf::advance_wave",
+   "retail_type": ".?AVEXPL14Inf@@",
+   "retail_vtable": "0x5a95c0",
+   "slot": 11,
+   "symbol": "?advance_wave@EXPL14Inf@@UAEHXZ",
+   "pdb_length": 1227,
+   "layout_rva": {
+    "primary": [
+     "0x135c0",
+     "0x1380"
+    ],
+    "ordinary": [
+     "0x135c0",
+     "0x13930"
+    ]
+   }
+  }
+ }
+}
