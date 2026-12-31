@@ -1,0 +1,230 @@
+{
+ "module": "wk_dot_ran_draw",
+ "report": "wk_dot_ran_draw-1",
+ "ordinary": "portable-wk_dot_ran_draw",
+ "source_sha256": "f5c260f27127fe40dc8c1cd81e1de53bf5f38582cbc485eae34bac18e62d9fe5",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 1120,
+  "length": 28,
+  "symbol": 20,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 1120,
+  "length": 28,
+  "symbol": 20,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_ran_draw_suite",
+ "observed": {
+  "cases": 2432,
+  "invocations": 7296,
+  "failures": 0,
+  "roots": 7
+ },
+ "entries": {
+  "0x418bb0": {
+   "body": 21,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "4debec351ef9343687d65eb85e3b9b4942b62b5375905718b3ae722d47f52a0a",
+   "body_sha256": "356eda8586d39df6ab67b5b60d9bb9b9c79cc8de18662ba77101b8ffeaf9d1b5",
+   "symbol": "?finish@EXRanExtraInf@@UAEHXZ",
+   "pdb_length": 21,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     14,
+     "rel32",
+     "0x4c50f0",
+     "?show@Manager@@QAEHPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 240,
+   "ordinary": [
+    {
+     "rva": "0x26d30",
+     "digest": "d63266f48d7b5723b47f2163997d39aaf188a7991a8a35c61a74fc8c2504c434",
+     "raw": false
+    },
+    {
+     "rva": "0x270c0",
+     "digest": "214b6839e99f18af9213252415ffab23eeccfa779b598218bd7074c912b63e4d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x26d30",
+     "digest": "dd4377ba1158fead1f58e1cb3b70d0af8fc4296473144ee579035815e291505a",
+     "raw": false
+    },
+    {
+     "rva": "0x11b0",
+     "digest": "8a42ce436b9d36686798bb5fdd81ea47b9f1449675f460ab0774f59620283577",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native EXRanExtraInf slot4 with exact original two-type inheritance, 21 instruction bytes/32 complete, 2 original typed references, original four role tables share one unique root. Full 1920-byte actual factory construction/base-begin and 240 direct cases and separately 240 actual parent queue with hidden/inactive Manager::show true compiled path, all instructions and guarded state/ordered writes and submit events. Visible GPU renderer and other three role instances uncredited. Six old native roots, three old animation ranges and exact complete previous queue parent 417280 (90/96 raw). Actual wrong returned completion source independently rejected."
+  }
+ },
+ "native_entries": {
+  "0x409900": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraInf::update_auxiliary",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 4,
+   "symbol": "?update_auxiliary@AuraInf@@UAEHXZ",
+   "pdb_length": 3,
+   "layout_rva": {
+    "primary": [
+     "0x13ba0",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x13ba0",
+     "0x13f00"
+    ]
+   }
+  },
+  "0x416f60": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraReimuInf::box_contact",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 8,
+   "symbol": "?box_contact@AuraReimuInf@@UAEHPBUVec@@MMM@Z",
+   "pdb_length": 89,
+   "layout_rva": {
+    "primary": [
+     "0x14700",
+     "0x11d0"
+    ],
+    "ordinary": [
+     "0x14700",
+     "0x14a70"
+    ]
+   }
+  },
+  "0x416fc0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraReimuInf::stop",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 6,
+   "symbol": "?stop@AuraReimuInf@@UAEHXZ",
+   "pdb_length": 11,
+   "layout_rva": {
+    "primary": [
+     "0x13e50",
+     "0x11a0"
+    ],
+    "ordinary": [
+     "0x13e50",
+     "0x141c0"
+    ]
+   }
+  },
+  "0x418bb0": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXRanExtraInf@@",
+   "linked_vtable": "??_7EXRanExtraInf@@6B@",
+   "pdb_name": "EXRanExtraInf::finish",
+   "retail_type": ".?AVEXRanExtraInf@@",
+   "retail_vtable": "0x5a8d10",
+   "slot": 4,
+   "symbol": "?finish@EXRanExtraInf@@UAEHXZ",
+   "pdb_length": 21,
+   "layout_rva": {
+    "primary": [
+     "0x26d30",
+     "0x11b0"
+    ],
+    "ordinary": [
+     "0x26d30",
+     "0x270c0"
+    ]
+   }
+  },
+  "0x41aba0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraNazrinInf@@",
+   "linked_vtable": "??_7AuraNazrinInf@@6B@",
+   "pdb_name": "AuraNazrinInf::activate",
+   "retail_type": ".?AVAuraNazrinInf@@",
+   "retail_vtable": "0x5a8ef4",
+   "slot": 2,
+   "symbol": "?activate@AuraNazrinInf@@UAEHXZ",
+   "pdb_length": 349,
+   "layout_rva": {
+    "primary": [
+     "0x14910",
+     "0x1040"
+    ],
+    "ordinary": [
+     "0x14910",
+     "0x14c80"
+    ]
+   }
+  },
+  "0x41cb80": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraOrinInf@@",
+   "linked_vtable": "??_7AuraOrinInf@@6B@",
+   "pdb_name": "AuraOrinInf::clear_picture",
+   "retail_type": ".?AVAuraOrinInf@@",
+   "retail_vtable": "0x5a901c",
+   "slot": 10,
+   "symbol": "?clear_picture@AuraOrinInf@@UAEHXZ",
+   "pdb_length": 26,
+   "layout_rva": {
+    "primary": [
+     "0x14050",
+     "0x1020"
+    ],
+    "ordinary": [
+     "0x14050",
+     "0x143c0"
+    ]
+   }
+  },
+  "0x41cba0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraOrinInf@@",
+   "linked_vtable": "??_7AuraOrinInf@@6B@",
+   "pdb_name": "AuraOrinInf::persists",
+   "retail_type": ".?AVAuraOrinInf@@",
+   "retail_vtable": "0x5a901c",
+   "slot": 9,
+   "symbol": "?persists@AuraOrinInf@@UBE_NXZ",
+   "pdb_length": 11,
+   "layout_rva": {
+    "primary": [
+     "0x14040",
+     "0x1010"
+    ],
+    "ordinary": [
+     "0x14040",
+     "0x143b0"
+    ]
+   }
+  }
+ }
+}

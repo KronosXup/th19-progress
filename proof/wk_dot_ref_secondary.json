@@ -1,0 +1,194 @@
+{
+ "module": "wk_dot_ref_secondary",
+ "report": "wk_dot_ref_secondary-1",
+ "ordinary": "portable-wk_dot_ref_secondary",
+ "source_sha256": "55fa79a7f1dda5ff7fcc924f272e99eaf70057f93749f30c96d61a9155bafc70",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 1056,
+  "length": 24,
+  "symbol": 16,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 1056,
+  "length": 24,
+  "symbol": 16,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_ref_secondary_suite",
+ "observed": {
+  "cases": 2192,
+  "invocations": 6576,
+  "failures": 0,
+  "roots": 6
+ },
+ "entries": {
+  "0x409900": {
+   "body": 3,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+   "body_sha256": "4bc724f3b1d0caf4fe369c18cba3102e6c4ea057f63fe1587e3973134a7f755e",
+   "symbol": "?update_auxiliary@AuraInf@@UAEHXZ",
+   "pdb_length": 3,
+   "fields": [],
+   "cases": 224,
+   "ordinary": [
+    {
+     "rva": "0x13650",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0x139a0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x13650",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original-only independently proven 409900 body3/span16, shared default native virtual slot4 of seven actual Aura-derived classes; true compiled constructors, exact RTTI and original table references; complete raw window, returns integer zero with no whole guarded object writes. Distinct compiler-generated slot5 raw16 separately validated on eight actual classes, including Orin, uncredited. Original has 580 data references; test scope is these eight concrete types, no inferred semantic use of other references. Five prior roots and three verified complete native helpers, exact old history, ordinary linking and negative wrong return remain full scope."
+  }
+ },
+ "native_entries": {
+  "0x409900": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraInf::update_auxiliary",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 4,
+   "symbol": "?update_auxiliary@AuraInf@@UAEHXZ",
+   "pdb_length": 3,
+   "layout_rva": {
+    "primary": [
+     "0x13650",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x13650",
+     "0x139a0"
+    ]
+   }
+  },
+  "0x416f60": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraReimuInf::box_contact",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 8,
+   "symbol": "?box_contact@AuraReimuInf@@UAEHPBUVec@@MMM@Z",
+   "pdb_length": 89,
+   "layout_rva": {
+    "primary": [
+     "0x141b0",
+     "0x1020"
+    ],
+    "ordinary": [
+     "0x141b0",
+     "0x14500"
+    ]
+   }
+  },
+  "0x416fc0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraReimuInf::stop",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 6,
+   "symbol": "?stop@AuraReimuInf@@UAEHXZ",
+   "pdb_length": 11,
+   "layout_rva": {
+    "primary": [
+     "0x13900",
+     "0x1080"
+    ],
+    "ordinary": [
+     "0x13900",
+     "0x13c50"
+    ]
+   }
+  },
+  "0x41aba0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraNazrinInf@@",
+   "linked_vtable": "??_7AuraNazrinInf@@6B@",
+   "pdb_name": "AuraNazrinInf::activate",
+   "retail_type": ".?AVAuraNazrinInf@@",
+   "retail_vtable": "0x5a8ef4",
+   "slot": 2,
+   "symbol": "?activate@AuraNazrinInf@@UAEHXZ",
+   "pdb_length": 349,
+   "layout_rva": {
+    "primary": [
+     "0x143c0",
+     "0x10b0"
+    ],
+    "ordinary": [
+     "0x143c0",
+     "0x14710"
+    ]
+   }
+  },
+  "0x41cb80": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraOrinInf@@",
+   "linked_vtable": "??_7AuraOrinInf@@6B@",
+   "pdb_name": "AuraOrinInf::clear_picture",
+   "retail_type": ".?AVAuraOrinInf@@",
+   "retail_vtable": "0x5a901c",
+   "slot": 10,
+   "symbol": "?clear_picture@AuraOrinInf@@UAEHXZ",
+   "pdb_length": 26,
+   "layout_rva": {
+    "primary": [
+     "0x13b00",
+     "0x1090"
+    ],
+    "ordinary": [
+     "0x13b00",
+     "0x13e50"
+    ]
+   }
+  },
+  "0x41cba0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraOrinInf@@",
+   "linked_vtable": "??_7AuraOrinInf@@6B@",
+   "pdb_name": "AuraOrinInf::persists",
+   "retail_type": ".?AVAuraOrinInf@@",
+   "retail_vtable": "0x5a901c",
+   "slot": 9,
+   "symbol": "?persists@AuraOrinInf@@UBE_NXZ",
+   "pdb_length": 11,
+   "layout_rva": {
+    "primary": [
+     "0x13af0",
+     "0x1010"
+    ],
+    "ordinary": [
+     "0x13af0",
+     "0x13e40"
+    ]
+   }
+  }
+ }
+}

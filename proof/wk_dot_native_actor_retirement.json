@@ -1,0 +1,188 @@
+{
+ "module": "wk_dot_native_actor_retirement",
+ "report": "wk_dot_native_actor_retirement-1",
+ "ordinary": "portable-wk_dot_native_actor_retirement",
+ "source_sha256": "47de3725105afe2b0e42145ac9fb7a2f70c01b479a17296398586e3e5f7d9563",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 27200,
+  "length": 180,
+  "symbol": 1102,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 27200,
+  "length": 180,
+  "symbol": 1102,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_native_actor_retirement_suite",
+ "observed": {
+  "cases": 247640,
+  "invocations": 742920,
+  "failures": 0,
+  "roots": 52
+ },
+ "entries": {
+  "0x411d40": {
+   "body": 38,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e1abe8c57be40ea9dd6161ff61f53ccd52845acbed521fa6d7565c30a6d7387d",
+   "body_sha256": "e4c81fc71af64b529f949fa6db382eb0e9bed34f7d6cfd5d16d631e379a96bcb",
+   "symbol": "??_GSpawnContext@@UAEPAXI@Z",
+   "pdb_length": 38,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x50a9c0",
+     "??1SpawnContext@@UAE@XZ",
+     0
+    ],
+    [
+     24,
+     "rel32",
+     "0x46338c",
+     "??3@YAXPAXI@Z",
+     0
+    ]
+   ],
+   "cases": 160,
+   "ordinary": [
+    {
+     "rva": "0xafb0",
+     "digest": "2b1e8581dcec7e7f0df704e4cc3df1b6204be7f6e20335ab7769c2ba6bd6cc97",
+     "raw": false
+    },
+    {
+     "rva": "0xb310",
+     "digest": "082fec380c8a9cc082e86cf2a0e5e924c29872d9469d8a9f12ce5487aded881a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xafb0",
+     "digest": "082fec380c8a9cc082e86cf2a0e5e924c29872d9469d8a9f12ce5487aded881a",
+     "raw": false
+    },
+    {
+     "rva": "0x4ab0",
+     "digest": "c1e5d85121b62e6ac2857c4222f08fe62527672a100649f8a125d8f11bc042b9",
+     "raw": false
+    }
+   ],
+   "domain": "Actual compiler scalar deleting destructor in native EnemyInf slot0. Real actor factory, four typed read/write virtual slots, derived resource/index/linked-list cleanup, nested animation, base script teardown and conditional sized delete.160 cases and entire38 original code bytes; terminal heap allocation/release, first world refresh and OS locks/thread identity modeled. Complete former51 registered roots and eight repeated helpers preserved."
+  }
+ },
+ "native_entries": {
+  "0x411d40": {
+   "kind": "virtual",
+   "linked_type": ".?AUSpawnContext@@",
+   "linked_vtable": "??_7SpawnContext@@6B@",
+   "pdb_name": "scalar deleting destructor'",
+   "retail_type": ".?AVEnemyInf@@",
+   "retail_vtable": "0x5a852c",
+   "slot": 0,
+   "symbol": "??_GSpawnContext@@UAEPAXI@Z",
+   "pdb_length": 38,
+   "layout_rva": {
+    "primary": [
+     "0xafb0",
+     "0x4ab0"
+    ],
+    "ordinary": [
+     "0xafb0",
+     "0xb310"
+    ]
+   }
+  },
+  "0x4fc290": {
+   "kind": "virtual",
+   "linked_type": ".?AUSpawnContext@@",
+   "linked_vtable": "??_7SpawnContext@@6B@",
+   "pdb_name": "SpawnContext::resolve_fdst",
+   "retail_type": ".?AVEnemyInf@@",
+   "retail_vtable": "0x5a852c",
+   "slot": 5,
+   "symbol": "?resolve_fdst@SpawnContext@@UAEPAMH@Z",
+   "pdb_length": 657,
+   "layout_rva": {
+    "primary": [
+     "0x8500",
+     "0x3af0"
+    ],
+    "ordinary": [
+     "0x8500",
+     "0x8860"
+    ]
+   }
+  },
+  "0x4fc530": {
+   "kind": "virtual",
+   "linked_type": ".?AUSpawnContext@@",
+   "linked_vtable": "??_7SpawnContext@@6B@",
+   "pdb_name": "SpawnContext::resolve_float",
+   "retail_type": ".?AVEnemyInf@@",
+   "retail_vtable": "0x5a852c",
+   "slot": 4,
+   "symbol": "?resolve_float@SpawnContext@@UAEMH@Z",
+   "pdb_length": 3996,
+   "layout_rva": {
+    "primary": [
+     "0x9b80",
+     "0x1c30"
+    ],
+    "ordinary": [
+     "0x9b80",
+     "0x9ee0"
+    ]
+   }
+  },
+  "0x4fd4d0": {
+   "kind": "virtual",
+   "linked_type": ".?AUSpawnContext@@",
+   "linked_vtable": "??_7SpawnContext@@6B@",
+   "pdb_name": "SpawnContext::resolve_idst",
+   "retail_type": ".?AVEnemyInf@@",
+   "retail_vtable": "0x5a852c",
+   "slot": 3,
+   "symbol": "?resolve_idst@SpawnContext@@UAEPAHH@Z",
+   "pdb_length": 586,
+   "layout_rva": {
+    "primary": [
+     "0x87a0",
+     "0x38a0"
+    ],
+    "ordinary": [
+     "0x87a0",
+     "0x8b00"
+    ]
+   }
+  },
+  "0x4fd720": {
+   "kind": "virtual",
+   "linked_type": ".?AUSpawnContext@@",
+   "linked_vtable": "??_7SpawnContext@@6B@",
+   "pdb_name": "SpawnContext::resolve_int",
+   "retail_type": ".?AVEnemyInf@@",
+   "retail_vtable": "0x5a852c",
+   "slot": 2,
+   "symbol": "?resolve_int@SpawnContext@@UAEHH@Z",
+   "pdb_length": 3116,
+   "layout_rva": {
+    "primary": [
+     "0x8e60",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x8e60",
+     "0x91c0"
+    ]
+   }
+  }
+ }
+}

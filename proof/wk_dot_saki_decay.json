@@ -1,0 +1,468 @@
+{
+ "module": "wk_dot_saki_decay",
+ "report": "wk_dot_saki_decay-1",
+ "ordinary": "portable-wk_dot_saki_decay",
+ "source_sha256": "aa0f127fa0c0d0a6d6b0d87b87ad4981b4179c3004ae29d5470f36c4058344d8",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 3008,
+  "length": 28,
+  "symbol": 88,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 3008,
+  "length": 28,
+  "symbol": 88,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_saki_decay_suite",
+ "observed": {
+  "cases": 2768,
+  "invocations": 8304,
+  "failures": 0,
+  "roots": 7
+ },
+ "entries": {
+  "0x423540": {
+   "body": 971,
+   "span": 976,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "dd040dc92da5cfdf42eb4f7811f2dc5853759e9b871297bf7b312260c7d4b944",
+   "body_sha256": "5dc8a932bb01a97a20d122b357d032cb8f7b5ec79779481db963f35b3c52b727",
+   "symbol": "?update@AuraSakiInf@@UAEHXZ",
+   "pdb_length": 971,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x5aa4c8",
+     "__real@bdcccccd",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     62,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     70,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     86,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     112,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     146,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     163,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     217,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     244,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     252,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     282,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     318,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     331,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     381,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     408,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     421,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     481,
+     "rel32",
+     "0x47a070",
+     "_runtime_sin",
+     0
+    ],
+    [
+     504,
+     "rel32",
+     "0x47a0c0",
+     "_runtime_cos",
+     0
+    ],
+    [
+     546,
+     "abs32",
+     "0x5aa504",
+     "__real@c2000000",
+     0
+    ],
+    [
+     554,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     629,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     660,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     687,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     700,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     744,
+     "rel32",
+     "0x402c30",
+     "?support_402c30@FloatLine@@QAEMXZ",
+     0
+    ],
+    [
+     761,
+     "rel32",
+     "0x402c30",
+     "?support_402c30@FloatLine@@QAEMXZ",
+     0
+    ],
+    [
+     770,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     786,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     824,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     856,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     890,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     914,
+     "rel32",
+     "0x4d4dc0",
+     "?update@Motion@@QAEXXZ",
+     0
+    ],
+    [
+     922,
+     "rel32",
+     "0x4d4a00",
+     "?advance@Motion@@QAEXXZ",
+     0
+    ],
+    [
+     959,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 576,
+   "ordinary": [
+    {
+     "rva": "0x20920",
+     "digest": "c36d84ab8469dd6d90d009a118e36cccc190d86460b53aeef2cd62c545be055a",
+     "raw": false
+    },
+    {
+     "rva": "0x20ca0",
+     "digest": "68d3e0ee5e549e3e2be658a67f2bd1ad0de0f86e085f0b1152f78cd6152137f1",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x20920",
+     "digest": "507aeae48a5deab5b5572e4a79279c3a32eb890e864b6c618f6b71ed615670e9",
+     "raw": false
+    },
+    {
+     "rva": "0x11a0",
+     "digest": "1c7a92b0bfea218c6359919622ebf86e8b93d5706ffb14b64215b41060d7f496",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native AuraSakiInf slot3 original971/976, 36 real typed references. Original mode0 Saki motion, two true mode4 scale curves, six native animation handle outcomes, three steering thresholds and explicit finite ±244/500/1000 overflow-cap stress. All 971 original instruction bytes executed, whole guarded object/pool/player and every actual write sequence, direct root service calls and arguments identical. Original CRT and candidate portable numerical trig separately executed with identical observed game state; candidate Motion helper uses extra nested calls (2016 vs864) explicitly unscored, no invented native CRT parity. Five prior complete native helper ranges (two new exact old Clock/FloatLine scope) and six prior roots, exact previous seed and uncredited aliases. Natural wrong -31 offset compared as actual negative."
+  }
+ },
+ "native_entries": {
+  "0x409900": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraInf::update_auxiliary",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 4,
+   "symbol": "?update_auxiliary@AuraInf@@UAEHXZ",
+   "pdb_length": 3,
+   "layout_rva": {
+    "primary": [
+     "0x137c0",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x137c0",
+     "0x13b20"
+    ]
+   }
+  },
+  "0x416f60": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraReimuInf::box_contact",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 8,
+   "symbol": "?box_contact@AuraReimuInf@@UAEHPBUVec@@MMM@Z",
+   "pdb_length": 89,
+   "layout_rva": {
+    "primary": [
+     "0x14320",
+     "0x1580"
+    ],
+    "ordinary": [
+     "0x14320",
+     "0x14680"
+    ]
+   }
+  },
+  "0x416fc0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraReimuInf::stop",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 6,
+   "symbol": "?stop@AuraReimuInf@@UAEHXZ",
+   "pdb_length": 11,
+   "layout_rva": {
+    "primary": [
+     "0x13a70",
+     "0x1010"
+    ],
+    "ordinary": [
+     "0x13a70",
+     "0x13dd0"
+    ]
+   }
+  },
+  "0x41aba0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraNazrinInf@@",
+   "linked_vtable": "??_7AuraNazrinInf@@6B@",
+   "pdb_name": "AuraNazrinInf::activate",
+   "retail_type": ".?AVAuraNazrinInf@@",
+   "retail_vtable": "0x5a8ef4",
+   "slot": 2,
+   "symbol": "?activate@AuraNazrinInf@@UAEHXZ",
+   "pdb_length": 349,
+   "layout_rva": {
+    "primary": [
+     "0x14530",
+     "0x1040"
+    ],
+    "ordinary": [
+     "0x14530",
+     "0x14890"
+    ]
+   }
+  },
+  "0x41cb80": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraOrinInf@@",
+   "linked_vtable": "??_7AuraOrinInf@@6B@",
+   "pdb_name": "AuraOrinInf::clear_picture",
+   "retail_type": ".?AVAuraOrinInf@@",
+   "retail_vtable": "0x5a901c",
+   "slot": 10,
+   "symbol": "?clear_picture@AuraOrinInf@@UAEHXZ",
+   "pdb_length": 26,
+   "layout_rva": {
+    "primary": [
+     "0x13c70",
+     "0x1020"
+    ],
+    "ordinary": [
+     "0x13c70",
+     "0x13fd0"
+    ]
+   }
+  },
+  "0x41cba0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraOrinInf@@",
+   "linked_vtable": "??_7AuraOrinInf@@6B@",
+   "pdb_name": "AuraOrinInf::persists",
+   "retail_type": ".?AVAuraOrinInf@@",
+   "retail_vtable": "0x5a901c",
+   "slot": 9,
+   "symbol": "?persists@AuraOrinInf@@UBE_NXZ",
+   "pdb_length": 11,
+   "layout_rva": {
+    "primary": [
+     "0x13c60",
+     "0x1570"
+    ],
+    "ordinary": [
+     "0x13c60",
+     "0x13fc0"
+    ]
+   }
+  },
+  "0x423540": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraSakiInf@@",
+   "linked_vtable": "??_7AuraSakiInf@@6B@",
+   "pdb_name": "AuraSakiInf::update",
+   "retail_type": ".?AVAuraSakiInf@@",
+   "retail_vtable": "0x5a935c",
+   "slot": 3,
+   "symbol": "?update@AuraSakiInf@@UAEHXZ",
+   "pdb_length": 971,
+   "layout_rva": {
+    "primary": [
+     "0x20920",
+     "0x11a0"
+    ],
+    "ordinary": [
+     "0x20920",
+     "0x20ca0"
+    ]
+   }
+  }
+ }
+}

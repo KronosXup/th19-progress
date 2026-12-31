@@ -1,0 +1,104 @@
+{
+ "module": "wk_dot_native_laser_delete_v2",
+ "report": "wk_dot_native_laser_delete_v2-1",
+ "ordinary": "portable-wk_dot_native_laser_delete_v2",
+ "source_sha256": "33201946a71c840abe2e687edce14cfe0c98df840f15648bb2161ea67b1bb2c8",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 96,
+  "length": 4,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 96,
+  "length": 4,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_native_laser_delete_v2_probe",
+ "observed": {
+  "cases": 320,
+  "invocations": 960,
+  "failures": 0,
+  "roots": 1
+ },
+ "entries": {
+  "0x416230": {
+   "body": 38,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "c31bccb499286e80c1f87f5c8b5a6fbafb7c490adf22b91aa5e64f6387664da9",
+   "body_sha256": "e47ce28de236eaeb35699139b9bdfab4852f6c396b6947ca410eec760b7a7169",
+   "symbol": "??_GLaserDataInf@@UAEPAXI@Z",
+   "pdb_length": 38,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x416260",
+     "??1LaserDataInf@@UAE@XZ",
+     0
+    ],
+    [
+     24,
+     "rel32",
+     "0x46338c",
+     "??3@YAXPAXI@Z",
+     0
+    ]
+   ],
+   "cases": 320,
+   "ordinary": [
+    {
+     "rva": "0xc600",
+     "digest": "ab62c4d1c78cc08ef19db45b829ec0e40cf38aeff1ae50cbdd661b7a7390c5e2",
+     "raw": false
+    },
+    {
+     "rva": "0xc950",
+     "digest": "dbad93a593969c025f158c52df1c156ebae9a0fb79cfe000e90dcce3c8c09167",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xc600",
+     "digest": "5a03920c39458294af6791e66b04caec84dacd6b1bd68e22b362762a43aec9ae",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "837b486fe28f48cf56f49bfb10f3da8b961af978283153a4abe1426aa95f6651",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original stock inventory 38/48, native LaserDataInf RTTI direct slot34 scalar deleting destructor, two real references, both original and candidate execute actual base game destructor. All flags0-7 and full object, locked storage return, exact sized object delete/stack and actual zero storage must have no write, non-null one write after release; terminal original OS lock and native allocator boundaries. Actual original two-side round parent through 515BB9, four separately observed original side services are terminal, candidate two real LaserController reset methods; 25 combinations and400 actual virtual destructor entries per image. Actual same-controller 530C60 previous full raw181/192 independently kept; original whole 416260 and parent 515A10 not credited. Separate copied alternate layout tail controls retained; official whole history mandatory unchanged. Natural omitted storage reset counterexample behavior fails even if deleting wrapper bytes still match."
+  }
+ },
+ "native_entries": {
+  "0x416230": {
+   "kind": "virtual",
+   "linked_type": ".?AVLaserDataInf@@",
+   "linked_vtable": "??_7LaserDataInf@@6B@",
+   "pdb_name": "scalar deleting destructor'",
+   "retail_type": ".?AVLaserDataInf@@",
+   "retail_vtable": "0x5a88ec",
+   "slot": 34,
+   "symbol": "??_GLaserDataInf@@UAEPAXI@Z",
+   "pdb_length": 38,
+   "layout_rva": {
+    "primary": [
+     "0xc600",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0xc600",
+     "0xc950"
+    ]
+   }
+  }
+ }
+}

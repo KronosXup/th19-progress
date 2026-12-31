@@ -1,0 +1,151 @@
+{
+ "module": "wk_dot_reward_scheduler",
+ "report": "wk_dot_reward_scheduler-1",
+ "ordinary": "portable-wk_dot_reward_scheduler",
+ "source_sha256": "b21a7a4fe0fd476584fb8bee2f3e45b1c3f10d5a38d2d03670003645c6efd2f6",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 320,
+  "length": 4,
+  "symbol": 24,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 320,
+  "length": 4,
+  "symbol": 24,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_reward_scheduler_suite",
+ "observed": {
+  "cases": 48,
+  "invocations": 144,
+  "failures": 0,
+  "roots": 1
+ },
+ "entries": {
+  "0x5217f0": {
+   "body": 148,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "0a46bc02bee7064599feabc151dfb5735bc215ad3ff573a3e12bc0cf5aeafc5d",
+   "body_sha256": "6dfd0670af65bb89736b0a9a97034479c30fc06f9b7854989e766817f1fe131f",
+   "symbol": "?f_5217f0@RewardPool@@QAEHH@Z",
+   "pdb_length": 148,
+   "fields": [
+    [
+     18,
+     "abs32",
+     "0x520b30",
+     "_update_rewards",
+     0
+    ],
+    [
+     25,
+     "abs32",
+     "0x5d1a6c",
+     "_drop_sides",
+     12
+    ],
+    [
+     32,
+     "abs32",
+     "0x5d1a60",
+     "_drop_sides",
+     0
+    ],
+    [
+     49,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@TaskSystem@@YGPAUTask@2@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x4d5c70",
+     "?insert_update@Chain@TaskSystem@@YGHPAUTask@2@H@Z",
+     0
+    ],
+    [
+     71,
+     "abs32",
+     "0x520b00",
+     "_draw_rewards_upper",
+     0
+    ],
+    [
+     79,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@TaskSystem@@YGPAUTask@2@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     96,
+     "rel32",
+     "0x4d5bb0",
+     "?insert_draw@Chain@TaskSystem@@YGHPAUTask@2@H@Z",
+     0
+    ],
+    [
+     101,
+     "abs32",
+     "0x520ad0",
+     "_draw_rewards_lower",
+     0
+    ],
+    [
+     109,
+     "rel32",
+     "0x4d5a60",
+     "?create_entry@Chain@TaskSystem@@YGPAUTask@2@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     126,
+     "rel32",
+     "0x4d5bb0",
+     "?insert_draw@Chain@TaskSystem@@YGHPAUTask@2@H@Z",
+     0
+    ],
+    [
+     136,
+     "rel32",
+     "0x413510",
+     "?reset_round@RewardPool@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 48,
+   "ordinary": [
+    {
+     "rva": "0x22fd0",
+     "digest": "94e2ef0a3cfc53ecedc6eca74dd10442512008d8450264fae7c79a8268f354f8",
+     "raw": false
+    },
+    {
+     "rva": "0x23310",
+     "digest": "d246f7a1918f7b5fdd2e47105dcb09fb3e296e136c70650e6bd6d548af8a9199",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x22fd0",
+     "digest": "3f80f3c75ebabfa0640b04518c5f2ae7efeb3e056d48be043653f8ca63874e49",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "26e240019a5781dc805f09dbcf4b5f251ce97860c2b2e7a83983df80d102bcc3",
+     "raw": false
+    }
+   ],
+   "domain": "Independently observed original full scheduler root 148/160, all12 operand references, 5 exact previously sealed whole direct task/create/insert/draw callback helpers with original historical PDB rules. Real original/compiled whole0xff908 item pool, all316 resets, actual two sides, six queue and equal priorities, true three OS allocation endpoints and locks, actual task write/call order and published callbacks, empty renderer/device state only. Unmatched reset and update/submit dependencies observed only for this domain; no GPU or full dependent body credit. Separate copied ungraded context layout-tail comparisons retained; original whole ledger unchanged."
+  }
+ }
+}

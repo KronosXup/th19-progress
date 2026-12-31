@@ -1,0 +1,178 @@
+{
+ "module": "wk_dot_ref_laser_mode",
+ "report": "wk_dot_ref_laser_mode-1",
+ "ordinary": "portable-wk_dot_ref_laser_mode",
+ "source_sha256": "e6e3c55222ab795b74985bb1c43af1e7c1d6a452041a8fbad74aa6209b745f0d",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 384,
+  "length": 16,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 384,
+  "length": 16,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_ref_laser_mode_suite",
+ "observed": {
+  "cases": 1120,
+  "invocations": 3360,
+  "failures": 0,
+  "roots": 4
+ },
+ "entries": {
+  "0x407c50": {
+   "body": 8,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "8e76b7d0ad2fe65e39a570366ba04e061d90001418c49f23e30f53a6c47d0113",
+   "body_sha256": "26d1da2a8347240842dcaf2e5d049b71bac428bd579821f1d2ddfc5b9858fd4e",
+   "symbol": "?enable_mode@Object@@QAEXXZ",
+   "pdb_length": 8,
+   "fields": [],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0xabf0",
+     "digest": "8e76b7d0ad2fe65e39a570366ba04e061d90001418c49f23e30f53a6c47d0113",
+     "raw": true
+    },
+    {
+     "rva": "0xaf40",
+     "digest": "8e76b7d0ad2fe65e39a570366ba04e061d90001418c49f23e30f53a6c47d0113",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xabf0",
+     "digest": "8e76b7d0ad2fe65e39a570366ba04e061d90001418c49f23e30f53a6c47d0113",
+     "raw": true
+    },
+    {
+     "rva": "0x1030",
+     "digest": "8e76b7d0ad2fe65e39a570366ba04e061d90001418c49f23e30f53a6c47d0113",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original Object::enable_mode native C++ ordinary member in battle.obj, stock original 8/16 raw; original and linked native direct caller exact PDB positions and true slot5. All 256 initial mode values, full 0x634 object and guards, actual single-byte write, ABI and all8 instructions. Actual parent birth/cancel192 scenes, real native mode call, 512 samples, all object bytes and cancellation, source and guards. Previous three full raw native slots and both old complete scope helpers matched; two independent prior corrected laser-delete and two-side behavior drivers replayed. Copied unrelated 54CCF0 B has16 extra terminal CC beyond complete mapped original128 and unchanged PDB127; retained as strict separate exploration rejection, original certified wk_actor group unchanged."
+  }
+ },
+ "native_entries": {
+  "0x407c50": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 235,
+     "pdb_length": 249,
+     "pdb_name": "LaserBeamInf::initialize",
+     "symbol": "?initialize@LaserBeamInf@@UAEHPAX@Z"
+    }
+   ],
+   "pdb_name": "Object::enable_mode",
+   "retail_chain": [
+    {
+     "address": "0x523e50",
+     "length": 284,
+     "offset": 269
+    }
+   ],
+   "symbol": "?enable_mode@Object@@QAEXXZ",
+   "pdb_length": 8,
+   "layout_rva": {
+    "primary": [
+     "0xabf0",
+     "0x1030"
+    ],
+    "ordinary": [
+     "0xabf0",
+     "0xaf40"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0xce30"
+     ],
+     [
+      "0xce30"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0xce30"
+     ],
+     [
+      "0xd190"
+     ]
+    ]
+   }
+  },
+  "0x415a00": {
+   "kind": "virtual",
+   "linked_type": ".?AVLaserInfiniteInf@@",
+   "linked_vtable": "??_7LaserInfiniteInf@@6B@",
+   "pdb_name": "LaserInfiniteInf::place",
+   "retail_type": ".?AVLaserInfiniteInf@@",
+   "retail_vtable": "0x5a873c",
+   "slot": 0,
+   "symbol": "?place@LaserInfiniteInf@@UAEXABUVec@@@Z",
+   "pdb_length": 44,
+   "layout_rva": {
+    "primary": [
+     "0xcd30",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0xcd30",
+     "0xd090"
+    ]
+   }
+  },
+  "0x416160": {
+   "kind": "virtual",
+   "linked_type": ".?AVLaserDataInf@@",
+   "linked_vtable": "??_7LaserDataInf@@6B@",
+   "pdb_name": "LaserDataInf::place",
+   "retail_type": ".?AVLaserDataInf@@",
+   "retail_vtable": "0x5a88ec",
+   "slot": 0,
+   "symbol": "?place@LaserDataInf@@UAEXABUVec@@@Z",
+   "pdb_length": 25,
+   "layout_rva": {
+    "primary": [
+     "0xc560",
+     "0x1040"
+    ],
+    "ordinary": [
+     "0xc560",
+     "0xc8b0"
+    ]
+   }
+  },
+  "0x4161a0": {
+   "kind": "virtual",
+   "linked_type": ".?AVLaserDataInf@@",
+   "linked_vtable": "??_7LaserDataInf@@6B@",
+   "pdb_name": "LaserDataInf::detach",
+   "retail_type": ".?AVLaserDataInf@@",
+   "retail_vtable": "0x5a88ec",
+   "slot": 9,
+   "symbol": "?detach@LaserDataInf@@UAEHXZ",
+   "pdb_length": 82,
+   "layout_rva": {
+    "primary": [
+     "0xcb10",
+     "0x1060"
+    ],
+    "ordinary": [
+     "0xcb10",
+     "0xce60"
+    ]
+   }
+  }
+ }
+}

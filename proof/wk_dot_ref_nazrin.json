@@ -1,0 +1,160 @@
+{
+ "module": "wk_dot_ref_nazrin",
+ "report": "wk_dot_ref_nazrin-1",
+ "ordinary": "portable-wk_dot_ref_nazrin",
+ "source_sha256": "dc11a40042fa88fd0d19e3ea52473e353a154596724f5f6a6585eaedb9ae9de9",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 928,
+  "length": 12,
+  "symbol": 12,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 928,
+  "length": 12,
+  "symbol": 12,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_ref_nazrin_suite",
+ "observed": {
+  "cases": 1296,
+  "invocations": 3888,
+  "failures": 0,
+  "roots": 3
+ },
+ "entries": {
+  "0x41aba0": {
+   "body": 349,
+   "span": 352,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "c0c8b41fe8ef7203bb4f23d4c710a7b81f4204e8fa25780e6a5986fce5e8b64a",
+   "body_sha256": "c8f198dca44c537500d275bdd0a1885c46784cd69bc0fcc15182a9080bec7022",
+   "symbol": "?activate@AuraNazrinInf@@UAEHXZ",
+   "pdb_length": 349,
+   "fields": [
+    [
+     17,
+     "rel32",
+     "0x4cb3d0",
+     "?support_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4cb960",
+     "?support_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     160,
+     "abs32",
+     "0x5aa330",
+     "__real@42000000",
+     0
+    ],
+    [
+     168,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ]
+   ],
+   "cases": 240,
+   "ordinary": [
+    {
+     "rva": "0x13d10",
+     "digest": "c39c04f2b0c480ac4762dadd196c55931f99807d938634ce0c660d0b70c769a1",
+     "raw": false
+    },
+    {
+     "rva": "0x14050",
+     "digest": "fc85f03dedd34841b745d5750bc5b7f9ad5dc4e673004aac4a4022029e60b470",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x13d10",
+     "digest": "c39c04f2b0c480ac4762dadd196c55931f99807d938634ce0c660d0b70c769a1",
+     "raw": false
+    },
+    {
+     "rva": "0x1010",
+     "digest": "98cb93ee577541888ae0a7adbb16b571b980b6c460bcdb9c52bc28b15978dc13",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original independent v6 stock root to true original slot3 successor, AuraNazrinInf native slot2 349/352, four actual references (two calls, two original constant values), exact RTTI and actual construction. 240 direct original/A/B cases, 120 strength/old-handle/timer combinations, both reset branches, complete349 execution, whole actual allocation/VM fixture and real animation release, 240 genuine creates and VM runs per image. Real charge30/easing6, clamped0..200 profile, exact burst animation handle/position/time and observed local/profile write order. Only original named OS thread-id and SRW imports supplied via existing fixture. Actual natural duration31 counterexample rejected. Two earlier AuraReimu direct roots and actual uncredited slot10 copy revalidated using their immutable drivers, same three complete historical animation helpers and all copied160 per layout. Larger update/allocator roots not claimed as byte matched."
+  }
+ },
+ "native_entries": {
+  "0x416f60": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraReimuInf::box_contact",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 8,
+   "symbol": "?box_contact@AuraReimuInf@@UAEHPBUVec@@MMM@Z",
+   "pdb_length": 89,
+   "layout_rva": {
+    "primary": [
+     "0x13b00",
+     "0x1170"
+    ],
+    "ordinary": [
+     "0x13b00",
+     "0x13e40"
+    ]
+   }
+  },
+  "0x416fc0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraReimuInf::stop",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 6,
+   "symbol": "?stop@AuraReimuInf@@UAEHXZ",
+   "pdb_length": 11,
+   "layout_rva": {
+    "primary": [
+     "0x13760",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x13760",
+     "0x13aa0"
+    ]
+   }
+  },
+  "0x41aba0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraNazrinInf@@",
+   "linked_vtable": "??_7AuraNazrinInf@@6B@",
+   "pdb_name": "AuraNazrinInf::activate",
+   "retail_type": ".?AVAuraNazrinInf@@",
+   "retail_vtable": "0x5a8ef4",
+   "slot": 2,
+   "symbol": "?activate@AuraNazrinInf@@UAEHXZ",
+   "pdb_length": 349,
+   "layout_rva": {
+    "primary": [
+     "0x13d10",
+     "0x1010"
+    ],
+    "ordinary": [
+     "0x13d10",
+     "0x14050"
+    ]
+   }
+  }
+ }
+}

@@ -121,6 +121,7 @@ def gather(doc, ref=None):
     if "services.cpp.in" in data and doc["module"] in (
         "wk_dot_bank_resource_pair", "wk_dot_script_asset",
         "wk_dot_stage_mesh", "wk_dot_fog_interpolation",
+        "wk_dot_card_visual_slot", "wk_dot_card_draw_chain", "wk_dot_native_stage_retirement",
     ):
         template = anm_input(ref, data.pop("services.cpp.in"))
         if doc["module"] == "wk_dot_fog_interpolation":

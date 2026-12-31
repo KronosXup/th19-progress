@@ -1,0 +1,104 @@
+{
+ "module": "wk_dot_native_stage_retirement",
+ "report": "wk_dot_native_stage_retirement-1",
+ "ordinary": "portable-wk_dot_native_stage_retirement",
+ "source_sha256": "194321b126bcde279dd0ea85999f17d0de0c46694ffa4c4af9fb59b00804d370",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 416,
+  "length": 8,
+  "symbol": 6,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 416,
+  "length": 8,
+  "symbol": 6,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_native_stage_dtor_suite_v2",
+ "observed": {
+  "cases": 608,
+  "invocations": 1824,
+  "failures": 0,
+  "roots": 2
+ },
+ "entries": {
+  "0x40cae0": {
+   "body": 38,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "0c58e9741880765c8aac9b8273bdab1a17d2646f2e1b00a941e519825ecc2f67",
+   "body_sha256": "3b309ae24f0d640c0004e15b6ccac9727f06ef8388f588ad21683caf0bff7c22",
+   "symbol": "??_GBackGroundInf@@UAEPAXI@Z",
+   "pdb_length": 38,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x4ecd80",
+     "??1BackGroundInf@@UAE@XZ",
+     0
+    ],
+    [
+     24,
+     "rel32",
+     "0x46338c",
+     "??3@YAXPAXI@Z",
+     0
+    ]
+   ],
+   "cases": 320,
+   "ordinary": [
+    {
+     "rva": "0x1ba10",
+     "digest": "2dab282986dab8785ba0545f5fb712933303702a92a68c60bd4b6e440fefa4d1",
+     "raw": false
+    },
+    {
+     "rva": "0x1bd70",
+     "digest": "c2d3b31275645905cbb8ee1c51c8310912d8343c94541a2af28ecc57abcb6a29",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1ba10",
+     "digest": "c2d3b31275645905cbb8ee1c51c8310912d8343c94541a2af28ecc57abcb6a29",
+     "raw": false
+    },
+    {
+     "rva": "0x10a0",
+     "digest": "8ed15372e1bd6a1db5b9a0c0962cfd2fd7c0dbb091914e23168a42912406a7c7",
+     "raw": false
+    }
+   ],
+   "domain": "Actual compiler scalar deleting destructor in typed BackGroundInf virtual slot0; complete parent retirement executes, 320 cases; flags, actual base virtual table, heap size, three real task nodes and actual state. Lock, scheduler, release, individual handle disposal and rendering-resource close are explicit modeled boundaries. Entire38 original instruction bytes and old full mesh retained."
+  }
+ },
+ "native_entries": {
+  "0x40cae0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBackGroundInf@@",
+   "linked_vtable": "??_7BackGroundInf@@6B@",
+   "pdb_name": "scalar deleting destructor'",
+   "retail_type": ".?AVBackGroundInf@@",
+   "retail_vtable": "0x5a83d0",
+   "slot": 0,
+   "symbol": "??_GBackGroundInf@@UAEPAXI@Z",
+   "pdb_length": 38,
+   "layout_rva": {
+    "primary": [
+     "0x1ba10",
+     "0x10a0"
+    ],
+    "ordinary": [
+     "0x1ba10",
+     "0x1bd70"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "module": "wk_dot_native_mesh_template",
+ "report": "wk_dot_native_mesh_template-1",
+ "ordinary": "portable-wk_dot_native_mesh_template",
+ "source_sha256": "3414be2ae2c37b5d917c84ec31ec8f2e8c9ae7b1563d507c8635c7ecd46622b2",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 480,
+  "length": 12,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 480,
+  "length": 12,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_native_mesh_template_suite",
+ "observed": {
+  "cases": 684,
+  "invocations": 2052,
+  "failures": 0,
+  "roots": 3
+ },
+ "entries": {
+  "0x40c450": {
+   "body": 40,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2b50599361fc00e6d155810161f1c02334e3258d124c6d9c1b2ad0b6e6a09aa6",
+   "body_sha256": "a6290e176f5b92e3f1206f870e5065704f19395eae77f6d1bedc91e49bba2b13",
+   "symbol": "??$construct@URenderMeshInf@@AAHAAHAAHAAH@?$polymorphic_allocator@URenderMeshInf@@@pmr@std@@QAEXQAURenderMeshInf@@AAH111@Z",
+   "pdb_length": 40,
+   "fields": [
+    [
+     30,
+     "rel32",
+     "0x506510",
+     "??0RenderMeshInf@@QAE@HHHH@Z",
+     0
+    ]
+   ],
+   "cases": 252,
+   "ordinary": [
+    {
+     "rva": "0x10df0",
+     "digest": "a53d101c8b5214d87a60780199aec0e4adc88bd145fc5bb7aaf4a2a0b0770e8a",
+     "raw": false
+    },
+    {
+     "rva": "0x11130",
+     "digest": "a53d101c8b5214d87a60780199aec0e4adc88bd145fc5bb7aaf4a2a0b0770e8a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x10df0",
+     "digest": "a53d101c8b5214d87a60780199aec0e4adc88bd145fc5bb7aaf4a2a0b0770e8a",
+     "raw": false
+    },
+    {
+     "rva": "0x1020",
+     "digest": "7ec2533149de5dafe14c3ac28755f54bcace7fda0da455a2052db52437e6ba9f",
+     "raw": false
+    }
+   ],
+   "domain": "Actual MSVC std::pmr::polymorphic_allocator<RenderMeshInf>::construct native template, explicit original type witness and direct call to factory, actual PDB and one complete constructor reference. 252 original and compiled cases, actual template forwarding, 156 true native constructors, 128 real grid interleave draws and all 40 bytes executed, old two roots and three complete helper scopes. Explicit resource allocation, OS lock, animation allocation boundary model."
+  }
+ },
+ "native_entries": {
+  "0x40c450": {
+   "kind": "template",
+   "linked_chain": [
+    {
+     "offset": 96,
+     "pdb_length": 121,
+     "pdb_name": "Storage::create_mesh",
+     "symbol": "?create_mesh@Storage@@QAEPAURenderMeshInf@@PBDHHHH@Z"
+    }
+   ],
+   "pdb_name": "std::pmr::polymorphic_allocator<RenderMeshInf>::construct<RenderMeshInf,int &,int &,int &,int &>",
+   "retail_chain": [
+    {
+     "address": "0x40c380",
+     "length": 121,
+     "offset": 96
+    }
+   ],
+   "retail_type_witness": {
+    "address": "0x599498",
+    "instruction": "0x50425a",
+    "length": 65,
+    "sha256": "a660be290ad33a4cbce5a7fd79d586251345fdbabd9e6e2a27e9d2abc6dd75cf"
+   },
+   "symbol": "??$construct@URenderMeshInf@@AAHAAHAAHAAH@?$polymorphic_allocator@URenderMeshInf@@@pmr@std@@QAEXQAURenderMeshInf@@AAH111@Z",
+   "template_type": "RenderMeshInf",
+   "pdb_length": 40,
+   "layout_rva": {
+    "primary": [
+     "0x10df0",
+     "0x1020"
+    ],
+    "ordinary": [
+     "0x10df0",
+     "0x11130"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0xf600"
+     ],
+     [
+      "0xf620"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0xf600"
+     ],
+     [
+      "0xf940"
+     ]
+    ]
+   }
+  }
+ }
+}

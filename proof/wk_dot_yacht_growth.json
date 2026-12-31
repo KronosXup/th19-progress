@@ -1,0 +1,654 @@
+{
+ "module": "wk_dot_yacht_growth",
+ "report": "wk_dot_yacht_growth-1",
+ "ordinary": "portable-wk_dot_yacht_growth",
+ "source_sha256": "2e5c5cc9c16a2b642bfb8f0632c4926f9dacab833996bd395cd778a516003411",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 4256,
+  "length": 32,
+  "symbol": 124,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 4256,
+  "length": 32,
+  "symbol": 124,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_yacht_growth_suite",
+ "observed": {
+  "cases": 3344,
+  "invocations": 10032,
+  "failures": 0,
+  "roots": 8
+ },
+ "entries": {
+  "0x421490": {
+   "body": 844,
+   "span": 848,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "3eb2fc32cc95bb961f0f175f2fe129f556a5ba2dc50ebf95474cbf9d57f7a0bf",
+   "body_sha256": "6cdc26b4aeb6ad54619cc5ae249258646d75915633ce83a132929de7cb53d540",
+   "symbol": "?update@AuraYachieInf@@UAEHXZ",
+   "pdb_length": 844,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x5aa4c8",
+     "__real@bdcccccd",
+     0
+    ],
+    [
+     16,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     24,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     58,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     65,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     73,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     89,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     136,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     229,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     284,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     315,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     323,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     383,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     486,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     581,
+     "rel32",
+     "0x402c30",
+     "?support_402c30@FloatLine@@QAEMXZ",
+     0
+    ],
+    [
+     590,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     602,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     643,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     665,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     673,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     688,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     778,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     802,
+     "rel32",
+     "0x4d4dc0",
+     "?update@Motion@@QAEXXZ",
+     0
+    ],
+    [
+     810,
+     "rel32",
+     "0x4d4a00",
+     "?advance@Motion@@QAEXXZ",
+     0
+    ],
+    [
+     832,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 576,
+   "ordinary": [
+    {
+     "rva": "0x1d570",
+     "digest": "d2c82c264f5de7f3bf0a63046062d8117a07f9d19a948b0fc0353d8dc93bfd07",
+     "raw": false
+    },
+    {
+     "rva": "0x1d8b0",
+     "digest": "def8598cec778c118c0bc783aef363318db17de4d6e87314c24313b64374171b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1d570",
+     "digest": "797c875039559878dfb36f2bc949343845f7ce6a0e8512879c3d905017ab2093",
+     "raw": false
+    },
+    {
+     "rva": "0x1370",
+     "digest": "e16b9a94b9d0e542d3f8a89b86e280f110a4af998dd683f7a36263f034b22f36",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native Aura role slot3, independently measured original full interval plus all typed references (Yachie 844/848 25, Toutetsu 751/752 29). Ordinary C++ true direct class slot, six handle states and native scalar tween mode, 36 finite steering and wrapping combinations. Each original instruction byte executed, full guarded state, ordered writes and called actual services. Old five exact prior scopes and six previous native roots and their immutable seeds/aliases; new wrong Yachie field axis real-source control separately rejected. Larger uncredited Motion/runtime implementation separate."
+  },
+  "0x424bb0": {
+   "body": 751,
+   "span": 752,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "eb8297497694c22a940ce63c8d56d5d32324bf8d1107a7a0ebec1f3b1758c33e",
+   "body_sha256": "674e0ad0ad71975d0bb81cbff0c327b0b7378530bcfcfbecfcf5ccef0e5ab479",
+   "symbol": "?update@AuraToutetsuInf@@UAEHXZ",
+   "pdb_length": 751,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x5aa4c8",
+     "__real@bdcccccd",
+     0
+    ],
+    [
+     16,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     50,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     57,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     65,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     81,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     107,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     142,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     164,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     209,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     240,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     248,
+     "abs32",
+     "0x5aa2ec",
+     "__real@40e00000",
+     0
+    ],
+    [
+     278,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     318,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     340,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     388,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     415,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     433,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     512,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     539,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     552,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     589,
+     "rel32",
+     "0x402c30",
+     "?support_402c30@FloatLine@@QAEMXZ",
+     0
+    ],
+    [
+     598,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     610,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     651,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     685,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ],
+    [
+     709,
+     "rel32",
+     "0x4d4dc0",
+     "?update@Motion@@QAEXXZ",
+     0
+    ],
+    [
+     717,
+     "rel32",
+     "0x4d4a00",
+     "?advance@Motion@@QAEXXZ",
+     0
+    ],
+    [
+     739,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 576,
+   "ordinary": [
+    {
+     "rva": "0x1fc40",
+     "digest": "8c1d2c85c0852e777cb8c282367e9ac44adb0b225bd76c76a7261227bab9d17a",
+     "raw": false
+    },
+    {
+     "rva": "0x1ff90",
+     "digest": "b652cf8600407e14c7c56fc209ff42861a131636c5fef3ec8e8da1c9ab03d8cc",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1fc40",
+     "digest": "387d64fbc227fcaaeb09dc1e8daaab700816ef3d78b7c23ab9c10bac260bd43d",
+     "raw": false
+    },
+    {
+     "rva": "0x1010",
+     "digest": "bbd783b3caf1543befc419d8e2d337ac521a9695d715e633b29545e84a9cb5cd",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native Aura role slot3, independently measured original full interval plus all typed references (Yachie 844/848 25, Toutetsu 751/752 29). Ordinary C++ true direct class slot, six handle states and native scalar tween mode, 36 finite steering and wrapping combinations. Each original instruction byte executed, full guarded state, ordered writes and called actual services. Old five exact prior scopes and six previous native roots and their immutable seeds/aliases; new wrong Yachie field axis real-source control separately rejected. Larger uncredited Motion/runtime implementation separate."
+  }
+ },
+ "native_entries": {
+  "0x409900": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraInf::update_auxiliary",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 4,
+   "symbol": "?update_auxiliary@AuraInf@@UAEHXZ",
+   "pdb_length": 3,
+   "layout_rva": {
+    "primary": [
+     "0x13860",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x13860",
+     "0x13bb0"
+    ]
+   }
+  },
+  "0x416f60": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraReimuInf::box_contact",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 8,
+   "symbol": "?box_contact@AuraReimuInf@@UAEHPBUVec@@MMM@Z",
+   "pdb_length": 89,
+   "layout_rva": {
+    "primary": [
+     "0x143c0",
+     "0x1310"
+    ],
+    "ordinary": [
+     "0x143c0",
+     "0x14710"
+    ]
+   }
+  },
+  "0x416fc0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraReimuInf::stop",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 6,
+   "symbol": "?stop@AuraReimuInf@@UAEHXZ",
+   "pdb_length": 11,
+   "layout_rva": {
+    "primary": [
+     "0x13b10",
+     "0x16c0"
+    ],
+    "ordinary": [
+     "0x13b10",
+     "0x13e60"
+    ]
+   }
+  },
+  "0x41aba0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraNazrinInf@@",
+   "linked_vtable": "??_7AuraNazrinInf@@6B@",
+   "pdb_name": "AuraNazrinInf::activate",
+   "retail_type": ".?AVAuraNazrinInf@@",
+   "retail_vtable": "0x5a8ef4",
+   "slot": 2,
+   "symbol": "?activate@AuraNazrinInf@@UAEHXZ",
+   "pdb_length": 349,
+   "layout_rva": {
+    "primary": [
+     "0x145d0",
+     "0x16f0"
+    ],
+    "ordinary": [
+     "0x145d0",
+     "0x14920"
+    ]
+   }
+  },
+  "0x41cb80": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraOrinInf@@",
+   "linked_vtable": "??_7AuraOrinInf@@6B@",
+   "pdb_name": "AuraOrinInf::clear_picture",
+   "retail_type": ".?AVAuraOrinInf@@",
+   "retail_vtable": "0x5a901c",
+   "slot": 10,
+   "symbol": "?clear_picture@AuraOrinInf@@UAEHXZ",
+   "pdb_length": 26,
+   "layout_rva": {
+    "primary": [
+     "0x13d10",
+     "0x16d0"
+    ],
+    "ordinary": [
+     "0x13d10",
+     "0x14060"
+    ]
+   }
+  },
+  "0x41cba0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraOrinInf@@",
+   "linked_vtable": "??_7AuraOrinInf@@6B@",
+   "pdb_name": "AuraOrinInf::persists",
+   "retail_type": ".?AVAuraOrinInf@@",
+   "retail_vtable": "0x5a901c",
+   "slot": 9,
+   "symbol": "?persists@AuraOrinInf@@UBE_NXZ",
+   "pdb_length": 11,
+   "layout_rva": {
+    "primary": [
+     "0x13d00",
+     "0x1300"
+    ],
+    "ordinary": [
+     "0x13d00",
+     "0x14050"
+    ]
+   }
+  },
+  "0x421490": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraYachieInf@@",
+   "linked_vtable": "??_7AuraYachieInf@@6B@",
+   "pdb_name": "AuraYachieInf::update",
+   "retail_type": ".?AVAuraYachieInf@@",
+   "retail_vtable": "0x5a92a0",
+   "slot": 3,
+   "symbol": "?update@AuraYachieInf@@UAEHXZ",
+   "pdb_length": 844,
+   "layout_rva": {
+    "primary": [
+     "0x1d570",
+     "0x1370"
+    ],
+    "ordinary": [
+     "0x1d570",
+     "0x1d8b0"
+    ]
+   }
+  },
+  "0x424bb0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraToutetsuInf@@",
+   "linked_vtable": "??_7AuraToutetsuInf@@6B@",
+   "pdb_name": "AuraToutetsuInf::update",
+   "retail_type": ".?AVAuraToutetsuInf@@",
+   "retail_vtable": "0x5a93f8",
+   "slot": 3,
+   "symbol": "?update@AuraToutetsuInf@@UAEHXZ",
+   "pdb_length": 751,
+   "layout_rva": {
+    "primary": [
+     "0x1fc40",
+     "0x1010"
+    ],
+    "ordinary": [
+     "0x1fc40",
+     "0x1ff90"
+    ]
+   }
+  }
+ }
+}

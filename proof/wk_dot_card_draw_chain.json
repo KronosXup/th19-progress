@@ -1,0 +1,66 @@
+{
+ "module": "wk_dot_card_draw_chain",
+ "report": "wk_dot_card_draw_chain-1",
+ "ordinary": "portable-wk_dot_card_draw_chain",
+ "source_sha256": "f4b7c950f82aa84d14956298dd2416740db89e2632bcebd3cb65f2a76e6da015",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 1024,
+  "length": 12,
+  "symbol": 10,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 1024,
+  "length": 12,
+  "symbol": 10,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_card_draw_chain_suite",
+ "observed": {
+  "cases": 852,
+  "invocations": 2556,
+  "failures": 0,
+  "roots": 3
+ },
+ "entries": {
+  "0x4dd680": {
+   "body": 38,
+   "span": 48,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "a32c7af1e6ec45e648b584ebfe2fbb74cce29763a92b7583a26510566516e3b3",
+   "body_sha256": "e1a934086094669a7a5aadb86c226bbe37b0cf99e17ea1512a31e2b50853449d",
+   "symbol": "?f_4dd680@DropWatch@@SAHPAU1@@Z",
+   "pdb_length": 38,
+   "fields": [],
+   "cases": 408,
+   "ordinary": [
+    {
+     "rva": "0xb810",
+     "digest": "a32c7af1e6ec45e648b584ebfe2fbb74cce29763a92b7583a26510566516e3b3",
+     "raw": true
+    },
+    {
+     "rva": "0xbb70",
+     "digest": "a32c7af1e6ec45e648b584ebfe2fbb74cce29763a92b7583a26510566516e3b3",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xb810",
+     "digest": "a32c7af1e6ec45e648b584ebfe2fbb74cce29763a92b7583a26510566516e3b3",
+     "raw": true
+    },
+    {
+     "rva": "0x10a0",
+     "digest": "a32c7af1e6ec45e648b584ebfe2fbb74cce29763a92b7583a26510566516e3b3",
+     "raw": true
+    }
+   ],
+   "domain": "Actual card drawing task callback. Real linked traversal and virtual slot 19 receiver; concrete per-card draw effects intentionally modeled. 408 independent mutable-chain cases, all38 original code bytes and ABI. Previous real visual slot, invalid handle fault, frame mesh, helpers and old full ledger unchanged."
+  }
+ }
+}

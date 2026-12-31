@@ -1,0 +1,747 @@
+{
+ "module": "wk_dot_referenced_shots",
+ "report": "wk_dot_referenced_shots-1",
+ "ordinary": "portable-wk_dot_referenced_shots",
+ "source_sha256": "b3dadc170dded0872486d0943e382e2d8375daa690c890879f1e7b705b1cd2d5",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 2336,
+  "length": 40,
+  "symbol": 94,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 2336,
+  "length": 40,
+  "symbol": 94,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_referenced_shots_probe",
+ "observed": {
+  "cases": 6976,
+  "invocations": 20928,
+  "failures": 0,
+  "roots": 10
+ },
+ "entries": {
+  "0x54acb0": {
+   "body": 223,
+   "span": 224,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "931feeade9f943fbd872385d38db83f5bdf03bc7149ad3c955bb140b9fe17e94",
+   "body_sha256": "a0d8e4252b22a49538c5027e7d2984e1a891c8ebbb7c3ff15ceeabaab97d9b76",
+   "symbol": "?f_54acb0@AttackSlot@@QAEHH@Z",
+   "pdb_length": 223,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     9,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     20,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     28,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     44,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     72,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     88,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     103,
+     "abs32",
+     "0x5aa310",
+     "__real@41900000",
+     0
+    ],
+    [
+     111,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     176,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ]
+   ],
+   "cases": 720,
+   "ordinary": [
+    {
+     "rva": "0x156e0",
+     "digest": "516243667dbfb2cde083003f9ee9a47c8ea37e292dfab74b387742b3c3b0b687",
+     "raw": false
+    },
+    {
+     "rva": "0x15a30",
+     "digest": "f78580fbf13024a3564bf6a49e72109f55b67a876761eeec8def1b11c478da45",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x156e0",
+     "digest": "516243667dbfb2cde083003f9ee9a47c8ea37e292dfab74b387742b3c3b0b687",
+     "raw": false
+    },
+    {
+     "rva": "0x13b0",
+     "digest": "b1d9c4a8232a367c912b160b4ca593a8fa6934b45e55a6ff96762a864e43503b",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original PE dispatch-table reference and successor independent Ghidra observation; complete original body and interval, raw typed references checked. Real RNG, named OS thread/lock boundary. Direct numeric state plus three actual parent launch methods and repeated selected updates. All thirty prior full helper intervals reverified."
+  },
+  "0x54ada0": {
+   "body": 30,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "23451b2e3002343e8de5e3886bc556ef59c2fe08300ee2e00e340ea064690abf",
+   "body_sha256": "6ad645e839495e192643261aa9e3fbdb0365bc676a87573cf01daa707e8600f0",
+   "symbol": "?f_54ada0@AttackSlot@@QAEHXZ",
+   "pdb_length": 30,
+   "fields": [
+    [
+     20,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ]
+   ],
+   "cases": 784,
+   "ordinary": [
+    {
+     "rva": "0x14ca0",
+     "digest": "99095558d3feb07381e91249c7330a92e582d4f717631076d579edec545b1288",
+     "raw": false
+    },
+    {
+     "rva": "0x14ff0",
+     "digest": "fbf02aac63ec4291025a149f7e7ce69688f04a663120e3d294752c01a19fbb0f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x14ca0",
+     "digest": "99095558d3feb07381e91249c7330a92e582d4f717631076d579edec545b1288",
+     "raw": false
+    },
+    {
+     "rva": "0x11a0",
+     "digest": "fbf02aac63ec4291025a149f7e7ce69688f04a663120e3d294752c01a19fbb0f",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original PE dispatch-table reference and successor independent Ghidra observation; complete original body and interval, raw typed references checked. Direct numeric state plus three actual parent launch methods and repeated selected updates. All thirty prior full helper intervals reverified."
+  },
+  "0x54afc0": {
+   "body": 243,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "f4f964b38d431442906f408586f8e1446d3cab25fac6ca3fa65b8d06a13e3982",
+   "body_sha256": "f80c540bb5dcacff16cee7b60d4867877d75111ef40d9d13c2fac99f04b19f6c",
+   "symbol": "?f_54afc0@AttackSlot@@QAEHH@Z",
+   "pdb_length": 243,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5aa4c8",
+     "__real@bdcccccd",
+     0
+    ],
+    [
+     14,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     22,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     59,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     70,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     82,
+     "abs32",
+     "0x5aa2e8",
+     "__real@40c00000",
+     0
+    ],
+    [
+     103,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     119,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     131,
+     "abs32",
+     "0x5aa2e8",
+     "__real@40c00000",
+     0
+    ],
+    [
+     145,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     198,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ]
+   ],
+   "cases": 720,
+   "ordinary": [
+    {
+     "rva": "0x157c0",
+     "digest": "a2bd0e013a409a87f9873a16d6de57b5278fe3e745e04c371d8181ddb89095aa",
+     "raw": false
+    },
+    {
+     "rva": "0x15b10",
+     "digest": "2e43fab0d4c0129ae5ef494e5efcd59134cf2f3caf1c3744c5b3d5a88a94013a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x157c0",
+     "digest": "a2bd0e013a409a87f9873a16d6de57b5278fe3e745e04c371d8181ddb89095aa",
+     "raw": false
+    },
+    {
+     "rva": "0x12b0",
+     "digest": "2e43fab0d4c0129ae5ef494e5efcd59134cf2f3caf1c3744c5b3d5a88a94013a",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original PE dispatch-table reference and successor independent Ghidra observation; complete original body and interval, raw typed references checked. Original constant range constrains wrap paths; uncovered fixed-angle wrap arms are separately recorded, not claimed executed. Direct numeric state plus three actual parent launch methods and repeated selected updates. All thirty prior full helper intervals reverified."
+  },
+  "0x54b270": {
+   "body": 249,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "0353b9691ad4af67c8bfd5f6c667c4d94799efd9f17245f923ad62bd95eaa356",
+   "body_sha256": "ca84282bef83a5f13466eb9f6b8d6aacf227c68ad6eb9d5bac07690a251d8a39",
+   "symbol": "?f_54b270@AttackSlot@@QAEHH@Z",
+   "pdb_length": 249,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     16,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     24,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     32,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     52,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     57,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     81,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     104,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     119,
+     "abs32",
+     "0x5aa310",
+     "__real@41900000",
+     0
+    ],
+    [
+     127,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     183,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ]
+   ],
+   "cases": 720,
+   "ordinary": [
+    {
+     "rva": "0x155e0",
+     "digest": "bd8f44581e4dfd857d61369a070d46582a35c0c3fa05df76f556f3c8164ce8a3",
+     "raw": false
+    },
+    {
+     "rva": "0x15930",
+     "digest": "7f3c8e99682ed6a589ecfaf8a7fd8e72da272566193f03b7c43b271bfe8eeb0a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x155e0",
+     "digest": "bd8f44581e4dfd857d61369a070d46582a35c0c3fa05df76f556f3c8164ce8a3",
+     "raw": false
+    },
+    {
+     "rva": "0x10a0",
+     "digest": "1a76d10d2a88b43bfbe85bd2c0eefd23e60c0164e641b1645318f2756661455a",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original PE dispatch-table reference and successor independent Ghidra observation; complete original body and interval, raw typed references checked. Original constant range constrains wrap paths; uncovered fixed-angle wrap arms are separately recorded, not claimed executed. Real RNG, named OS thread/lock boundary. Direct numeric state plus three actual parent launch methods and repeated selected updates. All thirty prior full helper intervals reverified."
+  },
+  "0x54b370": {
+   "body": 8,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "a042b55e07e8b587d820fd5b866a0ca1ed40ccdca80de61a3c95478664f97a65",
+   "body_sha256": "35c645be1b2c705bdc11d830ddbab39047acacc664423ecaa577d7a8ed9c5fc8",
+   "symbol": "?f_54b370@AttackSlot@@QAEHPBUVec@@PBMMM@Z",
+   "pdb_length": 8,
+   "fields": [
+    [
+     1,
+     "rel32",
+     "0x54fba0",
+     "?support_54fba0@AttackSlot@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 112,
+   "ordinary": [
+    {
+     "rva": "0xb120",
+     "digest": "486976d1aa69a200e049074fb8e92b78231bcc566364eca3eba37cadd25e240c",
+     "raw": false
+    },
+    {
+     "rva": "0xb470",
+     "digest": "486976d1aa69a200e049074fb8e92b78231bcc566364eca3eba37cadd25e240c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xb120",
+     "digest": "486976d1aa69a200e049074fb8e92b78231bcc566364eca3eba37cadd25e240c",
+     "raw": false
+    },
+    {
+     "rva": "0x12a0",
+     "digest": "749be4963030aa52ccc347d5798901a962bf39f79f49894c6b0ea52515eb96f6",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original PE dispatch-table reference and successor independent Ghidra observation; complete original body and interval, raw typed references checked. Actual contact dispatch and native retirement, 112 cases with complete state/write order; game system and animation service boundaries explicit. All thirty prior full helper intervals reverified."
+  },
+  "0x54b380": {
+   "body": 84,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "4377eb237a2a5cba99318abfe311f7ddcd06088c295ee3175a56998736b1d188",
+   "body_sha256": "b90347355dbe8284d2343b5fb58bc7c873fba6f0eecaa88bad65e9795c5fecdf",
+   "symbol": "?f_54b380@AttackSlot@@QAEHXZ",
+   "pdb_length": 84,
+   "fields": [
+    [
+     23,
+     "abs32",
+     "0x5aa1c0",
+     "__real@00000000",
+     0
+    ],
+    [
+     38,
+     "abs32",
+     "0x5aa228",
+     "__real@3f733333",
+     0
+    ],
+    [
+     46,
+     "abs32",
+     "0x5aa1f4",
+     "__real@3e4ccccd",
+     0
+    ],
+    [
+     72,
+     "abs32",
+     "0x5aa1f4",
+     "__real@3e4ccccd",
+     0
+    ]
+   ],
+   "cases": 784,
+   "ordinary": [
+    {
+     "rva": "0x14cc0",
+     "digest": "833603e8e4d7a23ec35bddcdef6214f6d6237c7b1313f1d0b79cd80260b81bb4",
+     "raw": false
+    },
+    {
+     "rva": "0x15010",
+     "digest": "22dd88d0ef4afb96cdeddf895157a96cba3d29a466227773d8ff559a2256b4b1",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x14cc0",
+     "digest": "833603e8e4d7a23ec35bddcdef6214f6d6237c7b1313f1d0b79cd80260b81bb4",
+     "raw": false
+    },
+    {
+     "rva": "0x1040",
+     "digest": "22dd88d0ef4afb96cdeddf895157a96cba3d29a466227773d8ff559a2256b4b1",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original PE dispatch-table reference and successor independent Ghidra observation; complete original body and interval, raw typed references checked. Direct numeric state plus three actual parent launch methods and repeated selected updates. All thirty prior full helper intervals reverified."
+  },
+  "0x54b750": {
+   "body": 38,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "1d051ac9696e0813210622c471da0b6b9be2040819ad52c7746674c53deac194",
+   "body_sha256": "e3685bb59b9b705e920250852b3bdf8ee57a2cfb460267a157878338457180c0",
+   "symbol": "?f_54b750@AttackSlot@@QAEHXZ",
+   "pdb_length": 38,
+   "fields": [
+    [
+     18,
+     "abs32",
+     "0x5aa1fc",
+     "__real@3e6147ae",
+     0
+    ]
+   ],
+   "cases": 784,
+   "ordinary": [
+    {
+     "rva": "0x14c50",
+     "digest": "f699c462b2d8dd6216b6be47c6e1ee9e53a7d6cfc391e93fe7ae18726bc799f4",
+     "raw": false
+    },
+    {
+     "rva": "0x14fa0",
+     "digest": "a4873b59be0d9a28eb2ac5c141c74223484d83e269301036b9cab5f5f145c1bb",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x14c50",
+     "digest": "f699c462b2d8dd6216b6be47c6e1ee9e53a7d6cfc391e93fe7ae18726bc799f4",
+     "raw": false
+    },
+    {
+     "rva": "0x1270",
+     "digest": "a4873b59be0d9a28eb2ac5c141c74223484d83e269301036b9cab5f5f145c1bb",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original PE dispatch-table reference and successor independent Ghidra observation; complete original body and interval, raw typed references checked. Direct numeric state plus three actual parent launch methods and repeated selected updates. All thirty prior full helper intervals reverified."
+  },
+  "0x54b780": {
+   "body": 30,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "23451b2e3002343e8de5e3886bc556ef59c2fe08300ee2e00e340ea064690abf",
+   "body_sha256": "6ad645e839495e192643261aa9e3fbdb0365bc676a87573cf01daa707e8600f0",
+   "symbol": "?f_54b780@AttackSlot@@QAEHXZ",
+   "pdb_length": 30,
+   "fields": [
+    [
+     20,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ]
+   ],
+   "cases": 784,
+   "ordinary": [
+    {
+     "rva": "0x14c80",
+     "digest": "99095558d3feb07381e91249c7330a92e582d4f717631076d579edec545b1288",
+     "raw": false
+    },
+    {
+     "rva": "0x14fd0",
+     "digest": "fbf02aac63ec4291025a149f7e7ce69688f04a663120e3d294752c01a19fbb0f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x14c80",
+     "digest": "99095558d3feb07381e91249c7330a92e582d4f717631076d579edec545b1288",
+     "raw": false
+    },
+    {
+     "rva": "0x1020",
+     "digest": "fbf02aac63ec4291025a149f7e7ce69688f04a663120e3d294752c01a19fbb0f",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original PE dispatch-table reference and successor independent Ghidra observation; complete original body and interval, raw typed references checked. Direct numeric state plus three actual parent launch methods and repeated selected updates. All thirty prior full helper intervals reverified."
+  },
+  "0x54c540": {
+   "body": 161,
+   "span": 176,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "c029b6a834cdb93df4948425e372c5ab390ffdb52d1a8e9ec1d6fa4a32967d67",
+   "body_sha256": "52993c00e27cae26f1bb556b7bf066de6d72b5e81586ae161dc7bde8ef3fc0ed",
+   "symbol": "?f_54c540@AttackSlot@@QAEHXZ",
+   "pdb_length": 161,
+   "fields": [
+    [
+     19,
+     "abs32",
+     "0x5aa53c",
+     "__real@c3400000",
+     0
+    ],
+    [
+     37,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     70,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ]
+   ],
+   "cases": 784,
+   "ordinary": [
+    {
+     "rva": "0x14d40",
+     "digest": "90454227b5370175d9ebb8755c426e09fbd08a5d5a2197e5c6d57b7f19ae6692",
+     "raw": false
+    },
+    {
+     "rva": "0x15090",
+     "digest": "a18a67f5cab8fba4074c2d821f4806fcf36a05f481618fba9ddd6459d416adf3",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x14d40",
+     "digest": "90454227b5370175d9ebb8755c426e09fbd08a5d5a2197e5c6d57b7f19ae6692",
+     "raw": false
+    },
+    {
+     "rva": "0x11c0",
+     "digest": "a18a67f5cab8fba4074c2d821f4806fcf36a05f481618fba9ddd6459d416adf3",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original PE dispatch-table reference and successor independent Ghidra observation; complete original body and interval, raw typed references checked. Direct numeric state plus three actual parent launch methods and repeated selected updates. All thirty prior full helper intervals reverified."
+  },
+  "0x54c7a0": {
+   "body": 30,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "3c202c7aa5dbee2b3b237899a62e45c3621f9455827515ace601a1b732fcb667",
+   "body_sha256": "f8c18710a7583452ea4b57b4bc20de06fc31c2d4bab3e1cad0fcb7cc1a49500f",
+   "symbol": "?f_54c7a0@AttackSlot@@QAEHXZ",
+   "pdb_length": 30,
+   "fields": [
+    [
+     20,
+     "abs32",
+     "0x5aa204",
+     "__real@3e99999a",
+     0
+    ]
+   ],
+   "cases": 784,
+   "ordinary": [
+    {
+     "rva": "0x14d20",
+     "digest": "bae92a9d21a975c8af03d776fd2efadfc20b7a966961ea28ac24839f2e36177e",
+     "raw": false
+    },
+    {
+     "rva": "0x15070",
+     "digest": "73ea717c71ad9f72b4b8139c31143be5ba07975625e18ad1e6421a02ce6597a4",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x14d20",
+     "digest": "bae92a9d21a975c8af03d776fd2efadfc20b7a966961ea28ac24839f2e36177e",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "73ea717c71ad9f72b4b8139c31143be5ba07975625e18ad1e6421a02ce6597a4",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original PE dispatch-table reference and successor independent Ghidra observation; complete original body and interval, raw typed references checked. Direct numeric state plus three actual parent launch methods and repeated selected updates. All thirty prior full helper intervals reverified."
+  }
+ }
+}

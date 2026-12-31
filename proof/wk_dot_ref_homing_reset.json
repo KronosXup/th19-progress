@@ -1,0 +1,173 @@
+{
+ "module": "wk_dot_ref_homing_reset",
+ "report": "wk_dot_ref_homing_reset-1",
+ "ordinary": "portable-wk_dot_ref_homing_reset",
+ "source_sha256": "cbd3627c00411cdd3aaa9688ea4585c36fc99fe325e06ab0d35849230483df50",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 3232,
+  "length": 64,
+  "symbol": 108,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 3232,
+  "length": 64,
+  "symbol": 108,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_ref_homing_reset_suite",
+ "observed": {
+  "cases": 8224,
+  "invocations": 24672,
+  "failures": 0,
+  "roots": 16
+ },
+ "entries": {
+  "0x54def0": {
+   "body": 15,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "f166a1ec7fb5ff576c63e3e53084ec30642462194e59bd4c6e2446f7cd11697a",
+   "body_sha256": "8ef62e6375e9e00a9d55cc227a3b29b793caaad98f6429d3a87cded1ddd62f10",
+   "symbol": "?f_54def0@AttackSlot@@QAEHH@Z",
+   "pdb_length": 15,
+   "fields": [],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x16200",
+     "digest": "f166a1ec7fb5ff576c63e3e53084ec30642462194e59bd4c6e2446f7cd11697a",
+     "raw": true
+    },
+    {
+     "rva": "0x16560",
+     "digest": "f166a1ec7fb5ff576c63e3e53084ec30642462194e59bd4c6e2446f7cd11697a",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x16200",
+     "digest": "f166a1ec7fb5ff576c63e3e53084ec30642462194e59bd4c6e2446f7cd11697a",
+     "raw": true
+    },
+    {
+     "rva": "0x10e0",
+     "digest": "f166a1ec7fb5ff576c63e3e53084ec30642462194e59bd4c6e2446f7cd11697a",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original PE slot1 in table 0x5a0440 and independently witnessed next entry. Actual whole 15-byte body/16 interval raw; existing previously sealed source function promoted to explicit root label only. 256 diverse actual direct whole 0x128 attack object and guards plus real three launch parent scenarios, complete true slot callback and state/trace, all bytes executed. Previous15 real roots, prior parent histories, and 30 whole verified dependencies retained."
+  }
+ },
+ "native_entries": {
+  "0x417210": {
+   "kind": "virtual",
+   "linked_type": ".?AVExtraAttackCharaBaseInf@@",
+   "linked_vtable": "??_7ExtraAttackCharaBaseInf@@6B@",
+   "pdb_name": "ExtraAttackCharaBaseInf::is_active",
+   "retail_type": ".?AVExtraAttackCharaBaseInf@@",
+   "retail_vtable": "0x5a8a68",
+   "slot": 2,
+   "symbol": "?is_active@ExtraAttackCharaBaseInf@@UBE_NXZ",
+   "pdb_length": 12,
+   "layout_rva": {
+    "primary": [
+     "0x194c0",
+     "0x13c0"
+    ],
+    "ordinary": [
+     "0x194c0",
+     "0x19830"
+    ]
+   }
+  },
+  "0x417220": {
+   "kind": "virtual",
+   "linked_type": ".?AVExtraAttackCharaBaseInf@@",
+   "linked_vtable": "??_7ExtraAttackCharaBaseInf@@6B@",
+   "pdb_name": "ExtraAttackCharaBaseInf::draw_children",
+   "retail_type": ".?AVExtraAttackCharaBaseInf@@",
+   "retail_vtable": "0x5a8a68",
+   "slot": 12,
+   "symbol": "?draw_children@ExtraAttackCharaBaseInf@@UAEHXZ",
+   "pdb_length": 90,
+   "layout_rva": {
+    "primary": [
+     "0xd6f0",
+     "0x15f0"
+    ],
+    "ordinary": [
+     "0xd6f0",
+     "0xda50"
+    ]
+   }
+  },
+  "0x417280": {
+   "kind": "virtual",
+   "linked_type": ".?AVExtraAttackCharaBaseInf@@",
+   "linked_vtable": "??_7ExtraAttackCharaBaseInf@@6B@",
+   "pdb_name": "ExtraAttackCharaBaseInf::finish_children",
+   "retail_type": ".?AVExtraAttackCharaBaseInf@@",
+   "retail_vtable": "0x5a8a68",
+   "slot": 13,
+   "symbol": "?finish_children@ExtraAttackCharaBaseInf@@UAEHXZ",
+   "pdb_length": 90,
+   "layout_rva": {
+    "primary": [
+     "0xd750",
+     "0x13d0"
+    ],
+    "ordinary": [
+     "0xd750",
+     "0xdab0"
+    ]
+   }
+  },
+  "0x50d8a0": {
+   "kind": "virtual",
+   "linked_type": ".?AVExtraAttackCharaBaseInf@@",
+   "linked_vtable": "??_7ExtraAttackCharaBaseInf@@6B@",
+   "pdb_name": "ExtraAttackCharaBaseInf::request_extra",
+   "retail_type": ".?AVExtraAttackCharaBaseInf@@",
+   "retail_vtable": "0x5a8a68",
+   "slot": 5,
+   "symbol": "?request_extra@ExtraAttackCharaBaseInf@@UAEHXZ",
+   "pdb_length": 155,
+   "layout_rva": {
+    "primary": [
+     "0xd440",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0xd440",
+     "0xd7a0"
+    ]
+   }
+  },
+  "0x50d940": {
+   "kind": "virtual",
+   "linked_type": ".?AVExtraAttackCharaBaseInf@@",
+   "linked_vtable": "??_7ExtraAttackCharaBaseInf@@6B@",
+   "pdb_name": "ExtraAttackCharaBaseInf::has_pending",
+   "retail_type": ".?AVExtraAttackCharaBaseInf@@",
+   "retail_vtable": "0x5a8a68",
+   "slot": 9,
+   "symbol": "?has_pending@ExtraAttackCharaBaseInf@@UAE_NXZ",
+   "pdb_length": 56,
+   "layout_rva": {
+    "primary": [
+     "0xd7b0",
+     "0x10a0"
+    ],
+    "ordinary": [
+     "0xd7b0",
+     "0xdb10"
+    ]
+   }
+  }
+ }
+}

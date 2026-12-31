@@ -1,0 +1,146 @@
+{
+ "module": "wk_dot_ref_task_v2",
+ "report": "wk_dot_ref_task_v2-1",
+ "ordinary": "portable-wk_dot_ref_task_v2",
+ "source_sha256": "061d3737bfb057139b34e0f2cf5f049d0c2c0e3c7d10464af3750b2ee23d4122",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 128,
+  "length": 8,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 128,
+  "length": 8,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_ref_task_v2_probe",
+ "observed": {
+  "cases": 392,
+  "invocations": 1176,
+  "failures": 0,
+  "roots": 2
+ },
+ "entries": {
+  "0x402440": {
+   "body": 23,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "4ccee36085d86bd9f02493db75313abd7e41eb20f47d1da57fc75e81c658eba7",
+   "body_sha256": "9ace7f0c15650914746729d73a980c604c09a6cd6351cbec1df5ec5b9158d2c6",
+   "symbol": "?disable@TaskInf@@UAEXXZ",
+   "pdb_length": 23,
+   "fields": [],
+   "cases": 196,
+   "ordinary": [
+    {
+     "rva": "0xf450",
+     "digest": "4ccee36085d86bd9f02493db75313abd7e41eb20f47d1da57fc75e81c658eba7",
+     "raw": true
+    },
+    {
+     "rva": "0xf7b0",
+     "digest": "4ccee36085d86bd9f02493db75313abd7e41eb20f47d1da57fc75e81c658eba7",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xf450",
+     "digest": "4ccee36085d86bd9f02493db75313abd7e41eb20f47d1da57fc75e81c658eba7",
+     "raw": true
+    },
+    {
+     "rva": "0x1020",
+     "digest": "4ccee36085d86bd9f02493db75313abd7e41eb20f47d1da57fc75e81c658eba7",
+     "raw": true
+    }
+   ],
+   "domain": "Actual TaskInf original RTTI direct virtual slot independently observed with original successor; entire 23 body/32 raw full, two genuine task pointers with null, alias, and full bit patterns. Base native destructor flag0 actual and actual AbilityInf placement constructor followed by inherited virtual table targets. Whole object and each memory write checked; unrelated derived teardown outside this test. Five full old helpers preserved."
+  },
+  "0x402460": {
+   "body": 23,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "ecbfcc12acd09215bb4385f6c8be499fc92982aa4abc1e31c52e0cfff9cd7903",
+   "body_sha256": "affbc96b42b2ef7581160149b8a8ae274d9ef6f588e4f762b1b518dcd7f00e79",
+   "symbol": "?enable@TaskInf@@UAEXXZ",
+   "pdb_length": 23,
+   "fields": [],
+   "cases": 196,
+   "ordinary": [
+    {
+     "rva": "0xf470",
+     "digest": "ecbfcc12acd09215bb4385f6c8be499fc92982aa4abc1e31c52e0cfff9cd7903",
+     "raw": true
+    },
+    {
+     "rva": "0xf7d0",
+     "digest": "ecbfcc12acd09215bb4385f6c8be499fc92982aa4abc1e31c52e0cfff9cd7903",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xf470",
+     "digest": "ecbfcc12acd09215bb4385f6c8be499fc92982aa4abc1e31c52e0cfff9cd7903",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "ecbfcc12acd09215bb4385f6c8be499fc92982aa4abc1e31c52e0cfff9cd7903",
+     "raw": true
+    }
+   ],
+   "domain": "Actual TaskInf original RTTI direct virtual slot independently observed with original successor; entire 23 body/32 raw full, two genuine task pointers with null, alias, and full bit patterns. Base native destructor flag0 actual and actual AbilityInf placement constructor followed by inherited virtual table targets. Whole object and each memory write checked; unrelated derived teardown outside this test. Five full old helpers preserved."
+  }
+ },
+ "native_entries": {
+  "0x402440": {
+   "kind": "virtual",
+   "linked_type": ".?AVTaskInf@@",
+   "linked_vtable": "??_7TaskInf@@6B@",
+   "pdb_name": "TaskInf::disable",
+   "retail_type": ".?AVTaskInf@@",
+   "retail_vtable": "0x5a7290",
+   "slot": 1,
+   "symbol": "?disable@TaskInf@@UAEXXZ",
+   "pdb_length": 23,
+   "layout_rva": {
+    "primary": [
+     "0xf450",
+     "0x1020"
+    ],
+    "ordinary": [
+     "0xf450",
+     "0xf7b0"
+    ]
+   }
+  },
+  "0x402460": {
+   "kind": "virtual",
+   "linked_type": ".?AVTaskInf@@",
+   "linked_vtable": "??_7TaskInf@@6B@",
+   "pdb_name": "TaskInf::enable",
+   "retail_type": ".?AVTaskInf@@",
+   "retail_vtable": "0x5a7290",
+   "slot": 2,
+   "symbol": "?enable@TaskInf@@UAEXXZ",
+   "pdb_length": 23,
+   "layout_rva": {
+    "primary": [
+     "0xf470",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0xf470",
+     "0xf7d0"
+    ]
+   }
+  }
+ }
+}

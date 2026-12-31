@@ -1,0 +1,1264 @@
+{
+ "module": "wk_dot_ref_passive",
+ "report": "wk_dot_ref_passive-1",
+ "ordinary": "portable-wk_dot_ref_passive",
+ "source_sha256": "99f0ee2963e7bbf250c8c019cdb828c63c37dc322d6344c7065f41bec981fbeb",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 1376,
+  "length": 100,
+  "symbol": 6,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 1376,
+  "length": 100,
+  "symbol": 6,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_ref_passive_suite",
+ "observed": {
+  "cases": 4032,
+  "invocations": 12096,
+  "failures": 0,
+  "roots": 25
+ },
+ "entries": {
+  "0x408420": {
+   "body": 29,
+   "span": 32,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "fcaba784e48c5ffa403d7a5e0d97d873d46e7508e69e6be56826bf5da08037d6",
+   "body_sha256": "1ff29adb09b96ca4ce6faf7c967b7f5fa47330b4418d74b561d2aaef780b0983",
+   "symbol": "?on12@AbilityCardReimu2Inf@@UAEHXZ",
+   "pdb_length": 29,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e4a0",
+     "digest": "fcaba784e48c5ffa403d7a5e0d97d873d46e7508e69e6be56826bf5da08037d6",
+     "raw": true
+    },
+    {
+     "rva": "0x1e800",
+     "digest": "fcaba784e48c5ffa403d7a5e0d97d873d46e7508e69e6be56826bf5da08037d6",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e4a0",
+     "digest": "fcaba784e48c5ffa403d7a5e0d97d873d46e7508e69e6be56826bf5da08037d6",
+     "raw": true
+    },
+    {
+     "rva": "0x1080",
+     "digest": "fcaba784e48c5ffa403d7a5e0d97d873d46e7508e69e6be56826bf5da08037d6",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x4085a0": {
+   "body": 29,
+   "span": 32,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "31c94fbd332288235b652988c79288d546870b82a291b4872c2b957024df2028",
+   "body_sha256": "a04a7b7489b581640016dcc0bddc234ec01542e331666f096751a40d5870913b",
+   "symbol": "?on12@AbilityCardAunInf@@UAEHXZ",
+   "pdb_length": 29,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e500",
+     "digest": "31c94fbd332288235b652988c79288d546870b82a291b4872c2b957024df2028",
+     "raw": true
+    },
+    {
+     "rva": "0x1e860",
+     "digest": "31c94fbd332288235b652988c79288d546870b82a291b4872c2b957024df2028",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e500",
+     "digest": "31c94fbd332288235b652988c79288d546870b82a291b4872c2b957024df2028",
+     "raw": true
+    },
+    {
+     "rva": "0x1270",
+     "digest": "31c94fbd332288235b652988c79288d546870b82a291b4872c2b957024df2028",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x4085c0": {
+   "body": 29,
+   "span": 32,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "3a3ce70e2ac1257cfb9dc613fbb622f0a7fdeba72cb9a1b97a4f123235fc7bbd",
+   "body_sha256": "d01711aba578d44c42fba8832c44ddff637a19c864068e1be842557bde38ec71",
+   "symbol": "?on12@AbilityCardAun2Inf@@UAEHXZ",
+   "pdb_length": 29,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e520",
+     "digest": "3a3ce70e2ac1257cfb9dc613fbb622f0a7fdeba72cb9a1b97a4f123235fc7bbd",
+     "raw": true
+    },
+    {
+     "rva": "0x1e880",
+     "digest": "3a3ce70e2ac1257cfb9dc613fbb622f0a7fdeba72cb9a1b97a4f123235fc7bbd",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e520",
+     "digest": "3a3ce70e2ac1257cfb9dc613fbb622f0a7fdeba72cb9a1b97a4f123235fc7bbd",
+     "raw": true
+    },
+    {
+     "rva": "0x10c0",
+     "digest": "3a3ce70e2ac1257cfb9dc613fbb622f0a7fdeba72cb9a1b97a4f123235fc7bbd",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x4085e0": {
+   "body": 32,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "13e61898a2f64a20f90b7a76c6c2f2a42f09f06e808f5cc66d9aab5cd987a67d",
+   "body_sha256": "13e61898a2f64a20f90b7a76c6c2f2a42f09f06e808f5cc66d9aab5cd987a67d",
+   "symbol": "?on12@AbilityCardNazrin1Inf@@UAEHXZ",
+   "pdb_length": 32,
+   "fields": [
+    [
+     20,
+     "rel32",
+     "0x537c30",
+     "?change_lives@Profile@@QAEXHH@Z",
+     0
+    ]
+   ],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e540",
+     "digest": "e53a96a269744aacac6526ae3e0397468f33e3cb3c94db69d6b0543498368fcf",
+     "raw": false
+    },
+    {
+     "rva": "0x1e8a0",
+     "digest": "e53a96a269744aacac6526ae3e0397468f33e3cb3c94db69d6b0543498368fcf",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1e540",
+     "digest": "e53a96a269744aacac6526ae3e0397468f33e3cb3c94db69d6b0543498368fcf",
+     "raw": false
+    },
+    {
+     "rva": "0x10a0",
+     "digest": "d11058d7f34ff568b31df50ef8f0bdca70a0d96c8f4cd32b7866347cefb5bd3a",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x408600": {
+   "body": 29,
+   "span": 32,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "754fb36f39514ae608a37b814cafe42a5bc319bbd84e4ebe24da2b7c0deda70f",
+   "body_sha256": "c760d7beb03bc973a37a43855858034299ef9426227481062c606f8e88da0c78",
+   "symbol": "?on12@AbilityCardNazrin2Inf@@UAEHXZ",
+   "pdb_length": 29,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e560",
+     "digest": "754fb36f39514ae608a37b814cafe42a5bc319bbd84e4ebe24da2b7c0deda70f",
+     "raw": true
+    },
+    {
+     "rva": "0x1e8c0",
+     "digest": "754fb36f39514ae608a37b814cafe42a5bc319bbd84e4ebe24da2b7c0deda70f",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e560",
+     "digest": "754fb36f39514ae608a37b814cafe42a5bc319bbd84e4ebe24da2b7c0deda70f",
+     "raw": true
+    },
+    {
+     "rva": "0x1250",
+     "digest": "754fb36f39514ae608a37b814cafe42a5bc319bbd84e4ebe24da2b7c0deda70f",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x408d50": {
+   "body": 16,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "28e0e96f8a0da7f324fcd806c70b941a7f8687976f281d1076cb68d85cba0b1b",
+   "body_sha256": "28e0e96f8a0da7f324fcd806c70b941a7f8687976f281d1076cb68d85cba0b1b",
+   "symbol": "?on8@AbilityCardOrin2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e580",
+     "digest": "28e0e96f8a0da7f324fcd806c70b941a7f8687976f281d1076cb68d85cba0b1b",
+     "raw": true
+    },
+    {
+     "rva": "0x1e8e0",
+     "digest": "28e0e96f8a0da7f324fcd806c70b941a7f8687976f281d1076cb68d85cba0b1b",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e580",
+     "digest": "28e0e96f8a0da7f324fcd806c70b941a7f8687976f281d1076cb68d85cba0b1b",
+     "raw": true
+    },
+    {
+     "rva": "0x1050",
+     "digest": "28e0e96f8a0da7f324fcd806c70b941a7f8687976f281d1076cb68d85cba0b1b",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x409060": {
+   "body": 16,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "9f85c4c15dbb0bb915ad283f73b0e9df1cba5205c49571fa8f73471b8d7cad96",
+   "body_sha256": "9f85c4c15dbb0bb915ad283f73b0e9df1cba5205c49571fa8f73471b8d7cad96",
+   "symbol": "?on8@AbilityCardMamizou2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e590",
+     "digest": "9f85c4c15dbb0bb915ad283f73b0e9df1cba5205c49571fa8f73471b8d7cad96",
+     "raw": true
+    },
+    {
+     "rva": "0x1e8f0",
+     "digest": "9f85c4c15dbb0bb915ad283f73b0e9df1cba5205c49571fa8f73471b8d7cad96",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e590",
+     "digest": "9f85c4c15dbb0bb915ad283f73b0e9df1cba5205c49571fa8f73471b8d7cad96",
+     "raw": true
+    },
+    {
+     "rva": "0x1220",
+     "digest": "9f85c4c15dbb0bb915ad283f73b0e9df1cba5205c49571fa8f73471b8d7cad96",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x409070": {
+   "body": 16,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "722991f16fca2bcccebbb45ef366cdc95d6cac998b9289f3259e2344345c94f4",
+   "body_sha256": "722991f16fca2bcccebbb45ef366cdc95d6cac998b9289f3259e2344345c94f4",
+   "symbol": "?on8@AbilityCardYachie1Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e5a0",
+     "digest": "722991f16fca2bcccebbb45ef366cdc95d6cac998b9289f3259e2344345c94f4",
+     "raw": true
+    },
+    {
+     "rva": "0x1e900",
+     "digest": "722991f16fca2bcccebbb45ef366cdc95d6cac998b9289f3259e2344345c94f4",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e5a0",
+     "digest": "722991f16fca2bcccebbb45ef366cdc95d6cac998b9289f3259e2344345c94f4",
+     "raw": true
+    },
+    {
+     "rva": "0x1020",
+     "digest": "722991f16fca2bcccebbb45ef366cdc95d6cac998b9289f3259e2344345c94f4",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x409080": {
+   "body": 16,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "327d5c7d2ccb1b2ef5a011d4d2660ce5fc0503e27e8977f2ded392529c6ddbb8",
+   "body_sha256": "327d5c7d2ccb1b2ef5a011d4d2660ce5fc0503e27e8977f2ded392529c6ddbb8",
+   "symbol": "?on8@AbilityCardYachie2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e5b0",
+     "digest": "327d5c7d2ccb1b2ef5a011d4d2660ce5fc0503e27e8977f2ded392529c6ddbb8",
+     "raw": true
+    },
+    {
+     "rva": "0x1e910",
+     "digest": "327d5c7d2ccb1b2ef5a011d4d2660ce5fc0503e27e8977f2ded392529c6ddbb8",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e5b0",
+     "digest": "327d5c7d2ccb1b2ef5a011d4d2660ce5fc0503e27e8977f2ded392529c6ddbb8",
+     "raw": true
+    },
+    {
+     "rva": "0x11d0",
+     "digest": "327d5c7d2ccb1b2ef5a011d4d2660ce5fc0503e27e8977f2ded392529c6ddbb8",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x409090": {
+   "body": 16,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "b74fb9661b8d2a1dd5a5816ee32c6c0a0aa763507daaca24d8e12c1d92c2f724",
+   "body_sha256": "b74fb9661b8d2a1dd5a5816ee32c6c0a0aa763507daaca24d8e12c1d92c2f724",
+   "symbol": "?on8@AbilityCardSaki1Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e5c0",
+     "digest": "b74fb9661b8d2a1dd5a5816ee32c6c0a0aa763507daaca24d8e12c1d92c2f724",
+     "raw": true
+    },
+    {
+     "rva": "0x1e920",
+     "digest": "b74fb9661b8d2a1dd5a5816ee32c6c0a0aa763507daaca24d8e12c1d92c2f724",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e5c0",
+     "digest": "b74fb9661b8d2a1dd5a5816ee32c6c0a0aa763507daaca24d8e12c1d92c2f724",
+     "raw": true
+    },
+    {
+     "rva": "0x1210",
+     "digest": "b74fb9661b8d2a1dd5a5816ee32c6c0a0aa763507daaca24d8e12c1d92c2f724",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x4090a0": {
+   "body": 16,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "c8a00be1b5597cc3d01cbf0ee162fdb2c4e28a6254355aaccf6939f0dfd38a64",
+   "body_sha256": "c8a00be1b5597cc3d01cbf0ee162fdb2c4e28a6254355aaccf6939f0dfd38a64",
+   "symbol": "?on8@AbilityCardSaki2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e5d0",
+     "digest": "c8a00be1b5597cc3d01cbf0ee162fdb2c4e28a6254355aaccf6939f0dfd38a64",
+     "raw": true
+    },
+    {
+     "rva": "0x1e930",
+     "digest": "c8a00be1b5597cc3d01cbf0ee162fdb2c4e28a6254355aaccf6939f0dfd38a64",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e5d0",
+     "digest": "c8a00be1b5597cc3d01cbf0ee162fdb2c4e28a6254355aaccf6939f0dfd38a64",
+     "raw": true
+    },
+    {
+     "rva": "0x1040",
+     "digest": "c8a00be1b5597cc3d01cbf0ee162fdb2c4e28a6254355aaccf6939f0dfd38a64",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x4090b0": {
+   "body": 16,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "c94d3a550021facd9e78527876ddd8a515d141364860f4c35eb8bf8df921bab6",
+   "body_sha256": "c94d3a550021facd9e78527876ddd8a515d141364860f4c35eb8bf8df921bab6",
+   "symbol": "?on8@AbilityCardToutetsu1Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e5e0",
+     "digest": "c94d3a550021facd9e78527876ddd8a515d141364860f4c35eb8bf8df921bab6",
+     "raw": true
+    },
+    {
+     "rva": "0x1e940",
+     "digest": "c94d3a550021facd9e78527876ddd8a515d141364860f4c35eb8bf8df921bab6",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e5e0",
+     "digest": "c94d3a550021facd9e78527876ddd8a515d141364860f4c35eb8bf8df921bab6",
+     "raw": true
+    },
+    {
+     "rva": "0x1030",
+     "digest": "c94d3a550021facd9e78527876ddd8a515d141364860f4c35eb8bf8df921bab6",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x4090c0": {
+   "body": 16,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "a5366aab0e095d4dee7b5d2a75cbc378bf7ad6eeca6249a416525a881028ad3a",
+   "body_sha256": "a5366aab0e095d4dee7b5d2a75cbc378bf7ad6eeca6249a416525a881028ad3a",
+   "symbol": "?on8@AbilityCardToutetsu2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e5f0",
+     "digest": "a5366aab0e095d4dee7b5d2a75cbc378bf7ad6eeca6249a416525a881028ad3a",
+     "raw": true
+    },
+    {
+     "rva": "0x1e950",
+     "digest": "a5366aab0e095d4dee7b5d2a75cbc378bf7ad6eeca6249a416525a881028ad3a",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e5f0",
+     "digest": "a5366aab0e095d4dee7b5d2a75cbc378bf7ad6eeca6249a416525a881028ad3a",
+     "raw": true
+    },
+    {
+     "rva": "0x11e0",
+     "digest": "a5366aab0e095d4dee7b5d2a75cbc378bf7ad6eeca6249a416525a881028ad3a",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x4091e0": {
+   "body": 19,
+   "span": 32,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "856cd7f4090506d692979da7a5d38b192b7b5a4f06ed66f722d65963dd44d881",
+   "body_sha256": "f4db63bdf64063ae73a7851ef492f09fe82a1511ef785d2e3d0801021d73e417",
+   "symbol": "?on8@AbilityCardSuika2Inf@@UAEHXZ",
+   "pdb_length": 19,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e600",
+     "digest": "856cd7f4090506d692979da7a5d38b192b7b5a4f06ed66f722d65963dd44d881",
+     "raw": true
+    },
+    {
+     "rva": "0x1e960",
+     "digest": "856cd7f4090506d692979da7a5d38b192b7b5a4f06ed66f722d65963dd44d881",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e600",
+     "digest": "856cd7f4090506d692979da7a5d38b192b7b5a4f06ed66f722d65963dd44d881",
+     "raw": true
+    },
+    {
+     "rva": "0x11f0",
+     "digest": "856cd7f4090506d692979da7a5d38b192b7b5a4f06ed66f722d65963dd44d881",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x409300": {
+   "body": 16,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "8516b9a012ec424297e56468c97efc05bcfae23291ca23edbf604b096b95a99a",
+   "body_sha256": "8516b9a012ec424297e56468c97efc05bcfae23291ca23edbf604b096b95a99a",
+   "symbol": "?on8@AbilityCardBiten2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e620",
+     "digest": "8516b9a012ec424297e56468c97efc05bcfae23291ca23edbf604b096b95a99a",
+     "raw": true
+    },
+    {
+     "rva": "0x1e980",
+     "digest": "8516b9a012ec424297e56468c97efc05bcfae23291ca23edbf604b096b95a99a",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e620",
+     "digest": "8516b9a012ec424297e56468c97efc05bcfae23291ca23edbf604b096b95a99a",
+     "raw": true
+    },
+    {
+     "rva": "0x1240",
+     "digest": "8516b9a012ec424297e56468c97efc05bcfae23291ca23edbf604b096b95a99a",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x409410": {
+   "body": 16,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "948a36277fa4ea0d112d3728bc6bf63fc6402a5ed22eb36cc00a0be307656aca",
+   "body_sha256": "948a36277fa4ea0d112d3728bc6bf63fc6402a5ed22eb36cc00a0be307656aca",
+   "symbol": "?on8@AbilityCardEnoko2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e630",
+     "digest": "948a36277fa4ea0d112d3728bc6bf63fc6402a5ed22eb36cc00a0be307656aca",
+     "raw": true
+    },
+    {
+     "rva": "0x1e990",
+     "digest": "948a36277fa4ea0d112d3728bc6bf63fc6402a5ed22eb36cc00a0be307656aca",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e630",
+     "digest": "948a36277fa4ea0d112d3728bc6bf63fc6402a5ed22eb36cc00a0be307656aca",
+     "raw": true
+    },
+    {
+     "rva": "0x1230",
+     "digest": "948a36277fa4ea0d112d3728bc6bf63fc6402a5ed22eb36cc00a0be307656aca",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x409520": {
+   "body": 16,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "48cad3e6ef9bda09ca110e88bd7303e2a63756f8beed9837939dc662c2be520c",
+   "body_sha256": "48cad3e6ef9bda09ca110e88bd7303e2a63756f8beed9837939dc662c2be520c",
+   "symbol": "?on8@AbilityCardChiyari2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e640",
+     "digest": "48cad3e6ef9bda09ca110e88bd7303e2a63756f8beed9837939dc662c2be520c",
+     "raw": true
+    },
+    {
+     "rva": "0x1e9a0",
+     "digest": "48cad3e6ef9bda09ca110e88bd7303e2a63756f8beed9837939dc662c2be520c",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e640",
+     "digest": "48cad3e6ef9bda09ca110e88bd7303e2a63756f8beed9837939dc662c2be520c",
+     "raw": true
+    },
+    {
+     "rva": "0x1070",
+     "digest": "48cad3e6ef9bda09ca110e88bd7303e2a63756f8beed9837939dc662c2be520c",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x409640": {
+   "body": 16,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "92071051813dac8cf570d65428852bddd65ed8b49e552000f341653e975777ac",
+   "body_sha256": "92071051813dac8cf570d65428852bddd65ed8b49e552000f341653e975777ac",
+   "symbol": "?on8@AbilityCardHisami2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e650",
+     "digest": "92071051813dac8cf570d65428852bddd65ed8b49e552000f341653e975777ac",
+     "raw": true
+    },
+    {
+     "rva": "0x1e9b0",
+     "digest": "92071051813dac8cf570d65428852bddd65ed8b49e552000f341653e975777ac",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e650",
+     "digest": "92071051813dac8cf570d65428852bddd65ed8b49e552000f341653e975777ac",
+     "raw": true
+    },
+    {
+     "rva": "0x1060",
+     "digest": "92071051813dac8cf570d65428852bddd65ed8b49e552000f341653e975777ac",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  },
+  "0x409750": {
+   "body": 16,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "91898df84662ac1421bacdb5adaa50fc7339a0c485a2d4d51a2165c09f3b8330",
+   "body_sha256": "91898df84662ac1421bacdb5adaa50fc7339a0c485a2d4d51a2165c09f3b8330",
+   "symbol": "?on8@AbilityCardZanmu2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1e660",
+     "digest": "91898df84662ac1421bacdb5adaa50fc7339a0c485a2d4d51a2165c09f3b8330",
+     "raw": true
+    },
+    {
+     "rva": "0x1e9c0",
+     "digest": "91898df84662ac1421bacdb5adaa50fc7339a0c485a2d4d51a2165c09f3b8330",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1e660",
+     "digest": "91898df84662ac1421bacdb5adaa50fc7339a0c485a2d4d51a2165c09f3b8330",
+     "raw": true
+    },
+    {
+     "rva": "0x1010",
+     "digest": "91898df84662ac1421bacdb5adaa50fc7339a0c485a2d4d51a2165c09f3b8330",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native concrete AbilityCardInf-derived direct RTTI/vtable/PDB slot. Complete independently observed original interval, all native bytes executed in both normal toolchain layouts, actual re-armed or passive paths and second frame, whole owner/profile/card state and writes. Nazrin real Profile::change_lives call and exact child write order with valid original absent scene, no replacement game routine. Real original passive-list parent traverses 14 concrete slots on two actual owners and exact visit order; parent and extra-life routine ungraded. Prior six complete intervals and eighteen original parent types repeated."
+  }
+ },
+ "native_entries": {
+  "0x408260": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardInf@@",
+   "linked_vtable": "??_7AbilityCardInf@@6B@",
+   "pdb_name": "scalar deleting destructor'",
+   "retail_type": ".?AVAbilityCardInf@@",
+   "retail_vtable": "0x5a829c",
+   "slot": 22,
+   "symbol": "??_GAbilityCardInf@@UAEPAXI@Z",
+   "pdb_length": 115,
+   "layout_rva": {
+    "primary": [
+     "0x13bc0",
+     "0x1130"
+    ],
+    "ordinary": [
+     "0x13bc0",
+     "0x13f10"
+    ]
+   }
+  },
+  "0x4082e0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardReimuOpInf@@",
+   "linked_vtable": "??_7AbilityCardReimuOpInf@@6B@",
+   "pdb_name": "AbilityCardReimuOpInf::reset_visual",
+   "retail_type": ".?AVAbilityCardReimuOpInf@@",
+   "retail_vtable": "0x5a81dc",
+   "slot": 14,
+   "symbol": "?reset_visual@AbilityCardReimuOpInf@@UAEXXZ",
+   "pdb_length": 17,
+   "layout_rva": {
+    "primary": [
+     "0x13d20",
+     "0x11b0"
+    ],
+    "ordinary": [
+     "0x13d20",
+     "0x14070"
+    ]
+   }
+  },
+  "0x408300": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardReimuOpInf@@",
+   "linked_vtable": "??_7AbilityCardReimuOpInf@@6B@",
+   "pdb_name": "AbilityCardReimuOpInf::drop_visual_flag",
+   "retail_type": ".?AVAbilityCardReimuOpInf@@",
+   "retail_vtable": "0x5a81dc",
+   "slot": 21,
+   "symbol": "?drop_visual_flag@AbilityCardReimuOpInf@@UAEXXZ",
+   "pdb_length": 5,
+   "layout_rva": {
+    "primary": [
+     "0x13d40",
+     "0x12a0"
+    ],
+    "ordinary": [
+     "0x13d40",
+     "0x14090"
+    ]
+   }
+  },
+  "0x408420": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardReimu2Inf@@",
+   "linked_vtable": "??_7AbilityCardReimu2Inf@@6B@",
+   "pdb_name": "AbilityCardReimu2Inf::on12",
+   "retail_type": ".?AVAbilityCardReimu2Inf@@",
+   "retail_vtable": "0x5a817c",
+   "slot": 12,
+   "symbol": "?on12@AbilityCardReimu2Inf@@UAEHXZ",
+   "pdb_length": 29,
+   "layout_rva": {
+    "primary": [
+     "0x1e4a0",
+     "0x1080"
+    ],
+    "ordinary": [
+     "0x1e4a0",
+     "0x1e800"
+    ]
+   }
+  },
+  "0x4085a0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardAunInf@@",
+   "linked_vtable": "??_7AbilityCardAunInf@@6B@",
+   "pdb_name": "AbilityCardAunInf::on12",
+   "retail_type": ".?AVAbilityCardAunInf@@",
+   "retail_vtable": "0x5a805c",
+   "slot": 12,
+   "symbol": "?on12@AbilityCardAunInf@@UAEHXZ",
+   "pdb_length": 29,
+   "layout_rva": {
+    "primary": [
+     "0x1e500",
+     "0x1270"
+    ],
+    "ordinary": [
+     "0x1e500",
+     "0x1e860"
+    ]
+   }
+  },
+  "0x4085c0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardAun2Inf@@",
+   "linked_vtable": "??_7AbilityCardAun2Inf@@6B@",
+   "pdb_name": "AbilityCardAun2Inf::on12",
+   "retail_type": ".?AVAbilityCardAun2Inf@@",
+   "retail_vtable": "0x5a7ffc",
+   "slot": 12,
+   "symbol": "?on12@AbilityCardAun2Inf@@UAEHXZ",
+   "pdb_length": 29,
+   "layout_rva": {
+    "primary": [
+     "0x1e520",
+     "0x10c0"
+    ],
+    "ordinary": [
+     "0x1e520",
+     "0x1e880"
+    ]
+   }
+  },
+  "0x4085e0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardNazrin1Inf@@",
+   "linked_vtable": "??_7AbilityCardNazrin1Inf@@6B@",
+   "pdb_name": "AbilityCardNazrin1Inf::on12",
+   "retail_type": ".?AVAbilityCardNazrin1Inf@@",
+   "retail_vtable": "0x5a7f9c",
+   "slot": 12,
+   "symbol": "?on12@AbilityCardNazrin1Inf@@UAEHXZ",
+   "pdb_length": 32,
+   "layout_rva": {
+    "primary": [
+     "0x1e540",
+     "0x10a0"
+    ],
+    "ordinary": [
+     "0x1e540",
+     "0x1e8a0"
+    ]
+   }
+  },
+  "0x408600": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardNazrin2Inf@@",
+   "linked_vtable": "??_7AbilityCardNazrin2Inf@@6B@",
+   "pdb_name": "AbilityCardNazrin2Inf::on12",
+   "retail_type": ".?AVAbilityCardNazrin2Inf@@",
+   "retail_vtable": "0x5a7f3c",
+   "slot": 12,
+   "symbol": "?on12@AbilityCardNazrin2Inf@@UAEHXZ",
+   "pdb_length": 29,
+   "layout_rva": {
+    "primary": [
+     "0x1e560",
+     "0x1250"
+    ],
+    "ordinary": [
+     "0x1e560",
+     "0x1e8c0"
+    ]
+   }
+  },
+  "0x408d50": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardOrin2Inf@@",
+   "linked_vtable": "??_7AbilityCardOrin2Inf@@6B@",
+   "pdb_name": "AbilityCardOrin2Inf::on8",
+   "retail_type": ".?AVAbilityCardOrin2Inf@@",
+   "retail_vtable": "0x5a7c3c",
+   "slot": 8,
+   "symbol": "?on8@AbilityCardOrin2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "layout_rva": {
+    "primary": [
+     "0x1e580",
+     "0x1050"
+    ],
+    "ordinary": [
+     "0x1e580",
+     "0x1e8e0"
+    ]
+   }
+  },
+  "0x409060": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardMamizou2Inf@@",
+   "linked_vtable": "??_7AbilityCardMamizou2Inf@@6B@",
+   "pdb_name": "AbilityCardMamizou2Inf::on8",
+   "retail_type": ".?AVAbilityCardMamizou2Inf@@",
+   "retail_vtable": "0x5a7abc",
+   "slot": 8,
+   "symbol": "?on8@AbilityCardMamizou2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "layout_rva": {
+    "primary": [
+     "0x1e590",
+     "0x1220"
+    ],
+    "ordinary": [
+     "0x1e590",
+     "0x1e8f0"
+    ]
+   }
+  },
+  "0x409070": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardYachie1Inf@@",
+   "linked_vtable": "??_7AbilityCardYachie1Inf@@6B@",
+   "pdb_name": "AbilityCardYachie1Inf::on8",
+   "retail_type": ".?AVAbilityCardYachie1Inf@@",
+   "retail_vtable": "0x5a7a5c",
+   "slot": 8,
+   "symbol": "?on8@AbilityCardYachie1Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "layout_rva": {
+    "primary": [
+     "0x1e5a0",
+     "0x1020"
+    ],
+    "ordinary": [
+     "0x1e5a0",
+     "0x1e900"
+    ]
+   }
+  },
+  "0x409080": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardYachie2Inf@@",
+   "linked_vtable": "??_7AbilityCardYachie2Inf@@6B@",
+   "pdb_name": "AbilityCardYachie2Inf::on8",
+   "retail_type": ".?AVAbilityCardYachie2Inf@@",
+   "retail_vtable": "0x5a79fc",
+   "slot": 8,
+   "symbol": "?on8@AbilityCardYachie2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "layout_rva": {
+    "primary": [
+     "0x1e5b0",
+     "0x11d0"
+    ],
+    "ordinary": [
+     "0x1e5b0",
+     "0x1e910"
+    ]
+   }
+  },
+  "0x409090": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardSaki1Inf@@",
+   "linked_vtable": "??_7AbilityCardSaki1Inf@@6B@",
+   "pdb_name": "AbilityCardSaki1Inf::on8",
+   "retail_type": ".?AVAbilityCardSaki1Inf@@",
+   "retail_vtable": "0x5a799c",
+   "slot": 8,
+   "symbol": "?on8@AbilityCardSaki1Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "layout_rva": {
+    "primary": [
+     "0x1e5c0",
+     "0x1210"
+    ],
+    "ordinary": [
+     "0x1e5c0",
+     "0x1e920"
+    ]
+   }
+  },
+  "0x4090a0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardSaki2Inf@@",
+   "linked_vtable": "??_7AbilityCardSaki2Inf@@6B@",
+   "pdb_name": "AbilityCardSaki2Inf::on8",
+   "retail_type": ".?AVAbilityCardSaki2Inf@@",
+   "retail_vtable": "0x5a793c",
+   "slot": 8,
+   "symbol": "?on8@AbilityCardSaki2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "layout_rva": {
+    "primary": [
+     "0x1e5d0",
+     "0x1040"
+    ],
+    "ordinary": [
+     "0x1e5d0",
+     "0x1e930"
+    ]
+   }
+  },
+  "0x4090b0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardToutetsu1Inf@@",
+   "linked_vtable": "??_7AbilityCardToutetsu1Inf@@6B@",
+   "pdb_name": "AbilityCardToutetsu1Inf::on8",
+   "retail_type": ".?AVAbilityCardToutetsu1Inf@@",
+   "retail_vtable": "0x5a78dc",
+   "slot": 8,
+   "symbol": "?on8@AbilityCardToutetsu1Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "layout_rva": {
+    "primary": [
+     "0x1e5e0",
+     "0x1030"
+    ],
+    "ordinary": [
+     "0x1e5e0",
+     "0x1e940"
+    ]
+   }
+  },
+  "0x4090c0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardToutetsu2Inf@@",
+   "linked_vtable": "??_7AbilityCardToutetsu2Inf@@6B@",
+   "pdb_name": "AbilityCardToutetsu2Inf::on8",
+   "retail_type": ".?AVAbilityCardToutetsu2Inf@@",
+   "retail_vtable": "0x5a787c",
+   "slot": 8,
+   "symbol": "?on8@AbilityCardToutetsu2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "layout_rva": {
+    "primary": [
+     "0x1e5f0",
+     "0x11e0"
+    ],
+    "ordinary": [
+     "0x1e5f0",
+     "0x1e950"
+    ]
+   }
+  },
+  "0x4091e0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardSuika2Inf@@",
+   "linked_vtable": "??_7AbilityCardSuika2Inf@@6B@",
+   "pdb_name": "AbilityCardSuika2Inf::on8",
+   "retail_type": ".?AVAbilityCardSuika2Inf@@",
+   "retail_vtable": "0x5a77bc",
+   "slot": 8,
+   "symbol": "?on8@AbilityCardSuika2Inf@@UAEHXZ",
+   "pdb_length": 19,
+   "layout_rva": {
+    "primary": [
+     "0x1e600",
+     "0x11f0"
+    ],
+    "ordinary": [
+     "0x1e600",
+     "0x1e960"
+    ]
+   }
+  },
+  "0x409300": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardBiten2Inf@@",
+   "linked_vtable": "??_7AbilityCardBiten2Inf@@6B@",
+   "pdb_name": "AbilityCardBiten2Inf::on8",
+   "retail_type": ".?AVAbilityCardBiten2Inf@@",
+   "retail_vtable": "0x5a76fc",
+   "slot": 8,
+   "symbol": "?on8@AbilityCardBiten2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "layout_rva": {
+    "primary": [
+     "0x1e620",
+     "0x1240"
+    ],
+    "ordinary": [
+     "0x1e620",
+     "0x1e980"
+    ]
+   }
+  },
+  "0x409410": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardEnoko2Inf@@",
+   "linked_vtable": "??_7AbilityCardEnoko2Inf@@6B@",
+   "pdb_name": "AbilityCardEnoko2Inf::on8",
+   "retail_type": ".?AVAbilityCardEnoko2Inf@@",
+   "retail_vtable": "0x5a763c",
+   "slot": 8,
+   "symbol": "?on8@AbilityCardEnoko2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "layout_rva": {
+    "primary": [
+     "0x1e630",
+     "0x1230"
+    ],
+    "ordinary": [
+     "0x1e630",
+     "0x1e990"
+    ]
+   }
+  },
+  "0x409520": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardChiyari2Inf@@",
+   "linked_vtable": "??_7AbilityCardChiyari2Inf@@6B@",
+   "pdb_name": "AbilityCardChiyari2Inf::on8",
+   "retail_type": ".?AVAbilityCardChiyari2Inf@@",
+   "retail_vtable": "0x5a757c",
+   "slot": 8,
+   "symbol": "?on8@AbilityCardChiyari2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "layout_rva": {
+    "primary": [
+     "0x1e640",
+     "0x1070"
+    ],
+    "ordinary": [
+     "0x1e640",
+     "0x1e9a0"
+    ]
+   }
+  },
+  "0x409640": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardHisami2Inf@@",
+   "linked_vtable": "??_7AbilityCardHisami2Inf@@6B@",
+   "pdb_name": "AbilityCardHisami2Inf::on8",
+   "retail_type": ".?AVAbilityCardHisami2Inf@@",
+   "retail_vtable": "0x5a74bc",
+   "slot": 8,
+   "symbol": "?on8@AbilityCardHisami2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "layout_rva": {
+    "primary": [
+     "0x1e650",
+     "0x1060"
+    ],
+    "ordinary": [
+     "0x1e650",
+     "0x1e9b0"
+    ]
+   }
+  },
+  "0x409750": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardZanmu2Inf@@",
+   "linked_vtable": "??_7AbilityCardZanmu2Inf@@6B@",
+   "pdb_name": "AbilityCardZanmu2Inf::on8",
+   "retail_type": ".?AVAbilityCardZanmu2Inf@@",
+   "retail_vtable": "0x5a73fc",
+   "slot": 8,
+   "symbol": "?on8@AbilityCardZanmu2Inf@@UAEHXZ",
+   "pdb_length": 16,
+   "layout_rva": {
+    "primary": [
+     "0x1e660",
+     "0x1010"
+    ],
+    "ordinary": [
+     "0x1e660",
+     "0x1e9c0"
+    ]
+   }
+  },
+  "0x409980": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardInf@@",
+   "linked_vtable": "??_7AbilityCardInf@@6B@",
+   "pdb_name": "AbilityCardInf::get_timer",
+   "retail_type": ".?AVAbilityCardInf@@",
+   "retail_vtable": "0x5a829c",
+   "slot": 16,
+   "symbol": "?get_timer@AbilityCardInf@@UBEHXZ",
+   "pdb_length": 4,
+   "layout_rva": {
+    "primary": [
+     "0x13b00",
+     "0x1290"
+    ],
+    "ordinary": [
+     "0x13b00",
+     "0x13e50"
+    ]
+   }
+  },
+  "0x409990": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardInf@@",
+   "linked_vtable": "??_7AbilityCardInf@@6B@",
+   "pdb_name": "AbilityCardInf::special_enabled",
+   "retail_type": ".?AVAbilityCardInf@@",
+   "retail_vtable": "0x5a829c",
+   "slot": 17,
+   "symbol": "?special_enabled@AbilityCardInf@@UBEIXZ",
+   "pdb_length": 10,
+   "layout_rva": {
+    "primary": [
+     "0x13b10",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x13b10",
+     "0x13e60"
+    ]
+   }
+  }
+ }
+}

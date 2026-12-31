@@ -1,0 +1,258 @@
+{
+ "module": "wk_dot_native_script_constructor",
+ "report": "wk_dot_native_script_constructor-1",
+ "ordinary": "portable-wk_dot_native_script_constructor",
+ "source_sha256": "47de3725105afe2b0e42145ac9fb7a2f70c01b479a17296398586e3e5f7d9563",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 27392,
+  "length": 184,
+  "symbol": 1106,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 27392,
+  "length": 184,
+  "symbol": 1106,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_native_script_constructor_suite",
+ "observed": {
+  "cases": 247864,
+  "invocations": 743592,
+  "failures": 0,
+  "roots": 53
+ },
+ "entries": {
+  "0x411180": {
+   "body": 92,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "50e8cfe722464827dfbdd5235d33294e507f50b419a39170e2a614a5b4948be4",
+   "body_sha256": "03a4c3fe51aa600262ba0c37154d4a2566b5a021f5a518a0b100aa79bfb212bb",
+   "symbol": "??0ScriptHost@@QAE@XZ",
+   "pdb_length": 92,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x5a8510",
+     "??_7ScriptHost@@6B@",
+     0
+    ],
+    [
+     34,
+     "rel32",
+     "0x411030",
+     "??0Frame@@QAE@XZ",
+     0
+    ]
+   ],
+   "cases": 224,
+   "ordinary": [
+    {
+     "rva": "0x3090",
+     "digest": "f8ca7793e1a38c07b75cd21b5897bc2aec8c5e621234b74987bf036cae2f47ba",
+     "raw": false
+    },
+    {
+     "rva": "0x33e0",
+     "digest": "40218777cd5ea99b7dddb82d393eca852ebe029640cbaa9c67c557c8295fcfe7",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3090",
+     "digest": "48a6fb607d2a1cb769e50e79480ccd2a2566f5d6720d00a30b4db1243342d55e",
+     "raw": false
+    },
+    {
+     "rva": "0x38a0",
+     "digest": "80fc7937a57aad0dedb1ef9ea6a39507ab281bdd70d6751ee6159b7dffb9a6b9",
+     "raw": false
+    }
+   ],
+   "domain": "Real native C++ ScriptHost constructor, original direct factory call and actual compiled factory→derived constructor→base chain, actual RTTI vptr write. 224 scenarios, complete92 body, five genuine default virtual methods, frame ownership, teardown, 56 original/compiled factory prefixes per image. Terminal allocator and OS allocator lock/thread modeled. All old52 roots and eight complete helpers unchanged."
+  }
+ },
+ "native_entries": {
+  "0x411180": {
+   "kind": "constructor",
+   "linked_chain": [
+    {
+     "offset": 72,
+     "pdb_length": 192,
+     "pdb_name": "ArrivalManager::create_actor",
+     "symbol": "?create_actor@ArrivalManager@@QAEPAUSpawnContext@@PBDPBUSpawnRequest@@@Z"
+    },
+    {
+     "offset": 3,
+     "pdb_length": 81,
+     "pdb_name": "SpawnContext::SpawnContext",
+     "symbol": "??0SpawnContext@@QAE@XZ"
+    }
+   ],
+   "linked_type": ".?AUScriptHost@@",
+   "linked_vtable": "??_7ScriptHost@@6B@",
+   "pdb_name": "ScriptHost::ScriptHost",
+   "retail_chain": [
+    {
+     "address": "0x50d410",
+     "length": 517,
+     "offset": 76
+    }
+   ],
+   "retail_type": ".?AVSptInf@@",
+   "retail_vtable": "0x5a8510",
+   "symbol": "??0ScriptHost@@QAE@XZ",
+   "vptr_field": 8,
+   "pdb_length": 92,
+   "layout_rva": {
+    "primary": [
+     "0x3090",
+     "0x38a0"
+    ],
+    "ordinary": [
+     "0x3090",
+     "0x33e0"
+    ]
+   },
+   "body_length": 92,
+   "vptr_reference": [
+    8,
+    "abs32",
+    "0x5a8510"
+   ],
+   "layout_callers": {
+    "primary": [
+     [
+      "0xb0d0",
+      "0xb020"
+     ],
+     [
+      "0xb0d0",
+      "0xb020"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0xb0d0",
+      "0xb020"
+     ],
+     [
+      "0xb430",
+      "0xb380"
+     ]
+    ]
+   }
+  },
+  "0x411d40": {
+   "kind": "virtual",
+   "linked_type": ".?AUSpawnContext@@",
+   "linked_vtable": "??_7SpawnContext@@6B@",
+   "pdb_name": "scalar deleting destructor'",
+   "retail_type": ".?AVEnemyInf@@",
+   "retail_vtable": "0x5a852c",
+   "slot": 0,
+   "symbol": "??_GSpawnContext@@UAEPAXI@Z",
+   "pdb_length": 38,
+   "layout_rva": {
+    "primary": [
+     "0xafb0",
+     "0x4b10"
+    ],
+    "ordinary": [
+     "0xafb0",
+     "0xb310"
+    ]
+   }
+  },
+  "0x4fc290": {
+   "kind": "virtual",
+   "linked_type": ".?AUSpawnContext@@",
+   "linked_vtable": "??_7SpawnContext@@6B@",
+   "pdb_name": "SpawnContext::resolve_fdst",
+   "retail_type": ".?AVEnemyInf@@",
+   "retail_vtable": "0x5a852c",
+   "slot": 5,
+   "symbol": "?resolve_fdst@SpawnContext@@UAEPAMH@Z",
+   "pdb_length": 657,
+   "layout_rva": {
+    "primary": [
+     "0x8500",
+     "0x3b50"
+    ],
+    "ordinary": [
+     "0x8500",
+     "0x8860"
+    ]
+   }
+  },
+  "0x4fc530": {
+   "kind": "virtual",
+   "linked_type": ".?AUSpawnContext@@",
+   "linked_vtable": "??_7SpawnContext@@6B@",
+   "pdb_name": "SpawnContext::resolve_float",
+   "retail_type": ".?AVEnemyInf@@",
+   "retail_vtable": "0x5a852c",
+   "slot": 4,
+   "symbol": "?resolve_float@SpawnContext@@UAEMH@Z",
+   "pdb_length": 3996,
+   "layout_rva": {
+    "primary": [
+     "0x9b80",
+     "0x1c30"
+    ],
+    "ordinary": [
+     "0x9b80",
+     "0x9ee0"
+    ]
+   }
+  },
+  "0x4fd4d0": {
+   "kind": "virtual",
+   "linked_type": ".?AUSpawnContext@@",
+   "linked_vtable": "??_7SpawnContext@@6B@",
+   "pdb_name": "SpawnContext::resolve_idst",
+   "retail_type": ".?AVEnemyInf@@",
+   "retail_vtable": "0x5a852c",
+   "slot": 3,
+   "symbol": "?resolve_idst@SpawnContext@@UAEPAHH@Z",
+   "pdb_length": 586,
+   "layout_rva": {
+    "primary": [
+     "0x87a0",
+     "0x3900"
+    ],
+    "ordinary": [
+     "0x87a0",
+     "0x8b00"
+    ]
+   }
+  },
+  "0x4fd720": {
+   "kind": "virtual",
+   "linked_type": ".?AUSpawnContext@@",
+   "linked_vtable": "??_7SpawnContext@@6B@",
+   "pdb_name": "SpawnContext::resolve_int",
+   "retail_type": ".?AVEnemyInf@@",
+   "retail_vtable": "0x5a852c",
+   "slot": 2,
+   "symbol": "?resolve_int@SpawnContext@@UAEHH@Z",
+   "pdb_length": 3116,
+   "layout_rva": {
+    "primary": [
+     "0x8e60",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x8e60",
+     "0x91c0"
+    ]
+   }
+  }
+ }
+}

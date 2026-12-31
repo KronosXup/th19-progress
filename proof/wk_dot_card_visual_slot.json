@@ -1,0 +1,95 @@
+{
+ "module": "wk_dot_card_visual_slot",
+ "report": "wk_dot_card_visual_slot-1",
+ "ordinary": "portable-wk_dot_card_visual_slot",
+ "source_sha256": "91f55d7d22138f17c235333f37412fdac36fb690d2b355acbcfafca30b179ec2",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 928,
+  "length": 8,
+  "symbol": 10,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 928,
+  "length": 8,
+  "symbol": 10,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_card_visual_slot_suite",
+ "observed": {
+  "cases": 444,
+  "invocations": 1332,
+  "failures": 0,
+  "roots": 2
+ },
+ "entries": {
+  "0x4dea70": {
+   "body": 298,
+   "span": 304,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "68459ec3be23a04aca1a0ca8f1a08389a04d61b98213945a7a84a89fa21993f8",
+   "body_sha256": "c6edb3a897fa1161076b7e468fdd5782552313e4d48a8efaec08dbb5b859ebbc",
+   "symbol": "?f_4dea70@CardEffect@@QAEPAUCardVisual@@HHHHH@Z",
+   "pdb_length": 298,
+   "fields": [
+    [
+     81,
+     "rel32",
+     "0x4cb3d0",
+     "?dispose@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     228,
+     "rel32",
+     "0x4cb960",
+     "?support_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     238,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     253,
+     "rel32",
+     "0x4cb8b0",
+     "?lookup@Manager@@QAEPAUObject@@UHandle@@@Z",
+     0
+    ]
+   ],
+   "cases": 156,
+   "ordinary": [
+    {
+     "rva": "0x1b5b0",
+     "digest": "dfd57f159e41602d435992c398db8605d935178de7ca89092a5d6500bf003805",
+     "raw": false
+    },
+    {
+     "rva": "0x1b910",
+     "digest": "96c047bf19292392158b1b35bc0b56bcce69c1539392da146ef04b2c0a6d7842",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1b5b0",
+     "digest": "dfd57f159e41602d435992c398db8605d935178de7ca89092a5d6500bf003805",
+     "raw": false
+    },
+    {
+     "rva": "0x10a0",
+     "digest": "8dcfb828d499852370b7f8cb23ceac5412886709eaabbccbe1173e108c9a5769",
+     "raw": false
+    }
+   ],
+   "domain": "Native ability visual slot initialization, old release/recursive mark, real pool take, template, inactive VM, published handle and lookup, fixed position, full side/VM state. Legal available slots and full pool. Actual induced post-allocation invalid handle clearing and null store fault separately verified (all298 combined). Lower lock boundary modeled; Bank allocation itself not claimed matched."
+  }
+ }
+}

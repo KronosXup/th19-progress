@@ -1,0 +1,87 @@
+{
+ "module": "wk_dot_ref_item",
+ "report": "wk_dot_ref_item-1",
+ "ordinary": "portable-wk_dot_ref_item",
+ "source_sha256": "daa8bdacc492166be6c8fbfff41a7c4a055f31e22147822e16a4e391636d555a",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 96,
+  "length": 4,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 96,
+  "length": 4,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_ref_item_direct",
+ "observed": {
+  "cases": 280,
+  "invocations": 840,
+  "failures": 0,
+  "roots": 1
+ },
+ "entries": {
+  "0x4146d0": {
+   "body": 34,
+   "span": 48,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "aaef6ec7707e50eee44b7d68ecd4fac105e840375611fbdd77ee1671bb81a333",
+   "body_sha256": "41ca265cf32544efa9255829d975ef4c4f7e6f4635e23cd4a9a9f55951dbe6f5",
+   "symbol": "?disable@ItemInf@@UAEXXZ",
+   "pdb_length": 34,
+   "fields": [],
+   "cases": 280,
+   "ordinary": [
+    {
+     "rva": "0x23220",
+     "digest": "aaef6ec7707e50eee44b7d68ecd4fac105e840375611fbdd77ee1671bb81a333",
+     "raw": true
+    },
+    {
+     "rva": "0x23560",
+     "digest": "aaef6ec7707e50eee44b7d68ecd4fac105e840375611fbdd77ee1671bb81a333",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x23220",
+     "digest": "aaef6ec7707e50eee44b7d68ecd4fac105e840375611fbdd77ee1671bb81a333",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "aaef6ec7707e50eee44b7d68ecd4fac105e840375611fbdd77ee1671bb81a333",
+     "raw": true
+    }
+   ],
+   "domain": "Original-only independently witnessed ItemInf RTTI direct slot1, whole raw34/48; real original and candidate direct three owned tasks, all null/alias/flag cases, inherited TaskInf two-pointer resume is deliberately asymmetric. Actual already sealed 5217F0 scheduler and five real helpers; real registered queue, whole pool, callback, then native virtual slot writes exact order; terminal OS bounded heap and hidden renderer per previously accepted scope. Two base native roots and six scheduler-related complete scopes retained, no extra score. Real wrong derived third flag bit rejected; all old original observation versions and prior formal results unchanged."
+  }
+ },
+ "native_entries": {
+  "0x4146d0": {
+   "kind": "virtual",
+   "linked_type": ".?AVItemInf@@",
+   "linked_vtable": "??_7ItemInf@@6B@",
+   "pdb_name": "ItemInf::disable",
+   "retail_type": ".?AVItemInf@@",
+   "retail_vtable": "0x5a8628",
+   "slot": 1,
+   "symbol": "?disable@ItemInf@@UAEXXZ",
+   "pdb_length": 34,
+   "layout_rva": {
+    "primary": [
+     "0x23220",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x23220",
+     "0x23560"
+    ]
+   }
+  }
+ }
+}

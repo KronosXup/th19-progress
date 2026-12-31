@@ -1,0 +1,205 @@
+{
+ "module": "wk_dot_ref_laser_slots",
+ "report": "wk_dot_ref_laser_slots-1",
+ "ordinary": "portable-wk_dot_ref_laser_slots",
+ "source_sha256": "ccfce5b364c72135cafce7595b399b9d3b64bf889f9845f2871dd04309885fde",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 352,
+  "length": 12,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 352,
+  "length": 12,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_ref_laser_slots_probe",
+ "observed": {
+  "cases": 864,
+  "invocations": 2592,
+  "failures": 0,
+  "roots": 3
+ },
+ "entries": {
+  "0x415a00": {
+   "body": 44,
+   "span": 48,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "87dcf21ee24f44564c02f47280b54f0771fb78a39b18a971f990b3a19e7e8c20",
+   "body_sha256": "87c11d8cc644ddb89dbb4649b6b0a8e8ed7fd2c742c8e2d9c367385bd42569c5",
+   "symbol": "?place@LaserInfiniteInf@@UAEXABUVec@@@Z",
+   "pdb_length": 44,
+   "fields": [],
+   "cases": 288,
+   "ordinary": [
+    {
+     "rva": "0xccb0",
+     "digest": "87dcf21ee24f44564c02f47280b54f0771fb78a39b18a971f990b3a19e7e8c20",
+     "raw": true
+    },
+    {
+     "rva": "0xd000",
+     "digest": "87dcf21ee24f44564c02f47280b54f0771fb78a39b18a971f990b3a19e7e8c20",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xccb0",
+     "digest": "87dcf21ee24f44564c02f47280b54f0771fb78a39b18a971f990b3a19e7e8c20",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "87dcf21ee24f44564c02f47280b54f0771fb78a39b18a971f990b3a19e7e8c20",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original-only verified LaserInfiniteInf slot0 44/48 raw, sequential base Vec copy and same-object mirror origin. All full memory, actual alias cases and floating bit patterns, four writes and exact order. No observed external service. Same fixed shared source keeps all144 copied old passed roots, both complete previous 416230 and 530C60 scopes, and actual independently replayed prior320 corrected storage direct and100 two-sided parent cases. Natural wrong common neighbor counterexample rejected. Other unmatched derived destructor and full parent bodies are not credited."
+  },
+  "0x416160": {
+   "body": 25,
+   "span": 32,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "59345a64255821b34d2427de1fdcce2bfdc832a0f18b855d52cdc5c9d2c17f24",
+   "body_sha256": "1894c26f2500e26747eaa824b47c3fa3efbb9d10dd514d130b3e11a348350686",
+   "symbol": "?place@LaserDataInf@@UAEXABUVec@@@Z",
+   "pdb_length": 25,
+   "fields": [],
+   "cases": 288,
+   "ordinary": [
+    {
+     "rva": "0xc520",
+     "digest": "59345a64255821b34d2427de1fdcce2bfdc832a0f18b855d52cdc5c9d2c17f24",
+     "raw": true
+    },
+    {
+     "rva": "0xc870",
+     "digest": "59345a64255821b34d2427de1fdcce2bfdc832a0f18b855d52cdc5c9d2c17f24",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xc520",
+     "digest": "59345a64255821b34d2427de1fdcce2bfdc832a0f18b855d52cdc5c9d2c17f24",
+     "raw": true
+    },
+    {
+     "rva": "0x1090",
+     "digest": "59345a64255821b34d2427de1fdcce2bfdc832a0f18b855d52cdc5c9d2c17f24",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original-only verified base LaserDataInf slot0 25/32 raw. Independent full-state sequential Vec data copy, bit patterns including NaN/infinity/subnormals, external and same-object overlapping/alias input, both ordered writes and actual return register. No observed external service. Same fixed shared source keeps all144 copied old passed roots, both complete previous 416230 and 530C60 scopes, and actual independently replayed prior320 corrected storage direct and100 two-sided parent cases. Natural wrong common neighbor counterexample rejected. Other unmatched derived destructor and full parent bodies are not credited."
+  },
+  "0x4161a0": {
+   "body": 82,
+   "span": 96,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "a0eb292ddf6477a97e5b98b7b61efe1cfb3be3186739e70597f669c02672fa5c",
+   "body_sha256": "f91743d026edcb17d47304b468ebfd54c9098f940d6c56092ea6897bc5283a53",
+   "symbol": "?detach@LaserDataInf@@UAEHXZ",
+   "pdb_length": 82,
+   "fields": [],
+   "cases": 288,
+   "ordinary": [
+    {
+     "rva": "0xcaa0",
+     "digest": "a0eb292ddf6477a97e5b98b7b61efe1cfb3be3186739e70597f669c02672fa5c",
+     "raw": true
+    },
+    {
+     "rva": "0xcdf0",
+     "digest": "a0eb292ddf6477a97e5b98b7b61efe1cfb3be3186739e70597f669c02672fa5c",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xcaa0",
+     "digest": "a0eb292ddf6477a97e5b98b7b61efe1cfb3be3186739e70597f669c02672fa5c",
+     "raw": true
+    },
+    {
+     "rva": "0x1030",
+     "digest": "a0eb292ddf6477a97e5b98b7b61efe1cfb3be3186739e70597f669c02672fa5c",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original-only verified base LaserDataInf direct slot9 82/96 raw. Actual Hook tail/next/prev and self resets under all16 linked topologies and controlled object aliases, exact write order/address/width/value, full fixture and return0. No observed external service. Same fixed shared source keeps all144 copied old passed roots, both complete previous 416230 and 530C60 scopes, and actual independently replayed prior320 corrected storage direct and100 two-sided parent cases. Natural wrong common neighbor counterexample rejected. Other unmatched derived destructor and full parent bodies are not credited."
+  }
+ },
+ "native_entries": {
+  "0x415a00": {
+   "kind": "virtual",
+   "linked_type": ".?AVLaserInfiniteInf@@",
+   "linked_vtable": "??_7LaserInfiniteInf@@6B@",
+   "pdb_name": "LaserInfiniteInf::place",
+   "retail_type": ".?AVLaserInfiniteInf@@",
+   "retail_vtable": "0x5a873c",
+   "slot": 0,
+   "symbol": "?place@LaserInfiniteInf@@UAEXABUVec@@@Z",
+   "pdb_length": 44,
+   "layout_rva": {
+    "primary": [
+     "0xccb0",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0xccb0",
+     "0xd000"
+    ]
+   }
+  },
+  "0x416160": {
+   "kind": "virtual",
+   "linked_type": ".?AVLaserDataInf@@",
+   "linked_vtable": "??_7LaserDataInf@@6B@",
+   "pdb_name": "LaserDataInf::place",
+   "retail_type": ".?AVLaserDataInf@@",
+   "retail_vtable": "0x5a88ec",
+   "slot": 0,
+   "symbol": "?place@LaserDataInf@@UAEXABUVec@@@Z",
+   "pdb_length": 25,
+   "layout_rva": {
+    "primary": [
+     "0xc520",
+     "0x1090"
+    ],
+    "ordinary": [
+     "0xc520",
+     "0xc870"
+    ]
+   }
+  },
+  "0x4161a0": {
+   "kind": "virtual",
+   "linked_type": ".?AVLaserDataInf@@",
+   "linked_vtable": "??_7LaserDataInf@@6B@",
+   "pdb_name": "LaserDataInf::detach",
+   "retail_type": ".?AVLaserDataInf@@",
+   "retail_vtable": "0x5a88ec",
+   "slot": 9,
+   "symbol": "?detach@LaserDataInf@@UAEHXZ",
+   "pdb_length": 82,
+   "layout_rva": {
+    "primary": [
+     "0xcaa0",
+     "0x1030"
+    ],
+    "ordinary": [
+     "0xcaa0",
+     "0xcdf0"
+    ]
+   }
+  }
+ }
+}

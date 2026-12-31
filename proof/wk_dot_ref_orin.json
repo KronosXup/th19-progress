@@ -1,0 +1,226 @@
+{
+ "module": "wk_dot_ref_orin",
+ "report": "wk_dot_ref_orin-1",
+ "ordinary": "portable-wk_dot_ref_orin",
+ "source_sha256": "987799c3c3cf4952676cf1cc2bcabcc276de13ebab51102bce661dde1fbf899b",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 1024,
+  "length": 20,
+  "symbol": 16,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 1024,
+  "length": 20,
+  "symbol": 16,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_ref_orin_suite",
+ "observed": {
+  "cases": 1968,
+  "invocations": 5904,
+  "failures": 0,
+  "roots": 5
+ },
+ "entries": {
+  "0x41cb80": {
+   "body": 26,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "8a7582d74a17650229c75433fea3e78e5db1bf4dc16e2dd4d1d34b6a853deee6",
+   "body_sha256": "166b24bb08e363b34990849138d675bc245fd81033190e6c5d9a3a95af5f060b",
+   "symbol": "?clear_picture@AuraOrinInf@@UAEHXZ",
+   "pdb_length": 26,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x4cb3d0",
+     "?support_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     18,
+     "rel32",
+     "0x4cb3d0",
+     "?support_4cb3d0@Handle@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 432,
+   "ordinary": [
+    {
+     "rva": "0x13970",
+     "digest": "efde16418dc32549b43080ab685486da4df596d350c077e227fdce02d7679565",
+     "raw": false
+    },
+    {
+     "rva": "0x13cc0",
+     "digest": "efde16418dc32549b43080ab685486da4df596d350c077e227fdce02d7679565",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x13970",
+     "digest": "efde16418dc32549b43080ab685486da4df596d350c077e227fdce02d7679565",
+     "raw": false
+    },
+    {
+     "rva": "0x1010",
+     "digest": "85907390c7ad69e8403c7f404b805741fbdb14eff3114bb148e241c8cb33ebc0",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original-only independently observed AuraOrinInf slot10 26/32 mapped two direct real references to the same complete old Handle::release. 432 independent whole object/pool cases: 108 permutations of primary/satellite null, valid, stale, inactive, sparse and shared handles plus0/1/2 child depth. Actual release sequence main then satellite, every mark/handle write and unchanged surrounding memory independently checked, full26 executed. Native distinct true Orin slot6 copy of original416FC0 also complete16 and216 real cases, only clears main; kept uncredited. Natural reverse release rejected. Exact RTTI and actual native constructor. Same fixed corrected source retains all three former native Reimu/Nazrin roots and genuine uncredited slot10 copy, real current activation/animation VM and prior behavior replayed, all three complete old release helpers, 160 copied old per layout unchanged. Earlier unmatched motion/parent bytes not counted."
+  },
+  "0x41cba0": {
+   "body": 11,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "e06899cddd9d4ed4688a59ce4c9b1b83faa8f917271b543319544857687d114c",
+   "body_sha256": "ce600d1d67a68e1807506c96dd15484863ccbaea1a210f8fd23cbe17d209a48d",
+   "symbol": "?persists@AuraOrinInf@@UBE_NXZ",
+   "pdb_length": 11,
+   "fields": [],
+   "cases": 240,
+   "ordinary": [
+    {
+     "rva": "0x13960",
+     "digest": "e06899cddd9d4ed4688a59ce4c9b1b83faa8f917271b543319544857687d114c",
+     "raw": true
+    },
+    {
+     "rva": "0x13cb0",
+     "digest": "e06899cddd9d4ed4688a59ce4c9b1b83faa8f917271b543319544857687d114c",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x13960",
+     "digest": "e06899cddd9d4ed4688a59ce4c9b1b83faa8f917271b543319544857687d114c",
+     "raw": true
+    },
+    {
+     "rva": "0x1190",
+     "digest": "e06899cddd9d4ed4688a59ce4c9b1b83faa8f917271b543319544857687d114c",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original-only independently observed AuraOrinInf slot9 11/16 raw. True signed remaining input 240 cases including INT_MIN/MAX, positive, zero and negative; full object/pool unchanged, x86 bool AL and preserved register bits, complete11 actual executed. Natural >=0 rejected. Exact RTTI and actual native constructor. Same fixed corrected source retains all three former native Reimu/Nazrin roots and genuine uncredited slot10 copy, real current activation/animation VM and prior behavior replayed, all three complete old release helpers, 160 copied old per layout unchanged. Earlier unmatched motion/parent bytes not counted."
+  }
+ },
+ "native_entries": {
+  "0x416f60": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraReimuInf::box_contact",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 8,
+   "symbol": "?box_contact@AuraReimuInf@@UAEHPBUVec@@MMM@Z",
+   "pdb_length": 89,
+   "layout_rva": {
+    "primary": [
+     "0x13ca0",
+     "0x11a0"
+    ],
+    "ordinary": [
+     "0x13ca0",
+     "0x13ff0"
+    ]
+   }
+  },
+  "0x416fc0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraReimuInf::stop",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 6,
+   "symbol": "?stop@AuraReimuInf@@UAEHXZ",
+   "pdb_length": 11,
+   "layout_rva": {
+    "primary": [
+     "0x13770",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x13770",
+     "0x13ac0"
+    ]
+   }
+  },
+  "0x41aba0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraNazrinInf@@",
+   "linked_vtable": "??_7AuraNazrinInf@@6B@",
+   "pdb_name": "AuraNazrinInf::activate",
+   "retail_type": ".?AVAuraNazrinInf@@",
+   "retail_vtable": "0x5a8ef4",
+   "slot": 2,
+   "symbol": "?activate@AuraNazrinInf@@UAEHXZ",
+   "pdb_length": 349,
+   "layout_rva": {
+    "primary": [
+     "0x13eb0",
+     "0x1030"
+    ],
+    "ordinary": [
+     "0x13eb0",
+     "0x14200"
+    ]
+   }
+  },
+  "0x41cb80": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraOrinInf@@",
+   "linked_vtable": "??_7AuraOrinInf@@6B@",
+   "pdb_name": "AuraOrinInf::clear_picture",
+   "retail_type": ".?AVAuraOrinInf@@",
+   "retail_vtable": "0x5a901c",
+   "slot": 10,
+   "symbol": "?clear_picture@AuraOrinInf@@UAEHXZ",
+   "pdb_length": 26,
+   "layout_rva": {
+    "primary": [
+     "0x13970",
+     "0x1010"
+    ],
+    "ordinary": [
+     "0x13970",
+     "0x13cc0"
+    ]
+   }
+  },
+  "0x41cba0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraOrinInf@@",
+   "linked_vtable": "??_7AuraOrinInf@@6B@",
+   "pdb_name": "AuraOrinInf::persists",
+   "retail_type": ".?AVAuraOrinInf@@",
+   "retail_vtable": "0x5a901c",
+   "slot": 9,
+   "symbol": "?persists@AuraOrinInf@@UBE_NXZ",
+   "pdb_length": 11,
+   "layout_rva": {
+    "primary": [
+     "0x13960",
+     "0x1190"
+    ],
+    "ordinary": [
+     "0x13960",
+     "0x13cb0"
+    ]
+   }
+  }
+ }
+}

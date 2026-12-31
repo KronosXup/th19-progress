@@ -1,0 +1,142 @@
+{
+ "module": "wk_dot_native_card_base",
+ "report": "wk_dot_native_card_base-1",
+ "ordinary": "portable-wk_dot_native_card_base",
+ "source_sha256": "831c5f5bd313ce967b30a6093ac39c82a3030cc1b4bbbadaeefe01449f7768b9",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 416,
+  "length": 8,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 416,
+  "length": 8,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_native_card_base_suite",
+ "observed": {
+  "cases": 576,
+  "invocations": 1728,
+  "failures": 0,
+  "roots": 2
+ },
+ "entries": {
+  "0x408260": {
+   "body": 115,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "705656effaa3c52aed9906d99fe72e6e905a92ae86063a7a5d62a4c15c695141",
+   "body_sha256": "97e62f7b16813cd580b92579ac32d84613a248984e2c7c74a29af37bbb85e020",
+   "symbol": "??_GAbilityCardInf@@UAEPAXI@Z",
+   "pdb_length": 115,
+   "fields": [
+    [
+     13,
+     "abs32",
+     "0x5a829c",
+     "??_7AbilityCardInf@@6B@",
+     0
+    ],
+    [
+     99,
+     "rel32",
+     "0x46338c",
+     "??3@YAXPAXI@Z",
+     0
+    ]
+   ],
+   "cases": 288,
+   "ordinary": [
+    {
+     "rva": "0x13b90",
+     "digest": "83eaa80761f30b976f7630e983d041bb8e2fedf6920e1909a263c5f2133f2809",
+     "raw": false
+    },
+    {
+     "rva": "0x13ee0",
+     "digest": "3c2ca25eac2499a67d533bd3900101eb61d279372a38bbbac6bffca262ca8632",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x13b90",
+     "digest": "db271bad4bdf93d8fb86b0134e45104097843f35eb3a633aa9d35ab9e0b40b69",
+     "raw": false
+    },
+    {
+     "rva": "0x1050",
+     "digest": "ac99da66fdac662a44f3e6e9b480d62b2b8ae876ee1c7391f8febca827cff80d",
+     "raw": false
+    }
+   ],
+   "domain": "Real native AbilityCardInf scalar deleting destructor actual slot22 and exact RTTI/PDB, genuine original CRT to terminal OS heap and actual compiled bounded arena; true complete base constructor and existing virtual damage/clock/flag slots; four valid unlink shapes and deletion flags, all115 executable body and precise writes."
+  },
+  "0x4098b0": {
+   "body": 67,
+   "span": 80,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "b66982144371215a29aac545d415032351f2dc476e04ef39b217624cafab69c0",
+   "body_sha256": "f188d73239c27b30695893397e5d152c0d1440b5c85df8fc9a4baa7b96fcc0a4",
+   "symbol": "?f_4098b0@?$Hook@VAbilityCardInf@@@@QAEXPAU1@@Z",
+   "pdb_length": 67,
+   "fields": [],
+   "cases": 288,
+   "ordinary": [
+    {
+     "rva": "0x1edd0",
+     "digest": "b66982144371215a29aac545d415032351f2dc476e04ef39b217624cafab69c0",
+     "raw": true
+    },
+    {
+     "rva": "0x1f130",
+     "digest": "b66982144371215a29aac545d415032351f2dc476e04ef39b217624cafab69c0",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1edd0",
+     "digest": "b66982144371215a29aac545d415032351f2dc476e04ef39b217624cafab69c0",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "b66982144371215a29aac545d415032351f2dc476e04ef39b217624cafab69c0",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original append and candidate real native parent calls; all 67 executable body and full80 raw interval. Stable valid lists of varied lengths; separately controlled between-read external list insertion exercises the original repeated-read path, explicitly modeled rather than asserted real concurrent scheduling. Actual factory integration for 18 reconstructed typed options, complete record helper and original lookup replay."
+  }
+ },
+ "native_entries": {
+  "0x408260": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardInf@@",
+   "linked_vtable": "??_7AbilityCardInf@@6B@",
+   "pdb_name": "scalar deleting destructor'",
+   "retail_type": ".?AVAbilityCardInf@@",
+   "retail_vtable": "0x5a829c",
+   "slot": 22,
+   "symbol": "??_GAbilityCardInf@@UAEPAXI@Z",
+   "pdb_length": 115,
+   "layout_rva": {
+    "primary": [
+     "0x13b90",
+     "0x1050"
+    ],
+    "ordinary": [
+     "0x13b90",
+     "0x13ee0"
+    ]
+   }
+  }
+ }
+}

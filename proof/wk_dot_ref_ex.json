@@ -1,0 +1,376 @@
+{
+ "module": "wk_dot_ref_ex",
+ "report": "wk_dot_ref_ex-1",
+ "ordinary": "portable-wk_dot_ref_ex",
+ "source_sha256": "965e004a75feac37f9f35dd0982b64d52727d40a221bd37c0bd3e2e9ae4eddda",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 3200,
+  "length": 60,
+  "symbol": 108,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 3200,
+  "length": 60,
+  "symbol": 108,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_ref_ex_suite",
+ "observed": {
+  "cases": 7968,
+  "invocations": 23904,
+  "failures": 0,
+  "roots": 15
+ },
+ "entries": {
+  "0x417210": {
+   "body": 12,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "de77b3dccab368695cc621168858495b386834016613db8a3c199de164926c15",
+   "body_sha256": "5830a2bbe7adcfbc503bcfd24555fdb699ac1abb2c75801ccebc3e8d2aa1d889",
+   "symbol": "?is_active@ExtraAttackCharaBaseInf@@UBE_NXZ",
+   "pdb_length": 12,
+   "fields": [],
+   "cases": 224,
+   "ordinary": [
+    {
+     "rva": "0x194c0",
+     "digest": "de77b3dccab368695cc621168858495b386834016613db8a3c199de164926c15",
+     "raw": true
+    },
+    {
+     "rva": "0x19830",
+     "digest": "de77b3dccab368695cc621168858495b386834016613db8a3c199de164926c15",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x194c0",
+     "digest": "de77b3dccab368695cc621168858495b386834016613db8a3c199de164926c15",
+     "raw": true
+    },
+    {
+     "rva": "0x1300",
+     "digest": "de77b3dccab368695cc621168858495b386834016613db8a3c199de164926c15",
+     "raw": true
+    }
+   ],
+   "domain": "Actual independently observed original ExtraAttackCharaBaseInf direct RTTI slot and real PDB symbol. All body bytes executed and full interval equal; actual constructor, real child traversal or opposing slot request/queue as stated. True three-frame native firing for age slot. Explicit original script creation and OS/graphics boundary where applicable; full observed write trace with physical-address role classified exactly once."
+  },
+  "0x417220": {
+   "body": 90,
+   "span": 96,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "843c940dcd4aa94cf452b66d70b0f58905c5942d02318c59ba4ee586d454df99",
+   "body_sha256": "f165f0eabf4225f63cea30708fcd60f766b8c8823b6ac92aac2abf16cf083719",
+   "symbol": "?draw_children@ExtraAttackCharaBaseInf@@UAEHXZ",
+   "pdb_length": 90,
+   "fields": [],
+   "cases": 224,
+   "ordinary": [
+    {
+     "rva": "0xd6f0",
+     "digest": "843c940dcd4aa94cf452b66d70b0f58905c5942d02318c59ba4ee586d454df99",
+     "raw": true
+    },
+    {
+     "rva": "0xda50",
+     "digest": "843c940dcd4aa94cf452b66d70b0f58905c5942d02318c59ba4ee586d454df99",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xd6f0",
+     "digest": "843c940dcd4aa94cf452b66d70b0f58905c5942d02318c59ba4ee586d454df99",
+     "raw": true
+    },
+    {
+     "rva": "0x12a0",
+     "digest": "843c940dcd4aa94cf452b66d70b0f58905c5942d02318c59ba4ee586d454df99",
+     "raw": true
+    }
+   ],
+   "domain": "Actual independently observed original ExtraAttackCharaBaseInf direct RTTI slot and real PDB symbol. All body bytes executed and full interval equal; actual constructor, real child traversal or opposing slot request/queue as stated. True three-frame native firing for age slot. Explicit original script creation and OS/graphics boundary where applicable; full observed write trace with physical-address role classified exactly once."
+  },
+  "0x417280": {
+   "body": 90,
+   "span": 96,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "4ab173647c431496f2601d778bb177869bb13021639394f9eb7bb712946b3712",
+   "body_sha256": "26908f2c0dd93dfd7fdada2a7a36aa83271e44e17eea0425d3e9fd2e25594ac8",
+   "symbol": "?finish_children@ExtraAttackCharaBaseInf@@UAEHXZ",
+   "pdb_length": 90,
+   "fields": [],
+   "cases": 224,
+   "ordinary": [
+    {
+     "rva": "0xd750",
+     "digest": "4ab173647c431496f2601d778bb177869bb13021639394f9eb7bb712946b3712",
+     "raw": true
+    },
+    {
+     "rva": "0xdab0",
+     "digest": "4ab173647c431496f2601d778bb177869bb13021639394f9eb7bb712946b3712",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xd750",
+     "digest": "4ab173647c431496f2601d778bb177869bb13021639394f9eb7bb712946b3712",
+     "raw": true
+    },
+    {
+     "rva": "0x1310",
+     "digest": "4ab173647c431496f2601d778bb177869bb13021639394f9eb7bb712946b3712",
+     "raw": true
+    }
+   ],
+   "domain": "Actual independently observed original ExtraAttackCharaBaseInf direct RTTI slot and real PDB symbol. All body bytes executed and full interval equal; actual constructor, real child traversal or opposing slot request/queue as stated. True three-frame native firing for age slot. Explicit original script creation and OS/graphics boundary where applicable; full observed write trace with physical-address role classified exactly once."
+  },
+  "0x50d8a0": {
+   "body": 155,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "1e908533a35b8ececead17536c012177e41ec375c064fb4bd8d5f958aa0b86a8",
+   "body_sha256": "27cdd4fde238497e1fc83c9fd2a899a226ac80f13be7ac8a585b359703cc3b2a",
+   "symbol": "?request_extra@ExtraAttackCharaBaseInf@@UAEHXZ",
+   "pdb_length": 155,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     30,
+     "rel32",
+     "0x40b300",
+     "?reset_request@AttackSpec@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     57,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     97,
+     "abs32",
+     "0x5d1aa4",
+     "_drop_sides",
+     68
+    ],
+    [
+     128,
+     "abs32",
+     "0x599b0c",
+     "_extra_attack",
+     0
+    ],
+    [
+     135,
+     "rel32",
+     "0x50d410",
+     "?post@FocusGate@@QAEXPBDPBUAttackSpec@@@Z",
+     0
+    ]
+   ],
+   "cases": 160,
+   "ordinary": [
+    {
+     "rva": "0xd440",
+     "digest": "c58d6c6b6a3dec79f113b8e408ae29fa5643843ce01c305151ac40349dd5ebf4",
+     "raw": false
+    },
+    {
+     "rva": "0xd7a0",
+     "digest": "b060fe58977f3bef8c0ef0a17935c894c86771b7f02b6ed19effe121fbb51bb1",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xd440",
+     "digest": "0f3dd0f9c891f6f9bdc8b01821e39f325391b2ffcb3e8e7f9e3d894b06d59215",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "208b1a761676cf8a3fd4ae1b1a3a229cb53b9d2082c40da53cb7b12f6fc05685",
+     "raw": false
+    }
+   ],
+   "domain": "Actual independently observed original ExtraAttackCharaBaseInf direct RTTI slot and real PDB symbol. All body bytes executed and full interval equal; actual constructor, real child traversal or opposing slot request/queue as stated. True three-frame native firing for age slot. Explicit original script creation and OS/graphics boundary where applicable; full observed write trace with physical-address role classified exactly once."
+  },
+  "0x50d940": {
+   "body": 56,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "387a411e0a107990d989f39cb456a388b5602a63c8b7816046603973ea435e80",
+   "body_sha256": "fab33987d086b8e8d9e44b3a267ce4c14536bf5f7883996bf62d6553703af38d",
+   "symbol": "?has_pending@ExtraAttackCharaBaseInf@@UAE_NXZ",
+   "pdb_length": 56,
+   "fields": [
+    [
+     14,
+     "abs32",
+     "0x5d1aa4",
+     "_drop_sides",
+     68
+    ]
+   ],
+   "cases": 160,
+   "ordinary": [
+    {
+     "rva": "0xd7b0",
+     "digest": "55f3d60904fd3b40ea7c7bfb30080f1b3a0b30ba390121d3e8050903b47b7567",
+     "raw": false
+    },
+    {
+     "rva": "0xdb10",
+     "digest": "31327771c801befc2066e2730591434395b43a77e9777e22d45e3dcc8efcde17",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xd7b0",
+     "digest": "ee5dcbb6c8a31244f6e2fc40ef77c7c7a02cd85713e75f847fb848faefed8c8d",
+     "raw": false
+    },
+    {
+     "rva": "0x10a0",
+     "digest": "d02cf4d62a76d5dc2fdd03289069b8aa24345bc0c3236b7ba2acf626ff3dceab",
+     "raw": false
+    }
+   ],
+   "domain": "Actual independently observed original ExtraAttackCharaBaseInf direct RTTI slot and real PDB symbol. All body bytes executed and full interval equal; actual constructor, real child traversal or opposing slot request/queue as stated. True three-frame native firing for age slot. Explicit original script creation and OS/graphics boundary where applicable; full observed write trace with physical-address role classified exactly once."
+  }
+ },
+ "native_entries": {
+  "0x417210": {
+   "kind": "virtual",
+   "linked_type": ".?AVExtraAttackCharaBaseInf@@",
+   "linked_vtable": "??_7ExtraAttackCharaBaseInf@@6B@",
+   "pdb_name": "ExtraAttackCharaBaseInf::is_active",
+   "retail_type": ".?AVExtraAttackCharaBaseInf@@",
+   "retail_vtable": "0x5a8a68",
+   "slot": 2,
+   "symbol": "?is_active@ExtraAttackCharaBaseInf@@UBE_NXZ",
+   "pdb_length": 12,
+   "layout_rva": {
+    "primary": [
+     "0x194c0",
+     "0x1300"
+    ],
+    "ordinary": [
+     "0x194c0",
+     "0x19830"
+    ]
+   }
+  },
+  "0x417220": {
+   "kind": "virtual",
+   "linked_type": ".?AVExtraAttackCharaBaseInf@@",
+   "linked_vtable": "??_7ExtraAttackCharaBaseInf@@6B@",
+   "pdb_name": "ExtraAttackCharaBaseInf::draw_children",
+   "retail_type": ".?AVExtraAttackCharaBaseInf@@",
+   "retail_vtable": "0x5a8a68",
+   "slot": 12,
+   "symbol": "?draw_children@ExtraAttackCharaBaseInf@@UAEHXZ",
+   "pdb_length": 90,
+   "layout_rva": {
+    "primary": [
+     "0xd6f0",
+     "0x12a0"
+    ],
+    "ordinary": [
+     "0xd6f0",
+     "0xda50"
+    ]
+   }
+  },
+  "0x417280": {
+   "kind": "virtual",
+   "linked_type": ".?AVExtraAttackCharaBaseInf@@",
+   "linked_vtable": "??_7ExtraAttackCharaBaseInf@@6B@",
+   "pdb_name": "ExtraAttackCharaBaseInf::finish_children",
+   "retail_type": ".?AVExtraAttackCharaBaseInf@@",
+   "retail_vtable": "0x5a8a68",
+   "slot": 13,
+   "symbol": "?finish_children@ExtraAttackCharaBaseInf@@UAEHXZ",
+   "pdb_length": 90,
+   "layout_rva": {
+    "primary": [
+     "0xd750",
+     "0x1310"
+    ],
+    "ordinary": [
+     "0xd750",
+     "0xdab0"
+    ]
+   }
+  },
+  "0x50d8a0": {
+   "kind": "virtual",
+   "linked_type": ".?AVExtraAttackCharaBaseInf@@",
+   "linked_vtable": "??_7ExtraAttackCharaBaseInf@@6B@",
+   "pdb_name": "ExtraAttackCharaBaseInf::request_extra",
+   "retail_type": ".?AVExtraAttackCharaBaseInf@@",
+   "retail_vtable": "0x5a8a68",
+   "slot": 5,
+   "symbol": "?request_extra@ExtraAttackCharaBaseInf@@UAEHXZ",
+   "pdb_length": 155,
+   "layout_rva": {
+    "primary": [
+     "0xd440",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0xd440",
+     "0xd7a0"
+    ]
+   }
+  },
+  "0x50d940": {
+   "kind": "virtual",
+   "linked_type": ".?AVExtraAttackCharaBaseInf@@",
+   "linked_vtable": "??_7ExtraAttackCharaBaseInf@@6B@",
+   "pdb_name": "ExtraAttackCharaBaseInf::has_pending",
+   "retail_type": ".?AVExtraAttackCharaBaseInf@@",
+   "retail_vtable": "0x5a8a68",
+   "slot": 9,
+   "symbol": "?has_pending@ExtraAttackCharaBaseInf@@UAE_NXZ",
+   "pdb_length": 56,
+   "layout_rva": {
+    "primary": [
+     "0xd7b0",
+     "0x10a0"
+    ],
+    "ordinary": [
+     "0xd7b0",
+     "0xdb10"
+    ]
+   }
+  }
+ }
+}

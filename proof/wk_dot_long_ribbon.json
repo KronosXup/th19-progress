@@ -1,0 +1,193 @@
+{
+ "module": "wk_dot_long_ribbon",
+ "report": "wk_dot_long_ribbon-1",
+ "ordinary": "portable-wk_dot_long_ribbon",
+ "source_sha256": "7445ce934cbd15e51927f6c76e9a74f142134f1dd0f155b9780938bbc90610b2",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 2304,
+  "length": 12,
+  "symbol": 122,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 2304,
+  "length": 12,
+  "symbol": 122,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_long_ribbon_suite",
+ "observed": {
+  "cases": 1024,
+  "invocations": 3072,
+  "failures": 0,
+  "roots": 3
+ },
+ "entries": {
+  "0x4dca10": {
+   "body": 197,
+   "span": 208,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e8682de41986a8f458eddd282ff5155dd1e1b8d57db68d75ae51cd55154670d2",
+   "body_sha256": "f3c831d8926c57a418da184fc9c75106670199864a64d2b2a353fb7f110382be",
+   "symbol": "?f_4dca10@@YAHPAUDrawItem@@@Z",
+   "pdb_length": 197,
+   "fields": [
+    [
+     5,
+     "abs32",
+     "0x62c70c",
+     "_graphics",
+     3020
+    ],
+    [
+     25,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     30,
+     "rel32",
+     "0x4ca360",
+     "?support_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     35,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     43,
+     "abs32",
+     "0x62c70c",
+     "_graphics",
+     3020
+    ],
+    [
+     63,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     82,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     91,
+     "rel32",
+     "0x4c6480",
+     "?draw_ribbon@Anm@@QAEHPAUDrawItem@@PAUTrailVertex@@H@Z",
+     0
+    ],
+    [
+     97,
+     "abs32",
+     "0x62c70c",
+     "_graphics",
+     3020
+    ],
+    [
+     108,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     113,
+     "rel32",
+     "0x4ca360",
+     "?support_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     118,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     126,
+     "abs32",
+     "0x62c70c",
+     "_graphics",
+     3020
+    ],
+    [
+     147,
+     "abs32",
+     "0x62c710",
+     "_graphics",
+     3024
+    ],
+    [
+     156,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     161,
+     "rel32",
+     "0x4ca360",
+     "?support_4ca360@Anm@@QAEXXZ",
+     0
+    ],
+    [
+     166,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     174,
+     "abs32",
+     "0x62c710",
+     "_graphics",
+     3024
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x85d0",
+     "digest": "be8b229ac883d2404b5779ed63e379cbb2227094f71b3aadb98492ec4ee16620",
+     "raw": false
+    },
+    {
+     "rva": "0x8910",
+     "digest": "3c80382cd41bd68e717bb93da937c1351ea7a2820d979423f67b3319762897ff",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x85d0",
+     "digest": "be8b229ac883d2404b5779ed63e379cbb2227094f71b3aadb98492ec4ee16620",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "dd1f35346c28d356e747ac3d8343e1a5bc9f9caeb75b249aaa13de0569ef60e1",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original 80-vertex draw state callback; original directly relocated draw/cleanup table entries independently verified, whole197/208 window and all18 actual references. Finite numeric original D3DX model, compiled local backend, true actual 1920-byte vertex submission, device virtual boundary and visible/filter paths. Actual 32-vertex and update roots repeated with original history; no new credit for renderer whose actual import identity differs. Ten existing helpers full."
+  }
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "module": "wk_dot_shake_pair",
+ "report": "wk_dot_shake_pair-1",
+ "ordinary": "portable-wk_dot_shake_pair",
+ "source_sha256": "ef22018b9db1c39373c0f888f1f7d8e6beed99601c049964d0e5d87bcaf97152",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 9856,
+  "length": 80,
+  "symbol": 444,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 9856,
+  "length": 80,
+  "symbol": 444,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_shake_pair_suite_v2",
+ "observed": {
+  "cases": 61952,
+  "invocations": 185856,
+  "failures": 0,
+  "roots": 31
+ },
+ "entries": {
+  "0x4ba250": {
+   "body": 576,
+   "span": 576,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "eaaed6ab2932c09ea2acadedfe1995c23d6e69f2e4b8388dd32aeb392e9084d7",
+   "body_sha256": "eaaed6ab2932c09ea2acadedfe1995c23d6e69f2e4b8388dd32aeb392e9084d7",
+   "symbol": "?f_4ba250@@YAHPAUScreenEffect@@@Z",
+   "pdb_length": 576,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x5d19b4",
+     "_effect_stop",
+     0
+    ],
+    [
+     26,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     79,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     96,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     140,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     148,
+     "abs32",
+     "0x62c414",
+     "_graphics",
+     2260
+    ],
+    [
+     164,
+     "abs32",
+     "0x62eeb0",
+     "_text_scale",
+     0
+    ],
+    [
+     173,
+     "abs32",
+     "0x62c0ec",
+     "_graphics",
+     1452
+    ],
+    [
+     185,
+     "abs32",
+     "0x62bf60",
+     "_graphics",
+     1056
+    ],
+    [
+     197,
+     "abs32",
+     "0x62c278",
+     "_graphics",
+     1848
+    ],
+    [
+     212,
+     "abs32",
+     "0x62c414",
+     "_graphics",
+     2260
+    ],
+    [
+     226,
+     "abs32",
+     "0x62eeb0",
+     "_text_scale",
+     0
+    ],
+    [
+     235,
+     "abs32",
+     "0x62c0ec",
+     "_graphics",
+     1452
+    ],
+    [
+     247,
+     "abs32",
+     "0x62bf60",
+     "_graphics",
+     1056
+    ],
+    [
+     259,
+     "abs32",
+     "0x62c278",
+     "_graphics",
+     1848
+    ],
+    [
+     267,
+     "abs32",
+     "0x62c414",
+     "_graphics",
+     2260
+    ],
+    [
+     281,
+     "abs32",
+     "0x62c0ec",
+     "_graphics",
+     1452
+    ],
+    [
+     295,
+     "abs32",
+     "0x62bf60",
+     "_graphics",
+     1056
+    ],
+    [
+     309,
+     "abs32",
+     "0x62c278",
+     "_graphics",
+     1848
+    ],
+    [
+     318,
+     "abs32",
+     "0x5c6638",
+     "_rng4",
+     0
+    ],
+    [
+     323,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     366,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     373,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     381,
+     "abs32",
+     "0x62eeb0",
+     "_text_scale",
+     0
+    ],
+    [
+     389,
+     "abs32",
+     "0x62c418",
+     "_graphics",
+     2264
+    ],
+    [
+     401,
+     "abs32",
+     "0x62c0f0",
+     "_graphics",
+     1456
+    ],
+    [
+     413,
+     "abs32",
+     "0x62bf64",
+     "_graphics",
+     1060
+    ],
+    [
+     426,
+     "abs32",
+     "0x62c27c",
+     "_graphics",
+     1852
+    ],
+    [
+     446,
+     "abs32",
+     "0x62c418",
+     "_graphics",
+     2264
+    ],
+    [
+     457,
+     "abs32",
+     "0x62eeb0",
+     "_text_scale",
+     0
+    ],
+    [
+     466,
+     "abs32",
+     "0x62c0f0",
+     "_graphics",
+     1456
+    ],
+    [
+     478,
+     "abs32",
+     "0x62bf64",
+     "_graphics",
+     1060
+    ],
+    [
+     491,
+     "abs32",
+     "0x62c27c",
+     "_graphics",
+     1852
+    ],
+    [
+     510,
+     "abs32",
+     "0x62c0f0",
+     "_graphics",
+     1456
+    ],
+    [
+     520,
+     "abs32",
+     "0x62c418",
+     "_graphics",
+     2264
+    ],
+    [
+     534,
+     "abs32",
+     "0x62bf64",
+     "_graphics",
+     1060
+    ],
+    [
+     549,
+     "abs32",
+     "0x62c27c",
+     "_graphics",
+     1852
+    ]
+   ],
+   "cases": 4096,
+   "ordinary": [
+    {
+     "rva": "0x3810",
+     "digest": "dc382d2243913ba9c982f31704ee06d75cc0501085fe4c33693f30718143589b",
+     "raw": false
+    },
+    {
+     "rva": "0x3b70",
+     "digest": "4845091908bdf55618e1265c0e6dedb34f3c40da82e71b841774893ee0eae0de",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3810",
+     "digest": "233d781b26c3a25f0baddc9a3cbc8a6d8f91100840e238259ccf2cd560fa6b5e",
+     "raw": false
+    },
+    {
+     "rva": "0x1d40",
+     "digest": "9e91c02edc8266428275e7990d100c2d19ee972618370cd860a83d80e9f76c51",
+     "raw": false
+    }
+   ],
+   "domain": "Actual kind1 screen shake, 576-byte complete body/interval with 37 typed refs, actual complete old RNG/Clock and other eight helpers, real ordered view writes, exact old numeric histories plus independent inputs and meaningful wrong sign control. Only OS sync boundary."
+  }
+ }
+}

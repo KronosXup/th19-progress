@@ -1,0 +1,287 @@
+{
+ "module": "wk_dot_ref_cards",
+ "report": "wk_dot_ref_cards-1",
+ "ordinary": "portable-wk_dot_ref_cards",
+ "source_sha256": "831c5f5bd313ce967b30a6093ac39c82a3030cc1b4bbbadaeefe01449f7768b9",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 576,
+  "length": 24,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 576,
+  "length": 24,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_ref_cards_suite",
+ "observed": {
+  "cases": 1600,
+  "invocations": 4800,
+  "failures": 0,
+  "roots": 6
+ },
+ "entries": {
+  "0x4082e0": {
+   "body": 17,
+   "span": 32,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "778de34d2db14040ecc28a8886bec6884ee54026d5a6a2a9c119ec793ae6030b",
+   "body_sha256": "a605ad86eb1da20d9dd43f4635a3b9cd1671d9ea60c48795c0a69637a1fca8dc",
+   "symbol": "?reset_visual@AbilityCardReimuOpInf@@UAEXXZ",
+   "pdb_length": 17,
+   "fields": [],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x13cc0",
+     "digest": "778de34d2db14040ecc28a8886bec6884ee54026d5a6a2a9c119ec793ae6030b",
+     "raw": true
+    },
+    {
+     "rva": "0x14010",
+     "digest": "778de34d2db14040ecc28a8886bec6884ee54026d5a6a2a9c119ec793ae6030b",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x13cc0",
+     "digest": "778de34d2db14040ecc28a8886bec6884ee54026d5a6a2a9c119ec793ae6030b",
+     "raw": true
+    },
+    {
+     "rva": "0x1030",
+     "digest": "778de34d2db14040ecc28a8886bec6884ee54026d5a6a2a9c119ec793ae6030b",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original direct native AbilityCardReimuOpInf or AbilityCardInf vtable slot with exact PDB and independent body/successor. Entire raw interval and all body bytes actually executed. Real original/compiled factory acquisition of Reimu object, full state, exact nested visual slot calls/flags/timer behavior, adjacent guards and actual derived retirement. Original CRT terminal OS heap vs actual candidate bounded arena; unspecified volatile EAX of void methods not used. Old full two roots and 18-type parent replayed."
+  },
+  "0x408300": {
+   "body": 5,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "4739245862764b7e9903b67b3ac1d59491fa0c640aea6bf9a8b6c1080e4610de",
+   "body_sha256": "32701e303ba373f6c5207aebde1d9fed00dbbd8b07d280aa1243e7434f1846e0",
+   "symbol": "?drop_visual_flag@AbilityCardReimuOpInf@@UAEXXZ",
+   "pdb_length": 5,
+   "fields": [],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x13ce0",
+     "digest": "4739245862764b7e9903b67b3ac1d59491fa0c640aea6bf9a8b6c1080e4610de",
+     "raw": true
+    },
+    {
+     "rva": "0x14030",
+     "digest": "4739245862764b7e9903b67b3ac1d59491fa0c640aea6bf9a8b6c1080e4610de",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x13ce0",
+     "digest": "4739245862764b7e9903b67b3ac1d59491fa0c640aea6bf9a8b6c1080e4610de",
+     "raw": true
+    },
+    {
+     "rva": "0x1020",
+     "digest": "4739245862764b7e9903b67b3ac1d59491fa0c640aea6bf9a8b6c1080e4610de",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original direct native AbilityCardReimuOpInf or AbilityCardInf vtable slot with exact PDB and independent body/successor. Entire raw interval and all body bytes actually executed. Real original/compiled factory acquisition of Reimu object, full state, exact nested visual slot calls/flags/timer behavior, adjacent guards and actual derived retirement. Original CRT terminal OS heap vs actual candidate bounded arena; unspecified volatile EAX of void methods not used. Old full two roots and 18-type parent replayed."
+  },
+  "0x409980": {
+   "body": 4,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "2d89a51f88b55ff1482b67fc875c1a01a6274a910999964f211b3ba315e2d31f",
+   "body_sha256": "7e6bda0a031f94dbe8477fe3ce3ba2b7e3d761a050d55625bc7d92212670e60c",
+   "symbol": "?get_timer@AbilityCardInf@@UBEHXZ",
+   "pdb_length": 4,
+   "fields": [],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x13ad0",
+     "digest": "2d89a51f88b55ff1482b67fc875c1a01a6274a910999964f211b3ba315e2d31f",
+     "raw": true
+    },
+    {
+     "rva": "0x13e20",
+     "digest": "2d89a51f88b55ff1482b67fc875c1a01a6274a910999964f211b3ba315e2d31f",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x13ad0",
+     "digest": "2d89a51f88b55ff1482b67fc875c1a01a6274a910999964f211b3ba315e2d31f",
+     "raw": true
+    },
+    {
+     "rva": "0x1010",
+     "digest": "2d89a51f88b55ff1482b67fc875c1a01a6274a910999964f211b3ba315e2d31f",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original direct native AbilityCardReimuOpInf or AbilityCardInf vtable slot with exact PDB and independent body/successor. Entire raw interval and all body bytes actually executed. Real original/compiled factory acquisition of Reimu object, full state, exact nested visual slot calls/flags/timer behavior, adjacent guards and actual derived retirement. Original CRT terminal OS heap vs actual candidate bounded arena; unspecified volatile EAX of void methods not used. Old full two roots and 18-type parent replayed."
+  },
+  "0x409990": {
+   "body": 10,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "47cc2bf8cc7b9880849ea9b191914a75dd9ceebea787be07be92f00fda4023cc",
+   "body_sha256": "336c1270b05b435f66088194db016074a140c01eb890510feebd4f4f1fe06460",
+   "symbol": "?special_enabled@AbilityCardInf@@UBEIXZ",
+   "pdb_length": 10,
+   "fields": [],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x13ae0",
+     "digest": "47cc2bf8cc7b9880849ea9b191914a75dd9ceebea787be07be92f00fda4023cc",
+     "raw": true
+    },
+    {
+     "rva": "0x13e30",
+     "digest": "47cc2bf8cc7b9880849ea9b191914a75dd9ceebea787be07be92f00fda4023cc",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x13ae0",
+     "digest": "47cc2bf8cc7b9880849ea9b191914a75dd9ceebea787be07be92f00fda4023cc",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "47cc2bf8cc7b9880849ea9b191914a75dd9ceebea787be07be92f00fda4023cc",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original direct native AbilityCardReimuOpInf or AbilityCardInf vtable slot with exact PDB and independent body/successor. Entire raw interval and all body bytes actually executed. Real original/compiled factory acquisition of Reimu object, full state, exact nested visual slot calls/flags/timer behavior, adjacent guards and actual derived retirement. Original CRT terminal OS heap vs actual candidate bounded arena; unspecified volatile EAX of void methods not used. Old full two roots and 18-type parent replayed."
+  }
+ },
+ "native_entries": {
+  "0x408260": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardInf@@",
+   "linked_vtable": "??_7AbilityCardInf@@6B@",
+   "pdb_name": "scalar deleting destructor'",
+   "retail_type": ".?AVAbilityCardInf@@",
+   "retail_vtable": "0x5a829c",
+   "slot": 22,
+   "symbol": "??_GAbilityCardInf@@UAEPAXI@Z",
+   "pdb_length": 115,
+   "layout_rva": {
+    "primary": [
+     "0x13b90",
+     "0x10a0"
+    ],
+    "ordinary": [
+     "0x13b90",
+     "0x13ee0"
+    ]
+   }
+  },
+  "0x4082e0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardReimuOpInf@@",
+   "linked_vtable": "??_7AbilityCardReimuOpInf@@6B@",
+   "pdb_name": "AbilityCardReimuOpInf::reset_visual",
+   "retail_type": ".?AVAbilityCardReimuOpInf@@",
+   "retail_vtable": "0x5a81dc",
+   "slot": 14,
+   "symbol": "?reset_visual@AbilityCardReimuOpInf@@UAEXXZ",
+   "pdb_length": 17,
+   "layout_rva": {
+    "primary": [
+     "0x13cc0",
+     "0x1030"
+    ],
+    "ordinary": [
+     "0x13cc0",
+     "0x14010"
+    ]
+   }
+  },
+  "0x408300": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardReimuOpInf@@",
+   "linked_vtable": "??_7AbilityCardReimuOpInf@@6B@",
+   "pdb_name": "AbilityCardReimuOpInf::drop_visual_flag",
+   "retail_type": ".?AVAbilityCardReimuOpInf@@",
+   "retail_vtable": "0x5a81dc",
+   "slot": 21,
+   "symbol": "?drop_visual_flag@AbilityCardReimuOpInf@@UAEXXZ",
+   "pdb_length": 5,
+   "layout_rva": {
+    "primary": [
+     "0x13ce0",
+     "0x1020"
+    ],
+    "ordinary": [
+     "0x13ce0",
+     "0x14030"
+    ]
+   }
+  },
+  "0x409980": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardInf@@",
+   "linked_vtable": "??_7AbilityCardInf@@6B@",
+   "pdb_name": "AbilityCardInf::get_timer",
+   "retail_type": ".?AVAbilityCardInf@@",
+   "retail_vtable": "0x5a829c",
+   "slot": 16,
+   "symbol": "?get_timer@AbilityCardInf@@UBEHXZ",
+   "pdb_length": 4,
+   "layout_rva": {
+    "primary": [
+     "0x13ad0",
+     "0x1010"
+    ],
+    "ordinary": [
+     "0x13ad0",
+     "0x13e20"
+    ]
+   }
+  },
+  "0x409990": {
+   "kind": "virtual",
+   "linked_type": ".?AVAbilityCardInf@@",
+   "linked_vtable": "??_7AbilityCardInf@@6B@",
+   "pdb_name": "AbilityCardInf::special_enabled",
+   "retail_type": ".?AVAbilityCardInf@@",
+   "retail_vtable": "0x5a829c",
+   "slot": 17,
+   "symbol": "?special_enabled@AbilityCardInf@@UBEIXZ",
+   "pdb_length": 10,
+   "layout_rva": {
+    "primary": [
+     "0x13ae0",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x13ae0",
+     "0x13e30"
+    ]
+   }
+  }
+ }
+}

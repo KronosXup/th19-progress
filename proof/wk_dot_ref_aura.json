@@ -1,0 +1,164 @@
+{
+ "module": "wk_dot_ref_aura",
+ "report": "wk_dot_ref_aura-1",
+ "ordinary": "portable-wk_dot_ref_aura",
+ "source_sha256": "2a11a3cbb65079f5b226a42f1a330190d6b711c1babaa59aba904125385c0ff9",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 224,
+  "length": 8,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 224,
+  "length": 8,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_ref_aura_probe",
+ "observed": {
+  "cases": 1056,
+  "invocations": 3168,
+  "failures": 0,
+  "roots": 2
+ },
+ "entries": {
+  "0x416f60": {
+   "body": 89,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "c422c77f7a43d81ac9fb9d08a6a39cd455041bf1be8dbe2306b4bf617f69155c",
+   "body_sha256": "71526b7ec03a804ef0823c469d69e0d87535c6a52a57ba7f1762f95b79eca7fb",
+   "symbol": "?box_contact@AuraReimuInf@@UAEHPBUVec@@MMM@Z",
+   "pdb_length": 89,
+   "fields": [
+    [
+     75,
+     "rel32",
+     "0x4d44e0",
+     "?intersects_aura_circle@@YA_NMMMMMMMM@Z",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x13aa0",
+     "digest": "dc3f1671ebc289a854f5d82c965b49ed8475166467356af862c2c463bbca66ce",
+     "raw": false
+    },
+    {
+     "rva": "0x13de0",
+     "digest": "dc3f1671ebc289a854f5d82c965b49ed8475166467356af862c2c463bbca66ce",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x13aa0",
+     "digest": "dc3f1671ebc289a854f5d82c965b49ed8475166467356af862c2c463bbca66ce",
+     "raw": false
+    },
+    {
+     "rva": "0x1010",
+     "digest": "6c4df6123c2a5affa6a172c2a6036409fcf05f67a63a9eb51d53b81736479dcf",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original-only observed AuraReimuInf slot8 89/96, 1 real call, exact RTTI and real class construction. 768 direct cases, all original89 instruction bytes, complete state and every actual ordered geometry argument, real oriented box/circle computation, all 64 branch/angle groups. Natural swapped center variant rejected. Three existing complete old animation release helpers 4CB3D0, 4CB710, 4CB8B0 verified; all copied160 old passes both layouts maintained. Parent 52B250 and geometric helper not claimed whole byte matched."
+  },
+  "0x416fc0": {
+   "body": 11,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "806e8bd2e0f1e29c2dec3ab487cad30be716f8bf3c61eba37ba82be8ebdce299",
+   "body_sha256": "dc958afc78dc33c1172dbb2090dd38fbe0b7fae7ac5dc608cf70a531fb8a6816",
+   "symbol": "?stop@AuraReimuInf@@UAEHXZ",
+   "pdb_length": 11,
+   "fields": [
+    [
+     4,
+     "rel32",
+     "0x4cb3d0",
+     "?support_4cb3d0@Handle@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 288,
+   "ordinary": [
+    {
+     "rva": "0x137d0",
+     "digest": "98782e6c4de3e4aa41232b6429ad2803271cfe6b1824b500e93e3fdf8b22f728",
+     "raw": false
+    },
+    {
+     "rva": "0x13b10",
+     "digest": "0e4648a85b7ed5f8571cc0721b78d5b428b39f056309b6e3504f08c8d7ea0686",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x137d0",
+     "digest": "98782e6c4de3e4aa41232b6429ad2803271cfe6b1824b500e93e3fdf8b22f728",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "a4543c8b9c1a92b8b77977c10786de910b9f9b2fbca4799fd53315f8cc3ddad3",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original-only observed AuraReimuInf slot6 11/16, 1 real call, real class construction and exact RTTI. Actual source/linked virtual slot6 and original slot6/10; candidate compiler distinct base clear_picture slot10 complete16, actual independent324 cases and direct root288 cases, same true release/lookup/mark path, full object and sparse/regular/invalid handles, zero to two real child levels and exact ordered memory writes. Only original single 416FC0 credited. Three existing complete old animation release helpers 4CB3D0, 4CB710, 4CB8B0 verified; all copied160 old passes both layouts maintained. Parent 52B250 and geometric helper not claimed whole byte matched."
+  }
+ },
+ "native_entries": {
+  "0x416f60": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraReimuInf::box_contact",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 8,
+   "symbol": "?box_contact@AuraReimuInf@@UAEHPBUVec@@MMM@Z",
+   "pdb_length": 89,
+   "layout_rva": {
+    "primary": [
+     "0x13aa0",
+     "0x1010"
+    ],
+    "ordinary": [
+     "0x13aa0",
+     "0x13de0"
+    ]
+   }
+  },
+  "0x416fc0": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraReimuInf@@",
+   "linked_vtable": "??_7AuraReimuInf@@6B@",
+   "pdb_name": "AuraReimuInf::stop",
+   "retail_type": ".?AVAuraReimuInf@@",
+   "retail_vtable": "0x5a8af0",
+   "slot": 6,
+   "symbol": "?stop@AuraReimuInf@@UAEHXZ",
+   "pdb_length": 11,
+   "layout_rva": {
+    "primary": [
+     "0x137d0",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x137d0",
+     "0x13b10"
+    ]
+   }
+  }
+ }
+}

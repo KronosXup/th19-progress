@@ -1,0 +1,162 @@
+{
+ "module": "wk_dot_ability_definitions",
+ "report": "wk_dot_ability_definitions-1",
+ "ordinary": "portable-wk_dot_ability_definitions-float",
+ "source_sha256": "975f1a5697597d2da6e9740f32bc65137e9d7c517a53da888d769ecfe03aae9e",
+ "client_float": true,
+ "primary_checks": {
+  "byte": 320,
+  "length": 8,
+  "symbol": 16,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 320,
+  "length": 8,
+  "symbol": 16,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_ability_definitions_suite",
+ "observed": {
+  "cases": 640,
+  "invocations": 1920,
+  "failures": 0,
+  "roots": 2
+ },
+ "entries": {
+  "0x4de7c0": {
+   "body": 97,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "222a7b15d2004f3645e2d10941f39c915bba570efbe8c23081f668c43b4ad396",
+   "body_sha256": "6cf1e6ab65bb54d110ec5e6e7efc16aebd86c0c2f3c1c7947f6b64056fa0e8dc",
+   "symbol": "?f_4de7c0@@YIPAUAbilityDefinition@@PBD@Z",
+   "pdb_length": 97,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x5c5640",
+     "_abilities",
+     0
+    ],
+    [
+     67,
+     "abs32",
+     "0x5c5b20",
+     "_abilities",
+     1248
+    ],
+    [
+     76,
+     "abs32",
+     "0x5c5b20",
+     "_abilities",
+     1248
+    ],
+    [
+     87,
+     "abs32",
+     "0x5c5640",
+     "_abilities",
+     0
+    ]
+   ],
+   "cases": 320,
+   "ordinary": [
+    {
+     "rva": "0x1000",
+     "digest": "593d44bc40b2f1c4c8354654e3cef7c67cd763d48d459cbac21a25a367ca7c1f",
+     "raw": false
+    },
+    {
+     "rva": "0x1350",
+     "digest": "056e2fce65e5f06e59028dc8bc921144a244631ca3fbefb15b31c54e0f69e43e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1000",
+     "digest": "593d44bc40b2f1c4c8354654e3cef7c67cd763d48d459cbac21a25a367ca7c1f",
+     "raw": false
+    },
+    {
+     "rva": "0x1030",
+     "digest": "056e2fce65e5f06e59028dc8bc921144a244631ca3fbefb15b31c54e0f69e43e",
+     "raw": false
+    }
+   ],
+   "domain": "Native exact 41-record ability database (40 named rows and zero sentinel), case-sensitive name lookup or signed numeric index lookup; full actual return pointer, table/input nonmutation and stack, separate renamed-entry and sentinel-first tests. No external service."
+  },
+  "0x4de830": {
+   "body": 40,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "3dcddbec3c6080d13aa6b4584f5eed1347054a610f17db0dc7097595b22241b8",
+   "body_sha256": "7d52aee06ec9cebe7d6ac76a05f6da3cc2241e474866798d5d942336174d2a3d",
+   "symbol": "?f_4de830@@YIPAUAbilityDefinition@@H@Z",
+   "pdb_length": 40,
+   "fields": [
+    [
+     3,
+     "abs32",
+     "0x5c5644",
+     "_abilities",
+     4
+    ],
+    [
+     16,
+     "abs32",
+     "0x5c5b64",
+     "_abilities",
+     1316
+    ],
+    [
+     23,
+     "abs32",
+     "0x5c5b20",
+     "_abilities",
+     1248
+    ],
+    [
+     33,
+     "abs32",
+     "0x5c5640",
+     "_abilities",
+     0
+    ]
+   ],
+   "cases": 320,
+   "ordinary": [
+    {
+     "rva": "0x1070",
+     "digest": "7609ca7cb01bc39edbea157765103a53fa29d9a5855f2a357075e45230cd2b19",
+     "raw": false
+    },
+    {
+     "rva": "0x13c0",
+     "digest": "ae484ffc10837eb4076091c4fe7af4d6a28ed85b31abd9634cbeed3d989f97e9",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1070",
+     "digest": "7609ca7cb01bc39edbea157765103a53fa29d9a5855f2a357075e45230cd2b19",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "ae484ffc10837eb4076091c4fe7af4d6a28ed85b31abd9634cbeed3d989f97e9",
+     "raw": false
+    }
+   ],
+   "domain": "Native exact 41-record ability database (40 named rows and zero sentinel), case-sensitive name lookup or signed numeric index lookup; full actual return pointer, table/input nonmutation and stack, separate renamed-entry and sentinel-first tests. No external service."
+  }
+ }
+}

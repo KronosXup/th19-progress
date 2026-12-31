@@ -14,7 +14,7 @@ LINK = "/nologo /wx /dll /noentry /nodefaultlib /opt:noref,noicf /incremental:no
 def order(data, native_entries=None):
     names = sorted(re.findall(rb"^ 0001:[0-9a-f]{8} +(\?f_[0-9a-f]{6}@\S+) +[0-9a-f]{8} +f ", data, re.M),
                    reverse=True)
-    require(names and len(names) == len(set(names)), "unexpected map")
+    require(len(names) == len(set(names)), "duplicate address-style MAP entries")
     if native_entries:
         declared = [s["symbol"].encode("ascii") for s in native_entries.values()]
         all_names = re.findall(rb"^ 0001:[0-9a-f]{8} +(\?\S+) +[0-9a-f]{8} +f ", data, re.M)
@@ -22,6 +22,7 @@ def order(data, native_entries=None):
                 and all(all_names.count(n) == 1 for n in declared),
                 "explicit native MAP entries")
         names = sorted(names + declared, reverse=True)
+    require(names, "empty combined native MAP order")
     return b"".join(t + b"\n" for t in names[::2] + names[1::2])
 
 
