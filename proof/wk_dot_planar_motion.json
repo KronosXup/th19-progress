@@ -1,0 +1,120 @@
+{
+ "module": "wk_dot_planar_motion",
+ "report": "wk_dot_planar_motion-1",
+ "ordinary": "portable-wk_dot_planar_motion",
+ "source_sha256": "13e47ecd633a2c742538669170d16d72fdece2010f52f46c3e2be4b563e918c9",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 5376,
+  "length": 48,
+  "symbol": 148,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 5376,
+  "length": 48,
+  "symbol": 148,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_planar_motion_suite",
+ "observed": {
+  "cases": 3472,
+  "invocations": 10416,
+  "failures": 0,
+  "roots": 12
+ },
+ "entries": {
+  "0x4074d0": {
+   "body": 17,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "5913e799df3539ebce7f4c19f33de3d784560de0dc7e4b15fe4fc59d3ea733f6",
+   "body_sha256": "1e74fa5e0449cf4fa7f1165929821c5784845f5786490218f44c320d9f5eec40",
+   "symbol": "?f_4074d0@Vec@@QBQMXZ",
+   "pdb_length": 17,
+   "fields": [
+    [
+     11,
+     "rel32",
+     "0x407490",
+     "?direction_atan@@YAMMM@Z",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0x1c2d0",
+     "digest": "4e1392c5d4c8ec9e32d15efb7bb60965f6ca07db091757edf6af4e2a26ced1d6",
+     "raw": false
+    },
+    {
+     "rva": "0x1c610",
+     "digest": "4e1392c5d4c8ec9e32d15efb7bb60965f6ca07db091757edf6af4e2a26ced1d6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1c2d0",
+     "digest": "4e1392c5d4c8ec9e32d15efb7bb60965f6ca07db091757edf6af4e2a26ced1d6",
+     "raw": false
+    },
+    {
+     "rva": "0x1450",
+     "digest": "40083b62887956fef02bf6bd72c5c6d614b78616edd7c30682a89049b784a815",
+     "raw": false
+    }
+   ],
+   "domain": "Actual vectorcall finite numeric inputs and original runtime boundary; original and linked math wrappers independently matched where declared. Real field guidance/position calls, including physical helper visit differences. No runtime library implementation credit."
+  },
+  "0x40ddf0": {
+   "body": 29,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "09fd6e457731dc697d9a35c7fc5eef027f7c71438a1eafb00eb8bc2882117abe",
+   "body_sha256": "6d7aa681efd3a39a3085fa766d527a80ab6b3aa0bd8e205cf129ff1049c94ea5",
+   "symbol": "?f_40ddf0@Vec@@QBQMXZ",
+   "pdb_length": 29,
+   "fields": [
+    [
+     23,
+     "rel32",
+     "0x405000",
+     "?square_root@@YQMM@Z",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0x1c2b0",
+     "digest": "3ed26f281f2af30f0861d7b82f6513c86a04b9aa6b2e26a828bc3c8533f601a0",
+     "raw": false
+    },
+    {
+     "rva": "0x1c5f0",
+     "digest": "3ed26f281f2af30f0861d7b82f6513c86a04b9aa6b2e26a828bc3c8533f601a0",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1c2b0",
+     "digest": "3ed26f281f2af30f0861d7b82f6513c86a04b9aa6b2e26a828bc3c8533f601a0",
+     "raw": false
+    },
+    {
+     "rva": "0x1a50",
+     "digest": "e748993c089afb4680169c5bcd501844066b9ea816dc664aaf0248d2dbdc4c14",
+     "raw": false
+    }
+   ],
+   "domain": "Actual vectorcall finite numeric inputs and original runtime boundary; original and linked math wrappers independently matched where declared. Real field guidance/position calls, including physical helper visit differences. No runtime library implementation credit."
+  }
+ }
+}

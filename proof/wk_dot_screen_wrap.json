@@ -1,0 +1,242 @@
+{
+ "module": "wk_dot_screen_wrap",
+ "report": "wk_dot_screen_wrap-1",
+ "ordinary": "portable-wk_dot_screen_wrap",
+ "source_sha256": "5a2d1ae04218fd0911e9eeb2d1b0bafe7c1cd659a4f98e1ea28f0a2e89efc2b7",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 6688,
+  "length": 52,
+  "symbol": 198,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 6688,
+  "length": 52,
+  "symbol": 198,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_screen_wrap_suite",
+ "observed": {
+  "cases": 3940,
+  "invocations": 11820,
+  "failures": 0,
+  "roots": 13
+ },
+ "entries": {
+  "0x4ef8e0": {
+   "body": 652,
+   "span": 656,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f5f608e966fbc75695845c49a5c875f4b4ab2826d2b57f5a0b56d0dd9a633491",
+   "body_sha256": "a11cc37a574c5f9087182d0d5da843ff4ba1de0ccb32e5b9cff5f003fadef126",
+   "symbol": "?f_4ef8e0@FieldShot@@QAEHXZ",
+   "pdb_length": 652,
+   "fields": [
+    [
+     1,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     9,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     18,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     80,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     157,
+     "abs32",
+     "0x5aa440",
+     "__real@43e00000",
+     0
+    ],
+    [
+     178,
+     "rel32",
+     "0x40d270",
+     "??AMotionSlots@@QAEAAUMotionPhase@@I@Z",
+     0
+    ],
+    [
+     212,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     243,
+     "abs32",
+     "0x5aa440",
+     "__real@43e00000",
+     0
+    ],
+    [
+     275,
+     "rel32",
+     "0x40d270",
+     "??AMotionSlots@@QAEAAUMotionPhase@@I@Z",
+     0
+    ],
+    [
+     297,
+     "abs32",
+     "0x5aa440",
+     "__real@43e00000",
+     0
+    ],
+    [
+     310,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     369,
+     "rel32",
+     "0x40d270",
+     "??AMotionSlots@@QAEAAUMotionPhase@@I@Z",
+     0
+    ],
+    [
+     383,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     391,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     408,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     439,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     458,
+     "rel32",
+     "0x40d270",
+     "??AMotionSlots@@QAEAAUMotionPhase@@I@Z",
+     0
+    ],
+    [
+     476,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     495,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     512,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     562,
+     "rel32",
+     "0x40d270",
+     "??AMotionSlots@@QAEAAUMotionPhase@@I@Z",
+     0
+    ],
+    [
+     583,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     588,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     597,
+     "rel32",
+     "0x40d270",
+     "??AMotionSlots@@QAEAAUMotionPhase@@I@Z",
+     0
+    ],
+    [
+     608,
+     "rel32",
+     "0x40d270",
+     "??AMotionSlots@@QAEAAUMotionPhase@@I@Z",
+     0
+    ]
+   ],
+   "cases": 468,
+   "ordinary": [
+    {
+     "rva": "0x1d060",
+     "digest": "7bdf13aad95d5945ad830d085a42a358271a25f6cd5040c7160f1d6f0aca500a",
+     "raw": false
+    },
+    {
+     "rva": "0x1d3a0",
+     "digest": "0a290fe9ba115fec9d03e66f082c64a3fdd14fd6c087aa12a8440412b8dcbeaa",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1d060",
+     "digest": "68a06a91df752b9ca1d1935ae0de36b41396fce60e4ac95bb35ce428e7f37c0d",
+     "raw": false
+    },
+    {
+     "rva": "0x1a50",
+     "digest": "c2afd6c97eb9ffeaa6bc72d87d3a40ba6bed7a2f702fd5d8b93bf84b6e6180b6",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native field projectile wrap command, valid sprite widths/heights, all masks and corner precedence. 25 mapped operands, actual 80-byte slot helper verified for all fourteen declared indices; its own body differs and is uncredited. Real queue notices and in-frame cancellation. No whole-game equivalence."
+  }
+ }
+}

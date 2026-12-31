@@ -1,0 +1,74 @@
+{
+ "module": "wk_dot_script_asset",
+ "report": "wk_dot_script_asset-1",
+ "ordinary": "portable-wk_dot_script_asset",
+ "source_sha256": "a59912acc988fdbbb03e83ec5d8215866a7ba248ab6f102e1a1fa461a468ae88",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 14496,
+  "length": 144,
+  "symbol": 94,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 14496,
+  "length": 144,
+  "symbol": 94,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_script_asset_suite",
+ "observed": {
+  "cases": 70006,
+  "invocations": 210018,
+  "failures": 0,
+  "roots": 38
+ },
+ "entries": {
+  "0x546000": {
+   "body": 93,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "afb0e771737ebc375ef2477e9851c4fb3096ad36bfe0b2fd13ed6f6a4ab689b2",
+   "body_sha256": "67ea37869ea7c2b8107c600373e3741d245dde4f1bb0851ba00bf49148ea706f",
+   "symbol": "?f_546000@@YGHPAPAUScriptAsset@@PBD@Z",
+   "pdb_length": 93,
+   "fields": [
+    [
+     12,
+     "rel32",
+     "0x4d6760",
+     "?read@Store@@SAPAEPBDPAIH@Z",
+     0
+    ]
+   ],
+   "cases": 492,
+   "ordinary": [
+    {
+     "rva": "0x4b50",
+     "digest": "acaefed2869934ad547766d6d8ac1c5469f7c9d11a953bf3f5b38b7744f40b63",
+     "raw": false
+    },
+    {
+     "rva": "0x4ea0",
+     "digest": "acaefed2869934ad547766d6d8ac1c5469f7c9d11a953bf3f5b38b7744f40b63",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4b50",
+     "digest": "acaefed2869934ad547766d6d8ac1c5469f7c9d11a953bf3f5b38b7744f40b63",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "d54e5a5d587ed9fe808b3e19577207440a6b3cef3c8f638f0de11db376205e66",
+     "raw": false
+    }
+   ],
+   "domain": "Native script asset header count and signed offset resolution, valid initialized synthetic resources, entire buffer and write sequence, actually linked shared Store::read wrapper and terminal file read. No direct original caller discovered; all prior archive resource/pixel paths reverified unchanged."
+  }
+ }
+}

@@ -1,0 +1,291 @@
+{
+ "module": "wk_dot_font_activation",
+ "report": "wk_dot_font_activation-1",
+ "ordinary": "portable-wk_dot_font_activation",
+ "source_sha256": "15f89487c4c128cc6640aafa601bf434362ddf28ad2f797e1cd84d94191eb97b",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 5536,
+  "length": 84,
+  "symbol": 258,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 5536,
+  "length": 84,
+  "symbol": 258,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_font_activation_suite",
+ "observed": {
+  "cases": 48024,
+  "invocations": 144072,
+  "failures": 0,
+  "roots": 23
+ },
+ "entries": {
+  "0x4e7430": {
+   "body": 355,
+   "span": 368,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "b842edf020c4001421c817deb6d2d7926f13ce9b5c1b90ee0f850df9e70c0143",
+   "body_sha256": "d78d3eb50b2de0cb4b1ec7213a279ab8cfc4a7c06fc40102208950d4c62d6cea",
+   "symbol": "?f_4e7430@Notifications@@QAEHXZ",
+   "pdb_length": 355,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5aa240",
+     "__real@3f8ccccd",
+     0
+    ],
+    [
+     12,
+     "abs32",
+     "0x62eeb0",
+     "_text_scale",
+     0
+    ],
+    [
+     25,
+     "abs32",
+     "0x59861c",
+     "_font640",
+     0
+    ],
+    [
+     35,
+     "abs32",
+     "0x5aa26c",
+     "__real@3fcccccd",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x598628",
+     "_font960",
+     0
+    ],
+    [
+     48,
+     "abs32",
+     "0x598638",
+     "_font1280",
+     0
+    ],
+    [
+     59,
+     "rel32",
+     "0x4ce870",
+     "_loadTextBank@8",
+     0
+    ],
+    [
+     74,
+     "abs32",
+     "0x598648",
+     "_brokenFont",
+     0
+    ],
+    [
+     79,
+     "abs32",
+     "0x62b06c",
+     "_assetError",
+     0
+    ],
+    [
+     84,
+     "rel32",
+     "0x4d6be0",
+     "_reportAsset",
+     0
+    ],
+    [
+     98,
+     "abs32",
+     "0x4e6f00",
+     "?f_4e6f00@@YAHPAUNotifications@@@Z",
+     0
+    ],
+    [
+     103,
+     "rel32",
+     "0x4d5a60",
+     "_createTextJob@4",
+     0
+    ],
+    [
+     120,
+     "rel32",
+     "0x4d5c70",
+     "_insertTextUpdate@8",
+     0
+    ],
+    [
+     125,
+     "abs32",
+     "0x4e6ef0",
+     "?f_4e6ef0@@YAHPAUNotifications@@@Z",
+     0
+    ],
+    [
+     133,
+     "rel32",
+     "0x4d5a60",
+     "_createTextJob@4",
+     0
+    ],
+    [
+     150,
+     "rel32",
+     "0x4d5bb0",
+     "_insertTextDraw@8",
+     0
+    ],
+    [
+     155,
+     "abs32",
+     "0x4e6e90",
+     "?f_4e6e90@@YAHPAUNotifications@@@Z",
+     0
+    ],
+    [
+     163,
+     "rel32",
+     "0x4d5a60",
+     "_createTextJob@4",
+     0
+    ],
+    [
+     180,
+     "rel32",
+     "0x4d5bb0",
+     "_insertTextDraw@8",
+     0
+    ],
+    [
+     185,
+     "abs32",
+     "0x4e6da0",
+     "?f_4e6da0@@YAHPAUNotifications@@@Z",
+     0
+    ],
+    [
+     196,
+     "rel32",
+     "0x4d5a60",
+     "_createTextJob@4",
+     0
+    ],
+    [
+     213,
+     "rel32",
+     "0x4d5bb0",
+     "_insertTextDraw@8",
+     0
+    ],
+    [
+     218,
+     "abs32",
+     "0x4e6d80",
+     "?f_4e6d80@@YAHPAUNotifications@@@Z",
+     0
+    ],
+    [
+     229,
+     "rel32",
+     "0x4d5a60",
+     "_createTextJob@4",
+     0
+    ],
+    [
+     246,
+     "rel32",
+     "0x4d5bb0",
+     "_insertTextDraw@8",
+     0
+    ],
+    [
+     251,
+     "abs32",
+     "0x4e6d60",
+     "?f_4e6d60@@YAHPAUNotifications@@@Z",
+     0
+    ],
+    [
+     262,
+     "rel32",
+     "0x4d5a60",
+     "_createTextJob@4",
+     0
+    ],
+    [
+     279,
+     "rel32",
+     "0x4d5bb0",
+     "_insertTextDraw@8",
+     0
+    ],
+    [
+     299,
+     "rel32",
+     "0x404cf0",
+     "?reset@TextSprite@@QAEXXZ",
+     0
+    ],
+    [
+     314,
+     "rel32",
+     "0x4c1c20",
+     "?installText@Bank@@QAEHPAUTextSprite@@H@Z",
+     0
+    ],
+    [
+     331,
+     "rel32",
+     "0x404cf0",
+     "?reset@TextSprite@@QAEXXZ",
+     0
+    ],
+    [
+     346,
+     "rel32",
+     "0x4c1c20",
+     "?installText@Bank@@QAEHPAUTextSprite@@H@Z",
+     0
+    ]
+   ],
+   "cases": 240,
+   "ordinary": [
+    {
+     "rva": "0x1ea0",
+     "digest": "69b64c2e70d13ef0de8d69f46dc16572020cd22a23406e0d0306f6076490969c",
+     "raw": false
+    },
+    {
+     "rva": "0x21f0",
+     "digest": "639435897313b381ebb74371cae7c61ea3a03d133209faa0e416d6839830feb7",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1ea0",
+     "digest": "b1437aa579686210e2374c7a4123990ce11ee107ba9d1713a0af411809c87cc3",
+     "raw": false
+    },
+    {
+     "rva": "0x1720",
+     "digest": "ca93301971dd783d192a01159605d3f2e6ff594e2139c4e71263a8b09917a720",
+     "raw": false
+    }
+   ],
+   "domain": "Actual ASCII font initialization, all six true callback addresses, native insertion and callback order plus original matched sprite reset/pose; actual 355 bytes complete coverage. Resource load/error and task provisioning/synchronization modeled only at explicit boundaries; native task allocation comparison retained separately."
+  }
+ }
+}

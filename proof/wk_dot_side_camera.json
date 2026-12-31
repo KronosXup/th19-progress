@@ -1,0 +1,193 @@
+{
+ "module": "wk_dot_side_camera",
+ "report": "wk_dot_side_camera-1",
+ "ordinary": "portable-wk_dot_side_camera",
+ "source_sha256": "617fde2b86daf6b157b1fdb89ba6d6302f82d11127ad507db401d3bc820bc781",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 2912,
+  "length": 196,
+  "symbol": 144,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 2912,
+  "length": 196,
+  "symbol": 144,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_side_camera_suite",
+ "observed": {
+  "cases": 44159,
+  "invocations": 132477,
+  "failures": 0,
+  "roots": 50
+ },
+ "entries": {
+  "0x405690": {
+   "body": 259,
+   "span": 272,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "8cc7e5dfbf1836e85dc6c0323544259acbed9fe91b9ffd6bcb8ca4aeeea6edb0",
+   "body_sha256": "f2566a3e8b5b88c8b9743b5962a27cea17a24cac808fb6f7457aa918842b1600",
+   "symbol": "?f_405690@@YGXHH@Z",
+   "pdb_length": 259,
+   "fields": [
+    [
+     21,
+     "abs32",
+     "0x62be14",
+     "_graphics",
+     724
+    ],
+    [
+     31,
+     "abs32",
+     "0x62c444",
+     "_graphics",
+     2308
+    ],
+    [
+     55,
+     "rel32",
+     "0x535ac0",
+     "?project_camera@@YGXPAUCamera@@PAUView@@@Z",
+     0
+    ],
+    [
+     61,
+     "abs32",
+     "0x62c444",
+     "_graphics",
+     2308
+    ],
+    [
+     66,
+     "rel32",
+     "0x535a50",
+     "_apply_view@4",
+     0
+    ],
+    [
+     72,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     77,
+     "abs32",
+     "0x62c444",
+     "_graphics",
+     2308
+    ],
+    [
+     111,
+     "abs32",
+     "0x5aa404",
+     "_play_width",
+     0
+    ],
+    [
+     119,
+     "abs32",
+     "0x5aa280",
+     "_half_unit",
+     0
+    ],
+    [
+     129,
+     "abs32",
+     "0x5aa30c",
+     "_left_x",
+     0
+    ],
+    [
+     139,
+     "abs32",
+     "0x5aa418",
+     "_right_x",
+     0
+    ],
+    [
+     147,
+     "abs32",
+     "0x5aa414",
+     "_center_x",
+     0
+    ],
+    [
+     152,
+     "abs32",
+     "0x62c444",
+     "_graphics",
+     2308
+    ],
+    [
+     158,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     186,
+     "abs32",
+     "0x62c444",
+     "_graphics",
+     2308
+    ],
+    [
+     210,
+     "abs32",
+     "0x62c444",
+     "_graphics",
+     2308
+    ],
+    [
+     228,
+     "abs32",
+     "0x62c444",
+     "_graphics",
+     2308
+    ],
+    [
+     247,
+     "abs32",
+     "0x62c448",
+     "_graphics",
+     2312
+    ]
+   ],
+   "cases": 144,
+   "ordinary": [
+    {
+     "rva": "0x1610",
+     "digest": "aec9a4e89ffabed293d67f09000c1c1864d6ae2d916a2131cf9adc2503d8a5bb",
+     "raw": false
+    },
+    {
+     "rva": "0x1960",
+     "digest": "c5e924e29b196b5a2f5c40cf287cdd94d62ef8c069a3d64a4de69e4eaba7e706",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1610",
+     "digest": "9e04dc7132adf12f67424a2f2ddcbc5b7cb0da1f368896651d4c3cb977d31bdb",
+     "raw": false
+    },
+    {
+     "rva": "0x19f0",
+     "digest": "8d2c33cf315ce773829935b443c05fadfddd290e7482e171ce197a1334606aeb",
+     "raw": false
+    }
+   ],
+   "domain": "Native side-camera projection, view selection, renderer and state publication; all three side paths, four cameras, device and manager changes. D3DX and COM are typed terminal boundaries in the unscored projection callee, not registered as matching imports; true render and list chain separately executed."
+  }
+ }
+}

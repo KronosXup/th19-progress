@@ -1,0 +1,172 @@
+{
+ "module": "wk_dot_frame_begin",
+ "report": "wk_dot_frame_begin-1",
+ "ordinary": "portable-wk_dot_frame_begin",
+ "source_sha256": "43c120456cf0f75a5b713bcd09866137ca1a89df93f75f6b2108879f5d51688d",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 4800,
+  "length": 80,
+  "symbol": 194,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 4800,
+  "length": 80,
+  "symbol": 194,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_frame_begin_suite",
+ "observed": {
+  "cases": 47784,
+  "invocations": 143352,
+  "failures": 0,
+  "roots": 22
+ },
+ "entries": {
+  "0x532bc0": {
+   "body": 302,
+   "span": 304,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "88e01c52c876e2a9a0b122310e55b601e4b633cf44b72fcc9ff37e072a3df4f8",
+   "body_sha256": "92e12977972fd4971c28bc96615498048f44c62a1e962b1523dac851d5392219",
+   "symbol": "?f_532bc0@@YAHPAUGraphics@@@Z",
+   "pdb_length": 302,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     18,
+     "abs32",
+     "0x62bcdc",
+     "_graphics",
+     412
+    ],
+    [
+     24,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     62,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     68,
+     "abs32",
+     "0x62bcdc",
+     "_graphics",
+     412
+    ],
+    [
+     85,
+     "abs32",
+     "0x62c398",
+     "_graphics",
+     2136
+    ],
+    [
+     90,
+     "abs32",
+     "0x62c3a0",
+     "_graphics",
+     2144
+    ],
+    [
+     96,
+     "abs32",
+     "0x62c39c",
+     "_graphics",
+     2140
+    ],
+    [
+     106,
+     "abs32",
+     "0x62c3a4",
+     "_graphics",
+     2148
+    ],
+    [
+     122,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     143,
+     "abs32",
+     "0x62c738",
+     "_graphics",
+     3064
+    ],
+    [
+     156,
+     "abs32",
+     "0x62c738",
+     "_graphics",
+     3064
+    ],
+    [
+     174,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     278,
+     "rel32",
+     "0x401ae0",
+     "?f_401ae0@Graphics@@QAEXH@Z",
+     0
+    ],
+    [
+     294,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ]
+   ],
+   "cases": 360,
+   "ordinary": [
+    {
+     "rva": "0x1ab0",
+     "digest": "70bfb61aa18c725bded2db9ee73c1679a8852f37f01115be51450d17b4f76471",
+     "raw": false
+    },
+    {
+     "rva": "0x1e00",
+     "digest": "9d0f4e972d9c961bbaaaebcb35824fa828fbbde2f6dfc8de31584b3a2093f2e0",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1ab0",
+     "digest": "e29fa4ceeb2d581f73068cdef911b62fb0a870eab729a0cb93463789408dfaa1",
+     "raw": false
+    },
+    {
+     "rva": "0x10b0",
+     "digest": "7c8d16b11c48be54c72bb527ef1d25b59ba084266f21e0e00d3734b5340c089c",
+     "raw": false
+    }
+   ],
+   "domain": "Actual frame clear and render-cache reset, current device and target reload, true already-scored viewport selection, transforms and batch flush, actual compiler cookie validation. Projection and external COM boundaries explicitly modeled."
+  }
+ }
+}

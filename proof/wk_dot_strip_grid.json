@@ -1,0 +1,74 @@
+{
+ "module": "wk_dot_strip_grid",
+ "report": "wk_dot_strip_grid-1",
+ "ordinary": "portable-wk_dot_strip_grid-float",
+ "source_sha256": "ab2371263428a34d3a3108bf2149023f28828a9ce5ea485917cfb5e3b54f2576",
+ "client_float": true,
+ "primary_checks": {
+  "byte": 384,
+  "length": 8,
+  "symbol": 2,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 384,
+  "length": 8,
+  "symbol": 2,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_strip_grid_suite",
+ "observed": {
+  "cases": 432,
+  "invocations": 1296,
+  "failures": 0,
+  "roots": 2
+ },
+ "entries": {
+  "0x506920": {
+   "body": 21,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2b726d225fc4bab860e54547cc303450655766dd87d927843afbc2db7bceb99b",
+   "body_sha256": "ff8f888828dbd87a73d588bec10010f7d70605e9f437dda565466a6e0fc6982b",
+   "symbol": "?f_506920@@YAHPAUStripDrawItem@@@Z",
+   "pdb_length": 21,
+   "fields": [
+    [
+     13,
+     "rel32",
+     "0x505940",
+     "?f_505940@StripGrid@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 216,
+   "ordinary": [
+    {
+     "rva": "0x10a0",
+     "digest": "1d649c00832b3358dd5faf7b00c0196387c965b07eed9cc10aa08c8fd85d0238",
+     "raw": false
+    },
+    {
+     "rva": "0x13f0",
+     "digest": "1d649c00832b3358dd5faf7b00c0196387c965b07eed9cc10aa08c8fd85d0238",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x10a0",
+     "digest": "1d649c00832b3358dd5faf7b00c0196387c965b07eed9cc10aa08c8fd85d0238",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "6cd0483fce7d2124da5466a86755fa444ff8b0758124e14188fc39638ac1f2e1",
+     "raw": false
+    }
+   ],
+   "domain": "Actual pointer at sprite +620 and real callback return. Complete grid row interleave, all raw 28-byte vertex fields and adjacent guards, empty/negative dimensions, disconnected row buffers; no GPU image equivalence."
+  }
+ }
+}

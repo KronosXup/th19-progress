@@ -1,0 +1,88 @@
+{
+ "module": "wk_dot_field_boundary",
+ "report": "wk_dot_field_boundary-1",
+ "ordinary": "portable-wk_dot_field_boundary",
+ "source_sha256": "ee9df339c85ec043b360e063a00f487ac969ee12acaf8667e86d6f5d70f8266d",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 11648,
+  "length": 80,
+  "symbol": 358,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 11648,
+  "length": 80,
+  "symbol": 358,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_field_boundary_suite",
+ "observed": {
+  "cases": 5828,
+  "invocations": 17484,
+  "failures": 0,
+  "roots": 20
+ },
+ "entries": {
+  "0x4edea0": {
+   "body": 127,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "d728143572d912e2e17298136c8ae93f94eda4bd486bb04f10e9a513477388e3",
+   "body_sha256": "5ad6d7fe43f7f5e9f70d9a9b13de03ebd6407eefa7a5b8b71264d659ccd9d620",
+   "symbol": "?f_4edea0@Vec@@SAHABU1@MMMM@Z",
+   "pdb_length": 127,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     17,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     69,
+     "abs32",
+     "0x5aa3ec",
+     "__real@43600000",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0xe620",
+     "digest": "1f99c6872f9b9e261ee46ed248b79f50214fc2525661a70aa6630e23e85c6606",
+     "raw": false
+    },
+    {
+     "rva": "0xe960",
+     "digest": "a12978a125d420fcdf82e1a43d63d2b071c3a89933becc890ff9a392ad8dfd1c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xe620",
+     "digest": "1f99c6872f9b9e261ee46ed248b79f50214fc2525661a70aa6630e23e85c6606",
+     "raw": false
+    },
+    {
+     "rva": "0x2500",
+     "digest": "a12978a125d420fcdf82e1a43d63d2b071c3a89933becc890ff9a392ad8dfd1c",
+     "raw": false
+    }
+   ],
+   "domain": "True variable field boundary with physical x/y point, independent margins, width and height. Finite/nonfinite inputs and full original body observed; actual real reflection path retained plus fixed two uncredited helper diagnostics, call inline differences explicitly separate."
+  }
+ }
+}

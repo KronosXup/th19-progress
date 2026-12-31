@@ -1,0 +1,116 @@
+{
+ "module": "wk_dot_display_targets",
+ "report": "wk_dot_display_targets-1",
+ "ordinary": "portable-wk_dot_display_targets",
+ "source_sha256": "d5585bd6065f10292ae799d504eef07c086f01dfde0bfef2661e9e7382ccd5a9",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 6368,
+  "length": 16,
+  "symbol": 188,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 6368,
+  "length": 16,
+  "symbol": 188,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_display_targets_suite",
+ "observed": {
+  "cases": 1396,
+  "invocations": 4188,
+  "failures": 0,
+  "roots": 4
+ },
+ "entries": {
+  "0x535150": {
+   "body": 89,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "80cdb91dab38ce47ddd264e5c85a198bada232f80d662124962d8caf5d9c840d",
+   "body_sha256": "c2099999fbba543cc3c25e0f7b16e4a818b3ddf32d9f76cab48e75de94f7acb5",
+   "symbol": "?f_535150@@YAXXZ",
+   "pdb_length": 89,
+   "fields": [
+    [
+     2,
+     "abs32",
+     "0x62bcdc",
+     "_graphics",
+     412
+    ],
+    [
+     18,
+     "abs32",
+     "0x62bcdc",
+     "_graphics",
+     412
+    ],
+    [
+     28,
+     "abs32",
+     "0x62bce0",
+     "_graphics",
+     416
+    ],
+    [
+     44,
+     "abs32",
+     "0x62bce0",
+     "_graphics",
+     416
+    ],
+    [
+     54,
+     "abs32",
+     "0x62bce4",
+     "_graphics",
+     420
+    ],
+    [
+     70,
+     "abs32",
+     "0x62bce4",
+     "_graphics",
+     420
+    ],
+    [
+     80,
+     "abs32",
+     "0x62bcdc",
+     "_graphics",
+     412
+    ]
+   ],
+   "cases": 500,
+   "ordinary": [
+    {
+     "rva": "0x1d60",
+     "digest": "c641d9f84ad2ea853be38c877b5ae0eca7f33a707149df0e7ea6b897dfc23d42",
+     "raw": false
+    },
+    {
+     "rva": "0x20b0",
+     "digest": "90f8fecedf1833ba70bfb923de2a0968bea197ad0d55d4d9397827fb41e1c9d3",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1d60",
+     "digest": "6392ecd824b4efb2771284777be9f8fcc80b7bc6f13c85c3e56a0705ea83ea50",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "cbc96ae26b08934bc92f6d51c4982465e1a7b181f4aaa2daa9d50cb00ea1a85d",
+     "raw": false
+    }
+   ],
+   "domain": "Native release of two offscreen targets and backbuffer, actual three COM receiver paths and final primary clear. Alias, null and callback republish states covered. External COM Release models only."
+  }
+ }
+}

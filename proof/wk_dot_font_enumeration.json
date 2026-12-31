@@ -1,0 +1,81 @@
+{
+ "module": "wk_dot_font_enumeration",
+ "report": "wk_dot_font_enumeration-1",
+ "ordinary": "portable-wk_dot_font_enumeration-float",
+ "source_sha256": "bd008c3d8dc3dc662f7d90cfea73f468e505a3fb55b7394c8d0beeb07920024a",
+ "client_float": true,
+ "primary_checks": {
+  "byte": 544,
+  "length": 16,
+  "symbol": 10,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 544,
+  "length": 16,
+  "symbol": 10,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_font_enumeration_suite",
+ "observed": {
+  "cases": 3328,
+  "invocations": 9984,
+  "failures": 0,
+  "roots": 4
+ },
+ "entries": {
+  "0x4b3630": {
+   "body": 86,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f2494e149e7b9b7cd58e615563a4b7a9c52e243234e8db7ee991d5247d08b8f9",
+   "body_sha256": "6679b51a6b0cf470aab963808f13cf672be0639693331570dc5a85fe69f1e520",
+   "symbol": "?f_4b3630@@YGHPBUNamedFont@@PBXIH@Z",
+   "pdb_length": 86,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5939cc",
+     "_preferred_face_name",
+     0
+    ],
+    [
+     65,
+     "abs32",
+     "0x62cdec",
+     "_preferred_face_found",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x1790",
+     "digest": "1376b222314cac61cad25d053a4b7949529ca9b7ab9175f0f9fd9497e5fe88ae",
+     "raw": false
+    },
+    {
+     "rva": "0x1ae0",
+     "digest": "15a19971392ea33ba8a45ad05c8080286a48096d2e7a52465f862612c90f0013",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1790",
+     "digest": "1376b222314cac61cad25d053a4b7949529ca9b7ab9175f0f9fd9497e5fe88ae",
+     "raw": false
+    },
+    {
+     "rva": "0x10b0",
+     "digest": "15a19971392ea33ba8a45ad05c8080286a48096d2e7a52465f862612c90f0013",
+     "raw": false
+    }
+   ],
+   "domain": "Actual extended logical font full UTF-16 name; equality through NUL, writes found flag once only on equality, real continuation return and caller stack. Full-name arrays including non-ASCII and surrogate code units; original GDI enumeration caller statically identified, explicit no native OS API equivalence."
+  }
+ }
+}

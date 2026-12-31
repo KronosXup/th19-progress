@@ -1,0 +1,95 @@
+{
+ "module": "wk_dot_spawn_operand",
+ "report": "wk_dot_spawn_operand-1",
+ "ordinary": "portable-wk_dot_spawn_operand",
+ "source_sha256": "eae9e1a13e7e9e44826f0a5372b666c50ec07cc5be358166755fd95220131ad6",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 10336,
+  "length": 160,
+  "symbol": 210,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 10336,
+  "length": 160,
+  "symbol": 210,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_spawn_operand_suite",
+ "observed": {
+  "cases": 224008,
+  "invocations": 672024,
+  "failures": 0,
+  "roots": 47
+ },
+ "entries": {
+  "0x50d140": {
+   "body": 236,
+   "span": 240,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "9ad1899babbdd402ebe22b45abbb82b97ac68401ce62e90bd4f517b2e4b60f1e",
+   "body_sha256": "591d61d090bac2738fb49e11589db2b1e5bf7edeb12000a7807dd91d8914dc4c",
+   "symbol": "?f_50d140@Enemy@@QAEMHM@Z",
+   "pdb_length": 236,
+   "fields": [
+    [
+     87,
+     "abs32",
+     "0x5aa1c0",
+     "__real@00000000",
+     0
+    ],
+    [
+     120,
+     "abs32",
+     "0x5aa4d0",
+     "__real@bf800000",
+     0
+    ],
+    [
+     132,
+     "abs32",
+     "0x5aa520",
+     "__real@c2c80000",
+     0
+    ],
+    [
+     142,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x3740",
+     "digest": "a91c40b037b7c644c030cd106dbf9a16f497f910cc8512bfdb65c8e14f56a7e2",
+     "raw": false
+    },
+    {
+     "rva": "0x3a80",
+     "digest": "5d164bc4c87c53ae82a520a0719d2b55a7623a6a388d438cceccf3966cdd2210",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3740",
+     "digest": "ac60db6967932d3959c28927fbf27a02d08731b00820504db9ac7661bb0b68b9",
+     "raw": false
+    },
+    {
+     "rva": "0x2440",
+     "digest": "6b61aea08cae324a228a7eb3ff64a43ff30f2d5d4cf0db929905cce370458914",
+     "raw": false
+    }
+   ],
+   "domain": "Non-consuming native position operand reader; real original XMM2 ABI and XMM0 return, entire frame scratch/canaries, literal finite/nonfinite, valid local and typed stack slots, bounded native/explicit modeled virtual resolution. Complete five-argument spawn packet auxiliary. Absent instruction is actual null-read fault, not a legal successful input."
+  }
+ }
+}

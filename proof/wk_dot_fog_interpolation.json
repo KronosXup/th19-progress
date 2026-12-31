@@ -1,0 +1,193 @@
+{
+ "module": "wk_dot_fog_interpolation",
+ "report": "wk_dot_fog_interpolation-1",
+ "ordinary": "portable-wk_dot_fog_interpolation",
+ "source_sha256": "9563c42b893c1cf99b4c2594e5ffe15a8ce13692b9be51ed440fe889c3d602d3",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 2176,
+  "length": 4,
+  "symbol": 36,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 2176,
+  "length": 4,
+  "symbol": 36,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_fog_interpolation_suite",
+ "observed": {
+  "cases": 576,
+  "invocations": 1728,
+  "failures": 0,
+  "roots": 1
+ },
+ "entries": {
+  "0x40bed0": {
+   "body": 1085,
+   "span": 1088,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2044d6b40bf26021c9141f5d76b1f8b52ea036c52c62599e79edb0e3db030ffe",
+   "body_sha256": "6263a668a49af1145dc46f9025a9c226adb24cb8a9eef2ef00bcf3ac5cb0a9dc",
+   "symbol": "?f_40bed0@?$StageBase@UStageFog@@@@QAE?AUStageFog@@XZ",
+   "pdb_length": 1085,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     496,
+     "rel32",
+     "0x40cb90",
+     "?add_fog@StageFog@@QBE?AU1@ABU1@@Z",
+     0
+    ],
+    [
+     533,
+     "rel32",
+     "0x40cb90",
+     "?add_fog@StageFog@@QBE?AU1@ABU1@@Z",
+     0
+    ],
+    [
+     621,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     633,
+     "abs32",
+     "0x5aa2b8",
+     "__real@40400000",
+     0
+    ],
+    [
+     658,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     689,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     735,
+     "rel32",
+     "0x40cb10",
+     "?scale_fog@StageFog@@QBE?AU1@M@Z",
+     0
+    ],
+    [
+     752,
+     "rel32",
+     "0x40cb10",
+     "?scale_fog@StageFog@@QBE?AU1@M@Z",
+     0
+    ],
+    [
+     767,
+     "rel32",
+     "0x40cb90",
+     "?add_fog@StageFog@@QBE?AU1@ABU1@@Z",
+     0
+    ],
+    [
+     787,
+     "rel32",
+     "0x40cb10",
+     "?scale_fog@StageFog@@QBE?AU1@M@Z",
+     0
+    ],
+    [
+     802,
+     "rel32",
+     "0x40cb90",
+     "?add_fog@StageFog@@QBE?AU1@ABU1@@Z",
+     0
+    ],
+    [
+     824,
+     "rel32",
+     "0x40cb10",
+     "?scale_fog@StageFog@@QBE?AU1@M@Z",
+     0
+    ],
+    [
+     851,
+     "rel32",
+     "0x4d5e10",
+     "?support_4d5e10@@YAMHMM@Z",
+     0
+    ],
+    [
+     990,
+     "rel32",
+     "0x40cb10",
+     "?scale_fog@StageFog@@QBE?AU1@M@Z",
+     0
+    ],
+    [
+     1002,
+     "rel32",
+     "0x40cb90",
+     "?add_fog@StageFog@@QBE?AU1@ABU1@@Z",
+     0
+    ],
+    [
+     1075,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ]
+   ],
+   "cases": 576,
+   "ordinary": [
+    {
+     "rva": "0x1b860",
+     "digest": "d7621398e2d25a2857d7748b13dd79efd4388f92c8435c298636c06bea330661",
+     "raw": false
+    },
+    {
+     "rva": "0x1bbc0",
+     "digest": "9e8f9e8352d4a0b1f9aaf625d7286e9cbc44263b9ba81f6327e38f2a2f308363",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1b860",
+     "digest": "962bae518f590f50d4f90002a044e529f58dd1d2d27ed9326e79c28932dee05c",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "08c47646588b07c6f50d84e0256ee841f36a3db5d2ce17b7333458fa469f2f8c",
+     "raw": false
+    }
+   ],
+   "domain": "Actual complete camera-fog interpolation; 18 relocations, 1085-byte coverage, real clock, scale, add, easing and cookie; whole-track and packed-color state with native direct invocation. Actual stage opcode9 and subsequent eight frames, recorded extra parent security guard separately; parent and one-byte-add difference remain ungraded."
+  }
+ }
+}

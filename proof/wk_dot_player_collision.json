@@ -1,0 +1,204 @@
+{
+ "module": "wk_dot_player_collision",
+ "report": "wk_dot_player_collision-1",
+ "ordinary": "portable-wk_dot_player_collision",
+ "source_sha256": "88ef7e3329157b9c3c36c7b217520a8251fa103e71465b595952e14c1f87ae25",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 10176,
+  "length": 64,
+  "symbol": 308,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 10176,
+  "length": 64,
+  "symbol": 308,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_player_collision_suite",
+ "observed": {
+  "cases": 4484,
+  "invocations": 13452,
+  "failures": 0,
+  "roots": 16
+ },
+ "entries": {
+  "0x545e10": {
+   "body": 354,
+   "span": 368,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "380b165b8c60bf747bed53613e7f6c6aa2514f978c43e174fad3d05b20b044ee",
+   "body_sha256": "40978693e5f0689db5ef372b23afc83f88c61093ff9f304bb22ba108bb504c3a",
+   "symbol": "?f_545e10@ShootingPlayer@@QAEXXZ",
+   "pdb_length": 354,
+   "fields": [
+    [
+     18,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     23,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     68,
+     "rel32",
+     "0x4cb960",
+     "?support_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     308,
+     "rel32",
+     "0x403d90",
+     "?support_403d90@Bank@@QAEXPAUObject@@H@Z",
+     0
+    ],
+    [
+     335,
+     "rel32",
+     "0x4bd660",
+     "?advance@Object@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x19690",
+     "digest": "5f5952fb5be9410c902f90457154c52e542b339fcbb2190e7fef0c520b263314",
+     "raw": false
+    },
+    {
+     "rva": "0x199e0",
+     "digest": "30680a98a8d3297be566241228e7a6cbbee750cb874e9f974e24a9a9a00951e6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x19690",
+     "digest": "5f5952fb5be9410c902f90457154c52e542b339fcbb2190e7fef0c520b263314",
+     "raw": false
+    },
+    {
+     "rva": "0x1b80",
+     "digest": "95c7a584d4050ecf832c7e0668e0401bcb62e66afa952e6df3734ca7012bd053",
+     "raw": false
+    }
+   ],
+   "domain": "Native damage transition, actual animation creation/script, status expiry and recovery clock; initialized resources, bounded allocation and the observed three OS lock imports."
+  },
+  "0x549e00": {
+   "body": 421,
+   "span": 432,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e0eead1c40b81706b5333fc842c3e88118b8f37e3fe44e8d9964620ce44d8cb3",
+   "body_sha256": "e0c9dea29d175b995a285e82e2f942c336ec82135a07f4994860f417ccb815e6",
+   "symbol": "?f_549e00@ShootingPlayer@@QAEHPBUVec@@MH@Z",
+   "pdb_length": 421,
+   "fields": [
+    [
+     147,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     165,
+     "abs32",
+     "0x5aa2d0",
+     "__real@40666666",
+     0
+    ],
+    [
+     203,
+     "abs32",
+     "0x5aa344",
+     "__real@42200000",
+     0
+    ],
+    [
+     211,
+     "abs32",
+     "0x5aa2ac",
+     "__real@40200000",
+     0
+    ],
+    [
+     252,
+     "abs32",
+     "0x5d1a50",
+     "_scene",
+     0
+    ],
+    [
+     326,
+     "rel32",
+     "0x544c90",
+     "?support_544c90@PlayerGuard@@QAE_NXZ",
+     0
+    ],
+    [
+     343,
+     "rel32",
+     "0x402650",
+     "?set@Clock@@QAEXH@Z",
+     0
+    ],
+    [
+     380,
+     "rel32",
+     "0x407490",
+     "?direction_atan@@YAMMM@Z",
+     0
+    ],
+    [
+     403,
+     "rel32",
+     "0x545e10",
+     "?f_545e10@ShootingPlayer@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x19800",
+     "digest": "a00d1488dfddf61be380116c3deab88ec4f06b2cc3a805b864ac637b95affbc9",
+     "raw": false
+    },
+    {
+     "rva": "0x19b50",
+     "digest": "c1a4815e4284736fbb729c6c87cf1909f3d385c4b9b344a6ea9dbddaa2fb8b21",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x19800",
+     "digest": "a00d1488dfddf61be380116c3deab88ec4f06b2cc3a805b864ac637b95affbc9",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "6951323ee77de8976b595179dde8e9924d12813256b979446cc90f732aca35a0",
+     "raw": false
+    }
+   ],
+   "domain": "Actual circle overlap, near miss, check-only mode, guard activation/turn and damage. Native guard partner verified full physical 319/320 interval and independent actual calls, uncredited."
+  }
+ }
+}

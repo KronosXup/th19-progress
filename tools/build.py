@@ -11,10 +11,17 @@ COMMON = "/nologo /WX /c /std:c++20 /DNDEBUG /MT /Zc:inline /O2 /Oy- /Gy /GS /GR
 LINK = "/nologo /wx /dll /noentry /nodefaultlib /opt:noref,noicf /incremental:no /ltcg /debug:full".split()
 
 
-def order(data):
+def order(data, native_entries=None):
     names = sorted(re.findall(rb"^ 0001:[0-9a-f]{8} +(\?f_[0-9a-f]{6}@\S+) +[0-9a-f]{8} +f ", data, re.M),
                    reverse=True)
     require(names and len(names) == len(set(names)), "unexpected map")
+    if native_entries:
+        declared = [s["symbol"].encode("ascii") for s in native_entries.values()]
+        all_names = re.findall(rb"^ 0001:[0-9a-f]{8} +(\?\S+) +[0-9a-f]{8} +f ", data, re.M)
+        require(len(declared) == len(set(declared)) and not set(declared) & set(names)
+                and all(all_names.count(n) == 1 for n in declared),
+                "explicit native MAP entries")
+        names = sorted(names + declared, reverse=True)
     return b"".join(t + b"\n" for t in names[::2] + names[1::2])
 
 
@@ -59,7 +66,7 @@ def main():
         output = dest / mode
         output.mkdir()
         if mode == "B" and args.kind == "primary":
-            (src / "order.txt").write_bytes(order((dest / "A" / "group.map").read_bytes()))
+            (src / "order.txt").write_bytes(order((dest / "A" / "group.map").read_bytes(), doc.get("native_entries")))
         for cmd in commands(mode, args.kind, src):
             print(subprocess.list2cmdline(cmd), flush=True)
             subprocess.run(cmd, cwd=output, env=env, check=True)

@@ -1,0 +1,74 @@
+{
+ "module": "wk_dot_ability_text_line",
+ "report": "wk_dot_ability_text_line-1",
+ "ordinary": "portable-wk_dot_ability_text_line-float",
+ "source_sha256": "8d6cf53058b8a10314ca9d758591043bf8927f30b17f7259501e903af2d42f72",
+ "client_float": true,
+ "primary_checks": {
+  "byte": 224,
+  "length": 4,
+  "symbol": 2,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 224,
+  "length": 4,
+  "symbol": 2,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_ability_text_line_suite",
+ "observed": {
+  "cases": 360,
+  "invocations": 1080,
+  "failures": 0,
+  "roots": 1
+ },
+ "entries": {
+  "0x4e40a0": {
+   "body": 102,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "58457a51517e62f0f14cca871d0b37f3443603e0cc5f4da7340b774e4a67d449",
+   "body_sha256": "d2c08171b641a546a445af62aebd35fdd355994775914d742b8c8683c3839445",
+   "symbol": "?f_4e40a0@@YAPADPAD0PAH@Z",
+   "pdb_length": 102,
+   "fields": [
+    [
+     60,
+     "rel32",
+     "0x46d433",
+     "_text_copy",
+     0
+    ]
+   ],
+   "cases": 360,
+   "ordinary": [
+    {
+     "rva": "0x1020",
+     "digest": "c7e2a6f5bab9709af8c4afe106d81cc1097a87810ffa25e190261d4b0a085493",
+     "raw": false
+    },
+    {
+     "rva": "0x1370",
+     "digest": "f70145696a70fa8a6e584e0451c5f7de52c1084b2588c835b0ae02a1e97f539d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1020",
+     "digest": "f70145696a70fa8a6e584e0451c5f7de52c1084b2588c835b0ae02a1e97f539d",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "21f7ade25debfaa4ea4ee8704deee730ca93267d843bd8e2dfebab3f876ebf74",
+     "raw": false
+    }
+   ],
+   "domain": "Native bounded line reader and true secure text copy, full output and cursor/count/writes/stack/guards, legal initialized input with CR/LF/FF; actual parent parser and sibling skip ungraded; actual generated ordinary C++ caller ABI and two original call sites. File load and guarded release are explicit terminal boundaries."
+  }
+ }
+}

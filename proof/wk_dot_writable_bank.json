@@ -1,0 +1,589 @@
+{
+ "module": "wk_dot_writable_bank",
+ "report": "wk_dot_writable_bank-1",
+ "ordinary": "portable-wk_dot_writable_bank",
+ "source_sha256": "fa198df472a8ef1a781a4e1a0635e8d32e52a1318624d7d393f380bbba588d46",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 12864,
+  "length": 168,
+  "symbol": 348,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 12864,
+  "length": 168,
+  "symbol": 348,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_writable_bank_suite",
+ "observed": {
+  "cases": 235720,
+  "invocations": 707160,
+  "failures": 0,
+  "roots": 49
+ },
+ "entries": {
+  "0x4fc290": {
+   "body": 475,
+   "span": 672,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "d311420330d82e2443efec304cdd176b07adbc88d99b7af25d424ad4d9be597a",
+   "body_sha256": "f391180ec5fdf7f0b3facbd48e3a241d2a7e112a2bfad2dbc64bfc4788e6508d",
+   "symbol": "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+   "pdb_length": 657,
+   "fields": [
+    [
+     26,
+     "abs32",
+     "0x4fc4d0",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     576
+    ],
+    [
+     33,
+     "abs32",
+     "0x4fc46c",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     476
+    ],
+    [
+     104,
+     "rel32",
+     "0x40b4b0",
+     "?tracked@ArrivalManager@@QAEPAUSpawnContext@@I@Z",
+     0
+    ],
+    [
+     124,
+     "rel32",
+     "0x40b4b0",
+     "?tracked@ArrivalManager@@QAEPAUSpawnContext@@I@Z",
+     0
+    ],
+    [
+     153,
+     "rel32",
+     "0x40b4b0",
+     "?tracked@ArrivalManager@@QAEPAUSpawnContext@@I@Z",
+     0
+    ],
+    [
+     173,
+     "rel32",
+     "0x40b4b0",
+     "?tracked@ArrivalManager@@QAEPAUSpawnContext@@I@Z",
+     0
+    ],
+    [
+     202,
+     "rel32",
+     "0x40b4b0",
+     "?tracked@ArrivalManager@@QAEPAUSpawnContext@@I@Z",
+     0
+    ],
+    [
+     222,
+     "rel32",
+     "0x40b4b0",
+     "?tracked@ArrivalManager@@QAEPAUSpawnContext@@I@Z",
+     0
+    ],
+    [
+     251,
+     "rel32",
+     "0x40b4b0",
+     "?tracked@ArrivalManager@@QAEPAUSpawnContext@@I@Z",
+     0
+    ],
+    [
+     271,
+     "rel32",
+     "0x40b4b0",
+     "?tracked@ArrivalManager@@QAEPAUSpawnContext@@I@Z",
+     0
+    ],
+    [
+     476,
+     "abs32",
+     "0x4fc438",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     424
+    ],
+    [
+     480,
+     "abs32",
+     "0x4fc443",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     435
+    ],
+    [
+     484,
+     "abs32",
+     "0x4fc44e",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     446
+    ],
+    [
+     488,
+     "abs32",
+     "0x4fc459",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     457
+    ],
+    [
+     492,
+     "abs32",
+     "0x4fc2b5",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     37
+    ],
+    [
+     496,
+     "abs32",
+     "0x4fc343",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     179
+    ],
+    [
+     500,
+     "abs32",
+     "0x4fc374",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     228
+    ],
+    [
+     504,
+     "abs32",
+     "0x4fc3a5",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     277
+    ],
+    [
+     508,
+     "abs32",
+     "0x4fc2ec",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     92
+    ],
+    [
+     512,
+     "abs32",
+     "0x4fc31d",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     141
+    ],
+    [
+     516,
+     "abs32",
+     "0x4fc34e",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     190
+    ],
+    [
+     520,
+     "abs32",
+     "0x4fc37f",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     239
+    ],
+    [
+     524,
+     "abs32",
+     "0x4fc2c0",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     48
+    ],
+    [
+     528,
+     "abs32",
+     "0x4fc2cb",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     59
+    ],
+    [
+     532,
+     "abs32",
+     "0x4fc2d6",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     70
+    ],
+    [
+     536,
+     "abs32",
+     "0x4fc2e1",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     81
+    ],
+    [
+     540,
+     "abs32",
+     "0x4fc3b0",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     288
+    ],
+    [
+     544,
+     "abs32",
+     "0x4fc3c1",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     305
+    ],
+    [
+     548,
+     "abs32",
+     "0x4fc3d2",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     322
+    ],
+    [
+     552,
+     "abs32",
+     "0x4fc3e3",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     339
+    ],
+    [
+     556,
+     "abs32",
+     "0x4fc3f4",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     356
+    ],
+    [
+     560,
+     "abs32",
+     "0x4fc405",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     373
+    ],
+    [
+     564,
+     "abs32",
+     "0x4fc416",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     390
+    ],
+    [
+     568,
+     "abs32",
+     "0x4fc427",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     407
+    ],
+    [
+     572,
+     "abs32",
+     "0x4fc464",
+     "?f_4fc290@SpawnContext@@QAEPAMH@Z",
+     468
+    ]
+   ],
+   "cases": 5856,
+   "ordinary": [
+    {
+     "rva": "0x53f0",
+     "digest": "54bb4851d77621f956073395d86f983d8f75ce34158fdf57514bb6f0c1833d9b",
+     "raw": false
+    },
+    {
+     "rva": "0x5730",
+     "digest": "1a1ee6d147e25c18e6f6196473918a437dd189297c95b826fe936831b322f9ab",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x53f0",
+     "digest": "54bb4851d77621f956073395d86f983d8f75ce34158fdf57514bb6f0c1833d9b",
+     "raw": false
+    },
+    {
+     "rva": "0x28c0",
+     "digest": "87b1c94d0c54326f66358b8d1a689f83dbb97ddfba1e3399992c5fda3e49896b",
+     "raw": false
+    }
+   ],
+   "domain": "Actual complete writable variable ID jump tables, real current/tracked/side and global writable banks; already-sealed exact two-team lookup helpers, valid nested cursor state and allocated lists, exclusive true pointer aliases. Auxiliary original and actual candidate old frame functions call the corresponding native slot; bounded candidate fixture supplies actual executable entries."
+  },
+  "0x4fd4d0": {
+   "body": 410,
+   "span": 592,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e38501ae2e3758a7d7b70f667dd72d0948e94a9af9805041e1c9486368852d55",
+   "body_sha256": "eeed1ae8789c5c1055dc10e34e11b20ab2cf32d83989c5a444b64fd727ce8fb3",
+   "symbol": "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+   "pdb_length": 586,
+   "fields": [
+    [
+     26,
+     "abs32",
+     "0x4fd6bc",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     492
+    ],
+    [
+     33,
+     "abs32",
+     "0x4fd66c",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     412
+    ],
+    [
+     111,
+     "rel32",
+     "0x40b4b0",
+     "?tracked@ArrivalManager@@QAEPAUSpawnContext@@I@Z",
+     0
+    ],
+    [
+     131,
+     "rel32",
+     "0x40b4b0",
+     "?tracked@ArrivalManager@@QAEPAUSpawnContext@@I@Z",
+     0
+    ],
+    [
+     160,
+     "rel32",
+     "0x40b4b0",
+     "?tracked@ArrivalManager@@QAEPAUSpawnContext@@I@Z",
+     0
+    ],
+    [
+     180,
+     "rel32",
+     "0x40b4b0",
+     "?tracked@ArrivalManager@@QAEPAUSpawnContext@@I@Z",
+     0
+    ],
+    [
+     209,
+     "rel32",
+     "0x40b4b0",
+     "?tracked@ArrivalManager@@QAEPAUSpawnContext@@I@Z",
+     0
+    ],
+    [
+     229,
+     "rel32",
+     "0x40b4b0",
+     "?tracked@ArrivalManager@@QAEPAUSpawnContext@@I@Z",
+     0
+    ],
+    [
+     258,
+     "rel32",
+     "0x40b4b0",
+     "?tracked@ArrivalManager@@QAEPAUSpawnContext@@I@Z",
+     0
+    ],
+    [
+     278,
+     "rel32",
+     "0x40b4b0",
+     "?tracked@ArrivalManager@@QAEPAUSpawnContext@@I@Z",
+     0
+    ],
+    [
+     364,
+     "abs32",
+     "0x637594",
+     "_script_globals",
+     0
+    ],
+    [
+     374,
+     "abs32",
+     "0x637598",
+     "_script_globals",
+     4
+    ],
+    [
+     384,
+     "abs32",
+     "0x63759c",
+     "_script_globals",
+     8
+    ],
+    [
+     394,
+     "abs32",
+     "0x6375a0",
+     "_script_globals",
+     12
+    ],
+    [
+     412,
+     "abs32",
+     "0x4fd4f5",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     37
+    ],
+    [
+     416,
+     "abs32",
+     "0x4fd58a",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     186
+    ],
+    [
+     420,
+     "abs32",
+     "0x4fd5bb",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     235
+    ],
+    [
+     424,
+     "abs32",
+     "0x4fd5ec",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     284
+    ],
+    [
+     428,
+     "abs32",
+     "0x4fd500",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     48
+    ],
+    [
+     432,
+     "abs32",
+     "0x4fd511",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     65
+    ],
+    [
+     436,
+     "abs32",
+     "0x4fd522",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     82
+    ],
+    [
+     440,
+     "abs32",
+     "0x4fd533",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     99
+    ],
+    [
+     444,
+     "abs32",
+     "0x4fd564",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     148
+    ],
+    [
+     448,
+     "abs32",
+     "0x4fd595",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     197
+    ],
+    [
+     452,
+     "abs32",
+     "0x4fd5c6",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     246
+    ],
+    [
+     456,
+     "abs32",
+     "0x4fd5f7",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     295
+    ],
+    [
+     460,
+     "abs32",
+     "0x4fd608",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     312
+    ],
+    [
+     464,
+     "abs32",
+     "0x4fd619",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     329
+    ],
+    [
+     468,
+     "abs32",
+     "0x4fd62a",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     346
+    ],
+    [
+     472,
+     "abs32",
+     "0x4fd63b",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     363
+    ],
+    [
+     476,
+     "abs32",
+     "0x4fd645",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     373
+    ],
+    [
+     480,
+     "abs32",
+     "0x4fd64f",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     383
+    ],
+    [
+     484,
+     "abs32",
+     "0x4fd659",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     393
+    ],
+    [
+     488,
+     "abs32",
+     "0x4fd663",
+     "?f_4fd4d0@SpawnContext@@QAEPAHH@Z",
+     403
+    ]
+   ],
+   "cases": 5856,
+   "ordinary": [
+    {
+     "rva": "0x5690",
+     "digest": "4ed4f805e21db314bc16c158c83cdffd83f9e0dfbaddef9dd1df10d25bc71107",
+     "raw": false
+    },
+    {
+     "rva": "0x59d0",
+     "digest": "b2c2c412359897fc18e4268c5685b6eeee2ad81180349511ae5fa8ad5c8b4434",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x5690",
+     "digest": "4ed4f805e21db314bc16c158c83cdffd83f9e0dfbaddef9dd1df10d25bc71107",
+     "raw": false
+    },
+    {
+     "rva": "0x1880",
+     "digest": "5fbf74e96be530ee05167a77cc3a8c669a5954fa322b67c9a87053570b3b2afe",
+     "raw": false
+    }
+   ],
+   "domain": "Actual complete writable variable ID jump tables, real current/tracked/side and global writable banks; already-sealed exact two-team lookup helpers, valid nested cursor state and allocated lists, exclusive true pointer aliases. Auxiliary original and actual candidate old frame functions call the corresponding native slot; bounded candidate fixture supplies actual executable entries."
+  }
+ }
+}

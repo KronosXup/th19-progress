@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import re
 import struct
 import sys
 from pathlib import Path
@@ -11,8 +12,54 @@ sys.path.insert(0, str(ROOT / "audit"))
 from gate133 import Image, ORIGINAL, check, read_target, scan, sha  # noqa: E402
 
 
+def rtti(image, table):
+    check(not image.code(table) and table - 4 in image.reloc, "vtable COL relocation")
+    col = image.ptr(table - 4)
+    check(not image.code(col) and col + 12 in image.reloc, "RTTI descriptor relocation")
+    descriptor = image.ptr(col + 12)
+    check(not image.code(descriptor), "RTTI descriptor data")
+    return image.read(descriptor + 8, 128).split(b"\0")[0].decode("ascii")
+
+
+def native_identity(image, original, doc, kind, index):
+    """Verify explicitly named native procedures and direct typed virtual slots."""
+    specs = doc.get("native_entries", {})
+    credited = doc["entries"]
+    seen = {image.symbols.get(e["symbol"]) for h, e in credited.items() if h not in specs}
+    for h, s in specs.items():
+        check(set(s) == {"kind", "symbol", "pdb_name", "pdb_length", "retail_vtable",
+                         "retail_type", "slot", "linked_vtable", "linked_type", "layout_rva"}
+              and s["kind"] == "virtual", h + " native schema")
+        name = s["symbol"]
+        check(isinstance(name, str) and name.startswith("?") and not re.match(r"^\?f_[0-9a-f]{6}@", name),
+              h + " decorated symbol")
+        p = image.symbols.get(name)
+        check(p is not None and image.code(p) and p in image.starts
+              and image.units[name] == "battle.obj" and p not in seen, h + " unique native procedure")
+        check(image.procs.get(p) == [(s["pdb_name"], s["pdb_length"])], h + " full typed PDB procedure")
+        layouts = s["layout_rva"][kind]
+        check(len(layouts) == 2 and layouts[0] != layouts[1]
+              and p - image.base == int(layouts[index], 16), h + " native layout")
+        q = image.symbols.get(s["linked_vtable"])
+        slot = s["slot"]
+        check(type(slot) is int and 0 <= slot < 128 and q is not None
+              and s["linked_vtable"].startswith("??_7") and rtti(image, q) == s["linked_type"],
+              h + " actual linked RTTI owner")
+        check(q + 4 * slot in image.reloc and image.ptr(q + 4 * slot) == p, h + " direct native virtual slot")
+        if original is not None:
+            t = int(s["retail_vtable"], 16)
+            check(rtti(original, t) == s["retail_type"] and t + 4 * slot in original.reloc
+                  and original.ptr(t + 4 * slot) == int(h, 16), h + " direct original virtual slot")
+        if h in credited:
+            entry = credited[h]
+            check(entry["symbol"] == name and entry["pdb_length"] == s["pdb_length"],
+                  h + " credited native identity")
+        seen.add(p)
+
+
 def compare(image, original, doc, kind, index):
     """Use independent MAP/PDB information and verify both directions of each reference."""
+    native_identity(image, original, doc, kind, index)
     hits = 0
     for h, entry in doc["entries"].items():
         if kind not in entry:

@@ -1,0 +1,299 @@
+{
+ "module": "wk_dot_role_siblings",
+ "report": "wk_dot_role_siblings-1",
+ "ordinary": "portable-wk_dot_role_siblings",
+ "source_sha256": "aa3d67ab2fc2478d9f97083995213c37c42a0be77644354cb418f5c9bcfa07ef",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 11392,
+  "length": 76,
+  "symbol": 352,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 11392,
+  "length": 76,
+  "symbol": 352,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_role_siblings_suite",
+ "observed": {
+  "cases": 5060,
+  "invocations": 15180,
+  "failures": 0,
+  "roots": 19
+ },
+ "entries": {
+  "0x401960": {
+   "body": 231,
+   "span": 240,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "557c18e13e97e26c422237cc2616e790ea65d2843bb1670b71cbe4f91e82cb4b",
+   "body_sha256": "53fab149fcddd495fe36a655e090bf1bb91930a9b0291eee8cd2994e264bc076",
+   "symbol": "?f_401960@Rng@@QAEGXZ",
+   "pdb_length": 232,
+   "fields": [
+    [
+     12,
+     "abs32",
+     "0x62aef8",
+     "_stream_guard",
+     0
+    ],
+    [
+     20,
+     "rel32",
+     "0x46230c",
+     "_enter",
+     0
+    ],
+    [
+     37,
+     "abs32",
+     "0x62af24",
+     "_stream_guard",
+     44
+    ],
+    [
+     90,
+     "abs32",
+     "0x62aef8",
+     "_stream_guard",
+     0
+    ],
+    [
+     190,
+     "rel32",
+     "0x46231d",
+     "_leave",
+     0
+    ],
+    [
+     210,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ],
+    [
+     218,
+     "abs32",
+     "0x62af24",
+     "_stream_guard",
+     44
+    ],
+    [
+     227,
+     "rel32",
+     "0x4627e2",
+     "_raise_error",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x2210",
+     "digest": "1e3fdbddb5d1d68cfdfe513c7090ee44c32c4aa5b837cfabd5dbd9ce343553c5",
+     "raw": false
+    },
+    {
+     "rva": "0x2560",
+     "digest": "e81315148f45e1a72a3c347a822c01de8f466085e373358abda5c76f49e27e01",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2210",
+     "digest": "d87539cbf2607e3648d534b94bbb601c4c36e4ee8999508be68a5f1645cf00b9",
+     "raw": false
+    },
+    {
+     "rva": "0x1a00",
+     "digest": "2a38a08489bcf2d418697f6e287862f44d8b373b637777d1471debde2b925084",
+     "raw": false
+    }
+   ],
+   "domain": "Actual Park-Miller low-word stream, bit-exact both global streams and recursive ownership, two terminal error paths up to explicit CRT throw boundary. Real candidate lock routines."
+  },
+  "0x40e040": {
+   "body": 43,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "c50337424539ef8ad34f03d5e3642291555fa18c3ae3351b63e79d01cb5da4d8",
+   "body_sha256": "a367cda76bcb44ffb789dbe5c891be3b1abda19620d9e5315e685215012b744b",
+   "symbol": "?f_40e040@@YQMM@Z",
+   "pdb_length": 43,
+   "fields": [
+    [
+     22,
+     "rel32",
+     "0x47a640",
+     "_runtime_magnitude",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x1c260",
+     "digest": "e1b6ea41c77b807faf476f28a1f8d693ccfc28657f287e9d8970ee9d4aeb84df",
+     "raw": false
+    },
+    {
+     "rva": "0x1c5a0",
+     "digest": "696bcb3c04251ee48c313acf2b9054ef8e4581d67f5e07d9e02c3e569710cb15",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1c260",
+     "digest": "696bcb3c04251ee48c313acf2b9054ef8e4581d67f5e07d9e02c3e569710cb15",
+     "raw": false
+    },
+    {
+     "rva": "0x19b0",
+     "digest": "c39172f3037837aeb5e5d7b1dbef20efdb3fa8bbfcaeee17a25016a02621fab5",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native scalar magnitude, all bit patterns including NaN and subnormals and FPU flags; real numerical runtime call."
+  },
+  "0x544c90": {
+   "body": 319,
+   "span": 320,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "4fdaac77a3beb193036dc88238319e0ba31aebb17c574aa63a54ff91f7824b75",
+   "body_sha256": "8d90f771978e799dcddc5083af7fd648dbcac1ffcdb19b5d5d39c38f645795e0",
+   "symbol": "?f_544c90@PlayerGuard@@QAE_NXZ",
+   "pdb_length": 319,
+   "fields": [
+    [
+     106,
+     "abs32",
+     "0x596da0",
+     "_speed_slots",
+     0
+    ],
+    [
+     126,
+     "abs32",
+     "0x5aa22c",
+     "__real@3f7d70a4",
+     0
+    ],
+    [
+     136,
+     "abs32",
+     "0x5aa234",
+     "__real@3f8147ae",
+     0
+    ],
+    [
+     153,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     173,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     195,
+     "rel32",
+     "0x4cb830",
+     "?support_4cb830@Manager@@QAEXUHandle@@H@Z",
+     0
+    ],
+    [
+     216,
+     "abs32",
+     "0x5aa520",
+     "__real@c2c80000",
+     0
+    ],
+    [
+     226,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     234,
+     "abs32",
+     "0x5aa478",
+     "__real@447a0000",
+     0
+    ],
+    [
+     239,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     247,
+     "abs32",
+     "0x5aa3dc",
+     "__real@43400000",
+     0
+    ],
+    [
+     259,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     307,
+     "rel32",
+     "0x4ee770",
+     "?erase_at@DropView@@QAEPAUFieldShot@@PBUVec@@MHHH@Z",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x19550",
+     "digest": "0a3298319f9511a24524d9e238bd667e939b6e925851d6d2863315135ba90061",
+     "raw": false
+    },
+    {
+     "rva": "0x198a0",
+     "digest": "2d44970405f30b9a5d7db8ed279f1074a700f203c800d0222323dd0e12dad2c0",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x19550",
+     "digest": "0a3298319f9511a24524d9e238bd667e939b6e925851d6d2863315135ba90061",
+     "raw": false
+    },
+    {
+     "rva": "0x11b0",
+     "digest": "d8b23af272dc13a5f5fcbcccec4736357c56cd2aaafd3d770708e53965213fb4",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native player shield transition, resource use, notice and erase path."
+  }
+ }
+}

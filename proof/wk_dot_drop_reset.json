@@ -1,0 +1,74 @@
+{
+ "module": "wk_dot_drop_reset",
+ "report": "wk_dot_drop_reset-1",
+ "ordinary": "portable-wk_dot_drop_reset",
+ "source_sha256": "3e70368fb77e10642875e92298001560da803c5f874d6556d332ea41365beab3",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 9856,
+  "length": 156,
+  "symbol": 202,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 9856,
+  "length": 156,
+  "symbol": 202,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_drop_reset_suite",
+ "observed": {
+  "cases": 223240,
+  "invocations": 669720,
+  "failures": 0,
+  "roots": 45
+ },
+ "entries": {
+  "0x411d70": {
+   "body": 121,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "befb8ce6fdb68c84fbf97ad007afd018a25f1666a338e3c4b853a0b27b2c06d5",
+   "body_sha256": "5bd5e10aa2a76121978f024676b69de4973a9439c83fceb062b61222abb8d5f2",
+   "symbol": "?f_411d70@DropState@@QAEXXZ",
+   "pdb_length": 121,
+   "fields": [
+    [
+     12,
+     "rel32",
+     "0x465370",
+     "_clear_bytes",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x4480",
+     "digest": "d712b0a77c452c15a3ac0108e1e030d5d59af2f1be7fcb771a0ad3f81d9f23c2",
+     "raw": false
+    },
+    {
+     "rva": "0x47c0",
+     "digest": "f3bad7a28f729f9b32625356537f3a2e12d220a787e4fdd77d715afb0a3cb0be",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x4480",
+     "digest": "f3bad7a28f729f9b32625356537f3a2e12d220a787e4fdd77d715afb0a3cb0be",
+     "raw": false
+    },
+    {
+     "rva": "0x26f0",
+     "digest": "b59022c32531188de6ae8dd56c16a2caee57a192f45969211a547570424edf1b",
+     "raw": false
+    }
+   ],
+   "domain": "Native drop area reset and real reference clear; observe all 9 root stores, exact 208-byte state, canaries, repeated use and native opposing spawn packet application; existing world service boundaries retained."
+  }
+ }
+}

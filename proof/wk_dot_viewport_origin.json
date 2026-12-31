@@ -1,0 +1,256 @@
+{
+ "module": "wk_dot_viewport_origin",
+ "report": "wk_dot_viewport_origin-1",
+ "ordinary": "portable-wk_dot_viewport_origin",
+ "source_sha256": "c132b998aa44f52256380c333dfe6e316d084e8931a2b4e507daaaf879dc6ca7",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 6176,
+  "length": 12,
+  "symbol": 174,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 6176,
+  "length": 12,
+  "symbol": 174,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_viewport_origin_suite",
+ "observed": {
+  "cases": 896,
+  "invocations": 2688,
+  "failures": 0,
+  "roots": 3
+ },
+ "entries": {
+  "0x533660": {
+   "body": 266,
+   "span": 272,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "38e73dc8a4730fd48ed6c073a841ea82227f21ddd7dd1aff532d4b87a9e035aa",
+   "body_sha256": "863574abf8a41ca36018e28201a67c48b42c9b7142926e87beec88e0c8e35490",
+   "symbol": "?f_533660@@YGXHH@Z",
+   "pdb_length": 266,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x62c20c",
+     "_graphics",
+     1740
+    ],
+    [
+     11,
+     "abs32",
+     "0x62ee90",
+     "_window_size",
+     0
+    ],
+    [
+     19,
+     "abs32",
+     "0x62eeb0",
+     "_window_scale",
+     0
+    ],
+    [
+     27,
+     "abs32",
+     "0x5aa4fc",
+     "__real@c1800000",
+     0
+    ],
+    [
+     39,
+     "abs32",
+     "0x62c230",
+     "_graphics",
+     1776
+    ],
+    [
+     44,
+     "abs32",
+     "0x62c238",
+     "_graphics",
+     1784
+    ],
+    [
+     52,
+     "abs32",
+     "0x62c21c",
+     "_graphics",
+     1756
+    ],
+    [
+     57,
+     "abs32",
+     "0x62ee94",
+     "_window_size",
+     4
+    ],
+    [
+     65,
+     "abs32",
+     "0x62c240",
+     "_graphics",
+     1792
+    ],
+    [
+     77,
+     "abs32",
+     "0x62c23c",
+     "_graphics",
+     1788
+    ],
+    [
+     91,
+     "abs32",
+     "0x62c228",
+     "_graphics",
+     1768
+    ],
+    [
+     97,
+     "abs32",
+     "0x62c230",
+     "_graphics",
+     1776
+    ],
+    [
+     103,
+     "abs32",
+     "0x62c22c",
+     "_graphics",
+     1772
+    ],
+    [
+     109,
+     "abs32",
+     "0x62c234",
+     "_graphics",
+     1780
+    ],
+    [
+     124,
+     "abs32",
+     "0x62c248",
+     "_graphics",
+     1800
+    ],
+    [
+     141,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     149,
+     "abs32",
+     "0x62c24c",
+     "_graphics",
+     1804
+    ],
+    [
+     164,
+     "abs32",
+     "0x5aa440",
+     "__real@43e00000",
+     0
+    ],
+    [
+     169,
+     "abs32",
+     "0x62c250",
+     "_graphics",
+     1808
+    ],
+    [
+     184,
+     "abs32",
+     "0x5aa550",
+     "__real@c3a40000",
+     0
+    ],
+    [
+     189,
+     "abs32",
+     "0x62c254",
+     "_graphics",
+     1812
+    ],
+    [
+     208,
+     "abs32",
+     "0x62c260",
+     "_graphics",
+     1824
+    ],
+    [
+     223,
+     "abs32",
+     "0x5aa440",
+     "__real@43e00000",
+     0
+    ],
+    [
+     233,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     239,
+     "abs32",
+     "0x62c264",
+     "_graphics",
+     1828
+    ],
+    [
+     249,
+     "abs32",
+     "0x62c268",
+     "_graphics",
+     1832
+    ],
+    [
+     258,
+     "abs32",
+     "0x62c26c",
+     "_graphics",
+     1836
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0x1c30",
+     "digest": "38ce15bde6721863fdc1e204ada4ebfb30ac74490184fa51122551d1dc870ea5",
+     "raw": false
+    },
+    {
+     "rva": "0x1f80",
+     "digest": "757a88f14ba0ee256b438704c11d52469eb5c7f6e57be1620ce59a82da39bc2d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1c30",
+     "digest": "98f3088c14a077a6230b0dc43cb5c245c40981301179b3d41799d5ad9e3ec21e",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "5979bdd5f229a5683f69061d29a86377a0cebb658ee5c4c527426980d48aba4c",
+     "raw": false
+    }
+   ],
+   "domain": "Actual CPU viewport with signed explicit origin, finite positive/negative scales, independent dimensions and depth copy. All 17 field writes and three output rectangles, no external service."
+  }
+ }
+}

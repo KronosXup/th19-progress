@@ -1,0 +1,340 @@
+{
+ "module": "wk_dot_display_defaults",
+ "report": "wk_dot_display_defaults-1",
+ "ordinary": "portable-wk_dot_display_defaults",
+ "source_sha256": "e4ee3cf0ac87bc052694d439200e97e03873e33960e3b0237f883c39fc126fda",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 5632,
+  "length": 8,
+  "symbol": 120,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 5632,
+  "length": 8,
+  "symbol": 120,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_display_defaults_suite",
+ "observed": {
+  "cases": 384,
+  "invocations": 1152,
+  "failures": 0,
+  "roots": 2
+ },
+ "entries": {
+  "0x4b47c0": {
+   "body": 813,
+   "span": 816,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "5662ec36b97a49a31021e53fd1ae089b199edd8e41fc91ae17d868149dbe3837",
+   "body_sha256": "e64c56afdb24c3b6a4cd208da6d2025ddcbc1305873c8e2efc306b42da97dfec",
+   "symbol": "?f_4b47c0@@YAXXZ",
+   "pdb_length": 813,
+   "fields": [
+    [
+     5,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     23,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     44,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     62,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     80,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     101,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     119,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     137,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     155,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     173,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     194,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     215,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     236,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     257,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     275,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     293,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     311,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     329,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     355,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     373,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     394,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     415,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     441,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     467,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     488,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     508,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     528,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     548,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     568,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     588,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     608,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     628,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     648,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     668,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     688,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     708,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     728,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     748,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     768,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ]
+   ],
+   "cases": 240,
+   "ordinary": [
+    {
+     "rva": "0x1900",
+     "digest": "80628f0cbe71d3075ced1540130096e0087489b1e9601eba84d044c9223aa6b6",
+     "raw": false
+    },
+    {
+     "rva": "0x1c50",
+     "digest": "49cc9ca564df65d623612d5f13be131061ec77c0d1ece738db1d8bc89d0e5a9b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1900",
+     "digest": "80628f0cbe71d3075ced1540130096e0087489b1e9601eba84d044c9223aa6b6",
+     "raw": false
+    },
+    {
+     "rva": "0x17d0",
+     "digest": "49cc9ca564df65d623612d5f13be131061ec77c0d1ece738db1d8bc89d0e5a9b",
+     "raw": false
+    }
+   ],
+   "domain": "Actual fixed-function D3D9 startup: 24 render, 8 texture stage and 6 sampler calls; current device reloaded per COM, errors do not stop subsequent calls, current animation manager cache and writes bounded. COM service boundary only, native GPU output outside fixture."
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "module": "wk_dot_lost_texture_banks",
+ "report": "wk_dot_lost_texture_banks-1",
+ "ordinary": "portable-wk_dot_lost_texture_banks",
+ "source_sha256": "aad9b4abe66d4725986bcfedfd59bc8a1d5c9cb7ad83f563e900c0ea5be1fb07",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 6624,
+  "length": 20,
+  "symbol": 190,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 6624,
+  "length": 20,
+  "symbol": 190,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_lost_texture_banks_suite",
+ "observed": {
+  "cases": 1972,
+  "invocations": 5916,
+  "failures": 0,
+  "roots": 5
+ },
+ "entries": {
+  "0x401ce0": {
+   "body": 120,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "813cd770af8ba3aadb91e8bb030e94a6f3b4528fdd55d25eddefa1e396cbea4d",
+   "body_sha256": "038dbd94ef230dac78f62a7646cd1254771fe8cc136811fe33ac10ece8be601c",
+   "symbol": "?f_401ce0@@YAXXZ",
+   "pdb_length": 120,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ]
+   ],
+   "cases": 576,
+   "ordinary": [
+    {
+     "rva": "0x1dc0",
+     "digest": "a6034dcfdd4a767d7bb662cab0dac33f9116f2cab7301b132e8f78ec49b03b7d",
+     "raw": false
+    },
+    {
+     "rva": "0x2110",
+     "digest": "7fdef16bf5aa38118db183b5decd24feb672f5dcc500391756408e53819d42fa",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1dc0",
+     "digest": "e40113d9ec39568449d14eafcbf8c3ce840d3be328e78a15fca7a713bd6c5294",
+     "raw": false
+    },
+    {
+     "rva": "0x1830",
+     "digest": "5471a0ae5de4d1bfa3774b5d88f6b684bf2f7b76d861c11e19ce3ac3390e789e",
+     "raw": false
+    }
+   ],
+   "domain": "Actual device-loss cleanup, first64 of256 banks, signed counts and 24byte records, 1 actual COM Release slot. Callback changes bank/table/count/next-slot; read current record again. Whole state and actual writes verified; terminal COM only."
+  }
+ }
+}

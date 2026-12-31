@@ -1,0 +1,74 @@
+{
+ "module": "wk_dot_stage_mesh",
+ "report": "wk_dot_stage_mesh-1",
+ "ordinary": "portable-wk_dot_stage_mesh",
+ "source_sha256": "7b2e178ff92506786ac978320f59becea989e25d974a83ba124adc67fee20111",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 320,
+  "length": 4,
+  "symbol": 2,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 320,
+  "length": 4,
+  "symbol": 2,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_stage_mesh_suite",
+ "observed": {
+  "cases": 288,
+  "invocations": 864,
+  "failures": 0,
+  "roots": 1
+ },
+ "entries": {
+  "0x4ebe70": {
+   "body": 154,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "16f3a559d1e3c04fcbf8b868fbbdd3b84cba0eee9bb17723bf4185622a73d208",
+   "body_sha256": "ddd5a3216a9748d5f10587ed8578096f236087d5670c64765fe4c82e9b5bc309",
+   "symbol": "?f_4ebe70@Scenery@@QAEHXZ",
+   "pdb_length": 154,
+   "fields": [
+    [
+     83,
+     "rel32",
+     "0x4bd660",
+     "?advance@Object@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 288,
+   "ordinary": [
+    {
+     "rva": "0x1b200",
+     "digest": "de8197b007700f26a81b601862696383953e3efedb6d8b6e2a688fc7cc16479b",
+     "raw": false
+    },
+    {
+     "rva": "0x1b560",
+     "digest": "de8197b007700f26a81b601862696383953e3efedb6d8b6e2a688fc7cc16479b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1b200",
+     "digest": "de8197b007700f26a81b601862696383953e3efedb6d8b6e2a688fc7cc16479b",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "e7716fefa2be7ffe7f0bff710189d849e845d3aeb339b14746a4a15ac11750c9",
+     "raw": false
+    }
+   ],
+   "domain": "Actual mesh primitive stream and animation VM, all 154 bytes, true order and mesh active-bit changes, legal fully allocated templates, complete stage snapshot. Real load and full stage frame auxiliary; terminal script and track interfaces modeled with distinct state mutations; original inlines the mesh loop and parent is ungraded."
+  }
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "module": "wk_dot_glyph_pixels",
+ "report": "wk_dot_glyph_pixels-1",
+ "ordinary": "portable-wk_dot_glyph_pixels-float",
+ "source_sha256": "6eb7c51bfd7a85a11b40c86b753862762d2163500c26e1d47c08a5531691bf4d",
+ "client_float": true,
+ "primary_checks": {
+  "byte": 352,
+  "length": 12,
+  "symbol": 6,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 352,
+  "length": 12,
+  "symbol": 6,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_glyph_pixels_suite",
+ "observed": {
+  "cases": 2304,
+  "invocations": 6912,
+  "failures": 0,
+  "roots": 3
+ },
+ "entries": {
+  "0x4b3cc0": {
+   "body": 50,
+   "span": 64,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "2d1aa1079966c5a8553ac70e0a3cbcc773bb1fc3d68fcfedad0343baee16533e",
+   "body_sha256": "c8af6d7eb80ae0ea42ad5c8b68a7d1236eb4e2ed57491503bfe03686657c9185",
+   "symbol": "?f_4b3cc0@@YAXQAIABUSurface4444@@AAI@Z",
+   "pdb_length": 50,
+   "fields": [],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x10d0",
+     "digest": "2d1aa1079966c5a8553ac70e0a3cbcc773bb1fc3d68fcfedad0343baee16533e",
+     "raw": true
+    },
+    {
+     "rva": "0x1420",
+     "digest": "2d1aa1079966c5a8553ac70e0a3cbcc773bb1fc3d68fcfedad0343baee16533e",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x10d0",
+     "digest": "2d1aa1079966c5a8553ac70e0a3cbcc773bb1fc3d68fcfedad0343baee16533e",
+     "raw": true
+    },
+    {
+     "rva": "0x1040",
+     "digest": "2d1aa1079966c5a8553ac70e0a3cbcc773bb1fc3d68fcfedad0343baee16533e",
+     "raw": true
+    }
+   ],
+   "domain": "Valid packed ARGB4444 texel, independent nonaliased 3-channel sums and count, unsigned 32-bit wrap, direct observations without services. True ungraded raster caller tested separately."
+  },
+  "0x4b3d00": {
+   "body": 35,
+   "span": 48,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "c694aa5b8e8db755b0e08596b3ca47077f81ad7ff81678772d5642a1f546d45d",
+   "body_sha256": "d9e62fa2176f3cec8eba22f92c404be3669f279d1fb06faa5f0e968b1b5e0f1b",
+   "symbol": "?f_4b3d00@@YAXQAIABUBgra@@AAI@Z",
+   "pdb_length": 35,
+   "fields": [],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x1110",
+     "digest": "c694aa5b8e8db755b0e08596b3ca47077f81ad7ff81678772d5642a1f546d45d",
+     "raw": true
+    },
+    {
+     "rva": "0x1460",
+     "digest": "c694aa5b8e8db755b0e08596b3ca47077f81ad7ff81678772d5642a1f546d45d",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1110",
+     "digest": "c694aa5b8e8db755b0e08596b3ca47077f81ad7ff81678772d5642a1f546d45d",
+     "raw": true
+    },
+    {
+     "rva": "0x1080",
+     "digest": "c694aa5b8e8db755b0e08596b3ca47077f81ad7ff81678772d5642a1f546d45d",
+     "raw": true
+    }
+   ],
+   "domain": "Valid four-channel byte texel, transparent versus visible paths and all buffer bytes, wrapping accumulation. True ungraded raster caller tested."
+  },
+  "0x4b3d30": {
+   "body": 63,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "e2ebc127d481341387e0c940285b634fffde8e2d0d9eee0aa8a918bc9f46196d",
+   "body_sha256": "dab3c2970105342e4300241c03089001a2e2bb51ff5e60c0ad16a300521822a4",
+   "symbol": "?f_4b3d30@BitmapCache@@QAEPAUBitmapFormat@@H@Z",
+   "pdb_length": 63,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5c4d50",
+     "_glyph_formats",
+     0
+    ],
+    [
+     29,
+     "abs32",
+     "0x5c4d50",
+     "_glyph_formats",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x5c4d50",
+     "_glyph_formats",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x1140",
+     "digest": "f3ce4cc452b17cf43dd91153c991c5224e10b7e929a9f81cee380a6c483f529d",
+     "raw": false
+    },
+    {
+     "rva": "0x1490",
+     "digest": "07a8b1721b3f56203f34b9d1c2ec1f49e6ae3adce0efcd067fd19389de075869",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1140",
+     "digest": "f3ce4cc452b17cf43dd91153c991c5224e10b7e929a9f81cee380a6c483f529d",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "07a8b1721b3f56203f34b9d1c2ec1f49e6ae3adce0efcd067fd19389de075869",
+     "raw": false
+    }
+   ],
+   "domain": "Six complete raw 24-byte descriptors and terminal row; valid, unknown and null sentinels, complete table immutable."
+  }
+ }
+}

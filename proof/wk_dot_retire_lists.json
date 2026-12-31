@@ -1,0 +1,102 @@
+{
+ "module": "wk_dot_retire_lists",
+ "report": "wk_dot_retire_lists-1",
+ "ordinary": "portable-wk_dot_retire_lists-float",
+ "source_sha256": "18dfe81e0665fc5956b6b2f3e39c6fc79706452a445dcb998296cca4cbd664e1",
+ "client_float": true,
+ "primary_checks": {
+  "byte": 928,
+  "length": 4,
+  "symbol": 10,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 928,
+  "length": 4,
+  "symbol": 10,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_retire_lists_suite",
+ "observed": {
+  "cases": 432,
+  "invocations": 1296,
+  "failures": 0,
+  "roots": 2
+ },
+ "entries": {
+  "0x4d05a0": {
+   "body": 456,
+   "span": 464,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "7246a965fa31a08b25b2c1f47a32daa3c1f986ba756e4201568c37123224a2e3",
+   "body_sha256": "da06ead32cc5c4117c34dbda196ac6851a10cbcf4c7a3e3f01869ef63dda7f5a",
+   "symbol": "?f_4d05a0@Group@@QAEXXZ",
+   "pdb_length": 456,
+   "fields": [
+    [
+     33,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     119,
+     "abs32",
+     "0x596498",
+     "_callback_base",
+     0
+    ],
+    [
+     388,
+     "rel32",
+     "0x4068d0",
+     "?release_storage@Object@@QAEXXZ",
+     0
+    ],
+    [
+     406,
+     "rel32",
+     "0x4051a0",
+     "_return_external@4",
+     0
+    ],
+    [
+     441,
+     "rel32",
+     "0x4cbbd0",
+     "?f_4cbbd0@@YGHPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 216,
+   "ordinary": [
+    {
+     "rva": "0x11b0",
+     "digest": "3a1bc35f08e50535c5d7b5957b1052435a3fadde37dda2b0521946b2fd823929",
+     "raw": false
+    },
+    {
+     "rva": "0x1500",
+     "digest": "8b6420f6b300840a860616461373c4a70b8e27db7f1fe16ed79f33b70ff4a3fa",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x11b0",
+     "digest": "b271837aa59a24ffa8e9e2afc2a03766cd583512d5cfd91ae52b9b92a26b9c81",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "bbccb5afd4fd4d126613f776b467160ef319cef8af5392e3a250f2c52c9b76fb",
+     "raw": false
+    }
+   ],
+   "domain": "Two intrusive live lists and their real retirement body, six callbacks and typed storage/external boundaries; valid object identity and pool bounds. 4CBBD0 separately exercised but unmatched; no actual allocator or full engine callback identity claimed."
+  }
+ }
+}

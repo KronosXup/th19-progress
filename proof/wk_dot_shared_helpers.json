@@ -1,0 +1,396 @@
+{
+ "module": "wk_dot_shared_helpers",
+ "report": "wk_dot_shared_helpers-1",
+ "ordinary": "portable-wk_dot_shared_helpers",
+ "source_sha256": "c0133970ee2eaaa6b119bff9161346117c532a46d70ef6a0ed27bc3113cf6624",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 5248,
+  "length": 40,
+  "symbol": 144,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 5248,
+  "length": 40,
+  "symbol": 144,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_shared_helpers_suite",
+ "observed": {
+  "cases": 2448,
+  "invocations": 7344,
+  "failures": 0,
+  "roots": 10
+ },
+ "entries": {
+  "0x404000": {
+   "body": 5,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "104c8d539ac26073878546311b849c1a4382cc592c351fc1abd7e1da88dd7b0f",
+   "body_sha256": "8180dde9686521ded549e0093b7b17df65433d287966041de0a3942e05e1ee48",
+   "symbol": "?f_404000@ScalarValue@@QBEMXZ",
+   "pdb_length": 5,
+   "fields": [],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0xe390",
+     "digest": "104c8d539ac26073878546311b849c1a4382cc592c351fc1abd7e1da88dd7b0f",
+     "raw": true
+    },
+    {
+     "rva": "0xe6e0",
+     "digest": "104c8d539ac26073878546311b849c1a4382cc592c351fc1abd7e1da88dd7b0f",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xe390",
+     "digest": "104c8d539ac26073878546311b849c1a4382cc592c351fc1abd7e1da88dd7b0f",
+     "raw": true
+    },
+    {
+     "rva": "0x1a30",
+     "digest": "104c8d539ac26073878546311b849c1a4382cc592c351fc1abd7e1da88dd7b0f",
+     "raw": true
+    }
+   ],
+   "domain": "Actual floating speed read including raw nonfinite inputs and both signed zero; no service."
+  },
+  "0x40e210": {
+   "body": 7,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "9bcb3079e142828e53629b3eced9d5c7bceff3dd9150bf50cfedca92339688a6",
+   "body_sha256": "305bebc282488c35ad126ec12a5a7712bea2036a890c314b051bd1303191a2c2",
+   "symbol": "?f_40e210@DropView@@QBEPAUBank@@XZ",
+   "pdb_length": 7,
+   "fields": [],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0xe510",
+     "digest": "9bcb3079e142828e53629b3eced9d5c7bceff3dd9150bf50cfedca92339688a6",
+     "raw": true
+    },
+    {
+     "rva": "0xe860",
+     "digest": "9bcb3079e142828e53629b3eced9d5c7bceff3dd9150bf50cfedca92339688a6",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xe510",
+     "digest": "9bcb3079e142828e53629b3eced9d5c7bceff3dd9150bf50cfedca92339688a6",
+     "raw": true
+    },
+    {
+     "rva": "0x1440",
+     "digest": "9bcb3079e142828e53629b3eced9d5c7bceff3dd9150bf50cfedca92339688a6",
+     "raw": true
+    }
+   ],
+   "domain": "Actual bank pointer access from field object; direct state and return exact."
+  },
+  "0x4edf20": {
+   "body": 103,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "2654976ed43ea1532fd509fab6de6ea31a37f2ae5b3930ecce42c669a3ef97ce",
+   "body_sha256": "7b0c19c2dd2724b32ad898b5e6d696c41eabd96d9781e2fa8e2900494a04102b",
+   "symbol": "?f_4edf20@Vec@@QBEHMM@Z",
+   "pdb_length": 103,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     15,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     39,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     88,
+     "abs32",
+     "0x5aa440",
+     "__real@43e00000",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0xe3a0",
+     "digest": "252438980b352e05ca1dadbc1c1cb2f7f1eacd2245a6cae4c6c72f0a654775dc",
+     "raw": false
+    },
+    {
+     "rva": "0xe6f0",
+     "digest": "dad6918228e0e02b2d6dbbc9d085705f010fe29475600d97cd6882f44672f247",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0xe3a0",
+     "digest": "252438980b352e05ca1dadbc1c1cb2f7f1eacd2245a6cae4c6c72f0a654775dc",
+     "raw": false
+    },
+    {
+     "rva": "0x19c0",
+     "digest": "dad6918228e0e02b2d6dbbc9d085705f010fe29475600d97cd6882f44672f247",
+     "raw": false
+    }
+   ],
+   "domain": "Actual four boundary conditions including finite and special input float32; independent full body and parent reward increment."
+  },
+  "0x51bb00": {
+   "body": 409,
+   "span": 416,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "d392e81328703ccf6d762f86a7f87af1e5fe7f4cd6613d850232dca6abbbde1f",
+   "body_sha256": "e7d9d7f5c1d7ae18bdd4dfa007cd588d06f96bcfc493e55f88bb6ad192aceac7",
+   "symbol": "?f_51bb00@MarkerResource@@QAEHPBURouteSpec@@@Z",
+   "pdb_length": 409,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x5775bd",
+     "__ehhandler$?f_51bb00@MarkerResource@@QAEHPBURouteSpec@@@Z",
+     0
+    ],
+    [
+     24,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     41,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x5d1bd8",
+     "_marker_resources",
+     0
+    ],
+    [
+     103,
+     "abs32",
+     "0x5d1a64",
+     "_drop_sides",
+     4
+    ],
+    [
+     114,
+     "rel32",
+     "0x548bc0",
+     "?support_548bc0@AwardGauge@@QAEXHPBUVec@@@Z",
+     0
+    ],
+    [
+     126,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     148,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     299,
+     "rel32",
+     "0x4111e0",
+     "?reset@Motion@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     336,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     341,
+     "rel32",
+     "0x51b6c0",
+     "?support_51b6c0@Route@@QAEHPBURouteSpec@@@Z",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x16e30",
+     "digest": "f7daa3fad1ce447eda53b89e433d1053638d69219c9be3f394b40c3b4c1d13c5",
+     "raw": false
+    },
+    {
+     "rva": "0x17180",
+     "digest": "61ee0e4128312d98f3f973247eac96c52295dfaf71f27a404a2eff1e6a02d82a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x16e30",
+     "digest": "d2c1e82943d1067f438511332b402c64a2ffe693702e4280cc0793359cd2ddb8",
+     "raw": false
+    },
+    {
+     "rva": "0x1450",
+     "digest": "a863bb129713a3bbf723f3cc43a01763565999225552dfbb0fc19cae888f6c52",
+     "raw": false
+    }
+   ],
+   "domain": "Real cross-field effect owner, request types, pause, saturated award, allocation and real route/RNG/VM. System locks and allocator boundaries; exceptional paths excluded."
+  },
+  "0x51c650": {
+   "body": 416,
+   "span": 416,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "9e59f9c9249c321a628151b8c4c940ae6fedef39168f3d36e16f7f3ae2c2870b",
+   "body_sha256": "9e59f9c9249c321a628151b8c4c940ae6fedef39168f3d36e16f7f3ae2c2870b",
+   "symbol": "?f_51c650@MarkerResource@@QAEHHPBUVec@@0HHM@Z",
+   "pdb_length": 416,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x577604",
+     "__ehhandler$?f_51c650@MarkerResource@@QAEHHPBUVec@@0HHM@Z",
+     0
+    ],
+    [
+     22,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1bd8",
+     "_marker_resources",
+     0
+    ],
+    [
+     47,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     69,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     183,
+     "rel32",
+     "0x405100",
+     "?support_405100@VectorLine@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     257,
+     "rel32",
+     "0x406f30",
+     "??0Object@@QAE@XZ",
+     0
+    ],
+    [
+     284,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     306,
+     "abs32",
+     "0x5d1a60",
+     "_drop_sides",
+     0
+    ],
+    [
+     390,
+     "rel32",
+     "0x51c250",
+     "?support_51c250@ShortTransfer@@QAEHHPBUVec@@0HHM@Z",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x18db0",
+     "digest": "d19054fa396d6bc424265bc2abcebbcb418fc85eff58b505b7abc48001f36f96",
+     "raw": false
+    },
+    {
+     "rva": "0x19100",
+     "digest": "6da963edfcf029ab5ad0b322211d162348b9ef4d3ff3db998b4b15145baa78d5",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x18db0",
+     "digest": "44bc7313dcafe84d7f80ad88318827f61931bbac909a834b7eeb41d812f771b1",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "271df1560d5024021fd9463e04bc8f5cf8eff65fa01aa3d87195aee43d4c387e",
+     "raw": false
+    }
+   ],
+   "domain": "Real short transfer factory and 48 script selectors; exact root and ten references, same original 405100 and separately emitted identical 156/160 color reset identified with actual object offsets and all five sites. Typed service ownership preserved; physical call history reported separately."
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "module": "wk_dot_side_render_early",
+ "report": "wk_dot_side_render_early-1",
+ "ordinary": "portable-wk_dot_side_render_early",
+ "source_sha256": "e8fd8fd121a2ec87e8898ecd87433af10a9366944a4faa10f11680d53a328344",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 3136,
+  "length": 200,
+  "symbol": 158,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 3136,
+  "length": 200,
+  "symbol": 158,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_side_render_early_suite",
+ "observed": {
+  "cases": 44735,
+  "invocations": 134205,
+  "failures": 0,
+  "roots": 51
+ },
+ "entries": {
+  "0x50b0b0": {
+   "body": 102,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "a40e014ddbc8d76d45deaa8b1aecd9ab23a85418dc7869c3e22787327ce4b7cb",
+   "body_sha256": "1b163fcf29a619a0f58f35e62e3bea00221fb4ebef39a2bd1d57aed6e60b8ca4",
+   "symbol": "?f_50b0b0@@YAHPAUSideDrawing@@@Z",
+   "pdb_length": 102,
+   "fields": [
+    [
+     9,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     35,
+     "rel32",
+     "0x405690",
+     "?f_405690@@YGXHH@Z",
+     0
+    ],
+    [
+     41,
+     "abs32",
+     "0x62c70c",
+     "_graphics",
+     3020
+    ],
+    [
+     50,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     55,
+     "rel32",
+     "0x4ca360",
+     "?flush@Manager@@QAEXXZ",
+     0
+    ],
+    [
+     60,
+     "abs32",
+     "0x62bb48",
+     "_graphics",
+     8
+    ],
+    [
+     68,
+     "abs32",
+     "0x62c70c",
+     "_graphics",
+     3020
+    ]
+   ],
+   "cases": 576,
+   "ordinary": [
+    {
+     "rva": "0x2060",
+     "digest": "0606e0e44cd785622b967fd44a47cbc8fe438c3adb82d0412c9c6f0f8ffe7acc",
+     "raw": false
+    },
+    {
+     "rva": "0x23b0",
+     "digest": "6eb13a402897b0ac66fa50c88b341e6d496c5a1ed0ad5267d62c9ade177899eb",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2060",
+     "digest": "567d7821768c4cec6f1c8a77524312b1f1f9bee57d748df291bef5f72768ae6e",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "4197b3979293c5ebb5a8d9c9ed29262014151c662ae9152364ea153bbc8c38e0",
+     "raw": false
+    }
+   ],
+   "domain": "Native side-render callback executes previously scored camera, actual flush and fog disable. Captures previous manager for write despite service-replaced global manager. Old 48-root layer test scope unchanged; nested D3DX/COM terminal boundary, no import identity credit."
+  }
+ }
+}

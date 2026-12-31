@@ -1,0 +1,354 @@
+{
+ "module": "wk_dot_short_transfer",
+ "report": "wk_dot_short_transfer-1",
+ "ordinary": "portable-wk_dot_short_transfer",
+ "source_sha256": "dd81bc1ab4b79872381deca04567d21dd23e6543ef910b45a135d41c555918bf",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 8576,
+  "length": 56,
+  "symbol": 280,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 8576,
+  "length": 56,
+  "symbol": 280,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_short_transfer_suite",
+ "observed": {
+  "cases": 4228,
+  "invocations": 12684,
+  "failures": 0,
+  "roots": 14
+ },
+ "entries": {
+  "0x51c250": {
+   "body": 944,
+   "span": 944,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "8a3661c0ab476dc27576175ebd0ba96d2fc820cba1205e904420e6741911efbe",
+   "body_sha256": "8a3661c0ab476dc27576175ebd0ba96d2fc820cba1205e904420e6741911efbe",
+   "symbol": "?f_51c250@ShortTransfer@@QAEHHPBUVec@@0HHM@Z",
+   "pdb_length": 944,
+   "fields": [
+    [
+     4,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     88,
+     "rel32",
+     "0x401960",
+     "?support_401960@Rng@@QAEGXZ",
+     0
+    ],
+    [
+     114,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     125,
+     "abs32",
+     "0x5aa2f0",
+     "__real@41000000",
+     0
+    ],
+    [
+     155,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     173,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     192,
+     "abs32",
+     "0x5aa414",
+     "__real@43a00000",
+     0
+    ],
+    [
+     200,
+     "abs32",
+     "0x5aa30c",
+     "__real@41800000",
+     0
+    ],
+    [
+     251,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     268,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     289,
+     "abs32",
+     "0x5aa548",
+     "__real@c3940000",
+     0
+    ],
+    [
+     307,
+     "abs32",
+     "0x5aa404",
+     "__real@43940000",
+     0
+    ],
+    [
+     344,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     368,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     385,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     447,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     452,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     472,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     477,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     501,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     513,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     521,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     533,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     541,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     565,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     585,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     590,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     614,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     626,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     634,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     646,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     654,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     732,
+     "abs32",
+     "0x5aa2e8",
+     "__real@40c00000",
+     0
+    ],
+    [
+     805,
+     "rel32",
+     "0x404cf0",
+     "?support_404cf0@Object@@QAEXXZ",
+     0
+    ],
+    [
+     833,
+     "abs32",
+     "0x5c6650",
+     "_trajectory_set",
+     0
+    ],
+    [
+     848,
+     "abs32",
+     "0x5d1a60",
+     "_drop_sides",
+     0
+    ],
+    [
+     859,
+     "rel32",
+     "0x4c19c0",
+     "?support_4c19c0@Bank@@QAEXPAUObject@@H@Z",
+     0
+    ],
+    [
+     867,
+     "abs32",
+     "0x62eeb0",
+     "_magnification",
+     0
+    ],
+    [
+     885,
+     "abs32",
+     "0x5aa21c",
+     "__real@3f4ccccd",
+     0
+    ],
+    [
+     902,
+     "abs32",
+     "0x5aa21c",
+     "__real@3f4ccccd",
+     0
+    ]
+   ],
+   "cases": 288,
+   "ordinary": [
+    {
+     "rva": "0x18990",
+     "digest": "081e0c2f492e10e06cac9679f1112f6a1534e870dbda5ed7b60c387d4fb24f45",
+     "raw": false
+    },
+    {
+     "rva": "0x18ce0",
+     "digest": "ff1c4ca3d93e1dad5a3d55c10be5627cf14fa289d6ef62b9b2286dce0f6023b6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x18990",
+     "digest": "081e0c2f492e10e06cac9679f1112f6a1534e870dbda5ed7b60c387d4fb24f45",
+     "raw": false
+    },
+    {
+     "rva": "0x19d0",
+     "digest": "b926d4646cdbee78814c957e1a7ef770fc17f87b95c95bafaeb203f072bce9eb",
+     "raw": false
+    }
+   ],
+   "domain": "Actual cross-field short transfer creation: both sides, full 48 resource records, actual point projection, two RNG tangents and native animation install, disabled/active/clear paths. Allocation and uncontended system lock boundaries explicit; no external asset equivalence."
+  }
+ }
+}

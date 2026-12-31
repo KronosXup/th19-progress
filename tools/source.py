@@ -84,6 +84,33 @@ def anm_input(ref, template):
     return template
 
 
+def field_desc_input(ref, template):
+    # This is the existing laser descriptor 0, used by the field boundary group.
+    raw = ref.read(0x59b820, 69)
+    require(raw.endswith(b"\0") and sha(raw) == "c71a26fd0887f3d80577340a37d9c3a52aa60fc6239494651cd4fad1d80610c4",
+            "laser descriptor identity")
+    marker = b"@DESC0@"
+    require(template.count(marker) == 1, "field descriptor template")
+    return template.replace(marker, json.dumps(raw[:-1].decode("ascii")).encode("ascii"))
+
+
+STAGE_MESSAGES = (
+    ("stage_missing", 0x59899c, 55, "d95bc0ad70b480c9de3f5932561e0404a2058b2311d4f93f2e18f35e5d7cf13f"),
+    ("badStageData", 0x5988b4, 55, "61decbdc328f0bc7b2775f5e3e63c638631c75f926e55f3a9d7220d083a15304"),
+)
+
+
+def stage_input(ref, template):
+    for name, address, size, fingerprint in STAGE_MESSAGES:
+        raw = ref.read(address, size)
+        require(raw.endswith(b"\0") and sha(raw) == fingerprint, "stage diagnostic string identity")
+        marker = ("@STAGE_" + name + "@").encode("ascii")
+        require(template.count(marker) == 1, "stage diagnostic template")
+        field = "".join(f"\\x{b:02x}" for b in raw[:-1]).encode("ascii")
+        template = template.replace(marker, field)
+    return template
+
+
 def gather(doc, ref=None):
     root = ROOT / doc["source"] if "source" in doc else ROOT / "modules" / doc["module"]
     data = {p.name: p.read_bytes() for p in root.iterdir() if p.is_file()}
@@ -91,8 +118,16 @@ def gather(doc, ref=None):
         require(ref is not None, doc["module"] + " needs --original for local input data")
     if "laser_data.inl.in" in data:
         data["laser_data.inl"] = laser_input(ref, data.pop("laser_data.inl.in").decode())
-    if "services.cpp.in" in data and doc["module"] == "wk_dot_bank_resource_pair":
-        data["services.cpp"] = anm_input(ref, data.pop("services.cpp.in"))
+    if "services.cpp.in" in data and doc["module"] in (
+        "wk_dot_bank_resource_pair", "wk_dot_script_asset",
+        "wk_dot_stage_mesh", "wk_dot_fog_interpolation",
+    ):
+        template = anm_input(ref, data.pop("services.cpp.in"))
+        if doc["module"] == "wk_dot_fog_interpolation":
+            template = stage_input(ref, template)
+        data["services.cpp"] = template
+    if "services.cpp.in" in data and doc["module"] == "wk_dot_field_boundary":
+        data["services.cpp"] = field_desc_input(ref, data.pop("services.cpp.in"))
     if "services.cpp.in" in data:
         msg = ref.read(0x5987c4, 18)
         require(msg[-2:] == b"\n\0", "message length")
