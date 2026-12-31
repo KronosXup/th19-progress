@@ -194,3 +194,4 @@ wk_dot_fog_interpolation,wk_dot_fog_interpolation-1,1,0,1,0,1,1,1085,wk_dot_fog_
 wk_dot_font_activation,wk_dot_font_activation-1,23,0,21,2,21,1,355,wk_dot_font_activation_suite,48024,0
 wk_dot_ability_text_line,wk_dot_ability_text_line-1,1,0,1,0,1,1,102,wk_dot_ability_text_line_suite,360,0
 wk_dot_script_asset,wk_dot_script_asset-1,38,20,16,2,36,1,93,wk_dot_script_asset_suite,70006,0
+wk_dot_native_actor_v2,wk_dot_native_actor_v2-1,51,12,32,7,44,2,6155,wk_dot_native_actor_v2_suite_fixed,247480,0
