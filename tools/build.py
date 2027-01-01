@@ -46,7 +46,7 @@ def runtime_objects(profile):
     if not profile:
         return []
     version = profile["profile"]
-    require(version in {"vendor-stock-v" + str(i) for i in range(1, 8)}, "unknown stock profile")
+    require(version in {"vendor-stock-v" + str(i) for i in range(1, 10)} | {"laser-native-v11"}, "unknown stock profile")
     if version in ("vendor-stock-v1", "vendor-stock-v2", "vendor-stock-v3"):
         return ["thread_owner", "network_owner"]
     if version == "vendor-stock-v5":
@@ -59,13 +59,21 @@ def commands(mode, kind, source, stock=None):
     jobs = [("services", []), ("battle", ["/GL", "/Ob1", "/fp:strict", "/FAcs", "/Fabattle.asm"])]
     owners = runtime_objects(stock)
     jobs += [(t, ["/GL", "/Ob1", "/fp:strict"]) for t in owners]
+    version = stock["profile"] if stock else ""
+    if version == "vendor-stock-v9":
+        jobs.append(("flight_image_retire", ["/GL-", "/Ob1", "/fp:strict"]))
+    if version == "laser-native-v11":
+        jobs.extend((("beam_legacy", ["/GL", "/Ob0", "/fp:strict"]),
+                     ("laser_pool", ["/GL", "/Ob1", "/fp:strict"])))
     parts = ["battle.obj", "services.obj"]
     if ordinary:
         jobs.append(("portable", ["/GL", "/Ob1", "/fp:strict"]))
         parts.insert(1, "portable.obj")
     for name, extra in jobs:
         opt = (["/I" + str(source)] if name == "portable" else [])
-        yield ["cl.exe", *COMMON, *opt, *extra, "/Fo" + name + ".obj", str(source / (name + ".cpp"))]
+        flags = ["/Od" if flag=="/O2" and name in ("beam_legacy", "laser_pool") else flag
+                 for flag in COMMON]
+        yield ["cl.exe", *flags, *opt, *extra, "/Fo" + name + ".obj", str(source / (name + ".cpp"))]
     if mode == "B":
         parts.reverse()
         if not ordinary:
@@ -74,7 +82,12 @@ def commands(mode, kind, source, stock=None):
         parts.insert(1 if mode == "A" else -1, "archive.obj")
     else:
         parts.extend(name + ".obj" for name in owners)
-    if stock:
+    if version == "vendor-stock-v9":
+        parts.insert(parts.index("battle.obj") + (mode == "A"), "flight_image_retire.obj")
+    if version == "laser-native-v11":
+        i = parts.index("battle.obj") + 1
+        parts[i:i] = ["beam_legacy.obj", "laser_pool.obj"]
+    if stock and version != "laser-native-v11":
         parts.extend(str(source / name) for name in stock["libraries"])
     base = "0x600000" if mode == "A" else "0x800000"
     yield ["link.exe", *LINK, "/base:" + base, "/pdb:group.pdb", "/map:group.map", "/out:group.dll", *parts]
@@ -107,7 +120,7 @@ def main():
         output.mkdir()
         if mode == "B" and args.kind == "primary":
             (src / "order.txt").write_bytes(order((dest / "A" / "group.map").read_bytes(), doc.get("native_entries")))
-        for cmd in commands(mode, args.kind, src, stock):
+        for cmd in commands(mode, args.kind, src, stock or doc.get("build_recipe")):
             print(subprocess.list2cmdline(cmd), flush=True)
             subprocess.run(cmd, cwd=output, env=env, check=True)
     print(args.group, args.kind, "built. Check both layouts with tools/image.py.")

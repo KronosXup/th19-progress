@@ -1,0 +1,2815 @@
+{
+ "module": "wk_dot_flight_generate_native",
+ "report": "wk_dot_flight_generate_native-1",
+ "ordinary": "portable-wk_dot_flight_generate_native",
+ "source_sha256": "1e08ec6739fcf401071590e9a9b80e2ddcd8ab2ed7bce48adf77304ab4b6af29",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 10816,
+  "length": 76,
+  "native_identity": 190,
+  "symbol": 462,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 10816,
+  "length": 76,
+  "native_identity": 190,
+  "symbol": 462,
+  "wrong_pdb": 1
+ },
+ "test": "wk_flight_generate_probe_v9",
+ "observed": {
+  "cases": 2280,
+  "invocations": 6840,
+  "failures": 0,
+  "roots": 19
+ },
+ "entries": {
+  "0x41a050": {
+   "body": 238,
+   "span": 240,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "f032b7bed9105e5e26dd2b09b24123181cd9d6fbcfd91fc77c00ea09283543ba",
+   "body_sha256": "8156b717b23a4a76730601f3b0ac3861361bf7c7defc6c5701460753ca7c4f6e",
+   "symbol": "?generate@EXRanInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 238,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c75d",
+     "__ehhandler$?generate@EXRanInf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     110,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5a8d10",
+     "??_7EXRanExtraInf@@6B@",
+     0
+    ],
+    [
+     145,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x30520",
+     "digest": "58c95f0f8e8cc460d0242700123d2e6059eaa9180eebf0394f7448c366f0ecb4",
+     "raw": false
+    },
+    {
+     "rva": "0x308a0",
+     "digest": "bd42d9a895867fed18c304070feaec90cb7bd49c39054b0dcb0580396efb894a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x30520",
+     "digest": "1a20a82c468f2b847340b60e2b91b674d92e11b394fc099f938abcef543d33be",
+     "raw": false
+    },
+    {
+     "rva": "0x14b0",
+     "digest": "96b40515a291475014a606057566fe64b7479c3908372e9fded7759d5ceab48a",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x41d530": {
+   "body": 238,
+   "span": 240,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "1bee76db6be2e340dd64b5ca17fdb7e286f3d48b9f47948c2472763b9997a769",
+   "body_sha256": "3570e636665961adba9a8bf4013698a3144de341305a1da0cf173d5e1725ae90",
+   "symbol": "?generate@EXOrinInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 238,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c75d",
+     "__ehhandler$?generate@EXOrinInf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     110,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5a9000",
+     "??_7EXOrinExtraInf@@6B@",
+     0
+    ],
+    [
+     145,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x36f80",
+     "digest": "e07a4e21dd727deb27327efe6263b81006762f61dcc980ec40daf8178f481553",
+     "raw": false
+    },
+    {
+     "rva": "0x37300",
+     "digest": "5b73323292b93702099df81af4613d954ece88f903f8c85921ae31180dd5c1d5",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x36f80",
+     "digest": "94ea78fede9e54798c79de6ab81f3e6866a3375f320400c8009e5f561fa36462",
+     "raw": false
+    },
+    {
+     "rva": "0x17a0",
+     "digest": "040b0348da249b35195085b3807515125c03b454adc4dc565040b67ab6dd9a7a",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x41eb70": {
+   "body": 238,
+   "span": 240,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "eb626acb90aa5912dc0c81659c94cd28e73cf49f98fb99a4f484ad8229142acd",
+   "body_sha256": "db186415038d7f63a45e408d705914fc0c59627393e387dbc35b606e8f1086a9",
+   "symbol": "?generate@EXTsukasaInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 238,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c75d",
+     "__ehhandler$?generate@EXTsukasaInf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     110,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5a90bc",
+     "??_7EXTsukasaExtraInf@@6B@",
+     0
+    ],
+    [
+     145,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x34ea0",
+     "digest": "7348029a2596cf773d4729c80f8f4c63a2b84af0e3421cb0d72c6be6c9feb500",
+     "raw": false
+    },
+    {
+     "rva": "0x35220",
+     "digest": "f7a86edc7ff83b2453bd8da189b3f24341537a4118dd2f802b336fb1527ee466",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x34ea0",
+     "digest": "7534146d17e955829c0f3d5541527fc055c3987531b7e8d918feaba83c75d5e6",
+     "raw": false
+    },
+    {
+     "rva": "0x1ba0",
+     "digest": "9ef2ef6d470d356f20ed28915e85660564742d079122d034be0e1528b7a7f9b0",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x420ae0": {
+   "body": 248,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "4b165f2c534a7e5b0fa712feffac999c438da15145e139e282b7d46028860958",
+   "body_sha256": "4222fa85c26097d5c64caba37421688b407450f40feb5b7eeeb43810997cbdc4",
+   "symbol": "?generate@EXMamizouInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c75d",
+     "__ehhandler$?generate@EXMamizouInf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     110,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5a919c",
+     "??_7EXMamizouExtraInf@@6B@",
+     0
+    ],
+    [
+     155,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x35100",
+     "digest": "7cf122b97ee10059201a9bacf7639e3d92da6d178ea49e45c01e62302f0570db",
+     "raw": false
+    },
+    {
+     "rva": "0x35480",
+     "digest": "a0fc3a1840d0a3defbce1c39a3666758105de5122d91329437769f84ee5963a0",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x35100",
+     "digest": "d747fac8632abeb76b9c6e65b6ec9befa1b1031237466f6a5d256da989d2b32f",
+     "raw": false
+    },
+    {
+     "rva": "0x2420",
+     "digest": "2e260bbe40562b034cff1a017e300c1491925b03c9776b25e4ee0f2df8176d7f",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x422710": {
+   "body": 248,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "aefb60151336e0c87cd1b9cbea623b90b3f2ccea2d338303774b4e047bc705fd",
+   "body_sha256": "621758077b2aae7e8a06c404783cdf136651b19ea79ff9d4f8beb26d7a880598",
+   "symbol": "?generate@EXYachieInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c75d",
+     "__ehhandler$?generate@EXYachieInf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     110,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5a9284",
+     "??_7EXYachieExtraInf@@6B@",
+     0
+    ],
+    [
+     155,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x371c0",
+     "digest": "38a1aeea19f835654f2fc1e56a367d14226b6167a629efa11faa503278a3604d",
+     "raw": false
+    },
+    {
+     "rva": "0x37540",
+     "digest": "6effdbde7e8750073cd19cddd1d15c5b88a961da3f92e10937f7d769d8a76a95",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x371c0",
+     "digest": "38b6b2698d48505d66741dd2c562aca5bd5b5f29448cb21d9ac3f900e9e54e91",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "510ff331db4d716ee013f053ed877cccc3067a0468e410976f7e7e23c3a32438",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x424320": {
+   "body": 248,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "caf03fd097b3c93f3f45f24ca78fa78e68ee4b4c6e6b866d4f3009c5dce00be2",
+   "body_sha256": "828e0efee1d52667dfa4e9d6d9a3db903423f413499d1b5d6aab83e4f7cfad09",
+   "symbol": "?generate@EXSakiInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c75d",
+     "__ehhandler$?generate@EXSakiInf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     110,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5a9340",
+     "??_7EXSakiExtraInf@@6B@",
+     0
+    ],
+    [
+     155,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x2f920",
+     "digest": "78c09e8e29c1d1763b2de59aacfa2f28264a554c2002de7c880bf503d2df7b96",
+     "raw": false
+    },
+    {
+     "rva": "0x2fca0",
+     "digest": "4a2633206d4cf6a7a18e5c865c38586f4d1927418c7878b81d259d9d2c4bae5c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2f920",
+     "digest": "af1786fdfc59bc9b0034c67c0c393b7fa57062fb488c6f0f1de01ce119742dea",
+     "raw": false
+    },
+    {
+     "rva": "0x13b0",
+     "digest": "4ff7205b5d580652456aa9730da2917b960dae7f43fc335e39b75a1705c0560f",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x425870": {
+   "body": 248,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "aa9ddf665eb2807e77bd8f0078f6576d74cbc02c3644fc8de6e29cbbe7351d57",
+   "body_sha256": "7c99d29e8f9e2290e6c5acfdc96fbfbf2664c7cf90cbbd3aa4551a57a2f569ae",
+   "symbol": "?generate@EXToutetsuInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c75d",
+     "__ehhandler$?generate@EXToutetsuInf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     110,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5a93dc",
+     "??_7EXToutetsuExtraInf@@6B@",
+     0
+    ],
+    [
+     155,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x374a0",
+     "digest": "b9059bfc30cc031c6a8ffe37e82f140553eb10d6f96a8f3161d2cbcf4b54a4dd",
+     "raw": false
+    },
+    {
+     "rva": "0x37820",
+     "digest": "9b52741256e599e733862022c1e4bc506e0a871dcc7e974ab56765ad7135043a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x374a0",
+     "digest": "7317ef0349878eb25f40b206fb96f33439e437d8a3ea27a2af9aa5941b26518c",
+     "raw": false
+    },
+    {
+     "rva": "0x1100",
+     "digest": "0a309591bcbdda81cc677bc954a305faff2df4d447d19a19ce931519c4e44939",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x426ec0": {
+   "body": 248,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "8f0f8e8f6e7219052972b87a0d251805160b6267c005796e7c7c335bf027e058",
+   "body_sha256": "ab06048f475b420713e4078174bcf45b02a4978d490cf98b396d90fb2e71d896",
+   "symbol": "?generate@EXSuikaInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c75d",
+     "__ehhandler$?generate@EXSuikaInf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     110,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5a9498",
+     "??_7EXSuikaExtraInf@@6B@",
+     0
+    ],
+    [
+     155,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x2f180",
+     "digest": "ca2304c4bd7649aa73a3d79060f8bff8453b199532d634a6f3b68f74b02305ab",
+     "raw": false
+    },
+    {
+     "rva": "0x2f500",
+     "digest": "0a7b3cc8560ba36076969af7af8be7937b25b60bcdbdcfa7148ae036c732abe0",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2f180",
+     "digest": "17b5a546ea2a53f3ec62cb075629960c0050754e29b2b94376c6673efabcefe9",
+     "raw": false
+    },
+    {
+     "rva": "0x1c90",
+     "digest": "8447761328b4f84cbc75d5b8a8f15dcdcae166805d2a39af0ad1983379475835",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x428c00": {
+   "body": 248,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "7de616085b546af8865d4ef0c1048eeb1e877807e2ba75394eca6bff133f5d9f",
+   "body_sha256": "dc9b3ab238b055340619f35ce3583c8584860f16c962e9fff4d8129341c2fca1",
+   "symbol": "?generate@EXPL14Inf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c75d",
+     "__ehhandler$?generate@EXPL14Inf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     110,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5a9574",
+     "??_7EXPL14ExtraInf@@6B@",
+     0
+    ],
+    [
+     155,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x300c0",
+     "digest": "fc745f87186f39bf46c6a2dc379fbacbbc50cf66732f7245900869aba6303464",
+     "raw": false
+    },
+    {
+     "rva": "0x30440",
+     "digest": "d60ecffa4551cd5facc4c7febc58db483889e2600b81b5e65b09cc54d90f07ce",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x300c0",
+     "digest": "a33af08afcc714bb79f9de2056116c051bbd7f330829972342d0c5440ca559e4",
+     "raw": false
+    },
+    {
+     "rva": "0x2170",
+     "digest": "a9a257b773f2dbba744328feaa9dae848f2f5efe7a9e12d7da870711463ef2f0",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x42a7b0": {
+   "body": 248,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "6f7613a5c9215c7025c905c4097343473ce43fb25e4d2448b6bf9bd226b8289f",
+   "body_sha256": "4722720b46305b9f55bbf2c6b37f21b47beecbf541770a2c95b5a8b3331805b2",
+   "symbol": "?generate@EXPL15Inf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c75d",
+     "__ehhandler$?generate@EXPL15Inf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     110,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5a9630",
+     "??_7EXPL15ExtraInf@@6B@",
+     0
+    ],
+    [
+     155,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x359a0",
+     "digest": "59bfc9ef6df3a6e804f76b7a2f28e06b01e1ae8d49d5c883e48d0692fd9b994b",
+     "raw": false
+    },
+    {
+     "rva": "0x35d20",
+     "digest": "b827a3d4cdd5f33ee54475ec427a1d132915e4f14810fc43870a7131e318e6bd",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x359a0",
+     "digest": "3907191f1c55a1802b1a263449ff96ebb4e21e52fd14aaf483e10cd2ce96f06d",
+     "raw": false
+    },
+    {
+     "rva": "0x16a0",
+     "digest": "122f278f3e4840487f9f0b65560fd829be018d824641a365e6743f7d4c628ecc",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x42bc50": {
+   "body": 248,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2d2f4cf5cc47b43466fe60ae906b71c89f7c82c8cce79a7d685a88e6ecddd799",
+   "body_sha256": "32cc8ac620f72f0cd375442eee234049382eba346abc0dce21b94d97672dc0dc",
+   "symbol": "?generate@EXPL16Inf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c75d",
+     "__ehhandler$?generate@EXPL16Inf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     110,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5a96f8",
+     "??_7EXPL16ExtraInf@@6B@",
+     0
+    ],
+    [
+     155,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x2e9c0",
+     "digest": "c26515eb196f2be0d507d0b9408f44c0f847862f6dd1d1b065648f26f8f97562",
+     "raw": false
+    },
+    {
+     "rva": "0x2ed40",
+     "digest": "a3443c0ee191d31fce8cfa2e6ad3b902cee6be80a49070045a346f1d04e40a32",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2e9c0",
+     "digest": "30f800228f0dfcecffb269792fd18ca8fda57dbb0497762db1d51889a3658f6c",
+     "raw": false
+    },
+    {
+     "rva": "0x2070",
+     "digest": "70a99d8c5c1b59d36abf5edbb8373c6f548bb78b931a69ed679a9e70b22a47e6",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x42ce70": {
+   "body": 248,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "c86afe8742c8378e920e387cd5136506656cf344c84df0473f8ea1ff030bdbad",
+   "body_sha256": "680f22945cea42de7872774b70b889610449264d2a1b8538db9776a0546146a5",
+   "symbol": "?generate@EXPL17Inf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c75d",
+     "__ehhandler$?generate@EXPL17Inf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     110,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5a97b4",
+     "??_7EXPL17ExtraInf@@6B@",
+     0
+    ],
+    [
+     155,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x361f0",
+     "digest": "95a7770b5f55676d2a419b3db034f2d6bf9779ae19f7ade4fa71f13f2a469484",
+     "raw": false
+    },
+    {
+     "rva": "0x36570",
+     "digest": "1892f5704c12f19bfdac5cee55a746dea4dcf65f180240cbed6368e0a9120755",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x361f0",
+     "digest": "c52f480d237982fbdbaae0f03942817150c33a6e3094e5a10292bc4bb1734ee1",
+     "raw": false
+    },
+    {
+     "rva": "0x15a0",
+     "digest": "22fb388a0e3d30b760771a66a5d520f6941242eda561c5ade86ae5743ee61248",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x42eeb0": {
+   "body": 248,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "788dae76f1ae6c3e59ced203c5ed9b08729e0c1903c3fa329fe3d844e93b9a7e",
+   "body_sha256": "faed761eb51ea1fc2bbfe750b3133c122a60a7a3a576d916b2722cb535610243",
+   "symbol": "?generate@EXPL18Inf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c75d",
+     "__ehhandler$?generate@EXPL18Inf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     110,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5a9894",
+     "??_7EXPL18ExtraInf@@6B@",
+     0
+    ],
+    [
+     155,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x34690",
+     "digest": "329eeb8588cb049c13e39c684eb38c583d51133e91a067b892dfb03381177209",
+     "raw": false
+    },
+    {
+     "rva": "0x34a10",
+     "digest": "dce3254115169223f7a8a7025fca51a5dd9c783d1774141f4a70c9bab99c3c1b",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x34690",
+     "digest": "0eb3919c868e4450c23ff4c840bf8367c1273f3c0c19e885e448c8ceef7cfd88",
+     "raw": false
+    },
+    {
+     "rva": "0x1f70",
+     "digest": "44f800db7da8d2e48ce7dff250fcbf8c431144885464f3b9a6b5dc5259994fb3",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x53b190": {
+   "body": 228,
+   "span": 240,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "19e9b3b3500f9411a324c1ffaffbf8403dcd23a628d7c55cd5681ed79a3f8d50",
+   "body_sha256": "84112feed4972cfae2049b7b279c011527fc2ef0343fa2f09a01b9fd82a3d210",
+   "symbol": "?generate@EXReimuInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 228,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x577c41",
+     "__ehhandler$?generate@EXReimuInf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     110,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5a8ad4",
+     "??_7EXOnmyoInf@@6B@",
+     0
+    ],
+    [
+     135,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x33250",
+     "digest": "9ad3cfd95431af2a1122934bd46f37f5433e32e3c14246f0d7a13aaef3f57029",
+     "raw": false
+    },
+    {
+     "rva": "0x335d0",
+     "digest": "5e3934ddbc58a719e0cf53eb89e14abc293a3faae32adc43c0e4d373069bf7db",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x33250",
+     "digest": "22eb13112834201f8d8edec749586b05c20c3439ba4d7448f08c3674a875c16f",
+     "raw": false
+    },
+    {
+     "rva": "0x1e80",
+     "digest": "c25a393a9a5497a018d2793c1ca67c44793eb2151cd63f55df040ad7e471ee44",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x53cf00": {
+   "body": 340,
+   "span": 352,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "612de7be7bc49d3cccd92843ab2202bcb0e7c4b003b31291f72a8aefa427e46f",
+   "body_sha256": "c8ff916ff673c6974f071dff7bfc1f94575e7e88f6574101eecfc6b3547709b9",
+   "symbol": "?generate@EXMarisaInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 340,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x577cf7",
+     "__ehhandler$?generate@EXMarisaInf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     110,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5a8b8c",
+     "??_7EXLaserInf@@6B@",
+     0
+    ],
+    [
+     128,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     135,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     140,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     164,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     169,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     200,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     212,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     220,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     232,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     240,
+     "abs32",
+     "0x5aa39c",
+     "__real@42f00000",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x33830",
+     "digest": "da1498d557601bdc0ec6197939353ee01c2f76e367355e8ec666561d86524e0d",
+     "raw": false
+    },
+    {
+     "rva": "0x33bb0",
+     "digest": "8f0fb0817b7c735cbab155dbbfa2bff3fa78ecc79d55f355bd1e37a1e1b8a27f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x33830",
+     "digest": "cc0147bc2fdb7e5ef15bbd17c6d347be46275a27ca3c42d7bd2e4a0397e97e6e",
+     "raw": false
+    },
+    {
+     "rva": "0x1890",
+     "digest": "99d9f4312edc04e103be94882c7d32ecc15e6318a750b8744394c8ee9d25a41c",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x53e390": {
+   "body": 228,
+   "span": 240,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "67198effeb5e734cca24694b9cfd6d17b471b30890d8f9919575450eca7a5984",
+   "body_sha256": "fbef77265e1fdbb1d9c78e5e9e8802355b7a1fdd6b13307f89d56c6b2905f2be",
+   "symbol": "?generate@EXSanaeInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 228,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x577da7",
+     "__ehhandler$?generate@EXSanaeInf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     85,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     100,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     110,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     116,
+     "abs32",
+     "0x5a8c54",
+     "??_7EXSanaeExtraInf@@6B@",
+     0
+    ],
+    [
+     135,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x30cc0",
+     "digest": "4d86def6583e781abd218f98b5d345ea0cdd6af086f08f15f49903f62748335f",
+     "raw": false
+    },
+    {
+     "rva": "0x31040",
+     "digest": "aa40d3692f3f314dd7efb89d90959d663863ac091f30d0e6ab6266a74283200d",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x30cc0",
+     "digest": "fe5dd4f392c9f7349e1434c56158d2a19d902e2c511c918e6048fb090727b6d3",
+     "raw": false
+    },
+    {
+     "rva": "0x1d90",
+     "digest": "39ffdf4425baa184e1293652506df60ae936aede1a6661c16822c4fa7f68f09b",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x53eeb0": {
+   "body": 432,
+   "span": 432,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "ac3d9e377d43642601f43760750b4aaf98f217ba962378ca49e78448651e6fea",
+   "body_sha256": "ac3d9e377d43642601f43760750b4aaf98f217ba962378ca49e78448651e6fea",
+   "symbol": "?generate@EXAunInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 432,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x577ed7",
+     "__ehhandler$?generate@EXAunInf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     22,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     41,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     64,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     86,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     101,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     111,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     117,
+     "abs32",
+     "0x5a8dcc",
+     "??_7EXAunExtraInf@@6B@",
+     0
+    ],
+    [
+     129,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     136,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     141,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     149,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     169,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     174,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     198,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     210,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     218,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     230,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     238,
+     "abs32",
+     "0x5aa39c",
+     "__real@42f00000",
+     0
+    ],
+    [
+     248,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     271,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     276,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     300,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     312,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     324,
+     "abs32",
+     "0x5aa3e0",
+     "__real@43480000",
+     0
+    ],
+    [
+     332,
+     "abs32",
+     "0x5aa344",
+     "__real@42200000",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x31ae0",
+     "digest": "353e0de488bab6798497498c3f84d281b6cf02a4cdb3f7547dcaa4d1f073abb3",
+     "raw": false
+    },
+    {
+     "rva": "0x31e60",
+     "digest": "75f717c5593d7d21ea64abef64b0fb71a32065d2551360a80f3e4f89a2e5d0fa",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x31ae0",
+     "digest": "3a15ccd5f6ae037745dc515beac509605d2ff3f305d3c0717abd227228f4ce4e",
+     "raw": false
+    },
+    {
+     "rva": "0x19f0",
+     "digest": "b399f6888243718c6c7504ab5d35f7f5a833cd985db01d09bbc97315acc1833c",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x540620": {
+   "body": 432,
+   "span": 432,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "87f6b7893d8bf42235d45030e394b120130df15f70b411b700376d4539b99cf2",
+   "body_sha256": "87f6b7893d8bf42235d45030e394b120130df15f70b411b700376d4539b99cf2",
+   "symbol": "?generate@EXNazrinInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 432,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x577f87",
+     "__ehhandler$?generate@EXNazrinInf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     22,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     41,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     64,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     86,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     101,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     111,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     117,
+     "abs32",
+     "0x5a8e88",
+     "??_7EXNazrinExtraInf@@6B@",
+     0
+    ],
+    [
+     129,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     136,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     141,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     149,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     169,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     174,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     198,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     210,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     218,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     230,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     238,
+     "abs32",
+     "0x5aa39c",
+     "__real@42f00000",
+     0
+    ],
+    [
+     248,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     271,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     276,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     300,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     312,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     324,
+     "abs32",
+     "0x5aa3e4",
+     "__real@43520000",
+     0
+    ],
+    [
+     332,
+     "abs32",
+     "0x5aa3a4",
+     "__real@43020000",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x2d6f0",
+     "digest": "0573b0fa419c2eb64b66cccd30bdd11997a30c1a9a966575179d83a0f3816dd4",
+     "raw": false
+    },
+    {
+     "rva": "0x2da70",
+     "digest": "00aadd64173a1adb54a556475829cfc7ba85266c10048fdaee4609c613965443",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2d6f0",
+     "digest": "bb945d7b46579672e1dac1c24b38dcdaa1e4f25c1333388f8edaa87c30f8464f",
+     "raw": false
+    },
+    {
+     "rva": "0x2270",
+     "digest": "98eecd71c9eec8b1faed5a63090a9b0cfd0cdf529cdb9d9095a5e10480424a02",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  },
+  "0x541690": {
+   "body": 432,
+   "span": 432,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "1883544fe92b335931a719d27d5569f12a516d93788fdeee4580f9ef16e86352",
+   "body_sha256": "1883544fe92b335931a719d27d5569f12a516d93788fdeee4580f9ef16e86352",
+   "symbol": "?generate@EXSeiranInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 432,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x578037",
+     "__ehhandler$?generate@EXSeiranInf@@UAEHPAUExSpawnArgs@@@Z",
+     0
+    ],
+    [
+     22,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     41,
+     "abs32",
+     "0x5d1a54",
+     "_pause_state",
+     0
+    ],
+    [
+     64,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     86,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     101,
+     "rel32",
+     "0x465370",
+     "_memset",
+     0
+    ],
+    [
+     111,
+     "rel32",
+     "0x417400",
+     "??0ExtraAttackBaseInf@@QAE@XZ",
+     0
+    ],
+    [
+     117,
+     "abs32",
+     "0x5a8f44",
+     "??_7EXSeiranExtraInf@@6B@",
+     0
+    ],
+    [
+     129,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     136,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     141,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     149,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     169,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     174,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     198,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     210,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     218,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     230,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     238,
+     "abs32",
+     "0x5aa39c",
+     "__real@42f00000",
+     0
+    ],
+    [
+     248,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     271,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     276,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     300,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     312,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     324,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     332,
+     "abs32",
+     "0x5aa39c",
+     "__real@42f00000",
+     0
+    ]
+   ],
+   "cases": 120,
+   "ordinary": [
+    {
+     "rva": "0x2d540",
+     "digest": "1c7c816dbae5934c9d517e3ba3b0fbef5a8579e72d42b36f7b9f7d8f87d0383d",
+     "raw": false
+    },
+    {
+     "rva": "0x2d8c0",
+     "digest": "791198c5ed74ba0c06ebcc073a17baa803b43f98188636a8b8a171de79c9c8d9",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2d540",
+     "digest": "2e40932354a478e8c7d1fac06abbbb7b7590793171de8fafd650a361b37bcc96",
+     "raw": false
+    },
+    {
+     "rva": "0x1200",
+     "digest": "e87ef476e23e88174f4216f75d1e3673a775599cc15aaaac1a73204db6b16182",
+     "raw": false
+    }
+   ],
+   "domain": "Actual EX parent allocation and construction, RNG, parameters, list mutation. Allocation, OS lock, and child begin (observed node-owner write) modeled. Full actual child body and CRT unwind not claimed."
+  }
+ },
+ "stock": {
+  "profile": "vendor-stock-v9",
+  "libraries": [
+   "libvcruntime.lib",
+   "libcmt.lib",
+   "kernel32.lib"
+  ],
+  "sha256": {
+   "kernel32.lib": "2bfc8d566e1ac333598cb39eaf61d6b4dec4ba9fe4fe8b2cd5f4da7189dd2618",
+   "libcmt.lib": "e2faa54b5ecde1b6b5ae77fd38997d8a9734d938e4c8655b1a536b7534dfad20",
+   "libvcruntime.lib": "8a9fbbf769dc54a31266ec0dd5576a14485b8e48da15815253995c97e381dcb3",
+   "libcmt.i386.pdb": "cb030fd7294b18c2e183e21dbd0eb8955206973d1b256a09975d93c3a1bc439c",
+   "libvcruntime.i386.pdb": "a85cfc2c47270eb69fe52cffbb16a87ad19a5f1e4571fc89d3025ab129306882"
+  },
+  "primary": "cc3b08d2b8d4f347e1481a6c351051be07552b948b7ec39ba91bc10a32dfcedf",
+  "ordinary": "18f0f9046846968611af4d7e789ec03d1716b46b9fb1c3da16183f870a1caf5f",
+  "observation": {
+   "evidence_sha256": "4956a2064a62720c73550f7d3ee34c59d4cadebb60ead32e970e2e198a5724e3",
+   "version": "vendor-map-flight-guard-exact-three-v1"
+  },
+  "header_records": 3,
+  "header_sha256": "9bb56aad92c636347ca8e69c8f0c5e758353ab0129fb1af927e412ee6d63f750",
+  "imports": 1,
+  "imports_sha256": "6165381d8259c0e0b6a6708fcec0922c8827996026d0ddd0b6270d7fe73ce30a",
+  "exception_pair": false
+ },
+ "native_entries": {
+  "0x41a050": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXRanInf@@",
+   "linked_vtable": "??_7EXRanInf@@6B@",
+   "pdb_name": "EXRanInf::generate",
+   "retail_type": ".?AVEXRanInf@@",
+   "retail_vtable": "0x5a8d7c",
+   "slot": 10,
+   "symbol": "?generate@EXRanInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 238,
+   "layout_rva": {
+    "primary": [
+     "0x30520",
+     "0x14b0"
+    ],
+    "ordinary": [
+     "0x30520",
+     "0x308a0"
+    ]
+   }
+  },
+  "0x41d530": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXOrinInf@@",
+   "linked_vtable": "??_7EXOrinInf@@6B@",
+   "pdb_name": "EXOrinInf::generate",
+   "retail_type": ".?AVEXOrinInf@@",
+   "retail_vtable": "0x5a906c",
+   "slot": 10,
+   "symbol": "?generate@EXOrinInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 238,
+   "layout_rva": {
+    "primary": [
+     "0x36f80",
+     "0x17a0"
+    ],
+    "ordinary": [
+     "0x36f80",
+     "0x37300"
+    ]
+   }
+  },
+  "0x41eb70": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXTsukasaInf@@",
+   "linked_vtable": "??_7EXTsukasaInf@@6B@",
+   "pdb_name": "EXTsukasaInf::generate",
+   "retail_type": ".?AVEXTsukasaInf@@",
+   "retail_vtable": "0x5a9128",
+   "slot": 10,
+   "symbol": "?generate@EXTsukasaInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 238,
+   "layout_rva": {
+    "primary": [
+     "0x34ea0",
+     "0x1ba0"
+    ],
+    "ordinary": [
+     "0x34ea0",
+     "0x35220"
+    ]
+   }
+  },
+  "0x420ae0": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXMamizouInf@@",
+   "linked_vtable": "??_7EXMamizouInf@@6B@",
+   "pdb_name": "EXMamizouInf::generate",
+   "retail_type": ".?AVEXMamizouInf@@",
+   "retail_vtable": "0x5a9208",
+   "slot": 10,
+   "symbol": "?generate@EXMamizouInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "layout_rva": {
+    "primary": [
+     "0x35100",
+     "0x2420"
+    ],
+    "ordinary": [
+     "0x35100",
+     "0x35480"
+    ]
+   }
+  },
+  "0x422710": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXYachieInf@@",
+   "linked_vtable": "??_7EXYachieInf@@6B@",
+   "pdb_name": "EXYachieInf::generate",
+   "retail_type": ".?AVEXYachieInf@@",
+   "retail_vtable": "0x5a92d0",
+   "slot": 10,
+   "symbol": "?generate@EXYachieInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "layout_rva": {
+    "primary": [
+     "0x371c0",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x371c0",
+     "0x37540"
+    ]
+   }
+  },
+  "0x424320": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXSakiInf@@",
+   "linked_vtable": "??_7EXSakiInf@@6B@",
+   "pdb_name": "EXSakiInf::generate",
+   "retail_type": ".?AVEXSakiInf@@",
+   "retail_vtable": "0x5a938c",
+   "slot": 10,
+   "symbol": "?generate@EXSakiInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "layout_rva": {
+    "primary": [
+     "0x2f920",
+     "0x13b0"
+    ],
+    "ordinary": [
+     "0x2f920",
+     "0x2fca0"
+    ]
+   }
+  },
+  "0x425870": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXToutetsuInf@@",
+   "linked_vtable": "??_7EXToutetsuInf@@6B@",
+   "pdb_name": "EXToutetsuInf::generate",
+   "retail_type": ".?AVEXToutetsuInf@@",
+   "retail_vtable": "0x5a9448",
+   "slot": 10,
+   "symbol": "?generate@EXToutetsuInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "layout_rva": {
+    "primary": [
+     "0x374a0",
+     "0x1100"
+    ],
+    "ordinary": [
+     "0x374a0",
+     "0x37820"
+    ]
+   }
+  },
+  "0x426ec0": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXSuikaInf@@",
+   "linked_vtable": "??_7EXSuikaInf@@6B@",
+   "pdb_name": "EXSuikaInf::generate",
+   "retail_type": ".?AVEXSuikaInf@@",
+   "retail_vtable": "0x5a9504",
+   "slot": 10,
+   "symbol": "?generate@EXSuikaInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "layout_rva": {
+    "primary": [
+     "0x2f180",
+     "0x1c90"
+    ],
+    "ordinary": [
+     "0x2f180",
+     "0x2f500"
+    ]
+   }
+  },
+  "0x428c00": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXPL14Inf@@",
+   "linked_vtable": "??_7EXPL14Inf@@6B@",
+   "pdb_name": "EXPL14Inf::generate",
+   "retail_type": ".?AVEXPL14Inf@@",
+   "retail_vtable": "0x5a95c0",
+   "slot": 10,
+   "symbol": "?generate@EXPL14Inf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "layout_rva": {
+    "primary": [
+     "0x300c0",
+     "0x2170"
+    ],
+    "ordinary": [
+     "0x300c0",
+     "0x30440"
+    ]
+   }
+  },
+  "0x42a7b0": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXPL15Inf@@",
+   "linked_vtable": "??_7EXPL15Inf@@6B@",
+   "pdb_name": "EXPL15Inf::generate",
+   "retail_type": ".?AVEXPL15Inf@@",
+   "retail_vtable": "0x5a967c",
+   "slot": 10,
+   "symbol": "?generate@EXPL15Inf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "layout_rva": {
+    "primary": [
+     "0x359a0",
+     "0x16a0"
+    ],
+    "ordinary": [
+     "0x359a0",
+     "0x35d20"
+    ]
+   }
+  },
+  "0x42bc50": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXPL16Inf@@",
+   "linked_vtable": "??_7EXPL16Inf@@6B@",
+   "pdb_name": "EXPL16Inf::generate",
+   "retail_type": ".?AVEXPL16Inf@@",
+   "retail_vtable": "0x5a9744",
+   "slot": 10,
+   "symbol": "?generate@EXPL16Inf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "layout_rva": {
+    "primary": [
+     "0x2e9c0",
+     "0x2070"
+    ],
+    "ordinary": [
+     "0x2e9c0",
+     "0x2ed40"
+    ]
+   }
+  },
+  "0x42ce70": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXPL17Inf@@",
+   "linked_vtable": "??_7EXPL17Inf@@6B@",
+   "pdb_name": "EXPL17Inf::generate",
+   "retail_type": ".?AVEXPL17Inf@@",
+   "retail_vtable": "0x5a9800",
+   "slot": 10,
+   "symbol": "?generate@EXPL17Inf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "layout_rva": {
+    "primary": [
+     "0x361f0",
+     "0x15a0"
+    ],
+    "ordinary": [
+     "0x361f0",
+     "0x36570"
+    ]
+   }
+  },
+  "0x42eeb0": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXPL18Inf@@",
+   "linked_vtable": "??_7EXPL18Inf@@6B@",
+   "pdb_name": "EXPL18Inf::generate",
+   "retail_type": ".?AVEXPL18Inf@@",
+   "retail_vtable": "0x5a98e0",
+   "slot": 10,
+   "symbol": "?generate@EXPL18Inf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 248,
+   "layout_rva": {
+    "primary": [
+     "0x34690",
+     "0x1f70"
+    ],
+    "ordinary": [
+     "0x34690",
+     "0x34a10"
+    ]
+   }
+  },
+  "0x53b190": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXReimuInf@@",
+   "linked_vtable": "??_7EXReimuInf@@6B@",
+   "pdb_name": "EXReimuInf::generate",
+   "retail_type": ".?AVEXReimuInf@@",
+   "retail_vtable": "0x5a8a18",
+   "slot": 10,
+   "symbol": "?generate@EXReimuInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 228,
+   "layout_rva": {
+    "primary": [
+     "0x33250",
+     "0x1e80"
+    ],
+    "ordinary": [
+     "0x33250",
+     "0x335d0"
+    ]
+   }
+  },
+  "0x53cf00": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXMarisaInf@@",
+   "linked_vtable": "??_7EXMarisaInf@@6B@",
+   "pdb_name": "EXMarisaInf::generate",
+   "retail_type": ".?AVEXMarisaInf@@",
+   "retail_vtable": "0x5a8ba8",
+   "slot": 10,
+   "symbol": "?generate@EXMarisaInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 340,
+   "layout_rva": {
+    "primary": [
+     "0x33830",
+     "0x1890"
+    ],
+    "ordinary": [
+     "0x33830",
+     "0x33bb0"
+    ]
+   }
+  },
+  "0x53e390": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXSanaeInf@@",
+   "linked_vtable": "??_7EXSanaeInf@@6B@",
+   "pdb_name": "EXSanaeInf::generate",
+   "retail_type": ".?AVEXSanaeInf@@",
+   "retail_vtable": "0x5a8cc0",
+   "slot": 10,
+   "symbol": "?generate@EXSanaeInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 228,
+   "layout_rva": {
+    "primary": [
+     "0x30cc0",
+     "0x1d90"
+    ],
+    "ordinary": [
+     "0x30cc0",
+     "0x31040"
+    ]
+   }
+  },
+  "0x53eeb0": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXAunInf@@",
+   "linked_vtable": "??_7EXAunInf@@6B@",
+   "pdb_name": "EXAunInf::generate",
+   "retail_type": ".?AVEXAunInf@@",
+   "retail_vtable": "0x5a8de8",
+   "slot": 10,
+   "symbol": "?generate@EXAunInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 432,
+   "layout_rva": {
+    "primary": [
+     "0x31ae0",
+     "0x19f0"
+    ],
+    "ordinary": [
+     "0x31ae0",
+     "0x31e60"
+    ]
+   }
+  },
+  "0x540620": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXNazrinInf@@",
+   "linked_vtable": "??_7EXNazrinInf@@6B@",
+   "pdb_name": "EXNazrinInf::generate",
+   "retail_type": ".?AVEXNazrinInf@@",
+   "retail_vtable": "0x5a8ea4",
+   "slot": 10,
+   "symbol": "?generate@EXNazrinInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 432,
+   "layout_rva": {
+    "primary": [
+     "0x2d6f0",
+     "0x2270"
+    ],
+    "ordinary": [
+     "0x2d6f0",
+     "0x2da70"
+    ]
+   }
+  },
+  "0x541690": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXSeiranInf@@",
+   "linked_vtable": "??_7EXSeiranInf@@6B@",
+   "pdb_name": "EXSeiranInf::generate",
+   "retail_type": ".?AVEXSeiranInf@@",
+   "retail_vtable": "0x5a8fb0",
+   "slot": 10,
+   "symbol": "?generate@EXSeiranInf@@UAEHPAUExSpawnArgs@@@Z",
+   "pdb_length": 432,
+   "layout_rva": {
+    "primary": [
+     "0x2d540",
+     "0x1200"
+    ],
+    "ordinary": [
+     "0x2d540",
+     "0x2d8c0"
+    ]
+   }
+  }
+ }
+}

@@ -135,11 +135,35 @@ def trophy_input(ref, template):
     return template
 
 
+def service_inputs(ref, template):
+    """Resolve text in the caller's local reference, preserving source spelling."""
+    import re
+
+    def substitute(match):
+        kind, va, size, digest = match.groups()
+        raw = ref.read(int(va, 16), int(size))
+        require(raw.endswith(b"\0") and sha(raw) == digest.decode("ascii"), "service text identity")
+        text = raw[:-1]
+        if kind == b"json":
+            return json.dumps(text.decode("ascii")).encode("ascii")
+        if kind == b"error":
+            require(text.startswith(b"error : ") and text.endswith(b"\n"), "message syntax")
+            return b'"' + text[:8] + escaped(text[8:-1]) + b'\\n"'
+        return b'"' + escaped(text) + b'"'
+
+    def escaped(text):
+        return "".join(f"\\x{b:02x}" for b in text).encode("ascii")
+
+    return re.sub(rb"@LOCAL_(json|hex|error)_([0-9a-f]+)_([0-9]+)_([0-9a-f]{64})@", substitute, template)
+
+
 def gather(doc, ref=None):
     root = ROOT / doc["source"] if "source" in doc else ROOT / "modules" / doc["module"]
     data = {p.name: p.read_bytes() for p in root.iterdir() if p.is_file()}
     if "laser_data.inl.in" in data or "services.cpp.in" in data:
         require(ref is not None, doc["module"] + " needs --original for local input data")
+    if b"@LOCAL_" in data.get("services.cpp.in", b""):
+        data["services.cpp"] = service_inputs(ref, data.pop("services.cpp.in"))
     if "laser_data.inl.in" in data:
         data["laser_data.inl"] = laser_input(ref, data.pop("laser_data.inl.in").decode())
     if "services.cpp.in" in data and doc["module"] in (

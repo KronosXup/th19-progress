@@ -1,0 +1,659 @@
+{
+ "module": "wk_dot_laser_contact_native",
+ "report": "wk_dot_laser_contact_native-1",
+ "ordinary": "portable-wk_dot_laser_contact_native",
+ "source_sha256": "32e00acf4d7df227ea04ffb44da14ad894bd4f70040a89573eb135027bdb704b",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 19840,
+  "length": 100,
+  "symbol": 578,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 19840,
+  "length": 100,
+  "symbol": 578,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_laser_contact_suite",
+ "observed": {
+  "cases": 5008,
+  "invocations": 15024,
+  "failures": 0,
+  "roots": 25
+ },
+ "entries": {
+  "0x52afe0": {
+   "body": 3,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+   "body_sha256": "4bc724f3b1d0caf4fe369c18cba3102e6c4ea057f63fe1587e3973134a7f755e",
+   "symbol": "?detach@LaserInfiniteInf@@UAEHXZ",
+   "pdb_length": 3,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x28e50",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0x291a0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x28e50",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0x1c10",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "domain": "Actual distinct original LaserInfiniteInf and LaserLineInf native RTTI slot9 roots52AFE0/52DA30, true two original independent same-table slot8 successors, original v34 exact3/16 raw each; part-observed successor52AFF0 and52DA40 only genuine boundary, no score. Two actual compiled layouts and normal ordinary client, 25 whole native roots and26 earlier complete helper scopes, all prior23 formal and old161 same-profile windows maintained, prior23 frozen and older21/19 and real earlier parent exact. Each root128 direct legitimate owner/list fixtures, all3 body bytes, zero return and zero writes. Genuine original/linked 5305E0→530760 callback parent256 scenes, 172 actual parent, 170+256 actual slot9, 426 actual release dispatch; virtual deleting/OS allocator lock/free boundary only. True base same return0 but 544 writes/112 altered of128 independently shows class identity matters. Actual wrong return1 and real base detach mutations both static rejected and both actual candidate32/32 dynamic fail each. Old first extra f_ support identity rejection and corrected normal non-scoring names retained; all previously existing score and gates unchanged. No duplicate credit."
+  },
+  "0x52da30": {
+   "body": 3,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+   "body_sha256": "4bc724f3b1d0caf4fe369c18cba3102e6c4ea057f63fe1587e3973134a7f755e",
+   "symbol": "?detach@LaserLineInf@@UAEHXZ",
+   "pdb_length": 3,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x28e10",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0x29160",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x28e10",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0x2d60",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "domain": "Actual distinct original LaserInfiniteInf and LaserLineInf native RTTI slot9 roots52AFE0/52DA30, true two original independent same-table slot8 successors, original v34 exact3/16 raw each; part-observed successor52AFF0 and52DA40 only genuine boundary, no score. Two actual compiled layouts and normal ordinary client, 25 whole native roots and26 earlier complete helper scopes, all prior23 formal and old161 same-profile windows maintained, prior23 frozen and older21/19 and real earlier parent exact. Each root128 direct legitimate owner/list fixtures, all3 body bytes, zero return and zero writes. Genuine original/linked 5305E0→530760 callback parent256 scenes, 172 actual parent, 170+256 actual slot9, 426 actual release dispatch; virtual deleting/OS allocator lock/free boundary only. True base same return0 but 544 writes/112 altered of128 independently shows class identity matters. Actual wrong return1 and real base detach mutations both static rejected and both actual candidate32/32 dynamic fail each. Old first extra f_ support identity rejection and corrected normal non-scoring names retained; all previously existing score and gates unchanged. No duplicate credit."
+  }
+ },
+ "native_entries": {
+  "0x417060": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombReimuInf@@",
+   "linked_vtable": "??_7BombReimuInf@@6B@",
+   "pdb_name": "scalar deleting destructor'",
+   "retail_type": ".?AVBombReimuInf@@",
+   "retail_vtable": "0x5a8b50",
+   "slot": 0,
+   "symbol": "??_GBombReimuInf@@UAEPAXI@Z",
+   "pdb_length": 38,
+   "layout_rva": {
+    "primary": [
+     "0x24d40",
+     "0x22c0"
+    ],
+    "ordinary": [
+     "0x24d40",
+     "0x25090"
+    ]
+   }
+  },
+  "0x417e70": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombMarisaInf@@",
+   "linked_vtable": "??_7BombMarisaInf@@6B@",
+   "pdb_name": "scalar deleting destructor'",
+   "retail_type": ".?AVBombMarisaInf@@",
+   "retail_vtable": "0x5a8c28",
+   "slot": 0,
+   "symbol": "??_GBombMarisaInf@@UAEPAXI@Z",
+   "pdb_length": 38,
+   "layout_rva": {
+    "primary": [
+     "0x11ee0",
+     "0x3690"
+    ],
+    "ordinary": [
+     "0x11ee0",
+     "0x12230"
+    ]
+   }
+  },
+  "0x417f10": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombSanaeInf@@",
+   "linked_vtable": "??_7BombSanaeInf@@6B@",
+   "pdb_name": "BombSanaeInf::begin",
+   "retail_type": ".?AVBombSanaeInf@@",
+   "retail_vtable": "0x5a8ca0",
+   "slot": 1,
+   "symbol": "?begin@BombSanaeInf@@UAEHH@Z",
+   "pdb_length": 626,
+   "layout_rva": {
+    "primary": [
+     "0x10a50",
+     "0x1dc0"
+    ],
+    "ordinary": [
+     "0x10a50",
+     "0x10da0"
+    ]
+   }
+  },
+  "0x418490": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombSanaeInf@@",
+   "linked_vtable": "??_7BombSanaeInf@@6B@",
+   "pdb_name": "BombSanaeInf::stop",
+   "retail_type": ".?AVBombSanaeInf@@",
+   "retail_vtable": "0x5a8ca0",
+   "slot": 5,
+   "symbol": "?stop@BombSanaeInf@@UAEHXZ",
+   "pdb_length": 5,
+   "layout_rva": {
+    "primary": [
+     "0x10a40",
+     "0x2c00"
+    ],
+    "ordinary": [
+     "0x10a40",
+     "0x10d90"
+    ]
+   }
+  },
+  "0x41aa60": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombAunInf@@",
+   "linked_vtable": "??_7BombAunInf@@6B@",
+   "pdb_name": "scalar deleting destructor'",
+   "retail_type": ".?AVBombAunInf@@",
+   "retail_vtable": "0x5a8e68",
+   "slot": 0,
+   "symbol": "??_GBombAunInf@@UAEPAXI@Z",
+   "pdb_length": 38,
+   "layout_rva": {
+    "primary": [
+     "0x12650",
+     "0x22f0"
+    ],
+    "ordinary": [
+     "0x12650",
+     "0x129a0"
+    ]
+   }
+  },
+  "0x41ab30": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombSeiranInf@@",
+   "linked_vtable": "??_7BombSeiranInf@@6B@",
+   "pdb_name": "BombSeiranInf::stop",
+   "retail_type": ".?AVBombSeiranInf@@",
+   "retail_vtable": "0x5a8f90",
+   "slot": 5,
+   "symbol": "?stop@BombSeiranInf@@UAEHXZ",
+   "pdb_length": 108,
+   "layout_rva": {
+    "primary": [
+     "0x110c0",
+     "0x1aa0"
+    ],
+    "ordinary": [
+     "0x110c0",
+     "0x11410"
+    ]
+   }
+  },
+  "0x41b5c0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombSeiranInf@@",
+   "linked_vtable": "??_7BombSeiranInf@@6B@",
+   "pdb_name": "BombSeiranInf::begin",
+   "retail_type": ".?AVBombSeiranInf@@",
+   "retail_vtable": "0x5a8f90",
+   "slot": 1,
+   "symbol": "?begin@BombSeiranInf@@UAEHH@Z",
+   "pdb_length": 850,
+   "layout_rva": {
+    "primary": [
+     "0x11130",
+     "0x2f90"
+    ],
+    "ordinary": [
+     "0x11130",
+     "0x11480"
+    ]
+   }
+  },
+  "0x41d650": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombTsukasaInf@@",
+   "linked_vtable": "??_7BombTsukasaInf@@6B@",
+   "pdb_name": "BombTsukasaInf::begin",
+   "retail_type": ".?AVBombTsukasaInf@@",
+   "retail_vtable": "0x5a9108",
+   "slot": 1,
+   "symbol": "?begin@BombTsukasaInf@@UAEHH@Z",
+   "pdb_length": 544,
+   "layout_rva": {
+    "primary": [
+     "0x10580",
+     "0x2d70"
+    ],
+    "ordinary": [
+     "0x10580",
+     "0x108d0"
+    ]
+   }
+  },
+  "0x422c60": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombSakiInf@@",
+   "linked_vtable": "??_7BombSakiInf@@6B@",
+   "pdb_name": "BombSakiInf::update",
+   "retail_type": ".?AVBombSakiInf@@",
+   "retail_vtable": "0x5a9320",
+   "slot": 2,
+   "symbol": "?update@BombSakiInf@@UAEHXZ",
+   "pdb_length": 1412,
+   "layout_rva": {
+    "primary": [
+     "0x13380",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x13380",
+     "0x136d0"
+    ]
+   }
+  },
+  "0x4244c0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombSakiInf@@",
+   "linked_vtable": "??_7BombSakiInf@@6B@",
+   "pdb_name": "scalar deleting destructor'",
+   "retail_type": ".?AVBombSakiInf@@",
+   "retail_vtable": "0x5a9320",
+   "slot": 0,
+   "symbol": "??_GBombSakiInf@@UAEPAXI@Z",
+   "pdb_length": 38,
+   "layout_rva": {
+    "primary": [
+     "0x12fa0",
+     "0x3660"
+    ],
+    "ordinary": [
+     "0x12fa0",
+     "0x132f0"
+    ]
+   }
+  },
+  "0x4244f0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombToutetsuInf@@",
+   "linked_vtable": "??_7BombToutetsuInf@@6B@",
+   "pdb_name": "BombToutetsuInf::begin",
+   "retail_type": ".?AVBombToutetsuInf@@",
+   "retail_vtable": "0x5a9428",
+   "slot": 1,
+   "symbol": "?begin@BombToutetsuInf@@UAEHH@Z",
+   "pdb_length": 412,
+   "layout_rva": {
+    "primary": [
+     "0x10360",
+     "0x1c20"
+    ],
+    "ordinary": [
+     "0x10360",
+     "0x106b0"
+    ]
+   }
+  },
+  "0x4272f0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombPL14Inf@@",
+   "linked_vtable": "??_7BombPL14Inf@@6B@",
+   "pdb_name": "BombPL14Inf::update",
+   "retail_type": ".?AVBombPL14Inf@@",
+   "retail_vtable": "0x5a9554",
+   "slot": 2,
+   "symbol": "?update@BombPL14Inf@@UAEHXZ",
+   "pdb_length": 963,
+   "layout_rva": {
+    "primary": [
+     "0x28260",
+     "0x2830"
+    ],
+    "ordinary": [
+     "0x28260",
+     "0x285b0"
+    ]
+   }
+  },
+  "0x42abe0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombPL16Inf@@",
+   "linked_vtable": "??_7BombPL16Inf@@6B@",
+   "pdb_name": "BombPL16Inf::update",
+   "retail_type": ".?AVBombPL16Inf@@",
+   "retail_vtable": "0x5a96d8",
+   "slot": 2,
+   "symbol": "?update@BombPL16Inf@@UAEHXZ",
+   "pdb_length": 1285,
+   "layout_rva": {
+    "primary": [
+     "0x26b10",
+     "0x1590"
+    ],
+    "ordinary": [
+     "0x26b10",
+     "0x26e60"
+    ]
+   }
+  },
+  "0x42c020": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombPL17Inf@@",
+   "linked_vtable": "??_7BombPL17Inf@@6B@",
+   "pdb_name": "BombPL17Inf::update",
+   "retail_type": ".?AVBombPL17Inf@@",
+   "retail_vtable": "0x5a9794",
+   "slot": 2,
+   "symbol": "?update@BombPL17Inf@@UAEHXZ",
+   "pdb_length": 1291,
+   "layout_rva": {
+    "primary": [
+     "0x27360",
+     "0x2320"
+    ],
+    "ordinary": [
+     "0x27360",
+     "0x276b0"
+    ]
+   }
+  },
+  "0x52afe0": {
+   "kind": "virtual",
+   "linked_type": ".?AVLaserInfiniteInf@@",
+   "linked_vtable": "??_7LaserInfiniteInf@@6B@",
+   "pdb_name": "LaserInfiniteInf::detach",
+   "retail_type": ".?AVLaserInfiniteInf@@",
+   "retail_vtable": "0x5a873c",
+   "slot": 9,
+   "symbol": "?detach@LaserInfiniteInf@@UAEHXZ",
+   "pdb_length": 3,
+   "layout_rva": {
+    "primary": [
+     "0x28e50",
+     "0x1c10"
+    ],
+    "ordinary": [
+     "0x28e50",
+     "0x291a0"
+    ]
+   }
+  },
+  "0x52da30": {
+   "kind": "virtual",
+   "linked_type": ".?AVLaserLineInf@@",
+   "linked_vtable": "??_7LaserLineInf@@6B@",
+   "pdb_name": "LaserLineInf::detach",
+   "retail_type": ".?AVLaserLineInf@@",
+   "retail_vtable": "0x5a885c",
+   "slot": 9,
+   "symbol": "?detach@LaserLineInf@@UAEHXZ",
+   "pdb_length": 3,
+   "layout_rva": {
+    "primary": [
+     "0x28e10",
+     "0x2d60"
+    ],
+    "ordinary": [
+     "0x28e10",
+     "0x29160"
+    ]
+   }
+  },
+  "0x5303f0": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 567,
+     "pdb_length": 666,
+     "pdb_name": "BombMarisaInf::update",
+     "symbol": "?update@BombMarisaInf@@UAEHXZ"
+    }
+   ],
+   "pdb_name": "LaserInf::rectangle",
+   "retail_chain": [
+    {
+     "address": "0x53d9b0",
+     "length": 666,
+     "offset": 567
+    }
+   ],
+   "symbol": "?rectangle@LaserInf@@QAEHPBUVec@@0MHH@Z",
+   "pdb_length": 206,
+   "layout_rva": {
+    "primary": [
+     "0xd740",
+     "0x2c80"
+    ],
+    "ordinary": [
+     "0xd740",
+     "0xda90"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x121a0"
+     ],
+     [
+      "0x13650"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x121a0"
+     ],
+     [
+      "0x124f0"
+     ]
+    ]
+   }
+  },
+  "0x53c410": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombReimuInf@@",
+   "linked_vtable": "??_7BombReimuInf@@6B@",
+   "pdb_name": "BombReimuInf::stop",
+   "retail_type": ".?AVBombReimuInf@@",
+   "retail_vtable": "0x5a8b50",
+   "slot": 5,
+   "symbol": "?stop@BombReimuInf@@UAEHXZ",
+   "pdb_length": 108,
+   "layout_rva": {
+    "primary": [
+     "0x10ce0",
+     "0x1b10"
+    ],
+    "ordinary": [
+     "0x10ce0",
+     "0x11030"
+    ]
+   }
+  },
+  "0x53c500": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombReimuInf@@",
+   "linked_vtable": "??_7BombReimuInf@@6B@",
+   "pdb_name": "BombReimuInf::draw",
+   "retail_type": ".?AVBombReimuInf@@",
+   "retail_vtable": "0x5a8b50",
+   "slot": 3,
+   "symbol": "?draw@BombReimuInf@@UAEHXZ",
+   "pdb_length": 6,
+   "layout_rva": {
+    "primary": [
+     "0x10cd0",
+     "0x1bf0"
+    ],
+    "ordinary": [
+     "0x10cd0",
+     "0x11020"
+    ]
+   }
+  },
+  "0x53c7d0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombReimuInf@@",
+   "linked_vtable": "??_7BombReimuInf@@6B@",
+   "pdb_name": "BombReimuInf::begin",
+   "retail_type": ".?AVBombReimuInf@@",
+   "retail_vtable": "0x5a8b50",
+   "slot": 1,
+   "symbol": "?begin@BombReimuInf@@UAEHH@Z",
+   "pdb_length": 878,
+   "layout_rva": {
+    "primary": [
+     "0x10d50",
+     "0x32f0"
+    ],
+    "ordinary": [
+     "0x10d50",
+     "0x110a0"
+    ]
+   }
+  },
+  "0x53d8b0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombMarisaInf@@",
+   "linked_vtable": "??_7BombMarisaInf@@6B@",
+   "pdb_name": "BombMarisaInf::stop",
+   "retail_type": ".?AVBombMarisaInf@@",
+   "retail_vtable": "0x5a8c28",
+   "slot": 5,
+   "symbol": "?stop@BombMarisaInf@@UAEHXZ",
+   "pdb_length": 108,
+   "layout_rva": {
+    "primary": [
+     "0x11e70",
+     "0x2c10"
+    ],
+    "ordinary": [
+     "0x11e70",
+     "0x121c0"
+    ]
+   }
+  },
+  "0x53d9a0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombMarisaInf@@",
+   "linked_vtable": "??_7BombMarisaInf@@6B@",
+   "pdb_name": "BombMarisaInf::draw",
+   "retail_type": ".?AVBombMarisaInf@@",
+   "retail_vtable": "0x5a8c28",
+   "slot": 3,
+   "symbol": "?draw@BombMarisaInf@@UAEHXZ",
+   "pdb_length": 6,
+   "layout_rva": {
+    "primary": [
+     "0x11df0",
+     "0x2d50"
+    ],
+    "ordinary": [
+     "0x11df0",
+     "0x12140"
+    ]
+   }
+  },
+  "0x53dc50": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombMarisaInf@@",
+   "linked_vtable": "??_7BombMarisaInf@@6B@",
+   "pdb_name": "BombMarisaInf::begin",
+   "retail_type": ".?AVBombMarisaInf@@",
+   "retail_vtable": "0x5a8c28",
+   "slot": 1,
+   "symbol": "?begin@BombMarisaInf@@UAEHH@Z",
+   "pdb_length": 634,
+   "layout_rva": {
+    "primary": [
+     "0x11f20",
+     "0x2040"
+    ],
+    "ordinary": [
+     "0x11f20",
+     "0x12270"
+    ]
+   }
+  },
+  "0x53f9c0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombAunInf@@",
+   "linked_vtable": "??_7BombAunInf@@6B@",
+   "pdb_name": "BombAunInf::stop",
+   "retail_type": ".?AVBombAunInf@@",
+   "retail_vtable": "0x5a8e68",
+   "slot": 5,
+   "symbol": "?stop@BombAunInf@@UAEHXZ",
+   "pdb_length": 108,
+   "layout_rva": {
+    "primary": [
+     "0x125e0",
+     "0x1b80"
+    ],
+    "ordinary": [
+     "0x125e0",
+     "0x12930"
+    ]
+   }
+  },
+  "0x53fab0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombAunInf@@",
+   "linked_vtable": "??_7BombAunInf@@6B@",
+   "pdb_name": "BombAunInf::draw",
+   "retail_type": ".?AVBombAunInf@@",
+   "retail_vtable": "0x5a8e68",
+   "slot": 3,
+   "symbol": "?draw@BombAunInf@@UAEHXZ",
+   "pdb_length": 6,
+   "layout_rva": {
+    "primary": [
+     "0x12560",
+     "0x1c00"
+    ],
+    "ordinary": [
+     "0x12560",
+     "0x128b0"
+    ]
+   }
+  }
+ }
+}

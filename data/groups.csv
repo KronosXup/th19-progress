@@ -257,3 +257,10 @@ wk_dot_tsukasa_native,wk_dot_tsukasa_native-1,19,4,15,0,19,1,544,wk_dot_tsukasa_
 wk_dot_guided_native,wk_dot_guided_native-1,21,4,17,0,21,2,2576,wk_dot_guided_suite,4176,0
 wk_dot_card_timing_native,wk_dot_card_timing_native-1,1,1,0,0,1,1,67,wk_dot_card_timing_native,419,0
 wk_dot_polygon_native,wk_dot_polygon_native-1,23,5,18,0,23,2,1169,wk_dot_polygon_suite,4752,0
+wk_dot_replay_native,wk_dot_replay_native-1,3,2,1,0,3,3,144,wk_dot_replay_lifecycle_native,244,0
+wk_dot_compression_tree,wk_dot_compression_tree-1,3,0,3,0,3,3,321,wk_dot_compression_tree_native,576,0
+wk_format_ucrt,wk_format_ucrt-1,2,1,1,0,2,2,81,wk_owned_format_direct,2304,0
+wk_dot_laser_contact_native,wk_dot_laser_contact_native-1,25,7,18,0,25,2,6,wk_dot_laser_contact_suite,5008,0
+wk_options,wk_options-1,5,2,3,0,5,3,319,wk_options_direct,1148,0
+wk_dot_flight_generate_native,wk_dot_flight_generate_native-1,19,0,19,0,19,19,5286,wk_flight_generate_probe_v9,2280,0
+wk_dot_laser_unified_native,wk_dot_laser_unified_native-1,18,4,14,0,18,18,2928,wk_laser_probe_v11,4160,0

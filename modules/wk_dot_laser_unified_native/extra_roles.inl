@@ -1,0 +1,336 @@
+
+extern "C" const int prices_toutetsu[4] = {100, 90, 90, 80};
+struct ToutetsuWave : EXOwner {
+    FloatLine radius;
+    u8 to_handle[4];
+    Handle effect_handle;
+    u8 to_boost[4];
+    int boost;
+    unsigned generated;
+    __declspec(dllexport) int support_425520();
+};
+static_assert(__builtin_offsetof(ToutetsuWave, radius) == 0xd4 &&
+              __builtin_offsetof(ToutetsuWave, effect_handle) == 0x108 &&
+              __builtin_offsetof(ToutetsuWave, generated) == 0x114);
+int ToutetsuWave::support_425520() {
+    while (consume_wave(context->role_meter, prices_toutetsu)) {
+        ExSpawnArgs params;
+        params.prepare_wave();
+        params.side = side;
+        params.source = context->role_meter->position;
+        params.destination.x = spread_x(rng1, 128.f);
+        params.destination.y = spread_y(rng1, 32.f);
+        context->role_meter->spawner->generate(&params);
+        ++generated;
+    }
+    Manager *pool = animation;
+    Vec &center = origin;
+    center = context->player->position;
+    if (Object *sprite = pool->lookup(effect_handle))
+        sprite->world = center;
+    if (age.current >= 0) {
+        if (age.current < (boost + 1) * 20) {
+            const float distance = radius.support_402c30();
+            context->view->erase_at(&center, distance, 0, 99999, 0);
+            context->lasers->support_530c60(&center, distance, 0, 1);
+            unsigned key = context->actors->create_circle(&center, distance, 0.f, 1, 25).value;
+            drop_sides[(key & 0xf0000) != 0].actors->lookup(key)->flags |= 0x10;
+        }
+        age++;
+        if (age.current > (boost + 1) * 20) {
+            Clock &timer = age;
+            timer.assign(-1);
+            boost = 0;
+        }
+    }
+    support_50d640();
+    return 0;
+}
+
+// The remote aura position and timer are read by both of Orin's contact tests.
+struct RemoteAura {
+    virtual void release() = 0;
+    virtual void start_role() = 0;
+    virtual void advance_role() = 0;
+    virtual void draw() = 0;
+    virtual void slot4() = 0;
+    virtual void slot5() = 0;
+    virtual void stop() = 0;
+    virtual int point_contact(const Vec *, float) = 0;
+    virtual int box_contact(const Vec *, float, float, float) = 0;
+    __declspec(dllexport) virtual bool persists() const { return false; }
+    u8 to_origin[0x18-4];
+    Vec origin;
+    u8 to_heading[0x34-0x24];
+    float direction;
+    u8 to_owner[0x68-0x38];
+    DropSide *context;
+    u8 to_radius[0x9c - 0x6c];
+    float base_radius;
+};
+struct SatelliteField : RemoteAura {
+    int remaining;
+    FloatLine radius;
+    Handle satellite;
+    float current_radius;
+    Vec center;
+};
+struct CircleFieldAura : RemoteAura {
+    __declspec(dllexport) int point_contact(const Vec *p,float r) override {
+        float dy=origin.y-p->y, dx=origin.x-p->x;
+        float reach=base_radius+r;
+        return dx*dx+dy*dy<=reach*reach;
+    }
+};
+struct ReimuFieldAura : RemoteAura {
+    __declspec(dllexport) int point_contact(const Vec *p,float r) override {
+        float dy=p->y-origin.y, dx=p->x-origin.x;
+        return dx*dx+dy*dy<base_radius*base_radius+r*r;
+    }
+};
+struct MarisaFieldAura : RemoteAura {
+    __declspec(dllexport) int point_contact(const Vec *p,float) override {
+        const float dx=p->x-origin.x;
+        return (dx<0.f?-dx:dx)<base_radius;
+    }
+};
+inline float absolute_value(float value) { return value<0.f?-value:value; }
+bool intersects_aura_circle(float x, float y, float w, float h, float heading, float px, float py,
+                                   float r) {
+    px -= x;
+    py -= y;
+    heading = -heading;
+    const float sine = wave_sin(heading), cosine = wave_cos(heading);
+    const float y0 = py, x0 = px;
+    const float vertical = x0 * sine + y0 * cosine;
+    const float horizontal = x0 * cosine - y0 * sine;
+    Pair p{horizontal, vertical};
+    if (absolute_value(p.x) <= w / 2 + r && absolute_value(p.y) <= h / 2) {
+        return true;
+    }
+    if (absolute_value(p.x) <= w / 2 && absolute_value(p.y) <= h / 2 + r) {
+        return true;
+    }
+    if (square(p.x - w / 2) + square(p.y - h / 2) < square(r)) {
+        return true;
+    }
+    if (square(p.x + w / 2) + square(p.y - h / 2) < square(r)) {
+        return true;
+    }
+    if (square(p.x - w / 2) + square(p.y + h / 2) < square(r)) {
+        return true;
+    }
+    return square(p.x + w / 2) + square(p.y + h / 2) < square(r);
+}
+
+inline Pair ellipse_rotate(float x, float y, float angle) {
+    float sn = wave_sin(angle), cs = wave_cos(angle);
+    return {x * cs - y * sn, y * cs + x * sn};
+}
+inline void ellipse_polar(Pair *dst, float angle, float a, float b) {
+    dst->x = float(runtime_cos(double(angle)) * double(a));
+    dst->y = float(runtime_sin(double(angle)) * double(b));
+}
+inline bool ellipse_contains(float x, float y, float cx, float cy, float a, float b, float angle) {
+    Pair p = ellipse_rotate(x - cx, y - cy, -angle);
+    return p.y * p.y / (b * b) + p.x * p.x / (a * a) <= 1.f;
+}
+__declspec(noinline) bool overlaps_ellipse(float px, float py, float r, float x, float y, float a, float b,
+                                   float angle) {
+    float larger = a > b ? a : b, smaller = b > a ? a : b;
+    if (r < smaller && ellipse_contains(px, py, x, y, a - r, b - r, angle))
+        return true;
+    Pair p = ellipse_rotate(px - x, py - y, -angle);
+    const float dx = p.x, dy = p.y;
+    if (r > larger && (r - larger) * (r - larger) >= dx * dx + dy * dy)
+        return true;
+    if (r < 1.f || larger < 1.f)
+        return false;
+    Pair sample{};
+    float theta = -pi;
+    if (r > larger) {
+        int count = int(a + b) / 4;
+        if (count < 8)
+            count = 8;
+        for (int i = 0; i < count; i++) {
+            ellipse_polar(&sample, theta, a, b);
+            theta += pi * 2.f / float(count);
+            float xx = dx - sample.x, yy = dy - sample.y;
+            if (r * r >= xx * xx + yy * yy)
+                return true;
+        }
+    } else {
+        int count = int(r / 4.f);
+        if (count < 8)
+            count = 8;
+        for (int i = 0; i < count; i++) {
+            ellipse_polar(&sample, theta, r, r);
+            theta += pi * 2.f / float(count);
+            if (ellipse_contains(dx + sample.x, dy + sample.y, 0.f, 0.f, a, b, 0.f))
+                return true;
+        }
+    }
+    return false;
+}
+
+struct EllipseFieldAura : RemoteAura {
+    u8 to_axes[0xcc-sizeof(RemoteAura)];
+    float minor_axis,major_axis;
+};
+struct AunFieldAura : EllipseFieldAura {
+    __declspec(dllexport) int point_contact(const Vec *p,float r) override {
+        return overlaps_ellipse(p->x,p->y,r,origin.x,origin.y,major_axis,minor_axis,-pi/2.f);
+    }
+};
+struct SakiFieldAura : EllipseFieldAura {
+    float angle_phase,heading;
+    __declspec(dllexport) int point_contact(const Vec *p,float r) override {
+        return overlaps_ellipse(p->x,p->y,r,origin.x,origin.y,major_axis,minor_axis,heading);
+    }
+};
+static_assert(__builtin_offsetof(EllipseFieldAura,minor_axis)==0xcc && __builtin_offsetof(SakiFieldAura,heading)==0xd8);
+
+struct RanFieldAura : RemoteAura {
+    __declspec(dllexport) int point_contact(const Vec *p,float r) override {
+        if (intersects_aura_circle(origin.x,origin.y,base_radius,base_radius*7.f,0.f,p->x,p->y,r))return 1;
+        return intersects_aura_circle(origin.x,origin.y,base_radius*7.f,base_radius,0.f,p->x,p->y,r);
+    }
+};
+struct TsukasaFieldAura : RemoteAura {
+    __declspec(dllexport) int point_contact(const Vec *p,float r) override {
+        return intersects_aura_circle(origin.x,origin.y,base_radius*4.f,base_radius,direction,p->x,p->y,r);
+    }
+};
+struct OrinFieldAura : SatelliteField {
+    __declspec(dllexport) bool persists() const override { return remaining>0; }
+    __declspec(dllexport) int point_contact(const Vec *p,float r) override {
+        if (remaining) {
+            float dx=p->x-center.x, dy=p->y-center.y;
+            float radius=current_radius+r;
+            if (dx*dx+dy*dy<=radius*radius)return -2;
+        }
+        return intersects_aura_circle(origin.x,origin.y,base_radius*2.f,base_radius,0.f,p->x,p->y,r);
+    }
+};
+
+inline bool circle_zone(const Vec &center,const Vec &point,float extent,float radius) {
+    const float dy=center.y-point.y, dx=center.x-point.x;
+    const float reach=extent+radius;
+    return dx*dx+dy*dy <= reach*reach;
+}
+template<int CounterCount> struct TwinOrbField : RemoteAura {
+    unsigned counters[CounterCount];
+    Handle left,right;
+    Vec first,second;
+    __declspec(dllexport) int point_contact(const Vec *p,float r) override {
+        return circle_zone(origin,*p,base_radius,r) ||
+               circle_zone(first,*p,base_radius,r) ||
+               circle_zone(second,*p,base_radius,r);
+    }
+};
+struct MamizouFieldAura : TwinOrbField<2> {
+    Vec third;
+    __declspec(dllexport) int point_contact(const Vec *p,float r) override {
+        return circle_zone(*p,first,r,base_radius) ||
+               circle_zone(*p,second,r,base_radius) ||
+               circle_zone(*p,third,r,base_radius);
+    }
+};
+using SuikaFieldAura = TwinOrbField<1>;
+using PL15FieldAura = TwinOrbField<2>;
+template struct TwinOrbField<1>;
+template struct TwinOrbField<2>;
+static_assert(sizeof(RemoteAura)==0xa0);
+static_assert(__builtin_offsetof(SuikaFieldAura,first)==0xac && __builtin_offsetof(PL15FieldAura,first)==0xb0 &&
+              __builtin_offsetof(MamizouFieldAura,third)==0xc8);
+inline bool AlertSource::enabled() const {
+    return active>0 || (aura && aura->persists());
+}
+int AlertSource::point_contact(const Vec *p,float r) const {
+    return enabled()?aura->point_contact(p,r):0;
+}
+static_assert(__builtin_offsetof(RemoteAura,origin)==0x18 && __builtin_offsetof(RemoteAura,base_radius)==0x9c);
+static_assert(__builtin_offsetof(AlertSource, active) == 0x18 &&
+              __builtin_offsetof(AlertSource, aura) == 0x8c &&
+              __builtin_offsetof(SatelliteField, satellite) == 0xd4 &&
+              __builtin_offsetof(SatelliteField, center) == 0xdc);
+int OrinWave::support_41d020() {
+    notice.enqueue(30, int((side == 0 ? -100.f : 100.f) * 1000.f / 192.f));
+    auto *aura = static_cast<SatelliteField *>(context->alert->aura);
+    Bank *bank = aura->context->player->bank;
+    Handle next;
+    create_at_layer(bank, &next, bank->number, {12, -1});
+    aura->satellite = next;
+    FloatLine &line = aura->radius;
+    line.frames = 60;
+    line.method = 4;
+    line.first = 1.f;
+    line.last = 500.f;
+    line.current = 1.f;
+    reset_clock(line.time);
+    aura->center = aura->context->player->position;
+    aura->remaining = 60;
+    Clock &phase = alternate;
+    phase.assign(1);
+    return 0;
+}
+
+extern "C" const int prices_pl16[4] = {100, 90, 90, 80};
+inline const float &field_scale() { return magnification; }
+inline void project_point(Vec &dest, const Vec &source, int index) {
+    float shift = index == 0 ? -296.f / 2.f - 8.f : 296.f / 2.f + 8.f;
+    dest.x = source.x + 320.f + shift;
+    dest.y = source.y + 16.f;
+    dest.z = 0.f;
+    dest.x *= field_scale();
+    dest.y *= field_scale();
+}
+inline Vec between(const Vec &first, const Vec &second, float t) {
+    Vec result = first;
+    result += (second - first) * t;
+    return result;
+}
+int EXWave::support_42b7d0() {
+    while (consume_wave(context->role_meter, prices_pl16)) {
+        ExSpawnArgs params;
+        params.prepare_wave();
+        params.side = side;
+        params.source = context->role_meter->position;
+        params.destination.x = spread_x(rng1, 150.f);
+        params.destination.y = 448.f - spread_y(rng1, 260.f);
+        context->role_meter->spawner->generate(&params);
+        ++generated;
+    }
+    if (age.current >= 0) {
+        if (!boost) {
+            if (age.current < 50)
+                static_cast<ShootingPlayer *>(context->player)
+                    ->shots.support_54f990(age.current, age.current, group);
+            age++;
+            if (age.current > 60) {
+                Clock &timer = age;
+                timer.assign(-1);
+            }
+        } else {
+            const float t = float(age.current) / 60.f;
+            Vec first, second;
+            project_point(first, context->player->position, side);
+            project_point(second, drop_sides[1 - side].player->position, 1 - side);
+            Vec position;
+            position = between(first, second, t);
+            if (Object *sprite = animation->lookup(effect_handle))
+                sprite->world = position;
+            if (age.current < 50)
+                static_cast<ShootingPlayer *>(context->player)
+                    ->shots.support_54f990(age.current, age.current, group);
+            age++;
+            if (age.current > 60) {
+                Clock &timer = age;
+                timer.assign(-1);
+                boost = 0;
+            }
+        }
+    }
+    support_50d640();
+    return 0;
+}

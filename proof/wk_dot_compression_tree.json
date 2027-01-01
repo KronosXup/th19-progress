@@ -1,0 +1,528 @@
+{
+ "module": "wk_dot_compression_tree",
+ "report": "wk_dot_compression_tree-1",
+ "ordinary": "portable-wk_dot_compression_tree",
+ "source_sha256": "e292d88ad95d5ff0514243db80261749e566c316802e7f03dd8b6e8143aaf52b",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 704,
+  "length": 12,
+  "symbol": 58,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 704,
+  "length": 12,
+  "symbol": 58,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_compression_tree_native",
+ "observed": {
+  "cases": 576,
+  "invocations": 1728,
+  "failures": 0,
+  "roots": 3
+ },
+ "entries": {
+  "0x431c40": {
+   "body": 117,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "3758fb1d21fe68c4d97176fc74786c4a615f01deb318ed31233f03a73f2cf225",
+   "body_sha256": "ff13582efbb21fc141c3a55d51fb2a8b583d0efb7b743931cc176207b205697a",
+   "symbol": "?eraseCompressionNode@@YIXI@Z",
+   "pdb_length": 117,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x60be30",
+     "_compression_tree",
+     0
+    ],
+    [
+     20,
+     "abs32",
+     "0x60be38",
+     "_compression_tree",
+     8
+    ],
+    [
+     27,
+     "abs32",
+     "0x60be34",
+     "_compression_tree",
+     4
+    ],
+    [
+     40,
+     "rel32",
+     "0x431cc0",
+     "?spliceCompressionBranch@@YIXII@Z",
+     0
+    ],
+    [
+     51,
+     "rel32",
+     "0x431cc0",
+     "?spliceCompressionBranch@@YIXII@Z",
+     0
+    ],
+    [
+     61,
+     "abs32",
+     "0x60be38",
+     "_compression_tree",
+     8
+    ],
+    [
+     88,
+     "abs32",
+     "0x60be38",
+     "_compression_tree",
+     8
+    ],
+    [
+     110,
+     "rel32",
+     "0x431d20",
+     "?replaceCompressionNode@@YIXII@Z",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x1730",
+     "digest": "d6160c06ebea3e56c75e713db7cd944c5bbfabe91bd681ab186de1da3998a39b",
+     "raw": false
+    },
+    {
+     "rva": "0x1a80",
+     "digest": "d24d4b3dd1dc24a677bdc88d830819a242192afaaed2970b3ed8b3294f692578",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1730",
+     "digest": "0fe017ee64f4342401e11211b5efa9a47deb1a28e4979bdeb632f4367c285865",
+     "raw": false
+    },
+    {
+     "rva": "0x1060",
+     "digest": "8eecb5386d896440619a79e99d3a59ccf420ca23e0569c3ef23877cbad0df364",
+     "raw": false
+    }
+   ],
+   "domain": "Actual LZSS binary compression tree original erase/splice/replace entries 431C40/431CC0/431D20 full117/128,83/96,121/128. Unique real original and linked 55D2D0 compression caller direct E8 chains; true original 431DA0 independent first successor demonstrated by two native PE vtables and prior original observations. New independent original v33 uses original-only references and complete windows, no candidate-size inference. Actual four original source layouts with exact native PDB and typed fields, 2 earlier complete allocation/free scopes original87/96 PDB88 and each full different A/B relative RVA. True original and actual 576 direct legal tree cases1728 actual invocations/all321 bytes, complete state and ordered writes. Complete parent synthetic55 streams up to20000 with true independent decompression checking and original ring/full tree state; old64 allocations and4 failure cases real CRT/locks, host OS low-level only. Parent byte mismatch retained unscored. Real wrong child branch rejected actual one opcode and both compiled images32/32 wrong cases. Exact original stock four libs/Windows SDK kernel32 and same102 previously observed non-scoring COFF signatures, exact96 import inventory, original MAP positives preserved. No new external file/network artifacts and no duplicate credit."
+  },
+  "0x431cc0": {
+   "body": 83,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "75eaa3b2a9c2dc6641de83cc0edd0271f8659d641f33885e352199b38e389113",
+   "body_sha256": "4fe7c9bd0bc4ca79e013714b1145d8b9cff19bde3988b766aaf53f6d4c9c69dd",
+   "symbol": "?spliceCompressionBranch@@YIXII@Z",
+   "pdb_length": 83,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x60be30",
+     "_compression_tree",
+     0
+    ],
+    [
+     18,
+     "abs32",
+     "0x60be30",
+     "_compression_tree",
+     0
+    ],
+    [
+     25,
+     "abs32",
+     "0x60be30",
+     "_compression_tree",
+     0
+    ],
+    [
+     35,
+     "abs32",
+     "0x60be38",
+     "_compression_tree",
+     8
+    ],
+    [
+     44,
+     "abs32",
+     "0x60be38",
+     "_compression_tree",
+     8
+    ],
+    [
+     51,
+     "abs32",
+     "0x60be30",
+     "_compression_tree",
+     0
+    ],
+    [
+     65,
+     "abs32",
+     "0x60be34",
+     "_compression_tree",
+     4
+    ],
+    [
+     72,
+     "abs32",
+     "0x60be30",
+     "_compression_tree",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x1650",
+     "digest": "df4918275419364777c506ca32ff6f2b862894a652b25a52bca6cf99cb243100",
+     "raw": false
+    },
+    {
+     "rva": "0x19a0",
+     "digest": "05bfcdf5255b53951995eb1730f788c987634528b4c01fbd277105325a516701",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1650",
+     "digest": "a096b12ee16543bb425de725532125e19f6353ce6966465ab65f0938489ce4f3",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "957fe5f1941a1cc5182c15d886bece73434fc1b13fa1b5327037f2ea21d2ed99",
+     "raw": false
+    }
+   ],
+   "domain": "Actual LZSS binary compression tree original erase/splice/replace entries 431C40/431CC0/431D20 full117/128,83/96,121/128. Unique real original and linked 55D2D0 compression caller direct E8 chains; true original 431DA0 independent first successor demonstrated by two native PE vtables and prior original observations. New independent original v33 uses original-only references and complete windows, no candidate-size inference. Actual four original source layouts with exact native PDB and typed fields, 2 earlier complete allocation/free scopes original87/96 PDB88 and each full different A/B relative RVA. True original and actual 576 direct legal tree cases1728 actual invocations/all321 bytes, complete state and ordered writes. Complete parent synthetic55 streams up to20000 with true independent decompression checking and original ring/full tree state; old64 allocations and4 failure cases real CRT/locks, host OS low-level only. Parent byte mismatch retained unscored. Real wrong child branch rejected actual one opcode and both compiled images32/32 wrong cases. Exact original stock four libs/Windows SDK kernel32 and same102 previously observed non-scoring COFF signatures, exact96 import inventory, original MAP positives preserved. No new external file/network artifacts and no duplicate credit."
+  },
+  "0x431d20": {
+   "body": 121,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "fbc8af43282bdd5d8865e09b3ed68eb747828fab3342f045b73775911869b351",
+   "body_sha256": "c92a49b94f07b4a407a24815d2a055f3cd2556b095270058bbf540c384addd98",
+   "symbol": "?replaceCompressionNode@@YIXII@Z",
+   "pdb_length": 121,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x60be30",
+     "_compression_tree",
+     0
+    ],
+    [
+     17,
+     "abs32",
+     "0x60be34",
+     "_compression_tree",
+     4
+    ],
+    [
+     26,
+     "abs32",
+     "0x60be34",
+     "_compression_tree",
+     4
+    ],
+    [
+     35,
+     "abs32",
+     "0x60be38",
+     "_compression_tree",
+     8
+    ],
+    [
+     44,
+     "abs32",
+     "0x60be30",
+     "_compression_tree",
+     0
+    ],
+    [
+     56,
+     "abs32",
+     "0x60be30",
+     "_compression_tree",
+     0
+    ],
+    [
+     63,
+     "abs32",
+     "0x60be38",
+     "_compression_tree",
+     8
+    ],
+    [
+     70,
+     "abs32",
+     "0x60be38",
+     "_compression_tree",
+     8
+    ],
+    [
+     77,
+     "abs32",
+     "0x60be34",
+     "_compression_tree",
+     4
+    ],
+    [
+     87,
+     "abs32",
+     "0x60be30",
+     "_compression_tree",
+     0
+    ],
+    [
+     94,
+     "abs32",
+     "0x60be38",
+     "_compression_tree",
+     8
+    ],
+    [
+     104,
+     "abs32",
+     "0x60be30",
+     "_compression_tree",
+     0
+    ],
+    [
+     111,
+     "abs32",
+     "0x60be30",
+     "_compression_tree",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x16b0",
+     "digest": "d668383c25d2bd6c66e5155b05440db648171e12cd352926b69d5c8a0b91a0c3",
+     "raw": false
+    },
+    {
+     "rva": "0x1a00",
+     "digest": "d3e941abe189f54bc59cc27ce6f7c16fcbd02d4055727b508f5739e8a7af0a54",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x16b0",
+     "digest": "a4a5144190576524b9993962e3e08d1ddb9a5e07d6575eb829e9d5237a9c712f",
+     "raw": false
+    },
+    {
+     "rva": "0x10e0",
+     "digest": "a7954f217839186a9dc34866962d845ea9f807ebe22b8e8c9f29a6032e5ccc89",
+     "raw": false
+    }
+   ],
+   "domain": "Actual LZSS binary compression tree original erase/splice/replace entries 431C40/431CC0/431D20 full117/128,83/96,121/128. Unique real original and linked 55D2D0 compression caller direct E8 chains; true original 431DA0 independent first successor demonstrated by two native PE vtables and prior original observations. New independent original v33 uses original-only references and complete windows, no candidate-size inference. Actual four original source layouts with exact native PDB and typed fields, 2 earlier complete allocation/free scopes original87/96 PDB88 and each full different A/B relative RVA. True original and actual 576 direct legal tree cases1728 actual invocations/all321 bytes, complete state and ordered writes. Complete parent synthetic55 streams up to20000 with true independent decompression checking and original ring/full tree state; old64 allocations and4 failure cases real CRT/locks, host OS low-level only. Parent byte mismatch retained unscored. Real wrong child branch rejected actual one opcode and both compiled images32/32 wrong cases. Exact original stock four libs/Windows SDK kernel32 and same102 previously observed non-scoring COFF signatures, exact96 import inventory, original MAP positives preserved. No new external file/network artifacts and no duplicate credit."
+  }
+ },
+ "stock": {
+  "profile": "vendor-stock-v6",
+  "libraries": [
+   "libcpmt.lib",
+   "libcmt.lib",
+   "libvcruntime.lib",
+   "libucrt.lib",
+   "kernel32.lib"
+  ],
+  "sha256": {
+   "libcpmt.lib": "830460e1a3cd9c0ec31d5c302bf041343eff68b0d842887e14c7e9c26e0f3b70",
+   "libcmt.lib": "e2faa54b5ecde1b6b5ae77fd38997d8a9734d938e4c8655b1a536b7534dfad20",
+   "libvcruntime.lib": "8a9fbbf769dc54a31266ec0dd5576a14485b8e48da15815253995c97e381dcb3",
+   "libucrt.lib": "20b6a9d5e1e2198c8a7868045fae496c6a1b6743f22d1486920335f7c90bc860",
+   "kernel32.lib": "2bfc8d566e1ac333598cb39eaf61d6b4dec4ba9fe4fe8b2cd5f4da7189dd2618",
+   "libcmt.i386.pdb": "cb030fd7294b18c2e183e21dbd0eb8955206973d1b256a09975d93c3a1bc439c",
+   "libcpmt.i386.pdb": "8b0a3914040b5ee36bbb23681e1eacf090620db2c2aee93e0dd9cefe37865a13",
+   "libvcruntime.i386.pdb": "a85cfc2c47270eb69fe52cffbb16a87ad19a5f1e4571fc89d3025ab129306882"
+  },
+  "primary": "7c80a8a7261e9449a1f2cd924d1dd7911b2da8e714379d0c8f9d60a8bbbbc0e2",
+  "ordinary": "aced70b26315841db408e2d6327453fae1d7c8b07cfd2bd023e264f0fb6e4e63",
+  "observation": {
+   "evidence_sha256": "b81081e6aaff3aa925f630db772dcb1f39db511be9ae24f3c60f0ee676722616",
+   "version": "vendor-map-compression-v4"
+  },
+  "header_records": 102,
+  "header_sha256": "ed15a41b6e5000e5eb18cf2df47522a544242a7ee96a1274ef8698220eba7f52",
+  "imports": 96,
+  "imports_sha256": "f9b5a008b480c597f246416820088379c16c9ddc675566c41cae2ea0b8a009bc",
+  "exception_pair": false
+ },
+ "native_entries": {
+  "0x431c40": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 660,
+     "pdb_length": 1309,
+     "pdb_name": "compress_archive",
+     "symbol": "?compress_archive@@YIPAEPBEHPAI@Z"
+    }
+   ],
+   "pdb_name": "eraseCompressionNode",
+   "retail_chain": [
+    {
+     "address": "0x55d2d0",
+     "length": 1184,
+     "offset": 547
+    }
+   ],
+   "symbol": "?eraseCompressionNode@@YIXI@Z",
+   "pdb_length": 117,
+   "layout_rva": {
+    "primary": [
+     "0x1730",
+     "0x1060"
+    ],
+    "ordinary": [
+     "0x1730",
+     "0x1a80"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x19f0"
+     ],
+     [
+      "0x19f0"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x19f0"
+     ],
+     [
+      "0x1d40"
+     ]
+    ]
+   }
+  },
+  "0x431cc0": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 608,
+     "pdb_length": 1309,
+     "pdb_name": "compress_archive",
+     "symbol": "?compress_archive@@YIPAEPBEHPAI@Z"
+    }
+   ],
+   "pdb_name": "spliceCompressionBranch",
+   "retail_chain": [
+    {
+     "address": "0x55d2d0",
+     "length": 1184,
+     "offset": 495
+    }
+   ],
+   "symbol": "?spliceCompressionBranch@@YIXII@Z",
+   "pdb_length": 83,
+   "layout_rva": {
+    "primary": [
+     "0x1650",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x1650",
+     "0x19a0"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x19f0"
+     ],
+     [
+      "0x19f0"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x19f0"
+     ],
+     [
+      "0x1d40"
+     ]
+    ]
+   }
+  },
+  "0x431d20": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 669,
+     "pdb_length": 1309,
+     "pdb_name": "compress_archive",
+     "symbol": "?compress_archive@@YIPAEPBEHPAI@Z"
+    }
+   ],
+   "pdb_name": "replaceCompressionNode",
+   "retail_chain": [
+    {
+     "address": "0x55d2d0",
+     "length": 1184,
+     "offset": 556
+    }
+   ],
+   "symbol": "?replaceCompressionNode@@YIXII@Z",
+   "pdb_length": 121,
+   "layout_rva": {
+    "primary": [
+     "0x16b0",
+     "0x10e0"
+    ],
+    "ordinary": [
+     "0x16b0",
+     "0x1a00"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x19f0"
+     ],
+     [
+      "0x19f0"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x19f0"
+     ],
+     [
+      "0x1d40"
+     ]
+    ]
+   }
+  }
+ }
+}

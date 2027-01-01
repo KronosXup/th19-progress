@@ -1,0 +1,285 @@
+{
+ "module": "wk_dot_replay_native",
+ "report": "wk_dot_replay_native-1",
+ "ordinary": "portable-wk_dot_replay_native",
+ "source_sha256": "188e3f8765d65891e442b61ba9c938cdece07ec75857c4233e486a735358f268",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 320,
+  "length": 12,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 320,
+  "length": 12,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_replay_lifecycle_native",
+ "observed": {
+  "cases": 244,
+  "invocations": 732,
+  "failures": 0,
+  "roots": 3
+ },
+ "entries": {
+  "0x430230": {
+   "body": 38,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "4ba4af3490196a400b098635881b54f3e4a6f33b9b082476adfb96b25844df23",
+   "body_sha256": "9abab0e3693ffc87750bc81382f84aa4a91cfe699cfbb4104280ab69e77e9379",
+   "symbol": "??_GReplayInf@@UAEPAXI@Z",
+   "pdb_length": 38,
+   "fields": [
+    [
+     7,
+     "rel32",
+     "0x550a60",
+     "??1ReplayInf@@UAE@XZ",
+     0
+    ],
+    [
+     24,
+     "rel32",
+     "0x46338c",
+     "??3@YAXPAXI@Z",
+     0
+    ]
+   ],
+   "cases": 84,
+   "ordinary": [
+    {
+     "rva": "0x20d0",
+     "digest": "60a53dc726d1551933e98379656e0d83cf1e632d3d63759e41b28dfc0dd1e19a",
+     "raw": false
+    },
+    {
+     "rva": "0x3ad0",
+     "digest": "c1e99c840ffeab1dfc98d836572f1296d8d08cd42d087ce45c5a1dc86d55cd8c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x20d0",
+     "digest": "238273fdd824db40fde1628586a84768045e999b5814fa019cc1025eecde839a",
+     "raw": false
+    },
+    {
+     "rva": "0x1090",
+     "digest": "f3b93ea5d91271af01241fb7b22dd984cb70c89b1fa3909433939c3560939621",
+     "raw": false
+    }
+   ],
+   "domain": "Actual ReplayInf lifecycle native slot and true ReplayChannel array callback. Independent original EXE PE vtable/real array callback arguments plus actual original and linked CRT constructor/destructor/unwind consumers, full original bodies and spans38/48,26/32,80/80; original v32 solely derived from original evidence. All10 already scored actual complete scoped functions, true battle.obj, distinct ordered and ordinary A/B RVAs; real runtime original stock four libraries and SDK kernel32, 110 exact independently verified previous non-scoring MAP signatures only, including two nonresident records bound to actual archive.obj live EH evidence. New actual legitimate synthetic replay fixture complete root dynamic coverage, observed object/events/write order exact; real factory and seven owned channels, task/heap/CRT. Windows file/heap/SRW endpoints only synthetic. Normal actual array iterator execution and exception-cleanup identity statically demonstrated; actual exception propagation and mode1 unresolved, not scored. One-bit wrong task mask compiled and dynamically rejected. No duplicate credit."
+  },
+  "0x430260": {
+   "body": 26,
+   "span": 32,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "f1ca1324ace232801227c3a8f5f718d8c62a32069c97f6d760da225c9b5f96ba",
+   "body_sha256": "303586dc9c8ad92e04d1c5f18bbd154669fd1fe346a984248a1f7d1c608d7ac3",
+   "symbol": "?deactivate@ReplayInf@@UAEXXZ",
+   "pdb_length": 26,
+   "fields": [],
+   "cases": 32,
+   "ordinary": [
+    {
+     "rva": "0x2760",
+     "digest": "f1ca1324ace232801227c3a8f5f718d8c62a32069c97f6d760da225c9b5f96ba",
+     "raw": true
+    },
+    {
+     "rva": "0x4160",
+     "digest": "f1ca1324ace232801227c3a8f5f718d8c62a32069c97f6d760da225c9b5f96ba",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2760",
+     "digest": "f1ca1324ace232801227c3a8f5f718d8c62a32069c97f6d760da225c9b5f96ba",
+     "raw": true
+    },
+    {
+     "rva": "0x1020",
+     "digest": "f1ca1324ace232801227c3a8f5f718d8c62a32069c97f6d760da225c9b5f96ba",
+     "raw": true
+    }
+   ],
+   "domain": "Actual ReplayInf lifecycle native slot and true ReplayChannel array callback. Independent original EXE PE vtable/real array callback arguments plus actual original and linked CRT constructor/destructor/unwind consumers, full original bodies and spans38/48,26/32,80/80; original v32 solely derived from original evidence. All10 already scored actual complete scoped functions, true battle.obj, distinct ordered and ordinary A/B RVAs; real runtime original stock four libraries and SDK kernel32, 110 exact independently verified previous non-scoring MAP signatures only, including two nonresident records bound to actual archive.obj live EH evidence. New actual legitimate synthetic replay fixture complete root dynamic coverage, observed object/events/write order exact; real factory and seven owned channels, task/heap/CRT. Windows file/heap/SRW endpoints only synthetic. Normal actual array iterator execution and exception-cleanup identity statically demonstrated; actual exception propagation and mode1 unresolved, not scored. One-bit wrong task mask compiled and dynamically rejected. No duplicate credit."
+  },
+  "0x430280": {
+   "body": 80,
+   "span": 80,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "afd5516fe8b95df598eb1aa0ec489a69a9cb5736837f3de808381e71c941628e",
+   "body_sha256": "afd5516fe8b95df598eb1aa0ec489a69a9cb5736837f3de808381e71c941628e",
+   "symbol": "??1ReplayChannel@@QAE@XZ",
+   "pdb_length": 80,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x1f40",
+     "digest": "afd5516fe8b95df598eb1aa0ec489a69a9cb5736837f3de808381e71c941628e",
+     "raw": true
+    },
+    {
+     "rva": "0x3940",
+     "digest": "afd5516fe8b95df598eb1aa0ec489a69a9cb5736837f3de808381e71c941628e",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1f40",
+     "digest": "afd5516fe8b95df598eb1aa0ec489a69a9cb5736837f3de808381e71c941628e",
+     "raw": true
+    },
+    {
+     "rva": "0x1040",
+     "digest": "afd5516fe8b95df598eb1aa0ec489a69a9cb5736837f3de808381e71c941628e",
+     "raw": true
+    }
+   ],
+   "domain": "Actual ReplayInf lifecycle native slot and true ReplayChannel array callback. Independent original EXE PE vtable/real array callback arguments plus actual original and linked CRT constructor/destructor/unwind consumers, full original bodies and spans38/48,26/32,80/80; original v32 solely derived from original evidence. All10 already scored actual complete scoped functions, true battle.obj, distinct ordered and ordinary A/B RVAs; real runtime original stock four libraries and SDK kernel32, 110 exact independently verified previous non-scoring MAP signatures only, including two nonresident records bound to actual archive.obj live EH evidence. New actual legitimate synthetic replay fixture complete root dynamic coverage, observed object/events/write order exact; real factory and seven owned channels, task/heap/CRT. Windows file/heap/SRW endpoints only synthetic. Normal actual array iterator execution and exception-cleanup identity statically demonstrated; actual exception propagation and mode1 unresolved, not scored. One-bit wrong task mask compiled and dynamically rejected. No duplicate credit."
+  }
+ },
+ "stock": {
+  "profile": "vendor-stock-v5",
+  "libraries": [
+   "libcpmt.lib",
+   "libcmt.lib",
+   "libvcruntime.lib",
+   "libucrt.lib",
+   "kernel32.lib"
+  ],
+  "sha256": {
+   "libcpmt.lib": "830460e1a3cd9c0ec31d5c302bf041343eff68b0d842887e14c7e9c26e0f3b70",
+   "libcmt.lib": "e2faa54b5ecde1b6b5ae77fd38997d8a9734d938e4c8655b1a536b7534dfad20",
+   "libvcruntime.lib": "8a9fbbf769dc54a31266ec0dd5576a14485b8e48da15815253995c97e381dcb3",
+   "libucrt.lib": "20b6a9d5e1e2198c8a7868045fae496c6a1b6743f22d1486920335f7c90bc860",
+   "kernel32.lib": "2bfc8d566e1ac333598cb39eaf61d6b4dec4ba9fe4fe8b2cd5f4da7189dd2618",
+   "libcmt.i386.pdb": "cb030fd7294b18c2e183e21dbd0eb8955206973d1b256a09975d93c3a1bc439c",
+   "libcpmt.i386.pdb": "8b0a3914040b5ee36bbb23681e1eacf090620db2c2aee93e0dd9cefe37865a13",
+   "libvcruntime.i386.pdb": "a85cfc2c47270eb69fe52cffbb16a87ad19a5f1e4571fc89d3025ab129306882"
+  },
+  "primary": "99bf32be3d05d68eb45f242bad157fc605d3832e4bf433c028151a0d9d998772",
+  "ordinary": "42c5ec9d1596a05255e8a887fff9865ba5fd70fa3d3b8b067c315c03a0632ef7",
+  "observation": {
+   "evidence_sha256": "5775d38095bc928856ed15079615676652cf0c2723146fd3b310f4842cacfab2",
+   "version": "vendor-map-replay-v3"
+  },
+  "header_records": 110,
+  "header_sha256": "6d158701900be99b4705a46ea5d0c053945b7372a3a76f987dd962ed75fad46a",
+  "imports": 121,
+  "imports_sha256": "135462650b611b85f8a7f07b1a8fd2d594fc01c6f89a5656313646d35eaccd2b",
+  "exception_pair": true
+ },
+ "native_entries": {
+  "0x430230": {
+   "kind": "virtual",
+   "linked_type": ".?AVReplayInf@@",
+   "linked_vtable": "??_7ReplayInf@@6B@",
+   "pdb_name": "scalar deleting destructor'",
+   "retail_type": ".?AVReplayInf@@",
+   "retail_vtable": "0x5a99a4",
+   "slot": 0,
+   "symbol": "??_GReplayInf@@UAEPAXI@Z",
+   "pdb_length": 38,
+   "layout_rva": {
+    "primary": [
+     "0x20d0",
+     "0x1090"
+    ],
+    "ordinary": [
+     "0x20d0",
+     "0x3ad0"
+    ]
+   }
+  },
+  "0x430260": {
+   "kind": "virtual",
+   "linked_type": ".?AVReplayInf@@",
+   "linked_vtable": "??_7ReplayInf@@6B@",
+   "pdb_name": "ReplayInf::deactivate",
+   "retail_type": ".?AVReplayInf@@",
+   "retail_vtable": "0x5a99a4",
+   "slot": 2,
+   "symbol": "?deactivate@ReplayInf@@UAEXXZ",
+   "pdb_length": 26,
+   "layout_rva": {
+    "primary": [
+     "0x2760",
+     "0x1020"
+    ],
+    "ordinary": [
+     "0x2760",
+     "0x4160"
+    ]
+   }
+  },
+  "0x430280": {
+   "array_offset": 180,
+   "constructor_iterator": "??_L@YGXPAXIIP6EX0@Z1@Z",
+   "destructor_iterator": "??_M@YGXPAXIIP6EX0@Z@Z",
+   "element_count": 7,
+   "element_size": 40,
+   "kind": "array_callback",
+   "linked_create": {
+    "call_offset": 228,
+    "callback_offset": 195,
+    "owner_vptr_field": 102,
+    "pdb_length": 332,
+    "pdb_name": "create_replay",
+    "symbol": "?create_replay@@YGPAVReplayInf@@PBD@Z"
+   },
+   "linked_destroy": {
+    "call_offset": 790,
+    "callback_offset": 774,
+    "pdb_length": 866,
+    "pdb_name": "ReplayInf::~ReplayInf",
+    "symbol": "??1ReplayInf@@UAE@XZ"
+   },
+   "linked_owner_vtable": "??_7ReplayInf@@6B@",
+   "owner_type": ".?AVReplayInf@@",
+   "pdb_name": "ReplayChannel::~ReplayChannel",
+   "retail_create": {
+    "address": "0x4300b0",
+    "call_offset": 228,
+    "callback_offset": 195,
+    "length": 332,
+    "owner_vptr_field": 109
+   },
+   "retail_destroy": {
+    "address": "0x550a60",
+    "call_offset": 799,
+    "callback_offset": 783,
+    "length": 869
+   },
+   "retail_owner_vtable": "0x5a99a4",
+   "symbol": "??1ReplayChannel@@QAE@XZ",
+   "unwind_iterator": "?__ArrayUnwind@@YGXPAXIIP6EX0@Z@Z",
+   "pdb_length": 80,
+   "layout_rva": {
+    "primary": [
+     "0x1f40",
+     "0x1040"
+    ],
+    "ordinary": [
+     "0x1f40",
+     "0x3940"
+    ]
+   }
+  }
+ }
+}

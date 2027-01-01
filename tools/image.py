@@ -52,12 +52,21 @@ def template_witness(ref,s):
     q=ins[1];check(q.address==at+5 and q.id==X86_INS_CALL and q.size==5 and q.operands[0].type==X86_OP_IMM and q.operands[0].imm==int(s['retail_chain'][0]['address'],16),'actual original typed upstream direct call')
 
 
-def native_caller(image, record):
+def native_owner(doc, h, symbol):
+    if doc.get('build_recipe', {}).get('profile') != 'laser-native-v11':
+        return 'battle.obj'
+    check(doc['module'] == 'wk_dot_laser_unified_native', 'four-unit identity')
+    owner = doc['unit_owners'][h][symbol]
+    check(owner in ('battle.obj', 'beam_legacy.obj', 'laser_pool.obj'), 'source owner')
+    return owner
+
+
+def native_caller(image, record, doc, h):
     check(set(record) == {'symbol','pdb_name','pdb_length','offset'}, 'linked chain schema')
     name = record['symbol']
     check(isinstance(name,str) and name.startswith('?'), 'typed direct caller name')
     a = image.symbols.get(name)
-    check(a is not None and image.code(a) and a in image.starts and image.units[name]=='battle.obj',
+    check(a is not None and image.code(a) and a in image.starts and image.units[name]==native_owner(doc,h,name),
           'actual typed caller MAP')
     check(image.procs.get(a) == [(record['pdb_name'],record['pdb_length'])], 'actual typed caller PDB')
     return a
@@ -83,7 +92,7 @@ def native_nonvirtual(image, original, doc, h, s, p, kind, index):
               h+' retail chain schema')
         ra.append(int(row['address'],16))
     for row in ll:
-        la.append(native_caller(image,row))
+        la.append(native_caller(image,row,doc,h))
     check(len(set(ra+[a]))==len(ra)+1 and len(set(la+[p]))==len(la)+1, h+' no repeated caller identity')
     links=s['layout_callers']
     check(set(links)=={'primary','ordinary'} and len(links[kind])==2
@@ -134,7 +143,7 @@ def native_identity(image, original, doc, kind, index):
               h + " decorated symbol")
         p = image.symbols.get(name)
         check(p is not None and image.code(p) and p in image.starts
-              and image.units[name] == "battle.obj" and p not in seen, h + " unique native procedure")
+              and image.units[name] == native_owner(doc,h,name) and p not in seen, h + " unique native procedure")
         check(image.procs.get(p) == [(s["pdb_name"], s["pdb_length"])], h + " full typed PDB procedure")
         layouts = s["layout_rva"][kind]
         check(len(layouts) == 2 and layouts[0] != layouts[1]
@@ -150,6 +159,18 @@ def native_identity(image, original, doc, kind, index):
                 t = int(s["retail_vtable"], 16)
                 check(rtti(original, t) == s["retail_type"] and t + 4 * slot in original.reloc
                       and original.ptr(t + 4 * slot) == int(h, 16), h + " direct original virtual slot")
+        elif s['kind'] == 'array_callback':
+            check(original is not None, 'array callback verification requires --original')
+            check(doc['module'] == 'wk_dot_replay_native' and h == '0x430280', 'callback scope')
+            sys.path.insert(0, str(ROOT / "reviewer"))
+            try:
+                from native_identity_replay_v4 import array_identity
+            finally:
+                sys.path.remove(str(ROOT / "reviewer"))
+            row = credited[h]
+            proof = {k:v for k,v in s.items() if k not in ('layout_rva','pdb_length')}
+            plan = {'procedures':{h:{'length':row['body'], 'pdb':row['pdb_length'], 'span':row['span']}}}
+            check(p == array_identity(image, plan, original, h, proof), 'array callback target')
         else:
             native_nonvirtual(image, original, doc, h, s, p, kind, index)
         if h in credited:
@@ -214,6 +235,8 @@ def stock_image(folder, mode, profile):
     sys.path.insert(0, str(ROOT / "reviewer"))
     try:
         from vendor_map_image_v1 import VendorMapImage, rows, signature, HANDLER, FUNCINFO, DESTRUCTOR
+        if profile["profile"] == "vendor-stock-v5":
+            from vendor_map_replay_image_v3 import ReplayVendorMapImage
     finally:
         sys.path.pop(0)
 
@@ -241,12 +264,19 @@ def stock_image(folder, mode, profile):
                   digest(rejected) == profile["header_sha256"], "unexpected MAP metadata inventory")
             check(len(self.imports) == profile["imports"] and
                   digest(self.imports.values()) == profile["imports_sha256"], "import inventory")
+            if profile["profile"] == "vendor-stock-v9":
+                check(len(rejected) == 3 and len(positive) in (3657, 3673)
+                      and all(x[2] == 0 for x in rejected)
+                      and all(self.ptr(a) != self.base for a in self.reloc), "flight metadata scope")
             dump = self._original_pairing(raw, path)
             claimed = set(self.procs) | set(self.imports)
             claimed.update(self.base + x.address for x in self.pe.DIRECTORY_ENTRY_EXPORT.symbols)
             check(not any(self.base + x[2] in claimed for x in rejected), "actual code or import/export")
             if profile["exception_pair"]:
-                self._live_exception(positive, dump)
+                if profile["profile"] == "vendor-stock-v5":
+                    ReplayVendorMapImage._live_exception(self, positive, dump)
+                else:
+                    self._live_exception(positive, dump)
             self.symbols, self.units, self.starts = {}, {}, set()
             for section, offset, name, address, tail in positive:
                 check(self.base + self.pe.sections[section - 1].VirtualAddress + offset == address,
@@ -261,9 +291,10 @@ def stock_image(folder, mode, profile):
                     self.starts.add(address)
             check(not any(self.base + x[2] in self.starts for x in rejected), "entry metadata")
             if profile["exception_pair"]:
+                owner = "archive.obj" if profile["profile"] == "vendor-stock-v5" else "battle.obj"
                 for name in (HANDLER, FUNCINFO, DESTRUCTOR):
                     check(self.symbols[name] is not None and self._resident(self.symbols[name]) and
-                          self.units[name] == "battle.obj", "live exception owner")
+                          self.units[name] == owner, "live exception owner")
             self.vendor_map_observation = profile
 
     img = ObservedImage(folder, "trial", mode)

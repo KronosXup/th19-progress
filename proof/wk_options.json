@@ -1,0 +1,607 @@
+{
+ "module": "wk_options",
+ "report": "wk_options-1",
+ "ordinary": "portable-wk_options",
+ "source_sha256": "06e4f321389f828651767a722f0b4fc2d228904888c7c33e9ed54ae0e2e81770",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 832,
+  "length": 20,
+  "symbol": 68,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 832,
+  "length": 20,
+  "symbol": 68,
+  "wrong_pdb": 1
+ },
+ "test": "wk_options_direct",
+ "observed": {
+  "cases": 1148,
+  "invocations": 3444,
+  "failures": 0,
+  "roots": 5
+ },
+ "entries": {
+  "0x401ba0": {
+   "body": 104,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "b4592c7cc3c86f799a9fb41685cbb4bbf9d9277f4cefc1280d614ad23b0e1532",
+   "body_sha256": "d5f6d5a272e423ec05a34bb7e948403d1734093400bb4b5fce0178749637aace",
+   "symbol": "?write_configuration_at_directory@@YIHPBUConfigurationRecord@@@Z",
+   "pdb_length": 104,
+   "fields": [
+    [
+     9,
+     "rel32",
+     "0x4b2800",
+     "__chkstk",
+     0
+    ],
+    [
+     14,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     25,
+     "abs32",
+     "0x62ce79",
+     "_captureDirectory",
+     0
+    ],
+    [
+     44,
+     "rel32",
+     "0x46d433",
+     "_strcpy_s",
+     0
+    ],
+    [
+     49,
+     "abs32",
+     "0x5a7210",
+     "_config_path_file",
+     0
+    ],
+    [
+     66,
+     "rel32",
+     "0x46d4de",
+     "_strcat_s",
+     0
+    ],
+    [
+     82,
+     "rel32",
+     "0x4d6df0",
+     "?write_configuration_file@@YAHPBDPBXI@Z",
+     0
+    ],
+    [
+     96,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ]
+   ],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x3330",
+     "digest": "fe2b5057a9c0ac620fc8d44d6312d6be68517d623ec524dc1cb542f58ad160c1",
+     "raw": false
+    },
+    {
+     "rva": "0x3690",
+     "digest": "65d1b54da0d65b8ce4580191e26736752d30c2eee342e24327e732aef922b19a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3330",
+     "digest": "a99bf9e341e15aed560286421bf50980085ab8c6b88c4992f5d22d18c182a036",
+     "raw": false
+    },
+    {
+     "rva": "0x1050",
+     "digest": "d46202fa596b5195093c607e874baa7261fdf13fe48d17cc912ca49a45f8a9e0",
+     "raw": false
+    }
+   ],
+   "domain": "Actual settings save or volume command. Synthetic directory, file, heap, key settings, display and mixer services. Full caller behavior tested separately; 4D6DF0 PDB remains one byte longer and uncredited."
+  },
+  "0x534650": {
+   "body": 85,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "9777cc1d9de18edefb0437d7e6ca9e88f78731fc2583bf1cc0f68408e4634f57",
+   "body_sha256": "3890dc640340fa1f00b75e12bc6c8a14c6295b96a30da4ca38a8098afdec3687",
+   "symbol": "?save_configuration@@YAHXZ",
+   "pdb_length": 85,
+   "fields": [
+    [
+     1,
+     "abs32",
+     "0x62ce79",
+     "_captureDirectory",
+     0
+    ],
+    [
+     6,
+     "rel32",
+     "0x46dbd9",
+     "__chdir",
+     0
+    ],
+    [
+     11,
+     "abs32",
+     "0x62bd14",
+     "_configuration_record",
+     0
+    ],
+    [
+     16,
+     "abs32",
+     "0x59c3e4",
+     "_config_file_name",
+     0
+    ],
+    [
+     21,
+     "rel32",
+     "0x4d6df0",
+     "?write_configuration_file@@YAHPBDPBXI@Z",
+     0
+    ],
+    [
+     33,
+     "abs32",
+     "0x59c3f0",
+     "_config_error_name",
+     0
+    ],
+    [
+     38,
+     "abs32",
+     "0x59c3fc",
+     "_config_error_format",
+     0
+    ],
+    [
+     43,
+     "abs32",
+     "0x62b06c",
+     "_resource_log",
+     0
+    ],
+    [
+     48,
+     "rel32",
+     "0x4d6ce0",
+     "?note_resource_failure@@YAPBDPAUResourceLog@@PBDZZ",
+     0
+    ],
+    [
+     53,
+     "abs32",
+     "0x62de79",
+     "_restoreDirectory",
+     0
+    ],
+    [
+     58,
+     "rel32",
+     "0x46dbd9",
+     "__chdir",
+     0
+    ],
+    [
+     70,
+     "abs32",
+     "0x62de79",
+     "_restoreDirectory",
+     0
+    ],
+    [
+     75,
+     "rel32",
+     "0x46dbd9",
+     "__chdir",
+     0
+    ]
+   ],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x32d0",
+     "digest": "fe0a51696e2a857db9bb03ca3abf8f86400b1f8b436df766ab1a0bbca89662b1",
+     "raw": false
+    },
+    {
+     "rva": "0x3630",
+     "digest": "f4d93e8a51d918a51f01b1711feb04dc8d2f47328d2eb55da29ef6614d3e8005",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x32d0",
+     "digest": "d937fd6d262172c459757899be1b278bf84dda798983ae93a71e1d48509941cd",
+     "raw": false
+    },
+    {
+     "rva": "0x10c0",
+     "digest": "dd0c6b41e2ee5204a5a629c5a14ffaf3b621a339eaf05bb39e375f0b9affa9e6",
+     "raw": false
+    }
+   ],
+   "domain": "Actual settings save or volume command. Synthetic directory, file, heap, key settings, display and mixer services. Full caller behavior tested separately; 4D6DF0 PDB remains one byte longer and uncredited."
+  },
+  "0x536cd0": {
+   "body": 130,
+   "span": 144,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "bde318193e3354f766aa588ffb35fc5db39a97dbf6fd14ff426ec6a8d25d8e96",
+   "body_sha256": "21d0c106e80036752803a2fe30637ebb442263fdd950adfb778fc4de362f9b0f",
+   "symbol": "?update_volume@@YAXXZ",
+   "pdb_length": 130,
+   "fields": [
+    [
+     3,
+     "abs32",
+     "0x62bdde",
+     "_configuration_record",
+     202
+    ],
+    [
+     8,
+     "abs32",
+     "0x625440",
+     "_menu_audio",
+     0
+    ],
+    [
+     13,
+     "abs32",
+     "0x5a85dc",
+     "_volume_command",
+     0
+    ],
+    [
+     22,
+     "abs32",
+     "0x62ad0c",
+     "_mixer",
+     0
+    ],
+    [
+     27,
+     "rel32",
+     "0x4babe0",
+     "?notify@MenuAudio@@QAEXHHPBD@Z",
+     0
+    ],
+    [
+     35,
+     "abs32",
+     "0x62ad0c",
+     "_mixer",
+     0
+    ],
+    [
+     42,
+     "abs32",
+     "0x62bddf",
+     "_configuration_record",
+     203
+    ],
+    [
+     47,
+     "abs32",
+     "0x62ad10",
+     "_mixer",
+     4
+    ],
+    [
+     58,
+     "abs32",
+     "0x5aa390",
+     "__real@42c80000",
+     0
+    ],
+    [
+     70,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     102,
+     "abs32",
+     "0x5aa564",
+     "__real@c59c4000",
+     0
+    ],
+    [
+     114,
+     "abs32",
+     "0x62ad14",
+     "_mixer",
+     8
+    ],
+    [
+     121,
+     "abs32",
+     "0x62ad14",
+     "_mixer",
+     8
+    ]
+   ],
+   "cases": 500,
+   "ordinary": [
+    {
+     "rva": "0x3c40",
+     "digest": "3c4ca643db083d3957e8fcaba46fae1f51ac83ed1d30166976abdc02d4ff1f80",
+     "raw": false
+    },
+    {
+     "rva": "0x3fa0",
+     "digest": "6d23438d4b5ebcae489b505871ca3efc90af9239878892c6d4a1f2791c951774",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3c40",
+     "digest": "05471e85ef92ccfb6570e895a204edf7da3b79deb31ba916d7bab94871dbe75e",
+     "raw": false
+    },
+    {
+     "rva": "0x1140",
+     "digest": "70ebc2350d0716cf1b3645793a71ba74e2417b157f8696d14809baf51acbcd66",
+     "raw": false
+    }
+   ],
+   "domain": "Actual settings save or volume command. Synthetic directory, file, heap, key settings, display and mixer services. Full caller behavior tested separately; 4D6DF0 PDB remains one byte longer and uncredited."
+  }
+ },
+ "stock": {
+  "profile": "vendor-stock-v8",
+  "libraries": [
+   "libcpmt.lib",
+   "libcmt.lib",
+   "libvcruntime.lib",
+   "libucrt.lib",
+   "kernel32.lib",
+   "user32.lib"
+  ],
+  "sha256": {
+   "libcpmt.lib": "830460e1a3cd9c0ec31d5c302bf041343eff68b0d842887e14c7e9c26e0f3b70",
+   "libcmt.lib": "e2faa54b5ecde1b6b5ae77fd38997d8a9734d938e4c8655b1a536b7534dfad20",
+   "libvcruntime.lib": "8a9fbbf769dc54a31266ec0dd5576a14485b8e48da15815253995c97e381dcb3",
+   "libucrt.lib": "b37c09557bb7c2dc29da57f85c3dce85243d03b9e0312082a2468dcafd677956",
+   "kernel32.lib": "2bfc8d566e1ac333598cb39eaf61d6b4dec4ba9fe4fe8b2cd5f4da7189dd2618",
+   "user32.lib": "f24b63f481aee97b0ad599c957dd72277b1bc44925b873dcebb2233586e37982",
+   "libcmt.i386.pdb": "cb030fd7294b18c2e183e21dbd0eb8955206973d1b256a09975d93c3a1bc439c",
+   "libcpmt.i386.pdb": "8b0a3914040b5ee36bbb23681e1eacf090620db2c2aee93e0dd9cefe37865a13",
+   "libvcruntime.i386.pdb": "a85cfc2c47270eb69fe52cffbb16a87ad19a5f1e4571fc89d3025ab129306882"
+  },
+  "primary": "672f21bd6b779f83bb8c1e9d561bc6086b8b963c7ca3f68860bc89713fa8cede",
+  "ordinary": "a1b0a27d344ace8baadd664c801ed8cc76457ce00f5dab54b776f65b9e3f56a9",
+  "observation": {
+   "evidence_sha256": "f76de34f5255a3e187daab39401769474095ba5668a8ef27ae2a91a5380ed6af",
+   "version": "vendor-map-settings-v6"
+  },
+  "header_records": 112,
+  "header_sha256": "6aa8247c719a12f96ae9070501098216ff7323693df2987cd09d0b9f19c15e8c",
+  "imports": 110,
+  "imports_sha256": "4a9f74f3861ca91e855fbe3fec532b34ab7ca4408f716d63a7585a453767e429",
+  "exception_pair": false
+ },
+ "native_entries": {
+  "0x401ba0": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 1208,
+     "pdb_length": 1408,
+     "pdb_name": "OptionTaskInf::update_menu",
+     "symbol": "?update_menu@OptionTaskInf@@QAEHXZ"
+    }
+   ],
+   "pdb_name": "write_configuration_at_directory",
+   "retail_chain": [
+    {
+     "address": "0x536d60",
+     "length": 1239,
+     "offset": 1217
+    }
+   ],
+   "symbol": "?write_configuration_at_directory@@YIHPBUConfigurationRecord@@@Z",
+   "pdb_length": 104,
+   "layout_rva": {
+    "primary": [
+     "0x3330",
+     "0x1050"
+    ],
+    "ordinary": [
+     "0x3330",
+     "0x3690"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x3ed0"
+     ],
+     [
+      "0x3ed0"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x3ed0"
+     ],
+     [
+      "0x4230"
+     ]
+    ]
+   }
+  },
+  "0x402440": {
+   "kind": "virtual",
+   "linked_type": ".?AVTaskInf@@",
+   "linked_vtable": "??_7TaskInf@@6B@",
+   "pdb_name": "TaskInf::disable",
+   "retail_type": ".?AVTaskInf@@",
+   "retail_vtable": "0x5a7290",
+   "slot": 1,
+   "symbol": "?disable@TaskInf@@UAEXXZ",
+   "pdb_length": 23,
+   "layout_rva": {
+    "primary": [
+     "0x3470",
+     "0x1120"
+    ],
+    "ordinary": [
+     "0x3470",
+     "0x37d0"
+    ]
+   }
+  },
+  "0x402460": {
+   "kind": "virtual",
+   "linked_type": ".?AVTaskInf@@",
+   "linked_vtable": "??_7TaskInf@@6B@",
+   "pdb_name": "TaskInf::enable",
+   "retail_type": ".?AVTaskInf@@",
+   "retail_vtable": "0x5a7290",
+   "slot": 2,
+   "symbol": "?enable@TaskInf@@UAEXXZ",
+   "pdb_length": 23,
+   "layout_rva": {
+    "primary": [
+     "0x3490",
+     "0x11d0"
+    ],
+    "ordinary": [
+     "0x3490",
+     "0x37f0"
+    ]
+   }
+  },
+  "0x534650": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 188,
+     "pdb_length": 246,
+     "pdb_name": "OptionTaskInf::~OptionTaskInf",
+     "symbol": "??1OptionTaskInf@@UAE@XZ"
+    }
+   ],
+   "pdb_name": "save_configuration",
+   "retail_chain": [
+    {
+     "address": "0x537480",
+     "length": 242,
+     "offset": 189
+    }
+   ],
+   "symbol": "?save_configuration@@YAHXZ",
+   "pdb_length": 85,
+   "layout_rva": {
+    "primary": [
+     "0x32d0",
+     "0x10c0"
+    ],
+    "ordinary": [
+     "0x32d0",
+     "0x3630"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x3710"
+     ],
+     [
+      "0x37a0"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x3710"
+     ],
+     [
+      "0x3a70"
+     ]
+    ]
+   }
+  },
+  "0x536cd0": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 301,
+     "pdb_length": 1408,
+     "pdb_name": "OptionTaskInf::update_menu",
+     "symbol": "?update_menu@OptionTaskInf@@QAEHXZ"
+    }
+   ],
+   "pdb_name": "update_volume",
+   "retail_chain": [
+    {
+     "address": "0x536d60",
+     "length": 1239,
+     "offset": 299
+    }
+   ],
+   "symbol": "?update_volume@@YAXXZ",
+   "pdb_length": 130,
+   "layout_rva": {
+    "primary": [
+     "0x3c40",
+     "0x1140"
+    ],
+    "ordinary": [
+     "0x3c40",
+     "0x3fa0"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x3ed0"
+     ],
+     [
+      "0x3ed0"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x3ed0"
+     ],
+     [
+      "0x4230"
+     ]
+    ]
+   }
+  }
+ }
+}

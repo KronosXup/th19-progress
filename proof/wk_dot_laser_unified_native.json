@@ -1,0 +1,2069 @@
+{
+ "module": "wk_dot_laser_unified_native",
+ "report": "wk_dot_laser_unified_native-1",
+ "ordinary": "portable-wk_dot_laser_unified_native",
+ "source_sha256": "83e3114bd84d06c1d4ea4d6f7109b86ce6c1e507768c6e4ac4bbac3cb6881baa",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 6112,
+  "exact_source_native": 236,
+  "length": 72,
+  "symbol": 138,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 6112,
+  "exact_source_native": 236,
+  "length": 72,
+  "symbol": 138,
+  "wrong_pdb": 1
+ },
+ "test": "wk_laser_probe_v11",
+ "observed": {
+  "cases": 4160,
+  "invocations": 12480,
+  "failures": 0,
+  "roots": 18
+ },
+ "entries": {
+  "0x401a50": {
+   "body": 3,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "824eac3be94d2421099e448d4847785d40d57fc02791b085f866f19eb3a81fde",
+   "body_sha256": "58367ffa2a0179375018fa0f5c26da24391e42ebe0ed8fdda35a21fc7bdc396f",
+   "symbol": "??$forward_as_tuple@$$V@std@@YA?AV?$tuple@$$V@0@XZ",
+   "pdb_length": 3,
+   "fields": [],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x3c7c0",
+     "digest": "824eac3be94d2421099e448d4847785d40d57fc02791b085f866f19eb3a81fde",
+     "raw": true
+    },
+    {
+     "rva": "0x3cb40",
+     "digest": "824eac3be94d2421099e448d4847785d40d57fc02791b085f866f19eb3a81fde",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x3c7c0",
+     "digest": "824eac3be94d2421099e448d4847785d40d57fc02791b085f866f19eb3a81fde",
+     "raw": true
+    },
+    {
+     "rva": "0x1530",
+     "digest": "824eac3be94d2421099e448d4847785d40d57fc02791b085f866f19eb3a81fde",
+     "raw": true
+    }
+   ],
+   "domain": "Actual pure object/point/sample initialization and transform arithmetic; no modeled external service"
+  },
+  "0x401d60": {
+   "body": 9,
+   "span": 16,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2ee344c61782aaf37ef9e75f5c580c84ef6e728ee881afa1ea78bf8b05456381",
+   "body_sha256": "d664ee0a780d91a15f2e319e9e86b7b32c23091b9cf15a7d44c9a8cc060281d6",
+   "symbol": "??0debug_memory_resource@@QAE@XZ",
+   "pdb_length": 9,
+   "fields": [
+    [
+     2,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x8f70",
+     "digest": "0523bf6ea6b03c665f40b2743f1c2b394cec06b78ebaf7fa3e11434fa7117dd0",
+     "raw": false
+    },
+    {
+     "rva": "0x92c0",
+     "digest": "402d963e1190df9b7fd7328d177ea824ecf7ef01855c97b3594135631bd567f8",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x8f70",
+     "digest": "0523bf6ea6b03c665f40b2743f1c2b394cec06b78ebaf7fa3e11434fa7117dd0",
+     "raw": false
+    },
+    {
+     "rva": "0x1e40",
+     "digest": "402d963e1190df9b7fd7328d177ea824ecf7ef01855c97b3594135631bd567f8",
+     "raw": false
+    }
+   ],
+   "domain": "Actual pure object/point/sample initialization and transform arithmetic; no modeled external service"
+  },
+  "0x401dc0": {
+   "body": 9,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "7a7b0373326f2485fe12d472c1ee1463f0a71776bab52653f5b89bcf909bb622",
+   "body_sha256": "98e85c1463d8d53fde01546ff7b0904cf99d27bd3e0d5086005aeeb9a70d560d",
+   "symbol": "?allocate@memory_resource@pmr@std@@QAEPAXII@Z",
+   "pdb_length": 9,
+   "fields": [],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x2120",
+     "digest": "7a7b0373326f2485fe12d472c1ee1463f0a71776bab52653f5b89bcf909bb622",
+     "raw": true
+    },
+    {
+     "rva": "0x2470",
+     "digest": "7a7b0373326f2485fe12d472c1ee1463f0a71776bab52653f5b89bcf909bb622",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2120",
+     "digest": "7a7b0373326f2485fe12d472c1ee1463f0a71776bab52653f5b89bcf909bb622",
+     "raw": true
+    },
+    {
+     "rva": "0x1520",
+     "digest": "7a7b0373326f2485fe12d472c1ee1463f0a71776bab52653f5b89bcf909bb622",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native C++ root/observed real caller and state. Allocator, OS lock, heap, error or child-factory boundary modeled where applicable; actual EH helpers and real funclet states separately verified, full CRT unwind not claimed"
+  },
+  "0x401f40": {
+   "body": 9,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "a3f087c8f411732c648539c92912448a0845da75b532fcba968ad2975217ae5f",
+   "body_sha256": "cd3a5b260ea2e4da6403ff7577722b6054d760938fa8a86b150cc95df2d896cc",
+   "symbol": "?deallocate@memory_resource@pmr@std@@QAEXQAXII@Z",
+   "pdb_length": 9,
+   "fields": [],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x2130",
+     "digest": "a3f087c8f411732c648539c92912448a0845da75b532fcba968ad2975217ae5f",
+     "raw": true
+    },
+    {
+     "rva": "0x2480",
+     "digest": "a3f087c8f411732c648539c92912448a0845da75b532fcba968ad2975217ae5f",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2130",
+     "digest": "a3f087c8f411732c648539c92912448a0845da75b532fcba968ad2975217ae5f",
+     "raw": true
+    },
+    {
+     "rva": "0x12e0",
+     "digest": "a3f087c8f411732c648539c92912448a0845da75b532fcba968ad2975217ae5f",
+     "raw": true
+    }
+   ],
+   "domain": "Actual native C++ root/observed real caller and state. Allocator, OS lock, heap, error or child-factory boundary modeled where applicable; actual EH helpers and real funclet states separately verified, full CRT unwind not claimed"
+  },
+  "0x414b00": {
+   "body": 112,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "5fbb35740319852c87a093c8604a77c40ae711616534958cbd411090f7e32b64",
+   "body_sha256": "5fbb35740319852c87a093c8604a77c40ae711616534958cbd411090f7e32b64",
+   "symbol": "?allocate_manager@LaserPool@@QAEPAVLaserInf@@PBD@Z",
+   "pdb_length": 112,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c4bd",
+     "__ehhandler$?allocate_manager@LaserPool@@QAEPAVLaserInf@@PBD@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     49,
+     "rel32",
+     "0x401d60",
+     "??0debug_memory_resource@@QAE@XZ",
+     0
+    ],
+    [
+     70,
+     "rel32",
+     "0x414d80",
+     "?create@?$LaserObjectAllocator@VLaserInf@@$03@@QAEPAVLaserInf@@XZ",
+     0
+    ],
+    [
+     88,
+     "rel32",
+     "0x401db0",
+     "??1debug_memory_resource@@UAE@XZ",
+     0
+    ]
+   ],
+   "cases": 16,
+   "ordinary": [
+    {
+     "rva": "0x3e2b0",
+     "digest": "24b3e9cb9ae812c1962e46c45eddae91fd59ece814221a62a9c84a4850d93cad",
+     "raw": false
+    },
+    {
+     "rva": "0x3e630",
+     "digest": "7d79549be083366a33bf00d5131028b183ae1bc18ff08f589e57895c411a933c",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3e2b0",
+     "digest": "511a75d3bf1d4e9702d016dfd7b009ec492f65bf21984a5e56b3674e9929aad2",
+     "raw": false
+    },
+    {
+     "rva": "0x1dd0",
+     "digest": "77d5de5c40346bfdde197a2390b03c84751789ad763c6f0340088c3f643848da",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native C++ root/observed real caller and state. Allocator, OS lock, heap, error or child-factory boundary modeled where applicable; actual EH helpers and real funclet states separately verified, full CRT unwind not claimed"
+  },
+  "0x414b70": {
+   "body": 112,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "eae6d5ff76e82e55ff1784792605143d449ee2bf189dbfc4e5b895ee45b29ab4",
+   "body_sha256": "eae6d5ff76e82e55ff1784792605143d449ee2bf189dbfc4e5b895ee45b29ab4",
+   "symbol": "?infinite@LaserPool@@QAEPAVLaserDataInf@@PBD@Z",
+   "pdb_length": 112,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c4bd",
+     "__ehhandler$?infinite@LaserPool@@QAEPAVLaserDataInf@@PBD@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     49,
+     "rel32",
+     "0x401d60",
+     "??0debug_memory_resource@@QAE@XZ",
+     0
+    ],
+    [
+     70,
+     "rel32",
+     "0x414e50",
+     "?create@?$LaserObjectAllocator@VLaserInfiniteInf@@$07@@QAEPAVLaserInfiniteInf@@XZ",
+     0
+    ],
+    [
+     88,
+     "rel32",
+     "0x401db0",
+     "??1debug_memory_resource@@UAE@XZ",
+     0
+    ]
+   ],
+   "cases": 16,
+   "ordinary": [
+    {
+     "rva": "0x3e320",
+     "digest": "ee008e0f122b18aac5f0d82ffdb8c1e06c359c60c8d06805beecad2f39d5d68c",
+     "raw": false
+    },
+    {
+     "rva": "0x3e6a0",
+     "digest": "eff3de75013ae819e2da4c7ceb9d9173015ee6aed9f189fd6c97770ade8a84a8",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3e320",
+     "digest": "c860567dfba03f9f2d413229ee65c04ca15e32d1a4004cc8214807a408452fd1",
+     "raw": false
+    },
+    {
+     "rva": "0x1640",
+     "digest": "3cbf72d4efaccd3cfc0bb4277a434c7eac60039d3abcab32a6fc68b5beec3a80",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native C++ root/observed real caller and state. Allocator, OS lock, heap, error or child-factory boundary modeled where applicable; actual EH helpers and real funclet states separately verified, full CRT unwind not claimed"
+  },
+  "0x414be0": {
+   "body": 112,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "84ac6256e05854930121fde07ae735ba17b4ba4deed849b8407df311f8787f08",
+   "body_sha256": "84ac6256e05854930121fde07ae735ba17b4ba4deed849b8407df311f8787f08",
+   "symbol": "?beam@LaserPool@@QAEPAVLaserDataInf@@PBD@Z",
+   "pdb_length": 112,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c4bd",
+     "__ehhandler$?beam@LaserPool@@QAEPAVLaserDataInf@@PBD@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     49,
+     "rel32",
+     "0x401d60",
+     "??0debug_memory_resource@@QAE@XZ",
+     0
+    ],
+    [
+     70,
+     "rel32",
+     "0x414f00",
+     "?create@?$LaserObjectAllocator@VLaserBeamInf@@$07@@QAEPAVLaserBeamInf@@XZ",
+     0
+    ],
+    [
+     88,
+     "rel32",
+     "0x401db0",
+     "??1debug_memory_resource@@UAE@XZ",
+     0
+    ]
+   ],
+   "cases": 16,
+   "ordinary": [
+    {
+     "rva": "0x3e390",
+     "digest": "e1392571523fa0c826d7df1e6173c5505546b0d9f627916b6f716298c4aa9d59",
+     "raw": false
+    },
+    {
+     "rva": "0x3e710",
+     "digest": "1f7f046ce6a18c64a82fbbfc47e34da03bd7a9921a1615fc2a5874735ff8b33f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3e390",
+     "digest": "da7c516457b7748ae50f395a8d5335ada799be7a280b9d2b2c3c6353ef402305",
+     "raw": false
+    },
+    {
+     "rva": "0x1d60",
+     "digest": "e913db8d01b5a0cde83dc3d4d775f7d6fd67eebcabcd8809bd21ef31bf3e8dc9",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native C++ root/observed real caller and state. Allocator, OS lock, heap, error or child-factory boundary modeled where applicable; actual EH helpers and real funclet states separately verified, full CRT unwind not claimed"
+  },
+  "0x414c50": {
+   "body": 112,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "b6944e67f26e696fa217f9d305f8711e3c3e5893ddc91fba3b83927807858e59",
+   "body_sha256": "b6944e67f26e696fa217f9d305f8711e3c3e5893ddc91fba3b83927807858e59",
+   "symbol": "?curve@LaserPool@@QAEPAVLaserDataInf@@PBD@Z",
+   "pdb_length": 112,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c4bd",
+     "__ehhandler$?curve@LaserPool@@QAEPAVLaserDataInf@@PBD@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     49,
+     "rel32",
+     "0x401d60",
+     "??0debug_memory_resource@@QAE@XZ",
+     0
+    ],
+    [
+     70,
+     "rel32",
+     "0x414fb0",
+     "?create@?$LaserObjectAllocator@VLaserCurveInf@@$07@@QAEPAVLaserCurveInf@@XZ",
+     0
+    ],
+    [
+     88,
+     "rel32",
+     "0x401db0",
+     "??1debug_memory_resource@@UAE@XZ",
+     0
+    ]
+   ],
+   "cases": 16,
+   "ordinary": [
+    {
+     "rva": "0x3e400",
+     "digest": "e40c5d3302bbc10217915b1d4460c84982b2b028830b05444970cb2180414981",
+     "raw": false
+    },
+    {
+     "rva": "0x3e780",
+     "digest": "954acae662c0aca5f76da7dcbe700c120b5ca5a15b5cb242f69cd04ded1d21c7",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3e400",
+     "digest": "844fb904a05fdaa224803058a2e744130349b80cb4fa2643a1efd4ff5b4136c7",
+     "raw": false
+    },
+    {
+     "rva": "0x1b70",
+     "digest": "284649234b3e425d1e3b8cff47bfb7e47b9943b9ac017174bbed41d6eb28ba04",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native C++ root/observed real caller and state. Allocator, OS lock, heap, error or child-factory boundary modeled where applicable; actual EH helpers and real funclet states separately verified, full CRT unwind not claimed"
+  },
+  "0x414d30": {
+   "body": 65,
+   "span": 80,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "913f3d4fadd2edb038fe73c0deee66c7b46ec35b46bcf8c2a4e69d5287e65916",
+   "body_sha256": "5fc13d67daafb1aee103d1bc1f2e7f23f8d95e799fe38ccfdf14912ea270c116",
+   "symbol": "?return_sample@CurveAllocator@@QAEXPAUCurveSample@@@Z",
+   "pdb_length": 65,
+   "fields": [
+    [
+     20,
+     "abs32",
+     "0x62ad18",
+     "_curve_slot_mutexes",
+     0
+    ],
+    [
+     25,
+     "rel32",
+     "0x401890",
+     "?select@CurveMutexSet@@QAEPAULock@@I@Z",
+     0
+    ],
+    [
+     34,
+     "rel32",
+     "0x401850",
+     "?acquire@CurveSlotGuard@@QAEPAU1@PAULock@@@Z",
+     0
+    ],
+    [
+     43,
+     "rel32",
+     "0x4633ed",
+     "??3@YAXPAX@Z",
+     0
+    ],
+    [
+     54,
+     "rel32",
+     "0x4018b0",
+     "?finish@CurveSlotGuard@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x3da40",
+     "digest": "3abe0bf5ffbd564210aefca84d228897f7ca65b1b5d5209e6ef4d9aacd5c664c",
+     "raw": false
+    },
+    {
+     "rva": "0x3ddc0",
+     "digest": "b8aed157437730394a2c030ce189afc75250ace877c6ff34e2e7ac1380334f18",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3da40",
+     "digest": "9b7c5603df2e39e8463c50c5f9b6c82582b296a0853c5451154d91ed7eeb351c",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "ec9ffd119786e0c5b195c9b6274a5e92b56801aa86db4fb24d91522229178a20",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native C++ root/observed real caller and state. Allocator, OS lock, heap, error or child-factory boundary modeled where applicable; actual EH helpers and real funclet states separately verified, full CRT unwind not claimed"
+  },
+  "0x414d80": {
+   "body": 208,
+   "span": 208,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2ae6faacf1cd540a816d49eb8c501c9e39a72cc3457ef7e9b6a076f4d9423103",
+   "body_sha256": "2ae6faacf1cd540a816d49eb8c501c9e39a72cc3457ef7e9b6a076f4d9423103",
+   "symbol": "?create@?$LaserObjectAllocator@VLaserInf@@$03@@QAEPAVLaserInf@@XZ",
+   "pdb_length": 208,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c66d",
+     "__ehhandler$?create@?$LaserObjectAllocator@VLaserInf@@$03@@QAEPAVLaserInf@@XZ",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     46,
+     "rel32",
+     "0x415370",
+     "?allocate@?$LaserObjectAllocator@VLaserInf@@$03@@QAEPAVLaserInf@@I@Z",
+     0
+    ],
+    [
+     84,
+     "rel32",
+     "0x401a50",
+     "??$forward_as_tuple@$$V@std@@YA?AV?$tuple@$$V@0@XZ",
+     0
+    ],
+    [
+     127,
+     "rel32",
+     "0x4153d0",
+     "??$apply@V<lambda_1>@?1??construct@?$LaserObjectAllocator@VLaserInf@@$03@@QAEXPAVLaserInf@@@Z@V?$tuple@$$V@std@@@std@@YA?A_T$$QAV<lambda_1>@?1??construct@?$LaserObjectAllocator@VLaserInf@@$03@@QAEXPAVLaserInf@@@Z@$$QAV?$tuple@$$V@0@@Z",
+     0
+    ],
+    [
+     178,
+     "rel32",
+     "0x401f40",
+     "?deallocate@memory_resource@pmr@std@@QAEXQAXII@Z",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x3e6e0",
+     "digest": "979b305a413c8dfaf3ec31c5308b30d6baeb45932e1dbeda2565df27c11f0d05",
+     "raw": false
+    },
+    {
+     "rva": "0x3ea60",
+     "digest": "3f27a6e13eb0494e2032ef3d2fd8ddab3254de3662cbb8505e3f436cebd9f1af",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3e6e0",
+     "digest": "38bd230f26a8888cc774bb04f4abf29a0e752c75b322a035344236fb09190d6b",
+     "raw": false
+    },
+    {
+     "rva": "0x1be0",
+     "digest": "13c04b817d438117593afaac87055b35e9b7b18b3eb89af3f38d65c676cb3366",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native C++ root/observed real caller and state. Allocator, OS lock, heap, error or child-factory boundary modeled where applicable; actual EH helpers and real funclet states separately verified, full CRT unwind not claimed"
+  },
+  "0x414e50": {
+   "body": 163,
+   "span": 176,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "3276792cfa6f53d771b918551fef2e23346bab1c784efd5dcf462a576f03cb64",
+   "body_sha256": "76fcda61fa40f76f6b4ffec39853a5124ac222b11ff4c8b6ffd775d939c5d5b9",
+   "symbol": "?create@?$LaserObjectAllocator@VLaserInfiniteInf@@$07@@QAEPAVLaserInfiniteInf@@XZ",
+   "pdb_length": 163,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c69d",
+     "__ehhandler$?create@?$LaserObjectAllocator@VLaserInfiniteInf@@$07@@QAEPAVLaserInfiniteInf@@XZ",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     46,
+     "rel32",
+     "0x415420",
+     "?allocate@?$LaserObjectAllocator@VLaserInfiniteInf@@$07@@QAEPAVLaserInfiniteInf@@I@Z",
+     0
+    ],
+    [
+     82,
+     "rel32",
+     "0x415480",
+     "?construct@?$LaserObjectAllocator@VLaserInfiniteInf@@$07@@QAEXPAVLaserInfiniteInf@@@Z",
+     0
+    ],
+    [
+     133,
+     "rel32",
+     "0x401f40",
+     "?deallocate@memory_resource@pmr@std@@QAEXQAXII@Z",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x3e630",
+     "digest": "415031766ef8b7cb3b2396536778aa4915636921f9ec87b8f9545f92669fd6e4",
+     "raw": false
+    },
+    {
+     "rva": "0x3e9b0",
+     "digest": "bbda382b57fe7372037ae6d6e2af53ddd1efefdfe2cebcff3d4dcd3f2c3ec1c9",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3e630",
+     "digest": "ca45ce6afde237361f08141d636b4ae3827c52069e69332e1a38f1904a3dbfdd",
+     "raw": false
+    },
+    {
+     "rva": "0x12f0",
+     "digest": "09be4479776545644182a42f68d66264ba08e5f79986059bf5a8b7fe70e50c72",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native C++ root/observed real caller and state. Allocator, OS lock, heap, error or child-factory boundary modeled where applicable; actual EH helpers and real funclet states separately verified, full CRT unwind not claimed"
+  },
+  "0x414f00": {
+   "body": 163,
+   "span": 176,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "b08c07d83aa4ff2a22e4036f3eb9f88c3e73d2ac1f688d6af5831cd7ac96ae8f",
+   "body_sha256": "bb2c31da54cd0b726345fcf04c448a6d8fa1bf32e9045f2920fb43ceaabf2329",
+   "symbol": "?create@?$LaserObjectAllocator@VLaserBeamInf@@$07@@QAEPAVLaserBeamInf@@XZ",
+   "pdb_length": 163,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c6cd",
+     "__ehhandler$?create@?$LaserObjectAllocator@VLaserBeamInf@@$07@@QAEPAVLaserBeamInf@@XZ",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     46,
+     "rel32",
+     "0x415580",
+     "?allocate@?$LaserObjectAllocator@VLaserBeamInf@@$07@@QAEPAVLaserBeamInf@@I@Z",
+     0
+    ],
+    [
+     82,
+     "rel32",
+     "0x4155e0",
+     "?construct@?$LaserObjectAllocator@VLaserBeamInf@@$07@@QAEXPAVLaserBeamInf@@@Z",
+     0
+    ],
+    [
+     133,
+     "rel32",
+     "0x401f40",
+     "?deallocate@memory_resource@pmr@std@@QAEXQAXII@Z",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x3e580",
+     "digest": "603a61355fb2278cf78b27de0583959db94007b586dfd054d26150133459b833",
+     "raw": false
+    },
+    {
+     "rva": "0x3e900",
+     "digest": "bb65f7305d955a4226f6a11cbfd3acc40268dbf4a3bc26ce8f56c8d812f34283",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3e580",
+     "digest": "7d679abb55002804031bdb3376da5b993cc6fad33e26284eefc59c3c986bd504",
+     "raw": false
+    },
+    {
+     "rva": "0x1cb0",
+     "digest": "0f6034c169f2548aebca207c27717fb049e1177963b88e0e1ab8d90d85e8e8d6",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native C++ root/observed real caller and state. Allocator, OS lock, heap, error or child-factory boundary modeled where applicable; actual EH helpers and real funclet states separately verified, full CRT unwind not claimed"
+  },
+  "0x414fb0": {
+   "body": 163,
+   "span": 176,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "00e4daffea5c408572916d9153aa546553d50fc11a06859068d0306fd72ed338",
+   "body_sha256": "6eb94fda421b24c2a6411944c56be333894735e9fce3a1168794527a909f0f51",
+   "symbol": "?create@?$LaserObjectAllocator@VLaserCurveInf@@$07@@QAEPAVLaserCurveInf@@XZ",
+   "pdb_length": 163,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c6fd",
+     "__ehhandler$?create@?$LaserObjectAllocator@VLaserCurveInf@@$07@@QAEPAVLaserCurveInf@@XZ",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     46,
+     "rel32",
+     "0x415700",
+     "?allocate@?$LaserObjectAllocator@VLaserCurveInf@@$07@@QAEPAVLaserCurveInf@@I@Z",
+     0
+    ],
+    [
+     82,
+     "rel32",
+     "0x415760",
+     "?construct@?$LaserObjectAllocator@VLaserCurveInf@@$07@@QAEXPAVLaserCurveInf@@@Z",
+     0
+    ],
+    [
+     133,
+     "rel32",
+     "0x401f40",
+     "?deallocate@memory_resource@pmr@std@@QAEXQAXII@Z",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x3e4d0",
+     "digest": "3c8fdef538c5b7bfe1ea320f0c377ddb792b822319d95fd0b7d4336f52921353",
+     "raw": false
+    },
+    {
+     "rva": "0x3e850",
+     "digest": "08bf948d8e7e525c75b7f8fb66b25789ee043a8b92e0d78f0ffd731ed5b67f75",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3e4d0",
+     "digest": "419ebbf9a03a95741ac5e38219b10501a7f4a643e62a9054fe9ffb0136c3f113",
+     "raw": false
+    },
+    {
+     "rva": "0x13a0",
+     "digest": "4e4d296cded106ffd84a0dd0a40fd08c76b6a7cb6f23f98ebf39fd1dd6e6db1a",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native C++ root/observed real caller and state. Allocator, OS lock, heap, error or child-factory boundary modeled where applicable; actual EH helpers and real funclet states separately verified, full CRT unwind not claimed"
+  },
+  "0x415c60": {
+   "body": 146,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "853da30bf2a3e98bace410e72c9027dbfca21aa04bf7fc14127074cb5ab31682",
+   "body_sha256": "f0944d97a571bbe7a308b719e75839c637dc380ba5b4096678930d6782f9cc05",
+   "symbol": "?append_segment@LaserCurveInf@@QAEPAUCurveSample@@M@Z",
+   "pdb_length": 146,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x56c75d",
+     "__ehhandler$?append_segment@LaserCurveInf@@QAEPAUCurveSample@@M@Z",
+     0
+    ],
+    [
+     22,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     68,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     87,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     94,
+     "rel32",
+     "0x415d20",
+     "??0CurveSample@@QAE@XZ",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x291a0",
+     "digest": "5668fc2b2c0ab69173bd74ef48fa2f0fc863fa7eaf463a6aef2980cf7dd2472a",
+     "raw": false
+    },
+    {
+     "rva": "0x29510",
+     "digest": "e7cdad6ecece6b8b878a33d73f400942e32a8c6c1b22468cd27d35e3a2414c10",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x291a0",
+     "digest": "7b76a4860a37bd427cdffd774cb9b217491561fa4c16ad836fabb9242bf9203b",
+     "raw": false
+    },
+    {
+     "rva": "0x1480",
+     "digest": "52eb2da19d183193a6c6dddbe3db96f976785fce03e28956c1227f0c756094cb",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native C++ root/observed real caller and state. Allocator, OS lock, heap, error or child-factory boundary modeled where applicable; actual EH helpers and real funclet states separately verified, full CRT unwind not claimed"
+  },
+  "0x523de0": {
+   "body": 39,
+   "span": 48,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "696405d99de2d78f41161ccfa32c665ae009666e4e086199886dcfffaef27538",
+   "body_sha256": "d81378885b5b8e9327eaec3cc8bf6e3c7bb3eebb639bfa2140229059d48ecc6f",
+   "symbol": "?cancel@LaserBeamInf@@UAEHHH@Z",
+   "pdb_length": 39,
+   "fields": [],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x3ccc0",
+     "digest": "696405d99de2d78f41161ccfa32c665ae009666e4e086199886dcfffaef27538",
+     "raw": true
+    },
+    {
+     "rva": "0x3d040",
+     "digest": "696405d99de2d78f41161ccfa32c665ae009666e4e086199886dcfffaef27538",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x3ccc0",
+     "digest": "696405d99de2d78f41161ccfa32c665ae009666e4e086199886dcfffaef27538",
+     "raw": true
+    },
+    {
+     "rva": "0x1450",
+     "digest": "696405d99de2d78f41161ccfa32c665ae009666e4e086199886dcfffaef27538",
+     "raw": true
+    }
+   ],
+   "domain": "Actual pure object/point/sample initialization and transform arithmetic; no modeled external service"
+  },
+  "0x523e50": {
+   "body": 284,
+   "span": 288,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2595db3ec50d649f9550497833d7a4e0f2ce86c1b5876cda299f2234c0a11573",
+   "body_sha256": "4f3cb2c42be747da31114d946208dc8462522a1eb42f81e6de6e2e53a591992e",
+   "symbol": "?initialize@LaserBeamInf@@UAEHPAX@Z",
+   "pdb_length": 284,
+   "fields": [
+    [
+     95,
+     "rel32",
+     "0x415dc0",
+     "?select_side@LaserDataInf@@QAEXH@Z",
+     0
+    ],
+    [
+     220,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     256,
+     "rel32",
+     "0x404cf0",
+     "?support_404cf0@Object@@QAEXXZ",
+     0
+    ],
+    [
+     270,
+     "rel32",
+     "0x407c50",
+     "?select_beam_mode@LaserVisual@@QAEXXZ",
+     0
+    ]
+   ],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x3cba0",
+     "digest": "e9c62dc60a0e5ef847ca0695663a798a614a3495f2705594262d94cb69fbbb7a",
+     "raw": false
+    },
+    {
+     "rva": "0x3cf20",
+     "digest": "1275c9f49e7678a158fca859be70051206c9f579ebd067d5e6a510ec32ddb49e",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3cba0",
+     "digest": "e9c62dc60a0e5ef847ca0695663a798a614a3495f2705594262d94cb69fbbb7a",
+     "raw": false
+    },
+    {
+     "rva": "0x1050",
+     "digest": "4399016822e47c77e7f69e284403cbd3645596a666dc2e1eece4313feb6d4e3a",
+     "raw": false
+    }
+   ],
+   "domain": "Actual pure object/point/sample initialization and transform arithmetic; no modeled external service"
+  },
+  "0x523f70": {
+   "body": 247,
+   "span": 256,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "033379b62d36c583df2b358ec64b7501794e99f44f5bb0a5430dd3610dc7f0fe",
+   "body_sha256": "b7be273239f83867ad4536c6f2420929c21e55d2a53b8b835c2a6d06add90bb2",
+   "symbol": "?point_overlap@LaserCurveInf@@UAEHPBUVec@@M@Z",
+   "pdb_length": 247,
+   "fields": [
+    [
+     13,
+     "rel32",
+     "0x402780",
+     "?clear@Vec@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     21,
+     "rel32",
+     "0x402780",
+     "?clear@Vec@@QAEPAU1@XZ",
+     0
+    ],
+    [
+     41,
+     "rel32",
+     "0x403b00",
+     "??GVec@@QBE?AU0@ABU0@@Z",
+     0
+    ],
+    [
+     73,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     84,
+     "rel32",
+     "0x4d5db0",
+     "?rotate_xy@@YAXPAUVec@@PBU1@M@Z",
+     0
+    ],
+    [
+     177,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     214,
+     "abs32",
+     "0x5aa690",
+     "__xmm@80000000800000008000000080000000",
+     0
+    ],
+    [
+     222,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ]
+   ],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x3ccf0",
+     "digest": "53a744ddc5160c17c68ed16dff4b1f2a53874c51d5784dd5cd55b5557d5e357c",
+     "raw": false
+    },
+    {
+     "rva": "0x3d070",
+     "digest": "aa46ada99253512830e25bf8a7619e347cd3ea748ae0270bd22afb22d3a0f137",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3ccf0",
+     "digest": "53a744ddc5160c17c68ed16dff4b1f2a53874c51d5784dd5cd55b5557d5e357c",
+     "raw": false
+    },
+    {
+     "rva": "0x1540",
+     "digest": "c01fc11292aea7d5f03e77d542a025aeb06289a42e03d47fff9d8de0a0045048",
+     "raw": false
+    }
+   ],
+   "domain": "Actual pure object/point/sample initialization and transform arithmetic; no modeled external service"
+  },
+  "0x525270": {
+   "body": 972,
+   "span": 976,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "38fea65f0916b280ca9e9747497b6c6c6238857dcae7d1c7e385874693626a47",
+   "body_sha256": "59913562237d412152426a74a747ab9f5d7bb84bc537ea540831f9c1eec88f50",
+   "symbol": "?divide_at_sections@LaserCurveInf@@UAEHPAEH@Z",
+   "pdb_length": 972,
+   "fields": [
+    [
+     10,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     366,
+     "rel32",
+     "0x415bf0",
+     "??ZClock@@QAEXH@Z",
+     0
+    ],
+    [
+     801,
+     "rel32",
+     "0x402770",
+     "?fraction_value@Clock@@QBEMXZ",
+     0
+    ],
+    [
+     873,
+     "rel32",
+     "0x530df0",
+     "?create@LaserInf@@QAEHHPAX@Z",
+     0
+    ],
+    [
+     962,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ]
+   ],
+   "cases": 512,
+   "ordinary": [
+    {
+     "rva": "0x3d670",
+     "digest": "dc9298b2bc7f8a72be68ca28042ebab607c429e1e4d5b2264cf7a4117f0d437e",
+     "raw": false
+    },
+    {
+     "rva": "0x3d9f0",
+     "digest": "3983f61279f92677503303ac2d08b422a8cf4c139d8eb152a91d93162624fb5f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x3d670",
+     "digest": "574f17af942f7738a8c0761027c1c49340cde3956ad125c7783fe9fc84825ad5",
+     "raw": false
+    },
+    {
+     "rva": "0x17a0",
+     "digest": "fd5dce13b4b032aa14edaa1b9ca43f767023dc50ab68a660e66ba2671276cd32",
+     "raw": false
+    }
+   ],
+   "domain": "Actual native C++ root/observed real caller and state. Allocator, OS lock, heap, error or child-factory boundary modeled where applicable; actual EH helpers and real funclet states separately verified, full CRT unwind not claimed"
+  }
+ },
+ "native_entries": {
+  "0x401a50": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 83,
+     "pdb_length": 208,
+     "pdb_name": "LaserObjectAllocator<LaserInf,4>::create",
+     "symbol": "?create@?$LaserObjectAllocator@VLaserInf@@$03@@QAEPAVLaserInf@@XZ"
+    }
+   ],
+   "pdb_name": "std::forward_as_tuple<>",
+   "retail_chain": [
+    {
+     "address": "0x414d80",
+     "length": 208,
+     "offset": 83
+    }
+   ],
+   "symbol": "??$forward_as_tuple@$$V@std@@YA?AV?$tuple@$$V@0@XZ",
+   "pdb_length": 3,
+   "layout_rva": {
+    "primary": [
+     "0x3c7c0",
+     "0x1530"
+    ],
+    "ordinary": [
+     "0x3c7c0",
+     "0x3cb40"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x3e6e0"
+     ],
+     [
+      "0x1be0"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x3e6e0"
+     ],
+     [
+      "0x3ea60"
+     ]
+    ]
+   }
+  },
+  "0x401d60": {
+   "kind": "constructor",
+   "linked_chain": [
+    {
+     "offset": 48,
+     "pdb_length": 112,
+     "pdb_name": "LaserPool::allocate_manager",
+     "symbol": "?allocate_manager@LaserPool@@QAEPAVLaserInf@@PBD@Z"
+    }
+   ],
+   "linked_type": ".?AVdebug_memory_resource@@",
+   "linked_vtable": "??_7debug_memory_resource@@6B@",
+   "pdb_name": "debug_memory_resource::debug_memory_resource",
+   "retail_chain": [
+    {
+     "address": "0x414b00",
+     "length": 112,
+     "offset": 48
+    }
+   ],
+   "retail_type": ".?AVdebug_memory_resource@@",
+   "retail_vtable": "0x5a7220",
+   "symbol": "??0debug_memory_resource@@QAE@XZ",
+   "vptr_field": 2,
+   "pdb_length": 9,
+   "layout_rva": {
+    "primary": [
+     "0x8f70",
+     "0x1e40"
+    ],
+    "ordinary": [
+     "0x8f70",
+     "0x92c0"
+    ]
+   },
+   "body_length": 9,
+   "vptr_reference": [
+    2,
+    "abs32",
+    "0x5a7220"
+   ],
+   "layout_callers": {
+    "primary": [
+     [
+      "0x3e2b0"
+     ],
+     [
+      "0x1dd0"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x3e2b0"
+     ],
+     [
+      "0x3e630"
+     ]
+    ]
+   }
+  },
+  "0x401dc0": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 59,
+     "pdb_length": 82,
+     "pdb_name": "LaserObjectAllocator<LaserInf,4>::allocate",
+     "symbol": "?allocate@?$LaserObjectAllocator@VLaserInf@@$03@@QAEPAVLaserInf@@I@Z"
+    }
+   ],
+   "pdb_name": "std::pmr::memory_resource::allocate",
+   "retail_chain": [
+    {
+     "address": "0x415370",
+     "length": 82,
+     "offset": 59
+    }
+   ],
+   "symbol": "?allocate@memory_resource@pmr@std@@QAEPAXII@Z",
+   "pdb_length": 9,
+   "layout_rva": {
+    "primary": [
+     "0x2120",
+     "0x1520"
+    ],
+    "ordinary": [
+     "0x2120",
+     "0x2470"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x3ea80"
+     ],
+     [
+      "0x3ece0"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x3ea80"
+     ],
+     [
+      "0x3ee00"
+     ]
+    ]
+   }
+  },
+  "0x401f40": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 132,
+     "pdb_length": 163,
+     "pdb_name": "LaserObjectAllocator<LaserInfiniteInf,8>::create",
+     "symbol": "?create@?$LaserObjectAllocator@VLaserInfiniteInf@@$07@@QAEPAVLaserInfiniteInf@@XZ"
+    }
+   ],
+   "pdb_name": "std::pmr::memory_resource::deallocate",
+   "retail_chain": [
+    {
+     "address": "0x414e50",
+     "length": 163,
+     "offset": 132
+    }
+   ],
+   "symbol": "?deallocate@memory_resource@pmr@std@@QAEXQAXII@Z",
+   "pdb_length": 9,
+   "layout_rva": {
+    "primary": [
+     "0x2130",
+     "0x12e0"
+    ],
+    "ordinary": [
+     "0x2130",
+     "0x2480"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x3e630"
+     ],
+     [
+      "0x12f0"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x3e630"
+     ],
+     [
+      "0x3e9b0"
+     ]
+    ]
+   }
+  },
+  "0x414b00": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 15,
+     "pdb_length": 183,
+     "pdb_name": "LaserInf::create_field",
+     "symbol": "?create_field@LaserInf@@SIPAV1@H@Z"
+    }
+   ],
+   "pdb_name": "LaserPool::allocate_manager",
+   "retail_chain": [
+    {
+     "address": "0x530ae0",
+     "length": 184,
+     "offset": 16
+    }
+   ],
+   "symbol": "?allocate_manager@LaserPool@@QAEPAVLaserInf@@PBD@Z",
+   "pdb_length": 112,
+   "layout_rva": {
+    "primary": [
+     "0x3e2b0",
+     "0x1dd0"
+    ],
+    "ordinary": [
+     "0x3e2b0",
+     "0x3e630"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x2a4f0"
+     ],
+     [
+      "0x2b270"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x2a4f0"
+     ],
+     [
+      "0x2a860"
+     ]
+    ]
+   }
+  },
+  "0x414b70": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 75,
+     "pdb_length": 188,
+     "pdb_name": "LaserInf::create",
+     "symbol": "?create@LaserInf@@QAEHHPAX@Z"
+    }
+   ],
+   "pdb_name": "LaserPool::infinite",
+   "retail_chain": [
+    {
+     "address": "0x530df0",
+     "length": 172,
+     "offset": 75
+    }
+   ],
+   "symbol": "?infinite@LaserPool@@QAEPAVLaserDataInf@@PBD@Z",
+   "pdb_length": 112,
+   "layout_rva": {
+    "primary": [
+     "0x3e320",
+     "0x1640"
+    ],
+    "ordinary": [
+     "0x3e320",
+     "0x3e6a0"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x28e50"
+     ],
+     [
+      "0x29c70"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x28e50"
+     ],
+     [
+      "0x291c0"
+     ]
+    ]
+   }
+  },
+  "0x414be0": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 93,
+     "pdb_length": 188,
+     "pdb_name": "LaserInf::create",
+     "symbol": "?create@LaserInf@@QAEHHPAX@Z"
+    }
+   ],
+   "pdb_name": "LaserPool::beam",
+   "retail_chain": [
+    {
+     "address": "0x530df0",
+     "length": 172,
+     "offset": 93
+    }
+   ],
+   "symbol": "?beam@LaserPool@@QAEPAVLaserDataInf@@PBD@Z",
+   "pdb_length": 112,
+   "layout_rva": {
+    "primary": [
+     "0x3e390",
+     "0x1d60"
+    ],
+    "ordinary": [
+     "0x3e390",
+     "0x3e710"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x28e50"
+     ],
+     [
+      "0x29c70"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x28e50"
+     ],
+     [
+      "0x291c0"
+     ]
+    ]
+   }
+  },
+  "0x414c50": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 111,
+     "pdb_length": 188,
+     "pdb_name": "LaserInf::create",
+     "symbol": "?create@LaserInf@@QAEHHPAX@Z"
+    }
+   ],
+   "pdb_name": "LaserPool::curve",
+   "retail_chain": [
+    {
+     "address": "0x530df0",
+     "length": 172,
+     "offset": 111
+    }
+   ],
+   "symbol": "?curve@LaserPool@@QAEPAVLaserDataInf@@PBD@Z",
+   "pdb_length": 112,
+   "layout_rva": {
+    "primary": [
+     "0x3e400",
+     "0x1b70"
+    ],
+    "ordinary": [
+     "0x3e400",
+     "0x3e780"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x28e50"
+     ],
+     [
+      "0x29c70"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x28e50"
+     ],
+     [
+      "0x291c0"
+     ]
+    ]
+   }
+  },
+  "0x414d30": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 25,
+     "pdb_length": 212,
+     "pdb_name": "LaserCurveInf::detach",
+     "symbol": "?detach@LaserCurveInf@@UAEHXZ"
+    }
+   ],
+   "pdb_name": "CurveAllocator::return_sample",
+   "retail_chain": [
+    {
+     "address": "0x5284a0",
+     "length": 211,
+     "offset": 25
+    }
+   ],
+   "symbol": "?return_sample@CurveAllocator@@QAEXPAUCurveSample@@@Z",
+   "pdb_length": 65,
+   "layout_rva": {
+    "primary": [
+     "0x3da40",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x3da40",
+     "0x3ddc0"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x30a80"
+     ],
+     [
+      "0x31800"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x30a80"
+     ],
+     [
+      "0x30e00"
+     ]
+    ]
+   }
+  },
+  "0x414d80": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 69,
+     "pdb_length": 112,
+     "pdb_name": "LaserPool::allocate_manager",
+     "symbol": "?allocate_manager@LaserPool@@QAEPAVLaserInf@@PBD@Z"
+    }
+   ],
+   "pdb_name": "LaserObjectAllocator<LaserInf,4>::create",
+   "retail_chain": [
+    {
+     "address": "0x414b00",
+     "length": 112,
+     "offset": 69
+    }
+   ],
+   "symbol": "?create@?$LaserObjectAllocator@VLaserInf@@$03@@QAEPAVLaserInf@@XZ",
+   "pdb_length": 208,
+   "layout_rva": {
+    "primary": [
+     "0x3e6e0",
+     "0x1be0"
+    ],
+    "ordinary": [
+     "0x3e6e0",
+     "0x3ea60"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x3e2b0"
+     ],
+     [
+      "0x1dd0"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x3e2b0"
+     ],
+     [
+      "0x3e630"
+     ]
+    ]
+   }
+  },
+  "0x414e50": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 69,
+     "pdb_length": 112,
+     "pdb_name": "LaserPool::infinite",
+     "symbol": "?infinite@LaserPool@@QAEPAVLaserDataInf@@PBD@Z"
+    }
+   ],
+   "pdb_name": "LaserObjectAllocator<LaserInfiniteInf,8>::create",
+   "retail_chain": [
+    {
+     "address": "0x414b70",
+     "length": 112,
+     "offset": 69
+    }
+   ],
+   "symbol": "?create@?$LaserObjectAllocator@VLaserInfiniteInf@@$07@@QAEPAVLaserInfiniteInf@@XZ",
+   "pdb_length": 163,
+   "layout_rva": {
+    "primary": [
+     "0x3e630",
+     "0x12f0"
+    ],
+    "ordinary": [
+     "0x3e630",
+     "0x3e9b0"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x3e320"
+     ],
+     [
+      "0x1640"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x3e320"
+     ],
+     [
+      "0x3e6a0"
+     ]
+    ]
+   }
+  },
+  "0x414f00": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 69,
+     "pdb_length": 112,
+     "pdb_name": "LaserPool::beam",
+     "symbol": "?beam@LaserPool@@QAEPAVLaserDataInf@@PBD@Z"
+    }
+   ],
+   "pdb_name": "LaserObjectAllocator<LaserBeamInf,8>::create",
+   "retail_chain": [
+    {
+     "address": "0x414be0",
+     "length": 112,
+     "offset": 69
+    }
+   ],
+   "symbol": "?create@?$LaserObjectAllocator@VLaserBeamInf@@$07@@QAEPAVLaserBeamInf@@XZ",
+   "pdb_length": 163,
+   "layout_rva": {
+    "primary": [
+     "0x3e580",
+     "0x1cb0"
+    ],
+    "ordinary": [
+     "0x3e580",
+     "0x3e900"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x3e390"
+     ],
+     [
+      "0x1d60"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x3e390"
+     ],
+     [
+      "0x3e710"
+     ]
+    ]
+   }
+  },
+  "0x414fb0": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 69,
+     "pdb_length": 112,
+     "pdb_name": "LaserPool::curve",
+     "symbol": "?curve@LaserPool@@QAEPAVLaserDataInf@@PBD@Z"
+    }
+   ],
+   "pdb_name": "LaserObjectAllocator<LaserCurveInf,8>::create",
+   "retail_chain": [
+    {
+     "address": "0x414c50",
+     "length": 112,
+     "offset": 69
+    }
+   ],
+   "symbol": "?create@?$LaserObjectAllocator@VLaserCurveInf@@$07@@QAEPAVLaserCurveInf@@XZ",
+   "pdb_length": 163,
+   "layout_rva": {
+    "primary": [
+     "0x3e4d0",
+     "0x13a0"
+    ],
+    "ordinary": [
+     "0x3e4d0",
+     "0x3e850"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x3e400"
+     ],
+     [
+      "0x1b70"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x3e400"
+     ],
+     [
+      "0x3e780"
+     ]
+    ]
+   }
+  },
+  "0x415c60": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 674,
+     "pdb_length": 3033,
+     "pdb_name": "LaserCurveInf::update",
+     "symbol": "?update@LaserCurveInf@@UAEXXZ"
+    }
+   ],
+   "pdb_name": "LaserCurveInf::append_segment",
+   "retail_chain": [
+    {
+     "address": "0x525d50",
+     "length": 3129,
+     "offset": 534
+    }
+   ],
+   "symbol": "?append_segment@LaserCurveInf@@QAEPAUCurveSample@@M@Z",
+   "pdb_length": 146,
+   "layout_rva": {
+    "primary": [
+     "0x291a0",
+     "0x1480"
+    ],
+    "ordinary": [
+     "0x291a0",
+     "0x29510"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x2e770"
+     ],
+     [
+      "0x2f4f0"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x2e770"
+     ],
+     [
+      "0x2eaf0"
+     ]
+    ]
+   }
+  },
+  "0x523de0": {
+   "kind": "virtual",
+   "linked_type": ".?AVLaserBeamInf@@",
+   "linked_vtable": "??_7LaserBeamInf@@6B@",
+   "pdb_name": "LaserBeamInf::cancel",
+   "retail_type": ".?AVLaserBeamInf@@",
+   "retail_vtable": "0x5a86ac",
+   "slot": 17,
+   "symbol": "?cancel@LaserBeamInf@@UAEHHH@Z",
+   "pdb_length": 39,
+   "layout_rva": {
+    "primary": [
+     "0x3ccc0",
+     "0x1450"
+    ],
+    "ordinary": [
+     "0x3ccc0",
+     "0x3d040"
+    ]
+   }
+  },
+  "0x523e50": {
+   "kind": "virtual",
+   "linked_type": ".?AVLaserBeamInf@@",
+   "linked_vtable": "??_7LaserBeamInf@@6B@",
+   "pdb_name": "LaserBeamInf::initialize",
+   "retail_type": ".?AVLaserBeamInf@@",
+   "retail_vtable": "0x5a86ac",
+   "slot": 5,
+   "symbol": "?initialize@LaserBeamInf@@UAEHPAX@Z",
+   "pdb_length": 284,
+   "layout_rva": {
+    "primary": [
+     "0x3cba0",
+     "0x1050"
+    ],
+    "ordinary": [
+     "0x3cba0",
+     "0x3cf20"
+    ]
+   }
+  },
+  "0x523f70": {
+   "kind": "virtual",
+   "linked_type": ".?AVLaserCurveInf@@",
+   "linked_vtable": "??_7LaserCurveInf@@6B@",
+   "pdb_name": "LaserCurveInf::point_overlap",
+   "retail_type": ".?AVLaserCurveInf@@",
+   "retail_vtable": "0x5a87cc",
+   "slot": 19,
+   "symbol": "?point_overlap@LaserCurveInf@@UAEHPBUVec@@M@Z",
+   "pdb_length": 247,
+   "layout_rva": {
+    "primary": [
+     "0x3ccf0",
+     "0x1540"
+    ],
+    "ordinary": [
+     "0x3ccf0",
+     "0x3d070"
+    ]
+   }
+  },
+  "0x525270": {
+   "kind": "virtual",
+   "linked_type": ".?AVLaserCurveInf@@",
+   "linked_vtable": "??_7LaserCurveInf@@6B@",
+   "pdb_name": "LaserCurveInf::divide_at_sections",
+   "retail_type": ".?AVLaserCurveInf@@",
+   "retail_vtable": "0x5a87cc",
+   "slot": 14,
+   "symbol": "?divide_at_sections@LaserCurveInf@@UAEHPAEH@Z",
+   "pdb_length": 972,
+   "layout_rva": {
+    "primary": [
+     "0x3d670",
+     "0x17a0"
+    ],
+    "ordinary": [
+     "0x3d670",
+     "0x3d9f0"
+    ]
+   }
+  }
+ },
+ "build_recipe": {
+  "profile": "laser-native-v11",
+  "primary": "caf75e13657cd5eb662ced59bf90ddeeeb2ee20fb571d867e6df13ab473ce565",
+  "ordinary": "5ca7c86b3cc062df34fc5a919b7a81edc192526b0d75ef6c8d2bce521bf809f1"
+ },
+ "unit_owners": {
+  "0x401a50": {
+   "??$forward_as_tuple@$$V@std@@YA?AV?$tuple@$$V@0@XZ": "battle.obj",
+   "?create@?$LaserObjectAllocator@VLaserInf@@$03@@QAEPAVLaserInf@@XZ": "laser_pool.obj"
+  },
+  "0x401d60": {
+   "??0debug_memory_resource@@QAE@XZ": "battle.obj",
+   "?allocate_manager@LaserPool@@QAEPAVLaserInf@@PBD@Z": "laser_pool.obj"
+  },
+  "0x401dc0": {
+   "?allocate@?$LaserObjectAllocator@VLaserInf@@$03@@QAEPAVLaserInf@@I@Z": "laser_pool.obj",
+   "?allocate@memory_resource@pmr@std@@QAEPAXII@Z": "battle.obj"
+  },
+  "0x401f40": {
+   "?create@?$LaserObjectAllocator@VLaserInfiniteInf@@$07@@QAEPAVLaserInfiniteInf@@XZ": "laser_pool.obj",
+   "?deallocate@memory_resource@pmr@std@@QAEXQAXII@Z": "battle.obj"
+  },
+  "0x414b00": {
+   "?allocate_manager@LaserPool@@QAEPAVLaserInf@@PBD@Z": "laser_pool.obj",
+   "?create_field@LaserInf@@SIPAV1@H@Z": "battle.obj"
+  },
+  "0x414b70": {
+   "?create@LaserInf@@QAEHHPAX@Z": "battle.obj",
+   "?infinite@LaserPool@@QAEPAVLaserDataInf@@PBD@Z": "laser_pool.obj"
+  },
+  "0x414be0": {
+   "?beam@LaserPool@@QAEPAVLaserDataInf@@PBD@Z": "laser_pool.obj",
+   "?create@LaserInf@@QAEHHPAX@Z": "battle.obj"
+  },
+  "0x414c50": {
+   "?create@LaserInf@@QAEHHPAX@Z": "battle.obj",
+   "?curve@LaserPool@@QAEPAVLaserDataInf@@PBD@Z": "laser_pool.obj"
+  },
+  "0x414d30": {
+   "?detach@LaserCurveInf@@UAEHXZ": "battle.obj",
+   "?return_sample@CurveAllocator@@QAEXPAUCurveSample@@@Z": "beam_legacy.obj"
+  },
+  "0x414d80": {
+   "?allocate_manager@LaserPool@@QAEPAVLaserInf@@PBD@Z": "laser_pool.obj",
+   "?create@?$LaserObjectAllocator@VLaserInf@@$03@@QAEPAVLaserInf@@XZ": "laser_pool.obj"
+  },
+  "0x414e50": {
+   "?create@?$LaserObjectAllocator@VLaserInfiniteInf@@$07@@QAEPAVLaserInfiniteInf@@XZ": "laser_pool.obj",
+   "?infinite@LaserPool@@QAEPAVLaserDataInf@@PBD@Z": "laser_pool.obj"
+  },
+  "0x414f00": {
+   "?beam@LaserPool@@QAEPAVLaserDataInf@@PBD@Z": "laser_pool.obj",
+   "?create@?$LaserObjectAllocator@VLaserBeamInf@@$07@@QAEPAVLaserBeamInf@@XZ": "laser_pool.obj"
+  },
+  "0x414fb0": {
+   "?create@?$LaserObjectAllocator@VLaserCurveInf@@$07@@QAEPAVLaserCurveInf@@XZ": "laser_pool.obj",
+   "?curve@LaserPool@@QAEPAVLaserDataInf@@PBD@Z": "laser_pool.obj"
+  },
+  "0x415c60": {
+   "?append_segment@LaserCurveInf@@QAEPAUCurveSample@@M@Z": "battle.obj",
+   "?update@LaserCurveInf@@UAEXXZ": "battle.obj"
+  },
+  "0x523de0": {
+   "?cancel@LaserBeamInf@@UAEHHH@Z": "beam_legacy.obj"
+  },
+  "0x523e50": {
+   "?initialize@LaserBeamInf@@UAEHPAX@Z": "beam_legacy.obj"
+  },
+  "0x523f70": {
+   "?point_overlap@LaserCurveInf@@UAEHPBUVec@@M@Z": "beam_legacy.obj"
+  },
+  "0x525270": {
+   "?divide_at_sections@LaserCurveInf@@UAEHPAEH@Z": "beam_legacy.obj"
+  }
+ }
+}

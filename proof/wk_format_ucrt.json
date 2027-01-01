@@ -1,0 +1,258 @@
+{
+ "module": "wk_format_ucrt",
+ "report": "wk_format_ucrt-1",
+ "ordinary": "portable-wk_format_ucrt",
+ "source_sha256": "69b872518ea47f7f7051bc4d91af8d28a2ed263610fddef6da2b26f53c4608c5",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 192,
+  "length": 8,
+  "symbol": 6,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 192,
+  "length": 8,
+  "symbol": 6,
+  "wrong_pdb": 1
+ },
+ "test": "wk_owned_format_direct",
+ "observed": {
+  "cases": 2304,
+  "invocations": 6912,
+  "failures": 0,
+  "roots": 2
+ },
+ "entries": {
+  "0x401a80": {
+   "body": 51,
+   "span": 64,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "7cfd37142c01d0df2fdeabf971e10b16334ba2a1b4c04c928410c06e427ddb04",
+   "body_sha256": "beadbb0eeabb28cb4feabd6db8244cadc91ce2b27c2f6681da5c5540a8cc410e",
+   "symbol": "?format_text_args@@YAHPADIPBDPAU__crt_locale_pointers@@0@Z",
+   "pdb_length": 51,
+   "fields": [
+    [
+     22,
+     "rel32",
+     "0x401f50",
+     "___local_stdio_printf_options",
+     0
+    ],
+    [
+     32,
+     "rel32",
+     "0x472bf7",
+     "___stdio_common_vsprintf_s",
+     0
+    ]
+   ],
+   "cases": 1152,
+   "ordinary": [
+    {
+     "rva": "0x2560",
+     "digest": "bbe06e46bb5875bb41a542c2c175e93ab40b371c70287d9ff6871f55ab3cd587",
+     "raw": false
+    },
+    {
+     "rva": "0x28a0",
+     "digest": "82d162fdd2ac64ce452ede021814c7e4de5295e13265c83a8ed06d5df2eb7af6",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2560",
+     "digest": "d1a4b0fed21a401377f6c25da64767c070f21f371408975d9398a8a5f06645fb",
+     "raw": false
+    },
+    {
+     "rva": "0x1040",
+     "digest": "2ee625ba5a711538f7766dad16907d045172d918caff500731ab4fc323c682c2",
+     "raw": false
+    }
+   ],
+   "domain": "Native narrow text formatting with real CRT. Valid format inputs, full buffer and ordered calls. Synthetic Windows services. Replay writer observed as a client, not scored."
+  },
+  "0x401ac0": {
+   "body": 30,
+   "span": 32,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "8422bd584df100629b51e42271bfe23a4e773391878149a6881fa1c36ae4a24d",
+   "body_sha256": "a8c4565bf672018667b278c4af6c91c6854fcb20da5ab23cc7c3599effd062fb",
+   "symbol": "?format_text@@YAHPADIPBDZZ",
+   "pdb_length": 30,
+   "fields": [
+    [
+     20,
+     "rel32",
+     "0x401a80",
+     "?format_text_args@@YAHPADIPBDPAU__crt_locale_pointers@@0@Z",
+     0
+    ]
+   ],
+   "cases": 1152,
+   "ordinary": [
+    {
+     "rva": "0x25a0",
+     "digest": "8422bd584df100629b51e42271bfe23a4e773391878149a6881fa1c36ae4a24d",
+     "raw": true
+    },
+    {
+     "rva": "0x28e0",
+     "digest": "8422bd584df100629b51e42271bfe23a4e773391878149a6881fa1c36ae4a24d",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x25a0",
+     "digest": "8422bd584df100629b51e42271bfe23a4e773391878149a6881fa1c36ae4a24d",
+     "raw": true
+    },
+    {
+     "rva": "0x1080",
+     "digest": "8422bd584df100629b51e42271bfe23a4e773391878149a6881fa1c36ae4a24d",
+     "raw": true
+    }
+   ],
+   "domain": "Native narrow text formatting with real CRT. Valid format inputs, full buffer and ordered calls. Synthetic Windows services. Replay writer observed as a client, not scored."
+  }
+ },
+ "stock": {
+  "profile": "vendor-stock-v7",
+  "libraries": [
+   "libcpmt.lib",
+   "libcmt.lib",
+   "libvcruntime.lib",
+   "libucrt.lib",
+   "kernel32.lib"
+  ],
+  "sha256": {
+   "libcpmt.lib": "830460e1a3cd9c0ec31d5c302bf041343eff68b0d842887e14c7e9c26e0f3b70",
+   "libcmt.lib": "e2faa54b5ecde1b6b5ae77fd38997d8a9734d938e4c8655b1a536b7534dfad20",
+   "libvcruntime.lib": "8a9fbbf769dc54a31266ec0dd5576a14485b8e48da15815253995c97e381dcb3",
+   "libucrt.lib": "b37c09557bb7c2dc29da57f85c3dce85243d03b9e0312082a2468dcafd677956",
+   "kernel32.lib": "2bfc8d566e1ac333598cb39eaf61d6b4dec4ba9fe4fe8b2cd5f4da7189dd2618",
+   "libcmt.i386.pdb": "cb030fd7294b18c2e183e21dbd0eb8955206973d1b256a09975d93c3a1bc439c",
+   "libcpmt.i386.pdb": "8b0a3914040b5ee36bbb23681e1eacf090620db2c2aee93e0dd9cefe37865a13",
+   "libvcruntime.i386.pdb": "a85cfc2c47270eb69fe52cffbb16a87ad19a5f1e4571fc89d3025ab129306882"
+  },
+  "primary": "7c80a8a7261e9449a1f2cd924d1dd7911b2da8e714379d0c8f9d60a8bbbbc0e2",
+  "ordinary": "aced70b26315841db408e2d6327453fae1d7c8b07cfd2bd023e264f0fb6e4e63",
+  "observation": {
+   "evidence_sha256": "525c1ef672945324636eb6dd55526de2009daba05c4b125dd023e952be1c2ef4",
+   "version": "vendor-map-format22000-v5"
+  },
+  "header_records": 112,
+  "header_sha256": "6aa8247c719a12f96ae9070501098216ff7323693df2987cd09d0b9f19c15e8c",
+  "imports": 109,
+  "imports_sha256": "cd520202f273fbef47e2ba714742c22b125c0c734965c21f1dbca0b05526fae9",
+  "exception_pair": false
+ },
+ "native_entries": {
+  "0x401a80": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 19,
+     "pdb_length": 30,
+     "pdb_name": "format_text",
+     "symbol": "?format_text@@YAHPADIPBDZZ"
+    }
+   ],
+   "pdb_name": "format_text_args",
+   "retail_chain": [
+    {
+     "address": "0x401ac0",
+     "length": 30,
+     "offset": 19
+    }
+   ],
+   "symbol": "?format_text_args@@YAHPADIPBDPAU__crt_locale_pointers@@0@Z",
+   "pdb_length": 51,
+   "layout_rva": {
+    "primary": [
+     "0x2560",
+     "0x1040"
+    ],
+    "ordinary": [
+     "0x2560",
+     "0x28a0"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x25a0"
+     ],
+     [
+      "0x1080"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x25a0"
+     ],
+     [
+      "0x28e0"
+     ]
+    ]
+   }
+  },
+  "0x401ac0": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 377,
+     "pdb_length": 2274,
+     "pdb_name": "save_replay_file",
+     "symbol": "?save_replay_file@@YGHPBD0HH@Z"
+    }
+   ],
+   "pdb_name": "format_text",
+   "retail_chain": [
+    {
+     "address": "0x551130",
+     "length": 2400,
+     "offset": 407
+    }
+   ],
+   "symbol": "?format_text@@YAHPADIPBDZZ",
+   "pdb_length": 30,
+   "layout_rva": {
+    "primary": [
+     "0x25a0",
+     "0x1080"
+    ],
+    "ordinary": [
+     "0x25a0",
+     "0x28e0"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x2750"
+     ],
+     [
+      "0x2740"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x2750"
+     ],
+     [
+      "0x2a90"
+     ]
+    ]
+   }
+  }
+ }
+}

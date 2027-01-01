@@ -1,0 +1,91 @@
+#include <cstdlib>
+#include "arena.h"
+extern "C" { StorageLock allocation_guard; }
+
+extern "C" {
+Lock read_guard;
+char captureDirectory[4096],restoreDirectory[4096];
+int record_status;
+extern const char score_write_failure[]=@LOCAL_error_5a0de8_38_03b6c9b7c43a34372ee565171d7b1458080be323beb77b7e44ccad4f04ad4f51@;
+
+
+}
+
+
+
+struct ReplayRecording; struct ReplayFrameStats; struct ScorePair;
+extern "C" {
+ScorePair *score_pair;
+ReplayRecording *recording_replay; ReplayFrameStats *recording_stats; unsigned long long replay_score;
+extern const char replay_file_pattern[]=@LOCAL_hex_5a0538_10_68914620425e116ce7cef63070a0ccd154fafca92a0283db81a503b44cdc93f7@;
+extern const char replay_title[]=@LOCAL_hex_5a05bc_11_3f6db6867e9512473b6c7e49329a99286b3d4ac02a6781cc0211ff61d7ccf28d@;
+extern const char replay_title_format[]=@LOCAL_hex_5a05c8_26_728707e00ce6e7fc50acd571dd4ff75d54df47e818922ce5227585fa19e2d6bd@;
+extern const char replay_version[]=@LOCAL_hex_5a05e4_6_9eee60a11923bf8b20ccf29baf90073e9cf1af0b054f184ae59866bfd6195b26@;
+extern const char replay_version_format[]=@LOCAL_hex_5a05ec_13_81393dee64c05665b7a9a5757c5f8d848e2184cf853f3fd12dba0b0a5de4bc7e@;
+extern const char replay_name_format[]=@LOCAL_hex_5a05fc_10_abde1e4338da29b30f11c4ee0f427b58dc3cd2306dcdb8d37b4344c09e3dea79@;
+extern const char replay_date_format[]=@LOCAL_hex_5a0608_32_ee6ac358d8a7197a3d27fadcef46b6f6739f29c16e91aa6e6914fffed43c9b8b@;
+extern const char replay_character_format[]=@LOCAL_hex_5a0628_11_659e9d0bf327f95c3190d579b60f679c4b4c17ef0639c8cef36bf2028173bd2c@;
+extern const char replay_rank_format[]=@LOCAL_hex_5a0634_10_c394c2312e087f5c1043f822b75860f9b6061076c6fce3531b0a79f1845499d2@;
+extern const char replay_extra_clear[]=@LOCAL_hex_5a0640_20_17f0f1e243d99a083b042f408e04fe054a4d086f1a94a027d565ec206e72a5f6@;
+extern const char replay_all_clear[]=@LOCAL_hex_5a0654_18_75da8c05ed8f7a0c9cdd0138a001de15f229be29d09dd9a3bb01e71543ced594@;
+extern const char replay_extra_stage[]=@LOCAL_hex_5a0668_14_64b2d801ac648cb13ab1bee60f3f722c8b60f225b2c94eb28fe2f06199ad3ec7@;
+extern const char replay_stage_format[]=@LOCAL_hex_5961a5_11_bfed3b8cd3bff49fe54737d23a4618853d9e26b1f8fc9ebe871e1fc210dc2b2f@;
+extern const char replay_stage_range[]=@LOCAL_hex_5a0684_17_deb816409ee8980eb06197695498fa27eea410f5a5e63ac019fd4fdb1f32ec0b@;
+extern const char replay_score_format[]=@LOCAL_hex_5a0698_13_f05fa28c583b658eceef507259b61ed7fd10f58f09cc202bbfa256579c4b4554@;
+extern const char replay_slow_format[]=@LOCAL_hex_5a06a8_18_2f7fc7fa39177595046d1998d22407717dc2cb1d146d189bea5cf9a1ee4cd054@;
+extern const char replay_comment[]=@LOCAL_hex_5a06bc_19_8711b5d1f36559732dd8a73691ffb427ba1dc2971b1dbadebaee77630172c071@;
+extern const char backup_score_name[]=@LOCAL_hex_5a0c54_17_c6b2009322a6b68d03539fca26c13446eded0227e1ae0a8ba7d39595037d2bb0@;
+extern const char primary_score_name[]=@LOCAL_hex_5a0c68_14_a4248e9bbf44f7e282ebd3aba83c8d81a93938b7af6d4284ee81a1eae6b08519@;
+const char *replay_ranks[8]={@LOCAL_hex_59d024_10_d1275207907799f190581012ed461e3bda9f691e67f53e3b5c3de549f42aa274@, @LOCAL_hex_59d029_5_b4136cf6b70786ff74cf686bebc882e1e13f068b24d870343bc9bb809413ddb3@, @LOCAL_hex_59d038_7_a49681e12ac3bd32f0ed66784c396ef2900a39e18e04b8f7371d5847076a5562@, @LOCAL_hex_59d040_12_31616a8a973df6c4479b79881b9d0d5fea22449ce075a1ba0086f72abdd274b2@, @LOCAL_hex_59d047_5_44a29f4a0682c8d1215198046f656751233f1302c03eb0aa9b39e67bf743e7aa@, @LOCAL_hex_59d054_10_52186a6a364f0a581310c1edeb978096aaa472962c0d9dd2544896d6280b462e@, @LOCAL_hex_59d060_8_85f173788c66d4b44bfe28a1507b04e0d7faf7c6b9b0e0101b7e11f0d87d2f7a@, @LOCAL_hex_59d068_11_3f9d8fcc156ac3c69d06e0dc2dab590da0c01fdbaf3f04715d7e67257e90dbcf@};
+const char *replay_characters[20]={@LOCAL_hex_59cf8c_7_7538629675aeaa0374df664efe4b6c66f545c6e147e883bc4c33d125bc08f165@, @LOCAL_hex_59cf94_7_d625c341b031fe970b78ec2f104361fa953742e38c79bbe292ffcad435b33a6d@, @LOCAL_hex_59cf9c_6_24669657834de672e85765d6b679584299baf6a8b1de4f0231adc2e1e806d799@, @LOCAL_hex_59cfa4_4_5430c02b7c5b3c5c2158edc95f75b1ee2b30069a2f77fb3524bf2255cd1fa201@, @LOCAL_hex_59cfa8_4_dad2c31bf1755b5c3c8472186e5332b12b3d08f32d512024cc0badf1814f7c2f@, @LOCAL_hex_59cfac_7_cac1c55325d77b2439b0ace141f17bba37b8ebc94452c37277df9272602a7efc@, @LOCAL_hex_59cfb4_7_eba088d99eefafeab56c73c989d57b0b96739d2929b3652494db1b959313c4c4@, @LOCAL_hex_59cfbc_5_35fbc7d8fdcb7a4f19a32b3fdb167a2f99909cd382a48d93162f578f8d0300d9@, @LOCAL_hex_59cfc4_8_42c2e36b05602eb1cb1dc102da29506b3a79c22cbc40e9581cdd58a8b8f0bc61@, @LOCAL_hex_59cfcc_8_e251539a0c58a773830aea2d45a112a7c6e33f2f32fdeeef682afabdb3759b54@, @LOCAL_hex_59cfd4_7_7ace9caf2f93d3fa5879b669c6bdeb678b7c920c6b8e11b0a15af6e8054af442@, @LOCAL_hex_59cfdc_5_56d73c82ce18e7cc8b27d94e7f939e88e520be942a1709b7318e1f62fe10b202@, @LOCAL_hex_59cfe4_8_4b20fc13d49910208f1bbaa33c590702afad895c90903f43976cfc5c7e7818e5@, @LOCAL_hex_59cfec_6_e0aa1ada5f562ba5daa9c1c0822003fc1f17382dca472d39447c03b665d2c7f9@, @LOCAL_hex_59cff4_6_0534f9b1afd26d17b1739527776785e6c1ae5f62605f5a15e02fe9eb1b0b344d@, @LOCAL_hex_59cffc_6_7408fdff5ee9a97cab9c0fa4c1d4c55b5ad8af5e89f913f2799b3ca6c8788246@, @LOCAL_hex_59d004_8_7e83e49571d41507597e141b653f12f6618034627c0031b8e393e6a862cba827@, @LOCAL_hex_59d00c_7_cb163b90e5f7df6e08bd244a370b336040457924783d4e7bd5b7e438f964c33c@, @LOCAL_hex_59d014_6_32a637ce997b29200a27f2ae5555b97ca9046661058bc2eb13f0cb22ca881712@, @LOCAL_hex_59d01c_6_0eaafba2438c581a53b8a56930beec6944e76d9e3555dc89f53f312e845caa7b@};
+}
+
+#include "lock_ops.h"
+#include <cstdio>
+#include <cstdarg>
+#include <string>
+#include <cstring>
+#include "resource_log.h"
+extern "C" { ResourceLog resource_log; Lock logging_guard; }
+int __cdecl format_text_args(char*,unsigned,const char*,_locale_t,va_list);
+extern "C" void __cdecl trace_capture_output(const char*,...){}
+const char *__cdecl note_resource_failure(ResourceLog *channel,const char *fmt,...) {
+    std::lock_guard<Lock> lock(logging_guard);
+    char buffer[1024]={};
+    va_list ap;va_start(ap,fmt);
+    format_text_args(buffer,sizeof(buffer),fmt,nullptr,ap);
+    va_end(ap);
+    channel->text.append(buffer,std::strlen(buffer));
+    channel->dirty=true;
+    return fmt;
+}
+
+__declspec(dllexport) const char *__cdecl report_resource_failure(ResourceLog *channel,const char *fmt,...) {
+    std::lock_guard<Lock> lock(logging_guard);
+    char buffer[1024]={};
+    va_list ap;va_start(ap,fmt);
+    format_text_args(buffer,sizeof(buffer),fmt,nullptr,ap);
+    va_end(ap);
+    channel->text.append(buffer,std::strlen(buffer));
+    return fmt;
+}
+
+#include "options.h"
+extern "C" {
+ConfigurationRecord configuration_record;
+extern const char fixed_write_open_error[]=@LOCAL_hex_596bdc_28_1d70a56ddaef42fecbf3580b75f0ff6e6aebcf01cfcb77c43173e18017702b29@;
+extern const char fixed_write_short_error[]=@LOCAL_hex_596bf8_25_b396cdfc17e40b4e04dd5079e111c07f75a850a3cf43225d8d99707455f91c12@;
+extern const char fixed_write_success[]=@LOCAL_hex_596c14_15_3c45ad14a741b18677cb8288b2491bd3ee6afbb6885cb24f62d23a6af716725b@;
+extern const char config_file_name[]=@LOCAL_hex_593bd4_9_1533d93d2a422d32cfe585ea9e2323f3960ebf9ad0f4d41b327fc5a3f8263079@;
+extern const char config_error_name[]=@LOCAL_hex_593bd4_9_1533d93d2a422d32cfe585ea9e2323f3960ebf9ad0f4d41b327fc5a3f8263079@;
+extern const char config_error_format[]=@LOCAL_hex_59c2d4_30_98439b4000cc9ec44b0226a0accb89d2a57e706ce7d23bce5b4a0381c50d2abb@;
+extern const char config_path_file[]=@LOCAL_hex_593bd4_9_1533d93d2a422d32cfe585ea9e2323f3960ebf9ad0f4d41b327fc5a3f8263079@;
+extern const char log_separator[]=@LOCAL_hex_596d2c_62_5e6867e6939a3e174d001ad26a2b4029cd60d3943a73cced8f34e8bce237a101@;
+extern const wchar_t log_title[]=L"log";
+}
+
+#include "task_owner.h"
+class OptionTaskInf;
+extern "C" { OptionTaskInf *option_menu; TaskQueue *chain_manager; Lock chain_lock; }
+
+#include "device_services.inl"
