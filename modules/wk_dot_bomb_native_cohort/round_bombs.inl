@@ -1,0 +1,188 @@
+inline unsigned create_region(ActorPool *owner, const Vec &origin, float radius) {
+    unsigned issued;
+    return *owner->create_circle(&issued, &origin, radius, 0.f, 1, 10);
+}
+
+int BombSanaeInf::update() {
+    age++;
+    auto *profile = side->profile;
+    profile->meter = charge.support_403250();
+    profile->meter = bounds::clamp(profile->meter,0,2500);
+    if (age.current>=duration) {
+        if (age.current==duration) {
+            animation->support_4cb830(emission,1);
+            animation->support_4cb830(main,1);
+            make_flash(1,15,6,6,0,103,side_index);
+            stop_channel(49);
+            notice.enqueue(44,0);
+        }
+        if (age.current>=duration+10) {
+            auto *p=side->profile;
+            p->reserve=bounds::clamp(p->reserve,0,2500);
+            p->meter=p->reserve;
+            p->meter=bounds::clamp(p->meter,0,2500);
+            return 1;
+        }
+        return 0;
+    }
+    auto &protected_time = pilot()->protection;
+    if (!(protected_time.flags&1)) {
+        protected_time.current=0;
+        protected_time.fraction=0.f;
+        protected_time.slot=0;
+        protected_time.flags|=1;
+    }
+    auto *pool=animation;
+    protected_time.current=40;
+    protected_time.fraction=40.f;
+    protected_time.previous=39;
+    if (auto *o=pool->lookup(emission)) o->world=motion.position;
+    const float radius=scale.support_402c30();
+    const float height=second.support_402c30();
+    if (auto *o=animation->lookup(main)) {
+        o->stretch.x=radius;
+        o->stretch.y=height;
+    }
+    if (auto *o=animation->lookup(main)) o->world=motion.position;
+    extent=radius;
+    side->view->erase_at(&motion.position,radius,0,99999,0);
+    side->lasers->support_530c60(&motion.position,radius,0,1);
+    unsigned key=create_region(side->actors,motion.position,radius);
+    drop_sides[(key&0xf0000)!=0].actors->lookup(key)->flags|=0x10;
+    return 0;
+}
+
+int BombSeiranInf::update() {
+    age++;
+    auto *profile = side->profile;
+    profile->meter = charge.support_403250();
+    profile->meter = bounds::clamp(profile->meter,0,2500);
+    if (age.current>=duration) {
+        if (age.current==duration) {
+            animation->support_4cb830(emission,1);
+            animation->support_4cb830(main,1);
+            make_flash(1,15,6,6,0,103,side_index);
+            stop_channel(49);
+            notice.enqueue(44,0);
+        }
+        if (age.current>=duration+10) {
+            auto *p=side->profile;
+            p->reserve=bounds::clamp(p->reserve,0,2500);
+            p->meter=p->reserve;
+            p->meter=bounds::clamp(p->meter,0,2500);
+            return 1;
+        }
+        return 0;
+    }
+    auto &protected_time = pilot()->protection;
+    if (!(protected_time.flags&1)) {
+        protected_time.current=0;
+        protected_time.fraction=0.f;
+        protected_time.slot=0;
+        protected_time.flags|=1;
+    }
+    auto *pool=animation;
+    protected_time.current=40;
+    protected_time.fraction=40.f;
+    protected_time.previous=39;
+    if (auto *o=pool->lookup(emission)) o->world=side->player->position;
+    const float radius=scale.support_402c30();
+    const float height=second.support_402c30();
+    auto *manager=animation;
+    if (auto *o=manager->lookup(main)) {
+        o->stretch.x=radius;
+        o->stretch.y=height;
+    }
+    if (auto *o=manager->lookup(main)) o->world=motion.position;
+    extent=radius;
+    side->view->erase_at(&motion.position,radius,0,99999,0);
+    side->lasers->support_530c60(&motion.position,radius,0,1);
+    unsigned key=create_region(side->actors,motion.position,radius);
+    drop_sides[(key&0xf0000)!=0].actors->lookup(key)->flags|=0x10;
+    return 0;
+}
+
+int BombReimuInf::update() {
+    age++;
+    auto *profile = side->profile;
+    profile->meter = charge.support_403250();
+    profile->meter = bounds::clamp(profile->meter,0,2500);
+    if (age.current>=duration) {
+        if (age.current==duration) {
+            animation->support_4cb830(emission,1);
+            animation->support_4cb830(main,1);
+            make_flash(1,15,6,6,0,103,side_index);
+            stop_channel(49);
+            notice.enqueue(44,0);
+        }
+        if (age.current>=duration+10) {
+            auto *p=side->profile;
+            p->reserve=bounds::clamp(p->reserve,0,2500);
+            p->meter=p->reserve;
+            p->meter=bounds::clamp(p->meter,0,2500);
+            return 1;
+        }
+        return 0;
+    }
+    pilot()->protection.assign(40);
+    auto *pool=animation;
+    if (auto *o=pool->lookup(emission)) o->world=pilot()->position;
+    const float radius=scale.support_402c30();
+    const float height=second.support_402c30();
+    if (auto *o=animation->lookup(main)) {
+        o->stretch.x=radius;
+        o->stretch.y=height;
+    }
+    motion.position=pilot()->position;
+    if (auto *o=animation->lookup(main)) o->world=motion.position;
+    extent=radius;
+    side->view->erase_at(&motion.position,radius,0,99999,0);
+    side->lasers->support_530c60(&motion.position,radius,0,1);
+    unsigned key=create_region(side->actors,motion.position,radius);
+    drop_sides[(key&0xf0000)!=0].actors->lookup(key)->flags|=0x10;
+    return 0;
+}
+
+extern "C" __declspec(dllexport) BombBaseInf *construct_SanaeBomb(void *storage) { return ::new (storage) BombSanaeInf; }
+
+extern "C" __declspec(dllexport) BombBaseInf *construct_SeiranBomb(void *storage) { return ::new (storage) BombSeiranInf; }
+
+extern "C" __declspec(dllexport) BombBaseInf *construct_ReimuBomb(void *storage) { return ::new (storage) BombReimuInf; }
+
+int BombSanaeInf::retire() {
+    signal_main();
+    destroy_object();
+    return_bomb_storage(this);
+    return 0;
+}
+
+int BombSeiranInf::retire() {
+    signal_main();
+    destroy_object();
+    return_bomb_storage(this);
+    return 0;
+}
+
+int BombReimuInf::retire() {
+    signal_main();
+    destroy_object();
+    return_bomb_storage(this);
+    return 0;
+}
+
+// The three original creation callbacks allocate the concrete object, erase its
+// storage, construct it and invoke its own first-slot initialization for the seat.
+template<class T> static BombBaseInf* create_round_bomb(int seat) {
+    BombBaseInf* bomb;
+    {
+        debug_memory_resource memory;
+        void *storage=memory.allocate(sizeof(T),alignof(T));
+        clear_bytes(storage,0,sizeof(T));
+        bomb=::new (storage) T;
+    }
+    if(bomb) bomb->begin(seat);
+    return bomb;
+}
+extern "C" __declspec(dllexport) BombBaseInf *create_reimu_bomb(int seat){return create_round_bomb<BombReimuInf>(seat);}
+extern "C" __declspec(dllexport) BombBaseInf *create_sanae_bomb(int seat){return create_round_bomb<BombSanaeInf>(seat);}
+extern "C" __declspec(dllexport) BombBaseInf *create_seiran_bomb(int seat){return create_round_bomb<BombSeiranInf>(seat);}

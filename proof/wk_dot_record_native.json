@@ -1,0 +1,117 @@
+{
+ "module": "wk_dot_record_native",
+ "report": "wk_dot_record_native-1",
+ "ordinary": "portable-wk_dot_record_native",
+ "source_sha256": "a22c7808218804a878282567c884edffc2dafe80ff2e7953417276e6ed382422",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 11040,
+  "length": 104,
+  "symbol": 464,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 11040,
+  "length": 104,
+  "symbol": 464,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_record_native_suite",
+ "observed": {
+  "cases": 41472,
+  "invocations": 124416,
+  "failures": 0,
+  "roots": 26
+ },
+ "entries": {
+  "0x408130": {
+   "body": 225,
+   "span": 240,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "89ef1cd75c57274c6db5cf44c330894fc904b8428e5469e2591ed5ea6d46f309",
+   "body_sha256": "dfa8daf03564b4a7c88fbd875dcb8f3f1ea54725769ba8825548c2974e47fe77",
+   "symbol": "?network_checksum@NetworkInputRecord@@QBEEXZ",
+   "pdb_length": 225,
+   "fields": [],
+   "cases": 1280,
+   "ordinary": [
+    {
+     "rva": "0x3b90",
+     "digest": "89ef1cd75c57274c6db5cf44c330894fc904b8428e5469e2591ed5ea6d46f309",
+     "raw": true
+    },
+    {
+     "rva": "0x3ef0",
+     "digest": "89ef1cd75c57274c6db5cf44c330894fc904b8428e5469e2591ed5ea6d46f309",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x3b90",
+     "digest": "89ef1cd75c57274c6db5cf44c330894fc904b8428e5469e2591ed5ea6d46f309",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "89ef1cd75c57274c6db5cf44c330894fc904b8428e5469e2591ed5ea6d46f309",
+     "raw": true
+    }
+   ],
+   "domain": "Unchanged real in-memory fixed-size record method; independent original interval 225/240 (original actual PE evidence for successor 408220, 54 decoded direct callers). Native real PDB and original/linked direct call chain, complete original raw interval; two known actual callers separately checked. Offline synthetic record observation, 1280 independent cases, every payload byte isolated, 32 alignments, no external reads or writes, full state/real return and ordered reads match, reachable 198/225 original instructions, remaining compiled fixed-length paths not exercised. Actual all prior 39 historic source behaviors and two old auxiliary seeds separately preserved; 25 old complete roots and seven helpers reused without duplicate score. Existing method unchanged; no network, deployed code, external data, calibration or bypass."
+  }
+ },
+ "native_entries": {
+  "0x408130": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 9,
+     "pdb_length": 75,
+     "pdb_name": "NetworkWorld::f_408080",
+     "symbol": "?f_408080@NetworkWorld@@QAEXXZ"
+    }
+   ],
+   "pdb_name": "NetworkInputRecord::network_checksum",
+   "retail_chain": [
+    {
+     "address": "0x408080",
+     "length": 75,
+     "offset": 9
+    }
+   ],
+   "symbol": "?network_checksum@NetworkInputRecord@@QBEEXZ",
+   "pdb_length": 225,
+   "layout_rva": {
+    "primary": [
+     "0x3b90",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x3b90",
+     "0x3ef0"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x3cd0"
+     ],
+     [
+      "0x2540"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x3cd0"
+     ],
+     [
+      "0x4030"
+     ]
+    ]
+   }
+  }
+ }
+}

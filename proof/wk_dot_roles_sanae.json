@@ -1,0 +1,163 @@
+{
+ "module": "wk_dot_roles_sanae",
+ "report": "wk_dot_roles_sanae-1",
+ "ordinary": "portable-wk_dot_roles_sanae",
+ "source_sha256": "369be48d9ab2611fc1c2ce814c2c83d7acdb7ab83068d650a68a0f76d08016b3",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 608,
+  "length": 8,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 608,
+  "length": 8,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_roles_sanae_suite",
+ "observed": {
+  "cases": 336,
+  "invocations": 1008,
+  "failures": 0,
+  "roots": 2
+ },
+ "entries": {
+  "0x418d20": {
+   "body": 198,
+   "span": 208,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "1fa226e690220e379da194d65d0ae65716eb2eacde4c82c1b46d37b183d8ca47",
+   "body_sha256": "a18164cf360fb7da6b416bb2b4c0291c7f5a921d63fa1af3ca8378c8f9c30334",
+   "symbol": "?begin_spell@EXSanaeInf@@UAEHXZ",
+   "pdb_length": 198,
+   "fields": [
+    [
+     142,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ],
+    [
+     171,
+     "abs32",
+     "0x5aa3a0",
+     "__real@43000000",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x2dfd0",
+     "digest": "0270a6cb64ceafc48483d6e3702fbb6209389381732f52b7c0490faa5c0258c0",
+     "raw": false
+    },
+    {
+     "rva": "0x2e360",
+     "digest": "e74059e78437ec32af2f567ec9d6d2349d04620e9e2fe1a1a509a4f46eed978f",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2dfd0",
+     "digest": "0270a6cb64ceafc48483d6e3702fbb6209389381732f52b7c0490faa5c0258c0",
+     "raw": false
+    },
+    {
+     "rva": "0x1060",
+     "digest": "e74059e78437ec32af2f567ec9d6d2349d04620e9e2fe1a1a509a4f46eed978f",
+     "raw": false
+    }
+   ],
+   "domain": "Original verified native role slot and independent original 198 body/208 interval; actual complete direct RTTI ownership, full byte, true references, original and two MSVC images execution coverage. Actual clock, RNG and role state with named generation/player refresh/shot/VM/device boundaries where used. No downstream or GPU completeness credit."
+  },
+  "0x53e330": {
+   "body": 90,
+   "span": 96,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+   "body_sha256": "5080f629fd2d7e73e6a3317863cee11db30ea61e446ddcbc5a2d1edb9f89097f",
+   "symbol": "?retire_children@EXSanaeInf@@UAEHXZ",
+   "pdb_length": 90,
+   "fields": [],
+   "cases": 144,
+   "ordinary": [
+    {
+     "rva": "0x2e0a0",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    },
+    {
+     "rva": "0x2e430",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2e0a0",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    }
+   ],
+   "domain": "Original verified native role slot and independent original 90 body/96 interval; actual complete direct RTTI ownership, full byte, true references, original and two MSVC images execution coverage. Actual clock, RNG and role state with named generation/player refresh/shot/VM/device boundaries where used. No downstream or GPU completeness credit."
+  }
+ },
+ "native_entries": {
+  "0x418d20": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXSanaeInf@@",
+   "linked_vtable": "??_7EXSanaeInf@@6B@",
+   "pdb_name": "EXSanaeInf::begin_spell",
+   "retail_type": ".?AVEXSanaeInf@@",
+   "retail_vtable": "0x5a8cc0",
+   "slot": 4,
+   "symbol": "?begin_spell@EXSanaeInf@@UAEHXZ",
+   "pdb_length": 198,
+   "layout_rva": {
+    "primary": [
+     "0x2dfd0",
+     "0x1060"
+    ],
+    "ordinary": [
+     "0x2dfd0",
+     "0x2e360"
+    ]
+   }
+  },
+  "0x53e330": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXSanaeInf@@",
+   "linked_vtable": "??_7EXSanaeInf@@6B@",
+   "pdb_name": "EXSanaeInf::retire_children",
+   "retail_type": ".?AVEXSanaeInf@@",
+   "retail_vtable": "0x5a8cc0",
+   "slot": 16,
+   "symbol": "?retire_children@EXSanaeInf@@UAEHXZ",
+   "pdb_length": 90,
+   "layout_rva": {
+    "primary": [
+     "0x2e0a0",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x2e0a0",
+     "0x2e430"
+    ]
+   }
+  }
+ }
+}

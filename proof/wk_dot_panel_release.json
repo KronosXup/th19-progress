@@ -1,0 +1,64 @@
+{
+ "module": "wk_dot_panel_release",
+ "report": "wk_dot_panel_release-1",
+ "ordinary": "portable-wk_dot_panel_release",
+ "source_sha256": "60525b65d95a9c67c437cd6dc160ef2669d6599e6bc1a974c50c9d7cc913e178",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 32,
+  "length": 4,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 32,
+  "length": 4,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_panel_release_probe",
+ "observed": {
+  "cases": 384,
+  "invocations": 1152,
+  "failures": 0,
+  "roots": 1
+ },
+ "entries": {
+  "0x4dbe80": {
+   "body": 3,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+   "body_sha256": "4bc724f3b1d0caf4fe369c18cba3102e6c4ea057f63fe1587e3973134a7f755e",
+   "symbol": "?f_4dbe80@@YAHPAUObject@@@Z",
+   "pdb_length": 3,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xd420",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0xd770",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xd420",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "domain": "True original release slot1 at independently referenced 0x59649C; independent successor 4DBE90 at 0x596424, exact original 3/16 raw, PDB3, A/B actual different relative placements. Actual guarded direct384 scenario and entire body; true original 24 scene panel creation, game task update, four-corner completion and signal60-frame expiry, 790 actual frames and192 true template installs per image, real original release exactly once ahead of actual storage free. Ordinary same-profile previous163, all six previously true callback full16 windows and previous default Bank complete16 preserved. No additional credit."
+  }
+ }
+}

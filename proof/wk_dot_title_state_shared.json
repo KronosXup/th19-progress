@@ -1,0 +1,66 @@
+{
+ "module": "wk_dot_title_state_shared",
+ "report": "wk_dot_title_state_shared-1",
+ "ordinary": "portable-wk_dot_title_state_shared",
+ "source_sha256": "51361a22d7c2b21ec575126961f9959997f272cde191af8fa7d508981a71746d",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 800,
+  "length": 16,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 800,
+  "length": 16,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_title_state_shared_suite",
+ "observed": {
+  "cases": 4392,
+  "invocations": 13176,
+  "failures": 0,
+  "roots": 4
+ },
+ "entries": {
+  "0x4316b0": {
+   "body": 108,
+   "span": 112,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "34f41ccf20fcb6fa4779fe6bfd50d37613d0395a7a5e5d157afc1d4a37b64c46",
+   "body_sha256": "cdb33eb699c0e0d858ef1afbec68e1bccd9d850289f1151f13a2850ed155cf75",
+   "symbol": "?f_4316b0@TitleInf@@QAEXH@Z",
+   "pdb_length": 108,
+   "fields": [],
+   "cases": 960,
+   "ordinary": [
+    {
+     "rva": "0x1530",
+     "digest": "34f41ccf20fcb6fa4779fe6bfd50d37613d0395a7a5e5d157afc1d4a37b64c46",
+     "raw": true
+    },
+    {
+     "rva": "0x1880",
+     "digest": "34f41ccf20fcb6fa4779fe6bfd50d37613d0395a7a5e5d157afc1d4a37b64c46",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1530",
+     "digest": "34f41ccf20fcb6fa4779fe6bfd50d37613d0395a7a5e5d157afc1d4a37b64c46",
+     "raw": true
+    },
+    {
+     "rva": "0x1120",
+     "digest": "34f41ccf20fcb6fa4779fe6bfd50d37613d0395a7a5e5d157afc1d4a37b64c46",
+     "raw": true
+    }
+   ],
+   "domain": "Actual TitleInf mode transition with original independent observed successor431720 (v24 original witness, original real vtable relocation) 108/112 raw, 40 original direct callers. Real original receiver layout 0x61ec, old mode to previous, new mode, phase and clock state in actual write order; fresh/init/repeated signed mode values, full memory, exact 108 original executable bytes; no claim that unstudied TitleInf virtual constructor/destructor or entire title parser parent is byte matched. Natural same-title state+previous sealed1242 shared text parser, full prior three and historical exact samples preserved; old broad 534C70 same-RVA rejection preserved as separate previous failed context."
+  }
+ }
+}

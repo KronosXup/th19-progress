@@ -1,0 +1,684 @@
+{
+ "module": "wk_dot_maincast_parents",
+ "report": "wk_dot_maincast_parents-1",
+ "ordinary": "portable-wk_dot_maincast_parents",
+ "source_sha256": "9ddadc66d1e0c5fb199d5245a9653ef56879a939a1844f9434c15045c4c4f706",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 3264,
+  "length": 20,
+  "symbol": 102,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 3264,
+  "length": 20,
+  "symbol": 102,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_maincast_suite",
+ "observed": {
+  "cases": 1568,
+  "invocations": 4704,
+  "failures": 0,
+  "roots": 5
+ },
+ "entries": {
+  "0x417000": {
+   "body": 93,
+   "span": 96,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "bc5953372e1bf20e53b2c56936c91851d7461c3b6826e98beabfef49c3147359",
+   "body_sha256": "aed8d7f3abcaf7c54dc90baf563dd581e7fbf53ef9221d1e20a3f8f760ec0f07",
+   "symbol": "?special@EXReimuInf@@UBE_NXZ",
+   "pdb_length": 93,
+   "fields": [],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x308d0",
+     "digest": "bc5953372e1bf20e53b2c56936c91851d7461c3b6826e98beabfef49c3147359",
+     "raw": true
+    },
+    {
+     "rva": "0x30c30",
+     "digest": "bc5953372e1bf20e53b2c56936c91851d7461c3b6826e98beabfef49c3147359",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x308d0",
+     "digest": "bc5953372e1bf20e53b2c56936c91851d7461c3b6826e98beabfef49c3147359",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "bc5953372e1bf20e53b2c56936c91851d7461c3b6826e98beabfef49c3147359",
+     "raw": true
+    }
+   ],
+   "domain": "Original verified native role slot and independent original 93 body/96 interval; actual complete direct RTTI ownership, full byte, true references, original and two MSVC images execution coverage. Actual clock, RNG and role state with named generation/player refresh/shot/VM/device boundaries where used. No downstream or GPU completeness credit."
+  },
+  "0x53ac80": {
+   "body": 638,
+   "span": 640,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "0bc4105b3bfcc5365954c827902d6b38d9528838443c0656ead1a7d5070546a9",
+   "body_sha256": "7975a151e2e244604d17f69b6d278e05bfa6ff31ce63743298339e3c382b8744",
+   "symbol": "?advance_wave@EXReimuInf@@UAEHXZ",
+   "pdb_length": 638,
+   "fields": [
+    [
+     25,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     43,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     71,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     81,
+     "abs32",
+     "0x59d518",
+     "_reimu_prices",
+     0
+    ],
+    [
+     128,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     135,
+     "abs32",
+     "0x59d518",
+     "_reimu_prices",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     264,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     269,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     289,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     294,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     318,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     330,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     342,
+     "abs32",
+     "0x5aa364",
+     "__real@42700000",
+     0
+    ],
+    [
+     352,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     397,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     402,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     426,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     450,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     458,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     475,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     483,
+     "abs32",
+     "0x5aa3c8",
+     "__real@43200000",
+     0
+    ],
+    [
+     543,
+     "rel32",
+     "0x54f990",
+     "?support_54f990@AttackPool@@QAEHHHH@Z",
+     0
+    ],
+    [
+     555,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     626,
+     "rel32",
+     "0x50d640",
+     "?support_50d640@ExtraAttackCharaBaseInf@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x30b30",
+     "digest": "66595e331dc49ed600d280696dcec48c2c3aaa0f5c7c7ddd679d84182da03b95",
+     "raw": false
+    },
+    {
+     "rva": "0x30e90",
+     "digest": "5db88254d794c1c40057c8236a93aa024187b4032e62dd4f7a1437982c9d2126",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x30b30",
+     "digest": "3f2a7d7f62c3ada3b502ce5da135c350a270795a8dae00353dcc00cb4c9e211c",
+     "raw": false
+    },
+    {
+     "rva": "0x13e0",
+     "digest": "0de2306471cff14c75ec91df71b9aa2f7694d3a4820e2a4b4c94a35cbb462f69",
+     "raw": false
+    }
+   ],
+   "domain": "Original verified native role slot and independent original 638 body/640 interval; actual complete direct RTTI ownership, full byte, true references, original and two MSVC images execution coverage. Actual clock, RNG and role state with named generation/player refresh/shot/VM/device boundaries where used. No downstream or GPU completeness credit."
+  },
+  "0x53af00": {
+   "body": 90,
+   "span": 96,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+   "body_sha256": "5080f629fd2d7e73e6a3317863cee11db30ea61e446ddcbc5a2d1edb9f89097f",
+   "symbol": "?retire_children@EXReimuInf@@UAEHXZ",
+   "pdb_length": 90,
+   "fields": [],
+   "cases": 144,
+   "ordinary": [
+    {
+     "rva": "0x309e0",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    },
+    {
+     "rva": "0x30d40",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x309e0",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    },
+    {
+     "rva": "0x1380",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    }
+   ],
+   "domain": "Original verified native role slot and independent original 90 body/96 interval; actual complete direct RTTI ownership, full byte, true references, original and two MSVC images execution coverage. Actual clock, RNG and role state with named generation/player refresh/shot/VM/device boundaries where used. No downstream or GPU completeness credit."
+  },
+  "0x53cbe0": {
+   "body": 690,
+   "span": 704,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "ff8d4d86191730222abd1381b6959b0bc063fac5e5b74a6b12f47804f97d2f39",
+   "body_sha256": "9cec8fd65da648956870cc0f82af3889fc2bead10ba9190dff82de1b92ad444c",
+   "symbol": "?advance_wave@EXMarisaInf@@UAEHXZ",
+   "pdb_length": 690,
+   "fields": [
+    [
+     25,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     43,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     71,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     81,
+     "abs32",
+     "0x59d7d8",
+     "_marisa_prices",
+     0
+    ],
+    [
+     128,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     135,
+     "abs32",
+     "0x59d7d8",
+     "_marisa_prices",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     271,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     276,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     296,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     301,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     325,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     337,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     349,
+     "abs32",
+     "0x5aa364",
+     "__real@42700000",
+     0
+    ],
+    [
+     359,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     397,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     402,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     426,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     450,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     458,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     475,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     483,
+     "abs32",
+     "0x5aa3c8",
+     "__real@43200000",
+     0
+    ],
+    [
+     550,
+     "rel32",
+     "0x54f990",
+     "?support_54f990@AttackPool@@QAEHHHH@Z",
+     0
+    ],
+    [
+     585,
+     "rel32",
+     "0x54f990",
+     "?support_54f990@AttackPool@@QAEHHHH@Z",
+     0
+    ],
+    [
+     607,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     678,
+     "rel32",
+     "0x50d640",
+     "?support_50d640@ExtraAttackCharaBaseInf@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x31180",
+     "digest": "3bccef1f997664f767ddf6bbb8c9cb15483097d9d26dab9fb29ad1a234418598",
+     "raw": false
+    },
+    {
+     "rva": "0x314e0",
+     "digest": "ce9d55c938be2dda8c7a2cecdec389ac16c40c75b7be9c928b488288b298bc47",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x31180",
+     "digest": "ed592ebba24f9a191a76c6f80d681a14e7cc4020959df0b52cda063da7397b18",
+     "raw": false
+    },
+    {
+     "rva": "0x10c0",
+     "digest": "dc931d131ab06721d5b62fd579a9248309de73f01b19c1611a052bc321f29cbf",
+     "raw": false
+    }
+   ],
+   "domain": "Original verified native role slot and independent original 690 body/704 interval; actual complete direct RTTI ownership, full byte, true references, original and two MSVC images execution coverage. Actual clock, RNG and role state with named generation/player refresh/shot/VM/device boundaries where used. No downstream or GPU completeness credit."
+  },
+  "0x53cea0": {
+   "body": 90,
+   "span": 96,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+   "body_sha256": "5080f629fd2d7e73e6a3317863cee11db30ea61e446ddcbc5a2d1edb9f89097f",
+   "symbol": "?retire_children@EXMarisaInf@@UAEHXZ",
+   "pdb_length": 90,
+   "fields": [],
+   "cases": 144,
+   "ordinary": [
+    {
+     "rva": "0x30fc0",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    },
+    {
+     "rva": "0x31320",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x30fc0",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    },
+    {
+     "rva": "0x1060",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    }
+   ],
+   "domain": "Original verified native role slot and independent original 90 body/96 interval; actual complete direct RTTI ownership, full byte, true references, original and two MSVC images execution coverage. Actual clock, RNG and role state with named generation/player refresh/shot/VM/device boundaries where used. No downstream or GPU completeness credit."
+  }
+ },
+ "native_entries": {
+  "0x417000": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXReimuInf@@",
+   "linked_vtable": "??_7EXReimuInf@@6B@",
+   "pdb_name": "EXReimuInf::special",
+   "retail_type": ".?AVEXReimuInf@@",
+   "retail_vtable": "0x5a8a18",
+   "slot": 8,
+   "symbol": "?special@EXReimuInf@@UBE_NXZ",
+   "pdb_length": 93,
+   "layout_rva": {
+    "primary": [
+     "0x308d0",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x308d0",
+     "0x30c30"
+    ]
+   }
+  },
+  "0x53ac80": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXReimuInf@@",
+   "linked_vtable": "??_7EXReimuInf@@6B@",
+   "pdb_name": "EXReimuInf::advance_wave",
+   "retail_type": ".?AVEXReimuInf@@",
+   "retail_vtable": "0x5a8a18",
+   "slot": 11,
+   "symbol": "?advance_wave@EXReimuInf@@UAEHXZ",
+   "pdb_length": 638,
+   "layout_rva": {
+    "primary": [
+     "0x30b30",
+     "0x13e0"
+    ],
+    "ordinary": [
+     "0x30b30",
+     "0x30e90"
+    ]
+   }
+  },
+  "0x53af00": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXReimuInf@@",
+   "linked_vtable": "??_7EXReimuInf@@6B@",
+   "pdb_name": "EXReimuInf::retire_children",
+   "retail_type": ".?AVEXReimuInf@@",
+   "retail_vtable": "0x5a8a18",
+   "slot": 16,
+   "symbol": "?retire_children@EXReimuInf@@UAEHXZ",
+   "pdb_length": 90,
+   "layout_rva": {
+    "primary": [
+     "0x309e0",
+     "0x1380"
+    ],
+    "ordinary": [
+     "0x309e0",
+     "0x30d40"
+    ]
+   }
+  },
+  "0x53cbe0": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXMarisaInf@@",
+   "linked_vtable": "??_7EXMarisaInf@@6B@",
+   "pdb_name": "EXMarisaInf::advance_wave",
+   "retail_type": ".?AVEXMarisaInf@@",
+   "retail_vtable": "0x5a8ba8",
+   "slot": 11,
+   "symbol": "?advance_wave@EXMarisaInf@@UAEHXZ",
+   "pdb_length": 690,
+   "layout_rva": {
+    "primary": [
+     "0x31180",
+     "0x10c0"
+    ],
+    "ordinary": [
+     "0x31180",
+     "0x314e0"
+    ]
+   }
+  },
+  "0x53cea0": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXMarisaInf@@",
+   "linked_vtable": "??_7EXMarisaInf@@6B@",
+   "pdb_name": "EXMarisaInf::retire_children",
+   "retail_type": ".?AVEXMarisaInf@@",
+   "retail_vtable": "0x5a8ba8",
+   "slot": 16,
+   "symbol": "?retire_children@EXMarisaInf@@UAEHXZ",
+   "pdb_length": 90,
+   "layout_rva": {
+    "primary": [
+     "0x30fc0",
+     "0x1060"
+    ],
+    "ordinary": [
+     "0x30fc0",
+     "0x31320"
+    ]
+   }
+  }
+ }
+}

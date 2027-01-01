@@ -1,0 +1,148 @@
+{
+ "module": "wk_dot_card_timing_native",
+ "report": "wk_dot_card_timing_native-1",
+ "ordinary": "portable-wk_dot_card_timing_native",
+ "source_sha256": "bbbe78bc46c8be928a559d9414693897c9958764220c81521d59efe6b1b56e39",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 160,
+  "length": 4,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 160,
+  "length": 4,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_card_timing_native",
+ "observed": {
+  "cases": 419,
+  "invocations": 1257,
+  "failures": 0,
+  "roots": 1
+ },
+ "entries": {
+  "0x40e550": {
+   "body": 67,
+   "span": 80,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "61aec7f65453be0eafc3038737c6ad5b9d71d2801064546624a3e6db4cb980d5",
+   "body_sha256": "c2aa5e35e392ad4b9955724bbbf6d24362bec080a8839f0844576b0515e6484d",
+   "symbol": "?encodeTiming@CardInf@@QAEXHH@Z",
+   "pdb_length": 67,
+   "fields": [],
+   "cases": 419,
+   "ordinary": [
+    {
+     "rva": "0x1190",
+     "digest": "61aec7f65453be0eafc3038737c6ad5b9d71d2801064546624a3e6db4cb980d5",
+     "raw": true
+    },
+    {
+     "rva": "0x14e0",
+     "digest": "61aec7f65453be0eafc3038737c6ad5b9d71d2801064546624a3e6db4cb980d5",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1190",
+     "digest": "61aec7f65453be0eafc3038737c6ad5b9d71d2801064546624a3e6db4cb980d5",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "61aec7f65453be0eafc3038737c6ad5b9d71d2801064546624a3e6db4cb980d5",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original CardInf::encodeTiming direct caller 4F6E76, original CardInf native COL5AF5D8/vtable5A8420 and factory4F71E0 stores same object at global5D1A70 followed by original dispatch4B6650→4F6C60. Whole67/80 raw, exact PDB, original scope and actual different ordered/ordinary A/B RVAs. New419 independently seeded actual full owner and ordered writes each layout. Earlier original guarded-3 Clock scope283/288 PDB284 existing, 25 original references, 33162 actual prior original seeded timer cases99486 calls, true WinMM/QPC and real runtime lock, frozen original clock digest unchanged. Two normal actual source units, 102 exact independently verified original vendor MAP non-scoring records only, fixed original SDK import identity and original stock libraries. Actual full parent state/real calls pass but75 ordered writes per candidate differ, parent not scored. Wrong encoder negative both images rejected. No audio or display service required for new root; OS time/lock host boundaries for unscored old clock. No duplicate credit."
+  }
+ },
+ "stock": {
+  "profile": "vendor-stock-v4",
+  "libraries": [
+   "libcpmt.lib",
+   "libcmt.lib",
+   "libvcruntime.lib",
+   "libucrt.lib",
+   "kernel32.lib",
+   "winmm.lib"
+  ],
+  "sha256": {
+   "libcpmt.lib": "830460e1a3cd9c0ec31d5c302bf041343eff68b0d842887e14c7e9c26e0f3b70",
+   "libcmt.lib": "e2faa54b5ecde1b6b5ae77fd38997d8a9734d938e4c8655b1a536b7534dfad20",
+   "libvcruntime.lib": "8a9fbbf769dc54a31266ec0dd5576a14485b8e48da15815253995c97e381dcb3",
+   "libucrt.lib": "20b6a9d5e1e2198c8a7868045fae496c6a1b6743f22d1486920335f7c90bc860",
+   "kernel32.lib": "2bfc8d566e1ac333598cb39eaf61d6b4dec4ba9fe4fe8b2cd5f4da7189dd2618",
+   "winmm.lib": "fcd574d86547eddce8baec82fea8f046e332d4e6a11b9259a28f188d88fee227",
+   "libcmt.i386.pdb": "cb030fd7294b18c2e183e21dbd0eb8955206973d1b256a09975d93c3a1bc439c",
+   "libcpmt.i386.pdb": "8b0a3914040b5ee36bbb23681e1eacf090620db2c2aee93e0dd9cefe37865a13",
+   "libvcruntime.i386.pdb": "a85cfc2c47270eb69fe52cffbb16a87ad19a5f1e4571fc89d3025ab129306882"
+  },
+  "primary": "aa9d8eb688b39cabbc87a4a821332f1949c4f9f6714db3f4343bef47970f02ba",
+  "ordinary": "6517908a229e8bdc8e9f06828abd94e80847a8def4c8a87baea442924c12106d",
+  "observation": {
+   "evidence_sha256": "18fdccadbe7cf7f550a41fd30c24187d15b506b67bdcec2440c479a6a1143950",
+   "version": "vendor-map-narrow-v2"
+  },
+  "header_records": 102,
+  "header_sha256": "ed15a41b6e5000e5eb18cf2df47522a544242a7ee96a1274ef8698220eba7f52",
+  "imports": 97,
+  "imports_sha256": "4e2d0d2878ba71ab585680429b9762e75594137709395fc150d6e5024712ca1b",
+  "exception_pair": false
+ },
+ "native_entries": {
+  "0x40e550": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 541,
+     "pdb_length": 559,
+     "pdb_name": "CardInf::settleTiming",
+     "symbol": "?settleTiming@CardInf@@QAEXXZ"
+    }
+   ],
+   "pdb_name": "CardInf::encodeTiming",
+   "retail_chain": [
+    {
+     "address": "0x4f6c60",
+     "length": 552,
+     "offset": 534
+    }
+   ],
+   "symbol": "?encodeTiming@CardInf@@QAEXHH@Z",
+   "pdb_length": 67,
+   "layout_rva": {
+    "primary": [
+     "0x1190",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x1190",
+     "0x14e0"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x11e0"
+     ],
+     [
+      "0x11e0"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x11e0"
+     ],
+     [
+      "0x1530"
+     ]
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "module": "wk_dot_trophy_dequeue",
+ "report": "wk_dot_trophy_dequeue-1",
+ "ordinary": "portable-wk_dot_trophy_dequeue",
+ "source_sha256": "3d3d260e8d3212ff9505ceefc4863a602a0b05b6c1241b3905a333b984406c4c",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 256,
+  "length": 4,
+  "symbol": 2,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 256,
+  "length": 4,
+  "symbol": 2,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_trophy_dequeue_probe",
+ "observed": {
+  "cases": 2124,
+  "invocations": 6372,
+  "failures": 0,
+  "roots": 1
+ },
+ "entries": {
+  "0x40a8e0": {
+   "body": 128,
+   "span": 128,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "52b7bb16ddbc877b359343a3349d74be06d01bb041a7a423a216e49154a7d170",
+   "body_sha256": "52b7bb16ddbc877b359343a3349d74be06d01bb041a7a423a216e49154a7d170",
+   "symbol": "?dequeue@NetworkCommandQueue@@QAEHH@Z",
+   "pdb_length": 128,
+   "fields": [
+    [
+     113,
+     "rel32",
+     "0x40a960",
+     "?erase@?$deque@HV?$polymorphic_allocator@H@pmr@std@@@std@@QAE?AV?$_Deque_iterator@V?$_Deque_val@U?$_Deque_simple_types@H@std@@@std@@@2@V?$_Deque_const_iterator@V?$_Deque_val@U?$_Deque_simple_types@H@std@@@std@@@2@0@Z",
+     0
+    ]
+   ],
+   "cases": 2124,
+   "ordinary": [
+    {
+     "rva": "0x1fb70",
+     "digest": "b8ab6c4f105ba8fb4330faa2b220d9f5ec0e2c6657cbb8e44d9b4b795f473dcf",
+     "raw": false
+    },
+    {
+     "rva": "0x1feb0",
+     "digest": "b8ab6c4f105ba8fb4330faa2b220d9f5ec0e2c6657cbb8e44d9b4b795f473dcf",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1fb70",
+     "digest": "b8ab6c4f105ba8fb4330faa2b220d9f5ec0e2c6657cbb8e44d9b4b795f473dcf",
+     "raw": false
+    },
+    {
+     "rva": "0x10d0",
+     "digest": "7e517b0e56c4d76934440dfe45d530488d477b458899e49e3d848182deecb621",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original legal PMR int deque front consumption in true TrophyInf::step (original55BF60+9B direct call, linked true battle.obj TrophyInf::step+94). Original128/128 mapped, one genuine reference to true std::pmr::deque<int>::erase 484/496 complete raw and independently observed PDB/Ghidra, helper itself not scored. Legal allocated map/proxy/block states only, signed/zero command values, 2124 CPU calls per mirror, complete data/read/ordered writes and branch coverage126/128; impossible null-receiver branch not claimed. Real original stock archive+PDB hash pinned, original /WX flags and old byte/native gate retained; 117 precisely witnessed nonresident metadata records never score. Real normal production Trophy factory/caption path and six old genuine archive/render/lifetime/pair regressions replay on independent ordered and real ordinary same source; missing-resource full factory failure still not claimed. No whole Trophy parent or other uncredited helper claim."
+  }
+ },
+ "stock": {
+  "profile": "vendor-stock-v1",
+  "libraries": [
+   "libcpmt.lib",
+   "libcmt.lib",
+   "libvcruntime.lib",
+   "libucrt.lib",
+   "kernel32.lib"
+  ],
+  "sha256": {
+   "libcpmt.lib": "830460e1a3cd9c0ec31d5c302bf041343eff68b0d842887e14c7e9c26e0f3b70",
+   "libcmt.lib": "e2faa54b5ecde1b6b5ae77fd38997d8a9734d938e4c8655b1a536b7534dfad20",
+   "libvcruntime.lib": "8a9fbbf769dc54a31266ec0dd5576a14485b8e48da15815253995c97e381dcb3",
+   "libucrt.lib": "20b6a9d5e1e2198c8a7868045fae496c6a1b6743f22d1486920335f7c90bc860",
+   "kernel32.lib": "2bfc8d566e1ac333598cb39eaf61d6b4dec4ba9fe4fe8b2cd5f4da7189dd2618",
+   "libcmt.i386.pdb": "cb030fd7294b18c2e183e21dbd0eb8955206973d1b256a09975d93c3a1bc439c",
+   "libcpmt.i386.pdb": "8b0a3914040b5ee36bbb23681e1eacf090620db2c2aee93e0dd9cefe37865a13",
+   "libvcruntime.i386.pdb": "a85cfc2c47270eb69fe52cffbb16a87ad19a5f1e4571fc89d3025ab129306882"
+  },
+  "primary": "20524b3c8bd359b4048e4dbca824ebcec9096f74f3d87cbd90e74017fbc18a8a",
+  "ordinary": "98a2d2b712bcedeb0303fd74afb99d7d981c5174639626c0504829c48b1d507a",
+  "observation": {
+   "evidence_sha256": "f4dd58480a40de07b44e9f21c287dbd446a3f612913b21f917059be53dd0d8e1",
+   "version": "vendor-map-v1"
+  },
+  "header_records": 117,
+  "header_sha256": "76a947e7e4e0c0b2ef1a887a4b1ea1da82e646e6ff3462dfa1855070981bab41",
+  "imports": 145,
+  "imports_sha256": "1492d2a2d05c7b39a827ca819b6640de0e74782795a0b77af1681d035729eced",
+  "exception_pair": true
+ },
+ "native_entries": {
+  "0x40a8e0": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 148,
+     "pdb_length": 480,
+     "pdb_name": "TrophyInf::step",
+     "symbol": "?step@TrophyInf@@QAEHXZ"
+    }
+   ],
+   "pdb_name": "NetworkCommandQueue::dequeue",
+   "retail_chain": [
+    {
+     "address": "0x55bf60",
+     "length": 493,
+     "offset": 155
+    }
+   ],
+   "symbol": "?dequeue@NetworkCommandQueue@@QAEHH@Z",
+   "pdb_length": 128,
+   "layout_rva": {
+    "primary": [
+     "0x1fb70",
+     "0x10d0"
+    ],
+    "ordinary": [
+     "0x1fb70",
+     "0x1feb0"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x20080"
+     ],
+     [
+      "0x20080"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x20080"
+     ],
+     [
+      "0x203c0"
+     ]
+    ]
+   }
+  }
+ }
+}

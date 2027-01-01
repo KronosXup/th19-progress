@@ -1,0 +1,530 @@
+{
+ "module": "wk_dot_roles_aun",
+ "report": "wk_dot_roles_aun-1",
+ "ordinary": "portable-wk_dot_roles_aun",
+ "source_sha256": "369be48d9ab2611fc1c2ce814c2c83d7acdb7ab83068d650a68a0f76d08016b3",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 2400,
+  "length": 20,
+  "symbol": 58,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 2400,
+  "length": 20,
+  "symbol": 58,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_roles_aun_suite",
+ "observed": {
+  "cases": 1024,
+  "invocations": 3072,
+  "failures": 0,
+  "roots": 5
+ },
+ "entries": {
+  "0x41a920": {
+   "body": 134,
+   "span": 144,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "2d9607f07d72708aac73f9f256a95a93254bc0d04fd7dd32f5b65fb23d74b99a",
+   "body_sha256": "9d318a7ccf83411bfd04c48e4d57d8a04fba942906942aafafe761d58a3baa82",
+   "symbol": "?set_target@EXAunInf@@UAEHPBUVec@@@Z",
+   "pdb_length": 134,
+   "fields": [],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x2ede0",
+     "digest": "2d9607f07d72708aac73f9f256a95a93254bc0d04fd7dd32f5b65fb23d74b99a",
+     "raw": true
+    },
+    {
+     "rva": "0x2f170",
+     "digest": "2d9607f07d72708aac73f9f256a95a93254bc0d04fd7dd32f5b65fb23d74b99a",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2ede0",
+     "digest": "2d9607f07d72708aac73f9f256a95a93254bc0d04fd7dd32f5b65fb23d74b99a",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "2d9607f07d72708aac73f9f256a95a93254bc0d04fd7dd32f5b65fb23d74b99a",
+     "raw": true
+    }
+   ],
+   "domain": "Original verified native role slot and independent original 134 body/144 interval; actual complete direct RTTI ownership, full byte, true references, original and two MSVC images execution coverage. Actual clock, RNG and role state with named generation/player refresh/shot/VM/device boundaries where used. No downstream or GPU completeness credit."
+  },
+  "0x41a9b0": {
+   "body": 174,
+   "span": 176,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "e1984324ebc79e4ef01fefbf96f256e4db3467184dd554f09b427e82b5d55dc5",
+   "body_sha256": "1ce2550967c6e7a08c1f6361bf36e4796f9fa731edcd7f4611d9085066a9f1fd",
+   "symbol": "?begin_spell@EXAunInf@@UAEHXZ",
+   "pdb_length": 174,
+   "fields": [],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x2ee70",
+     "digest": "e1984324ebc79e4ef01fefbf96f256e4db3467184dd554f09b427e82b5d55dc5",
+     "raw": true
+    },
+    {
+     "rva": "0x2f200",
+     "digest": "e1984324ebc79e4ef01fefbf96f256e4db3467184dd554f09b427e82b5d55dc5",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2ee70",
+     "digest": "e1984324ebc79e4ef01fefbf96f256e4db3467184dd554f09b427e82b5d55dc5",
+     "raw": true
+    },
+    {
+     "rva": "0x1400",
+     "digest": "e1984324ebc79e4ef01fefbf96f256e4db3467184dd554f09b427e82b5d55dc5",
+     "raw": true
+    }
+   ],
+   "domain": "Original verified native role slot and independent original 174 body/176 interval; actual complete direct RTTI ownership, full byte, true references, original and two MSVC images execution coverage. Actual clock, RNG and role state with named generation/player refresh/shot/VM/device boundaries where used. No downstream or GPU completeness credit."
+  },
+  "0x53eb60": {
+   "body": 751,
+   "span": 752,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "61ab17b67276c81ca284afb6e0b75f25a5670a5fd74c58c2ed324515eb9cc10d",
+   "body_sha256": "1829445b50715d9627c1fe6f5a28ecd14808623931b774225e4ba19226251812",
+   "symbol": "?advance_wave@EXAunInf@@UAEHXZ",
+   "pdb_length": 751,
+   "fields": [
+    [
+     26,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     43,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     71,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     81,
+     "abs32",
+     "0x59df78",
+     "_aun_prices",
+     0
+    ],
+    [
+     128,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     135,
+     "abs32",
+     "0x59df78",
+     "_aun_prices",
+     0
+    ],
+    [
+     175,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     271,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     276,
+     "abs32",
+     "0x5c6620",
+     "_rng1",
+     0
+    ],
+    [
+     296,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     301,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     325,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     337,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     349,
+     "abs32",
+     "0x5aa364",
+     "__real@42700000",
+     0
+    ],
+    [
+     359,
+     "rel32",
+     "0x402540",
+     "?next@Rng@@QAEIXZ",
+     0
+    ],
+    [
+     397,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     402,
+     "abs32",
+     "0x5c6630",
+     "_rng1",
+     16
+    ],
+    [
+     426,
+     "abs32",
+     "0x5aa660",
+     "__xmm@41f00000000000000000000000000000",
+     0
+    ],
+    [
+     450,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     458,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     475,
+     "abs32",
+     "0x5aa230",
+     "__real@3f800000",
+     0
+    ],
+    [
+     483,
+     "abs32",
+     "0x5aa3c8",
+     "__real@43200000",
+     0
+    ],
+    [
+     573,
+     "rel32",
+     "0x54f990",
+     "?support_54f990@AttackPool@@QAEHHHH@Z",
+     0
+    ],
+    [
+     594,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     637,
+     "rel32",
+     "0x54f990",
+     "?support_54f990@AttackPool@@QAEHHHH@Z",
+     0
+    ],
+    [
+     658,
+     "rel32",
+     "0x4026c0",
+     "??EClock@@QAEXH@Z",
+     0
+    ],
+    [
+     738,
+     "rel32",
+     "0x50d640",
+     "?support_50d640@ExtraAttackCharaBaseInf@@QAEHXZ",
+     0
+    ]
+   ],
+   "cases": 256,
+   "ordinary": [
+    {
+     "rva": "0x2f290",
+     "digest": "ed93fb8cc015456c89485fceb770b938f83de772327faf16e1322d82ef4e6ceb",
+     "raw": false
+    },
+    {
+     "rva": "0x2f620",
+     "digest": "83bc9b253384d8848f3a75e6c553aedf31ce5989a313c48627b046c8f52e7b3a",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2f290",
+     "digest": "ed93fb8cc015456c89485fceb770b938f83de772327faf16e1322d82ef4e6ceb",
+     "raw": false
+    },
+    {
+     "rva": "0x10b0",
+     "digest": "c578776d12afbdf532ca128364a301f672fd89e3d3310dcaa318e30620e9376c",
+     "raw": false
+    }
+   ],
+   "domain": "Original verified native role slot and independent original 751 body/752 interval; actual complete direct RTTI ownership, full byte, true references, original and two MSVC images execution coverage. Actual clock, RNG and role state with named generation/player refresh/shot/VM/device boundaries where used. No downstream or GPU completeness credit."
+  },
+  "0x53ee50": {
+   "body": 90,
+   "span": 96,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+   "body_sha256": "5080f629fd2d7e73e6a3317863cee11db30ea61e446ddcbc5a2d1edb9f89097f",
+   "symbol": "?retire_children@EXAunInf@@UAEHXZ",
+   "pdb_length": 90,
+   "fields": [],
+   "cases": 144,
+   "ordinary": [
+    {
+     "rva": "0x2f0d0",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    },
+    {
+     "rva": "0x2f460",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2f0d0",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    },
+    {
+     "rva": "0x13a0",
+     "digest": "e28cf53d4fd5659dddfc5a222894b087c66ba7f8fdf7825c4d5c33bde879a600",
+     "raw": true
+    }
+   ],
+   "domain": "Original verified native role slot and independent original 90 body/96 interval; actual complete direct RTTI ownership, full byte, true references, original and two MSVC images execution coverage. Actual clock, RNG and role state with named generation/player refresh/shot/VM/device boundaries where used. No downstream or GPU completeness credit."
+  },
+  "0x53f120": {
+   "body": 21,
+   "span": 32,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2cd54a2894528cde0a38f44edbc6a4f0f968ca934dd767648af579a2db301190",
+   "body_sha256": "bba184e738234220dde403d9a336987ff59f181820636838f7403af7f26fd252",
+   "symbol": "?finish@EXAunExtraInf@@UAEHXZ",
+   "pdb_length": 21,
+   "fields": [
+    [
+     8,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     14,
+     "rel32",
+     "0x4c50f0",
+     "?show@Manager@@QAEHPAUObject@@@Z",
+     0
+    ]
+   ],
+   "cases": 240,
+   "ordinary": [
+    {
+     "rva": "0x2e650",
+     "digest": "7b9db0f0293264a4070fd819f558a3514a6e4e76a08a7a3e98aadba33339b544",
+     "raw": false
+    },
+    {
+     "rva": "0x2e9e0",
+     "digest": "3c8bc8cb9844d383a9629f5b259abeb394a318c0ce1cb5c82dc503f44efd4d58",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x2e650",
+     "digest": "4b9cb1a2081503377153322d4c9f956c198a14e7540c39029bd58712f65c4755",
+     "raw": false
+    },
+    {
+     "rva": "0x1090",
+     "digest": "904076b7ac181487c02767767ed2c923656ee670124a28490af97a2a5e1f9e4c",
+     "raw": false
+    }
+   ],
+   "domain": "Original verified native role slot and independent original 21 body/32 interval; actual complete direct RTTI ownership, full byte, true references, original and two MSVC images execution coverage. Actual clock, RNG and role state with named generation/player refresh/shot/VM/device boundaries where used. No downstream or GPU completeness credit."
+  }
+ },
+ "native_entries": {
+  "0x41a920": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXAunInf@@",
+   "linked_vtable": "??_7EXAunInf@@6B@",
+   "pdb_name": "EXAunInf::set_target",
+   "retail_type": ".?AVEXAunInf@@",
+   "retail_vtable": "0x5a8de8",
+   "slot": 3,
+   "symbol": "?set_target@EXAunInf@@UAEHPBUVec@@@Z",
+   "pdb_length": 134,
+   "layout_rva": {
+    "primary": [
+     "0x2ede0",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x2ede0",
+     "0x2f170"
+    ]
+   }
+  },
+  "0x41a9b0": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXAunInf@@",
+   "linked_vtable": "??_7EXAunInf@@6B@",
+   "pdb_name": "EXAunInf::begin_spell",
+   "retail_type": ".?AVEXAunInf@@",
+   "retail_vtable": "0x5a8de8",
+   "slot": 4,
+   "symbol": "?begin_spell@EXAunInf@@UAEHXZ",
+   "pdb_length": 174,
+   "layout_rva": {
+    "primary": [
+     "0x2ee70",
+     "0x1400"
+    ],
+    "ordinary": [
+     "0x2ee70",
+     "0x2f200"
+    ]
+   }
+  },
+  "0x53eb60": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXAunInf@@",
+   "linked_vtable": "??_7EXAunInf@@6B@",
+   "pdb_name": "EXAunInf::advance_wave",
+   "retail_type": ".?AVEXAunInf@@",
+   "retail_vtable": "0x5a8de8",
+   "slot": 11,
+   "symbol": "?advance_wave@EXAunInf@@UAEHXZ",
+   "pdb_length": 751,
+   "layout_rva": {
+    "primary": [
+     "0x2f290",
+     "0x10b0"
+    ],
+    "ordinary": [
+     "0x2f290",
+     "0x2f620"
+    ]
+   }
+  },
+  "0x53ee50": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXAunInf@@",
+   "linked_vtable": "??_7EXAunInf@@6B@",
+   "pdb_name": "EXAunInf::retire_children",
+   "retail_type": ".?AVEXAunInf@@",
+   "retail_vtable": "0x5a8de8",
+   "slot": 16,
+   "symbol": "?retire_children@EXAunInf@@UAEHXZ",
+   "pdb_length": 90,
+   "layout_rva": {
+    "primary": [
+     "0x2f0d0",
+     "0x13a0"
+    ],
+    "ordinary": [
+     "0x2f0d0",
+     "0x2f460"
+    ]
+   }
+  },
+  "0x53f120": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXAunExtraInf@@",
+   "linked_vtable": "??_7EXAunExtraInf@@6B@",
+   "pdb_name": "EXAunExtraInf::finish",
+   "retail_type": ".?AVEXAunExtraInf@@",
+   "retail_vtable": "0x5a8dcc",
+   "slot": 4,
+   "symbol": "?finish@EXAunExtraInf@@UAEHXZ",
+   "pdb_length": 21,
+   "layout_rva": {
+    "primary": [
+     "0x2e650",
+     "0x1090"
+    ],
+    "ordinary": [
+     "0x2e650",
+     "0x2e9e0"
+    ]
+   }
+  }
+ }
+}

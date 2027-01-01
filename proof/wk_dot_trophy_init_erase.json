@@ -1,0 +1,450 @@
+{
+ "module": "wk_dot_trophy_init_erase",
+ "report": "wk_dot_trophy_init_erase-1",
+ "ordinary": "portable-wk_dot_trophy_init_erase",
+ "source_sha256": "920c0a726e8c0cf9af80f4d48174a8022284b3e6bb3016c506a6ac880559ee95",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 1824,
+  "length": 12,
+  "symbol": 36,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 1824,
+  "length": 12,
+  "symbol": 36,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_trophy_init_erase_probe",
+ "observed": {
+  "cases": 1264,
+  "invocations": 3792,
+  "failures": 0,
+  "roots": 3
+ },
+ "entries": {
+  "0x40a960": {
+   "body": 484,
+   "span": 496,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "95b4c1b2bf264bf702e39dcdb8a75aaaeadc7a4e831c285baa3a4f998983bdec",
+   "body_sha256": "cf9d48f164545d8bb8a1e4e740281784840c39726b1d134c3cd752b4f11b7520",
+   "symbol": "?erase@?$deque@HV?$polymorphic_allocator@H@pmr@std@@@std@@QAE?AV?$_Deque_iterator@V?$_Deque_val@U?$_Deque_simple_types@H@std@@@std@@@2@V?$_Deque_const_iterator@V?$_Deque_val@U?$_Deque_simple_types@H@std@@@std@@@2@0@Z",
+   "pdb_length": 484,
+   "fields": [],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0x22c60",
+     "digest": "95b4c1b2bf264bf702e39dcdb8a75aaaeadc7a4e831c285baa3a4f998983bdec",
+     "raw": true
+    },
+    {
+     "rva": "0x22fb0",
+     "digest": "95b4c1b2bf264bf702e39dcdb8a75aaaeadc7a4e831c285baa3a4f998983bdec",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x22c60",
+     "digest": "95b4c1b2bf264bf702e39dcdb8a75aaaeadc7a4e831c285baa3a4f998983bdec",
+     "raw": true
+    },
+    {
+     "rva": "0x1270",
+     "digest": "95b4c1b2bf264bf702e39dcdb8a75aaaeadc7a4e831c285baa3a4f998983bdec",
+     "raw": true
+    }
+   ],
+   "domain": "Actual genuine int std::pmr::deque<>::erase full original 484/496 raw, original 40A8E0+70 actual E8 and exact real typed symbol and PDB. Valid non-null real allocated map/proxy/range states only; 768 legal direct range scenarios with actual complete queue/return iterator/write sequence, 461 legal executable bytes reached; separate template void* is not credited. Prior sealed dequeue 128/128 mapped remains exact and real consumer call preserved."
+  },
+  "0x55be50": {
+   "body": 44,
+   "span": 48,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "f6c8b47cec3c7531f6d7796b4dacd425d7141cff1fb19b869e8819b6ff1697e8",
+   "body_sha256": "6808f98d7199fc321947fb7d0942f0fe62bbe747099e97f9ca199c67b85db992",
+   "symbol": "?decodeName@TrophyRecord@@QBEPBDXZ",
+   "pdb_length": 44,
+   "fields": [
+    [
+     3,
+     "abs32",
+     "0x638f10",
+     "_trophy_name",
+     0
+    ],
+    [
+     39,
+     "abs32",
+     "0x638f10",
+     "_trophy_name",
+     0
+    ]
+   ],
+   "cases": 368,
+   "ordinary": [
+    {
+     "rva": "0x200d0",
+     "digest": "7beaeabf3473d853cc5b48f4d39dc28c43a3aee66a6c2ac38ee0668a48dc0e43",
+     "raw": false
+    },
+    {
+     "rva": "0x20420",
+     "digest": "0ee280a70f9b3fcda04db9701128fab246e42518b4d7e132510e9134db4e21e9",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x200d0",
+     "digest": "7beaeabf3473d853cc5b48f4d39dc28c43a3aee66a6c2ac38ee0668a48dc0e43",
+     "raw": false
+    },
+    {
+     "rva": "0x1240",
+     "digest": "0ee280a70f9b3fcda04db9701128fab246e42518b4d7e132510e9134db4e21e9",
+     "raw": false
+    }
+   ],
+   "domain": "Actual genuine TrophyRecord::decodeName full original 44/48 mapped with two true absolute buffer references and original55BF60+12C E8 / linked true TrophyInf::step+11E E8. Actual 368 distinct legal synthetic coded names with rolling 8-bit arithmetic, 44/44 dynamic coverage, complete source and output guards and ordered writes."
+  },
+  "0x55c2b0": {
+   "body": 354,
+   "span": 368,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "2d1fe38197a17d28dcb9d849ca09126bfa3447ffa0e97f645f51541afd544976",
+   "body_sha256": "69a2f4f34e32a81ace70e17b488e817efd2302b269598534029b842f63d91d0c",
+   "symbol": "?initialize@TrophyInf@@QAEHH@Z",
+   "pdb_length": 354,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x578a4a",
+     "__ehhandler$?initialize@TrophyInf@@QAEHH@Z",
+     0
+    ],
+    [
+     21,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     40,
+     "abs32",
+     "0x5a1f50",
+     "?trophy_archive_name@@3QBDB",
+     0
+    ],
+    [
+     47,
+     "rel32",
+     "0x4ce870",
+     "?support_4ce870@@YGPAUBank@@HPBD@Z",
+     0
+    ],
+    [
+     59,
+     "abs32",
+     "0x5a1f5c",
+     "?trophy_archive_failure@@3QBDB",
+     0
+    ],
+    [
+     64,
+     "abs32",
+     "0x62b06c",
+     "_resource_log",
+     0
+    ],
+    [
+     69,
+     "rel32",
+     "0x4d6be0",
+     "?report_resource_failure@@YAPBDPAUResourceLog@@PBDZZ",
+     0
+    ],
+    [
+     99,
+     "abs32",
+     "0x55bf40",
+     "_trophy_step",
+     0
+    ],
+    [
+     104,
+     "rel32",
+     "0x4d5a60",
+     "?support_4d5a60@@YGPAUFrameTask@@P6AHPAX@Z@Z",
+     0
+    ],
+    [
+     121,
+     "rel32",
+     "0x4d5c70",
+     "?support_4d5c70@@YGHPAUFrameTask@@H@Z",
+     0
+    ],
+    [
+     131,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     150,
+     "rel32",
+     "0x4d6b50",
+     "?do_allocate@debug_memory_resource@@UAEPAXII@Z",
+     0
+    ],
+    [
+     203,
+     "abs32",
+     "0x5a7220",
+     "??_7debug_memory_resource@@6B@",
+     0
+    ],
+    [
+     217,
+     "abs32",
+     "0x55bf30",
+     "_trophy_draw",
+     0
+    ],
+    [
+     239,
+     "rel32",
+     "0x4d5bb0",
+     "?support_4d5bb0@@YGHPAUFrameTask@@H@Z",
+     0
+    ],
+    [
+     253,
+     "rel32",
+     "0x40ae00",
+     "?enqueue@NetworkCommandQueue@@QAEXH@Z",
+     0
+    ]
+   ],
+   "cases": 128,
+   "ordinary": [
+    {
+     "rva": "0x20300",
+     "digest": "0cb5d33d80e3fdf7d7cc792ccc7290a5fad562c2b6bd26dbf48070d715bd1598",
+     "raw": false
+    },
+    {
+     "rva": "0x20650",
+     "digest": "3df6b2de2fd78006d621261c6473238f270b7f1cec4d3ea1e53e4e6e886d4f24",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x20300",
+     "digest": "65b32a16a3cd0c1d90037ec805a36459c2e038b309cb7b4363ec059fc1ff9118",
+     "raw": false
+    },
+    {
+     "rva": "0x10d0",
+     "digest": "51f69ae939269eabe492dc79c2f7210017a109305fc873bf75ef717a99fb9e06",
+     "raw": false
+    }
+   ],
+   "domain": "Actual genuine TrophyInf::initialize original354/368 mapped 16 true refs incl original compiler EH and actual caller55C820+1C8. 32 actual complete successful parent/factory and native task/graphics arithmetic lifecycle incl initialized clock role, 96 true missing archive/real native allocation, directory and CRT logger scenarios; combined354/354 coverage, complete normalized native writes/states/real events and actual false result. Only low-level OS/heap/lock/GDI/COM endpoints synthetic, no actual OS exception dispatch. Existing genuine draw callback 6/16 raw is separately verified unscored. Earlier actual wrong factory leak and missing virtual dtor corrected and independently replayed; separate parent initial flags merge retained as known difference and parent not scored. Actual prior 31 physical complete scopes and eleven regression families executed on same runtime section images, all old formal conditions held."
+  }
+ },
+ "stock": {
+  "profile": "vendor-stock-v2",
+  "libraries": [
+   "libcpmt.lib",
+   "libcmt.lib",
+   "libvcruntime.lib",
+   "libucrt.lib",
+   "kernel32.lib"
+  ],
+  "sha256": {
+   "libcpmt.lib": "830460e1a3cd9c0ec31d5c302bf041343eff68b0d842887e14c7e9c26e0f3b70",
+   "libcmt.lib": "e2faa54b5ecde1b6b5ae77fd38997d8a9734d938e4c8655b1a536b7534dfad20",
+   "libvcruntime.lib": "8a9fbbf769dc54a31266ec0dd5576a14485b8e48da15815253995c97e381dcb3",
+   "libucrt.lib": "20b6a9d5e1e2198c8a7868045fae496c6a1b6743f22d1486920335f7c90bc860",
+   "kernel32.lib": "2bfc8d566e1ac333598cb39eaf61d6b4dec4ba9fe4fe8b2cd5f4da7189dd2618",
+   "libcmt.i386.pdb": "cb030fd7294b18c2e183e21dbd0eb8955206973d1b256a09975d93c3a1bc439c",
+   "libcpmt.i386.pdb": "8b0a3914040b5ee36bbb23681e1eacf090620db2c2aee93e0dd9cefe37865a13",
+   "libvcruntime.i386.pdb": "a85cfc2c47270eb69fe52cffbb16a87ad19a5f1e4571fc89d3025ab129306882"
+  },
+  "primary": "20524b3c8bd359b4048e4dbca824ebcec9096f74f3d87cbd90e74017fbc18a8a",
+  "ordinary": "98a2d2b712bcedeb0303fd74afb99d7d981c5174639626c0504829c48b1d507a",
+  "observation": {
+   "evidence_sha256": "f4dd58480a40de07b44e9f21c287dbd446a3f612913b21f917059be53dd0d8e1",
+   "version": "vendor-map-v1"
+  },
+  "header_records": 117,
+  "header_sha256": "76a947e7e4e0c0b2ef1a887a4b1ea1da82e646e6ff3462dfa1855070981bab41",
+  "imports": 145,
+  "imports_sha256": "1492d2a2d05c7b39a827ca819b6640de0e74782795a0b77af1681d035729eced",
+  "exception_pair": true
+ },
+ "native_entries": {
+  "0x40a960": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 112,
+     "pdb_length": 128,
+     "pdb_name": "NetworkCommandQueue::dequeue",
+     "symbol": "?dequeue@NetworkCommandQueue@@QAEHH@Z"
+    }
+   ],
+   "pdb_name": "std::deque<int,std::pmr::polymorphic_allocator<int> >::erase",
+   "retail_chain": [
+    {
+     "address": "0x40a8e0",
+     "length": 128,
+     "offset": 112
+    }
+   ],
+   "symbol": "?erase@?$deque@HV?$polymorphic_allocator@H@pmr@std@@@std@@QAE?AV?$_Deque_iterator@V?$_Deque_val@U?$_Deque_simple_types@H@std@@@std@@@2@V?$_Deque_const_iterator@V?$_Deque_val@U?$_Deque_simple_types@H@std@@@std@@@2@0@Z",
+   "pdb_length": 484,
+   "layout_rva": {
+    "primary": [
+     "0x22c60",
+     "0x1270"
+    ],
+    "ordinary": [
+     "0x22c60",
+     "0x22fb0"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x1fbd0"
+     ],
+     [
+      "0x1ff70"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x1fbd0"
+     ],
+     [
+      "0x1ff20"
+     ]
+    ]
+   }
+  },
+  "0x55be50": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 286,
+     "pdb_length": 480,
+     "pdb_name": "TrophyInf::step",
+     "symbol": "?step@TrophyInf@@QAEHXZ"
+    }
+   ],
+   "pdb_name": "TrophyRecord::decodeName",
+   "retail_chain": [
+    {
+     "address": "0x55bf60",
+     "length": 493,
+     "offset": 300
+    }
+   ],
+   "symbol": "?decodeName@TrophyRecord@@QBEPBDXZ",
+   "pdb_length": 44,
+   "layout_rva": {
+    "primary": [
+     "0x200d0",
+     "0x1240"
+    ],
+    "ordinary": [
+     "0x200d0",
+     "0x20420"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x20120"
+     ],
+     [
+      "0x20490"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x20120"
+     ],
+     [
+      "0x20470"
+     ]
+    ]
+   }
+  },
+  "0x55c2b0": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 452,
+     "pdb_length": 507,
+     "pdb_name": "announce_trophy",
+     "symbol": "?announce_trophy@@YIPAVTrophyInf@@H@Z"
+    }
+   ],
+   "pdb_name": "TrophyInf::initialize",
+   "retail_chain": [
+    {
+     "address": "0x55c820",
+     "length": 511,
+     "offset": 456
+    }
+   ],
+   "symbol": "?initialize@TrophyInf@@QAEHH@Z",
+   "pdb_length": 354,
+   "layout_rva": {
+    "primary": [
+     "0x20300",
+     "0x10d0"
+    ],
+    "ordinary": [
+     "0x20300",
+     "0x20650"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x20470"
+     ],
+     [
+      "0x20670"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x20470"
+     ],
+     [
+      "0x207c0"
+     ]
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "module": "wk_dot_late_zanmu_status",
+ "report": "wk_dot_late_zanmu_status-1",
+ "ordinary": "portable-wk_dot_late_zanmu_status",
+ "source_sha256": "c8a468b52fc9051c3fc513efe71fd0c2b05c05b6e08f95275b581ce817c2c3cf",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 32,
+  "length": 4,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 32,
+  "length": 4,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_late_role_slots",
+ "observed": {
+  "cases": 192,
+  "invocations": 576,
+  "failures": 0,
+  "roots": 1
+ },
+ "entries": {
+  "0x42e620": {
+   "body": 11,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "1d6f1f0c4fe51d6b6d34577ec6ef3fb74c88add98fc100c7418e046ff9b26aa9",
+   "body_sha256": "154b9e6a862e6d909a157a95d9045bfba81c894363f630783fd5ac8973033787",
+   "symbol": "?special@EXPL18Inf@@UBE_NXZ",
+   "pdb_length": 11,
+   "fields": [],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x34020",
+     "digest": "1d6f1f0c4fe51d6b6d34577ec6ef3fb74c88add98fc100c7418e046ff9b26aa9",
+     "raw": true
+    },
+    {
+     "rva": "0x34350",
+     "digest": "1d6f1f0c4fe51d6b6d34577ec6ef3fb74c88add98fc100c7418e046ff9b26aa9",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x34020",
+     "digest": "1d6f1f0c4fe51d6b6d34577ec6ef3fb74c88add98fc100c7418e046ff9b26aa9",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "1d6f1f0c4fe51d6b6d34577ec6ef3fb74c88add98fc100c7418e046ff9b26aa9",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original native child callback or PL18 role slot, direct native RTTI, independently measured original interval and true references, full behavior and true parent factory in original and two actual MSVC layouts. Device and uncredited downstream endpoints explicitly bounded."
+  }
+ },
+ "native_entries": {
+  "0x42e620": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXPL18Inf@@",
+   "linked_vtable": "??_7EXPL18Inf@@6B@",
+   "pdb_name": "EXPL18Inf::special",
+   "retail_type": ".?AVEXPL18Inf@@",
+   "retail_vtable": "0x5a98e0",
+   "slot": 8,
+   "symbol": "?special@EXPL18Inf@@UBE_NXZ",
+   "pdb_length": 11,
+   "layout_rva": {
+    "primary": [
+     "0x34020",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x34020",
+     "0x34350"
+    ]
+   }
+  }
+ }
+}

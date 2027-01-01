@@ -1,0 +1,74 @@
+{
+ "module": "wk_dot_shared_title_lines",
+ "report": "wk_dot_shared_title_lines-1",
+ "ordinary": "portable-wk_dot_shared_title_lines-float",
+ "source_sha256": "da2e2beffdc5d6a4c209aba4ef8b94355aecc3b72dd96f44096614f07b232063",
+ "client_float": true,
+ "primary_checks": {
+  "byte": 576,
+  "length": 12,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 576,
+  "length": 12,
+  "symbol": 4,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_shared_text_parser_suite",
+ "observed": {
+  "cases": 3432,
+  "invocations": 10296,
+  "failures": 0,
+  "roots": 3
+ },
+ "entries": {
+  "0x555150": {
+   "body": 92,
+   "span": 96,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "1f39135d27a86b03987c960a99dd2c57d181680f42b0cb73dc3fc31779a6a181",
+   "body_sha256": "22e9bba1173fbe1887325b942cb6789b5173ecdf8bee32bf00e4fcf57968ce93",
+   "symbol": "?f_555150@lines768@@YAPADPAD0PAH@Z",
+   "pdb_length": 92,
+   "fields": [
+    [
+     49,
+     "rel32",
+     "0x46d433",
+     "_text_copy",
+     0
+    ]
+   ],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x1400",
+     "digest": "bc0fff97d90902f93ab43c0f7ec99f8b24496c2319c8b6ece3e9563b83a44a7e",
+     "raw": false
+    },
+    {
+     "rva": "0x1750",
+     "digest": "7cea2d57e51e1ae6d0c87ef353eaa17c4d750341cda6aa7d9a3d36daf4040750",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x1400",
+     "digest": "7cea2d57e51e1ae6d0c87ef353eaa17c4d750341cda6aa7d9a3d36daf4040750",
+     "raw": false
+    },
+    {
+     "rva": "0x10c0",
+     "digest": "40d2a1d6f599a442882858472787f8a4e6275a69ccf896fb6aa5514e610d9f04",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original bounded line-copy function 555150 with original 3 call sites in original title parser, independently old observed 92/96 and one real bounded-copy reference. Normal C++ internal caller with original ECX/EDX and caller-cleaned remaining pointer; valid terminated <=63-byte strings, complete source/destination/remaining/return pointer, all92 instructions, memory and ordered writes; original and compiled bounded copy bodies execute. Actual original 55528C to555320 parse window and real linked title-record parser component separately replayed, no claim on whole parent. Existing old ability parser and title comment skipper are real source siblings and all prior original scopes unchanged."
+  }
+ }
+}

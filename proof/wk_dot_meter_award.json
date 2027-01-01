@@ -1,0 +1,66 @@
+{
+ "module": "wk_dot_meter_award",
+ "report": "wk_dot_meter_award-1",
+ "ordinary": "portable-wk_dot_meter_award",
+ "source_sha256": "3227da42ec146e7ae72aade372b8a288d0be67a78a44ab4520b40220a5829e8f",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 4864,
+  "length": 148,
+  "symbol": 114,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 4864,
+  "length": 148,
+  "symbol": 114,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_meter_award_suite",
+ "observed": {
+  "cases": 124928,
+  "invocations": 374784,
+  "failures": 0,
+  "roots": 37
+ },
+ "entries": {
+  "0x50dd00": {
+   "body": 37,
+   "span": 48,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "3984dfb5669eb075fb400db3bb1fcd600b7a2bca5d9a01b75b166a4765b355fc",
+   "body_sha256": "af0e44cad26276e027888148e5666bbaef15868a381b1fc9f940207ee6d14219",
+   "symbol": "?f_50dd00@TargetCounter@@QAEXHPBUVec@@@Z",
+   "pdb_length": 37,
+   "fields": [],
+   "cases": 1024,
+   "ordinary": [
+    {
+     "rva": "0x1a40",
+     "digest": "3984dfb5669eb075fb400db3bb1fcd600b7a2bca5d9a01b75b166a4765b355fc",
+     "raw": true
+    },
+    {
+     "rva": "0x1d90",
+     "digest": "3984dfb5669eb075fb400db3bb1fcd600b7a2bca5d9a01b75b166a4765b355fc",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1a40",
+     "digest": "3984dfb5669eb075fb400db3bb1fcd600b7a2bca5d9a01b75b166a4765b355fc",
+     "raw": true
+    },
+    {
+     "rva": "0x1190",
+     "digest": "3984dfb5669eb075fb400db3bb1fcd600b7a2bca5d9a01b75b166a4765b355fc",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original independent 37/48 meter method at original address. Legacy known original body and successor from unchanged inventory/observer and zero incoming direct references explicitly retained; original actual 548D00 inlines same accumulation at +0x88 through +0x9e. Real prior award module shares the ordinary inline method, both actual original and MSVC complete raw. All 36 old award roots replayed, original uncredited 410040 behavior retained only as diagnostic; no additional role or downstream score."
+  }
+ }
+}

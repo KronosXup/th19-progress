@@ -1,0 +1,167 @@
+{
+ "module": "wk_dot_default_late_contact",
+ "report": "wk_dot_default_late_contact-1",
+ "ordinary": "portable-wk_dot_default_late_contact",
+ "source_sha256": "c8a468b52fc9051c3fc513efe71fd0c2b05c05b6e08f95275b581ce817c2c3cf",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 96,
+  "length": 12,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 96,
+  "length": 12,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_default_late_suite",
+ "observed": {
+  "cases": 672,
+  "invocations": 2016,
+  "failures": 0,
+  "roots": 3
+ },
+ "entries": {
+  "0x409910": {
+   "body": 5,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "ff4321ba7b4208f0503bbec8849ca0bd7f613574f374c26f22f085c8e12bd0f5",
+   "body_sha256": "3df6af1ec778d46a61b8d7160523ba89fe1af814222acb1175be5a7b1748e06b",
+   "symbol": "?point_contact@AuraInf@@UAEHPBUVec@@M@Z",
+   "pdb_length": 5,
+   "fields": [],
+   "cases": 240,
+   "ordinary": [
+    {
+     "rva": "0x15840",
+     "digest": "ff4321ba7b4208f0503bbec8849ca0bd7f613574f374c26f22f085c8e12bd0f5",
+     "raw": true
+    },
+    {
+     "rva": "0x15ba0",
+     "digest": "ff4321ba7b4208f0503bbec8849ca0bd7f613574f374c26f22f085c8e12bd0f5",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x15840",
+     "digest": "ff4321ba7b4208f0503bbec8849ca0bd7f613574f374c26f22f085c8e12bd0f5",
+     "raw": true
+    },
+    {
+     "rva": "0x1020",
+     "digest": "ff4321ba7b4208f0503bbec8849ca0bd7f613574f374c26f22f085c8e12bd0f5",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original independently referenced virtual default AuraInf slot7 or8, real direct original and candidate RTTI table and exact native PDB, 5/16 full original raw bytes. Controlled real base-subobject fixture and 240 valid/null/unread invalid point inputs per root, all5 instruction bytes, real ABI and immutable complete state. Actual original active/quiet controller and concrete Reimu near/far contrast 240 scenes; derived/native controller code remains uncredited here. No ordinary construction claim for base fixture. Same unchanged later previously sealed real source, prior50 and full160 scope, meter roots, original current native slot and previous complete16 helpers. Earlier failed source variants preserved; six complete prior Aura roots retained while Yachie/Toutetsu were already different in this exact later context, unchanged and uncredited here. Old six actual original seed plus aliases and broad role histories exactly replayed; natural incorrect base return independently rejected."
+  },
+  "0x415a30": {
+   "body": 5,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "b740d999030df037d381638ed4c6365ebe30c09e1f2540754246e94c6f8eb502",
+   "body_sha256": "743e1bd88d09aaee11fa6bad94803b7e31241e4196b32ff1abc9aba5bdd924c5",
+   "symbol": "?box_contact@AuraInf@@UAEHPBUVec@@MMM@Z",
+   "pdb_length": 5,
+   "fields": [],
+   "cases": 240,
+   "ordinary": [
+    {
+     "rva": "0x15850",
+     "digest": "b740d999030df037d381638ed4c6365ebe30c09e1f2540754246e94c6f8eb502",
+     "raw": true
+    },
+    {
+     "rva": "0x15bb0",
+     "digest": "b740d999030df037d381638ed4c6365ebe30c09e1f2540754246e94c6f8eb502",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x15850",
+     "digest": "b740d999030df037d381638ed4c6365ebe30c09e1f2540754246e94c6f8eb502",
+     "raw": true
+    },
+    {
+     "rva": "0x1010",
+     "digest": "b740d999030df037d381638ed4c6365ebe30c09e1f2540754246e94c6f8eb502",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original independently referenced virtual default AuraInf slot7 or8, real direct original and candidate RTTI table and exact native PDB, 5/16 full original raw bytes. Controlled real base-subobject fixture and 240 valid/null/unread invalid point inputs per root, all5 instruction bytes, real ABI and immutable complete state. Actual original active/quiet controller and concrete Reimu near/far contrast 240 scenes; derived/native controller code remains uncredited here. No ordinary construction claim for base fixture. Same unchanged later previously sealed real source, prior50 and full160 scope, meter roots, original current native slot and previous complete16 helpers. Earlier failed source variants preserved; six complete prior Aura roots retained while Yachie/Toutetsu were already different in this exact later context, unchanged and uncredited here. Old six actual original seed plus aliases and broad role histories exactly replayed; natural incorrect base return independently rejected."
+  }
+ },
+ "native_entries": {
+  "0x409910": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraInf@@",
+   "linked_vtable": "??_7AuraInf@@6B@",
+   "pdb_name": "AuraInf::point_contact",
+   "retail_type": ".?AVAuraInf@@",
+   "retail_vtable": "0x5a8b20",
+   "slot": 7,
+   "symbol": "?point_contact@AuraInf@@UAEHPBUVec@@M@Z",
+   "pdb_length": 5,
+   "layout_rva": {
+    "primary": [
+     "0x15840",
+     "0x1020"
+    ],
+    "ordinary": [
+     "0x15840",
+     "0x15ba0"
+    ]
+   }
+  },
+  "0x415a30": {
+   "kind": "virtual",
+   "linked_type": ".?AVAuraInf@@",
+   "linked_vtable": "??_7AuraInf@@6B@",
+   "pdb_name": "AuraInf::box_contact",
+   "retail_type": ".?AVAuraInf@@",
+   "retail_vtable": "0x5a8b20",
+   "slot": 8,
+   "symbol": "?box_contact@AuraInf@@UAEHPBUVec@@MMM@Z",
+   "pdb_length": 5,
+   "layout_rva": {
+    "primary": [
+     "0x15850",
+     "0x1010"
+    ],
+    "ordinary": [
+     "0x15850",
+     "0x15bb0"
+    ]
+   }
+  },
+  "0x42e620": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXPL18Inf@@",
+   "linked_vtable": "??_7EXPL18Inf@@6B@",
+   "pdb_name": "EXPL18Inf::special",
+   "retail_type": ".?AVEXPL18Inf@@",
+   "retail_vtable": "0x5a98e0",
+   "slot": 8,
+   "symbol": "?special@EXPL18Inf@@UBE_NXZ",
+   "pdb_length": 11,
+   "layout_rva": {
+    "primary": [
+     "0x34020",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x34020",
+     "0x34350"
+    ]
+   }
+  }
+ }
+}

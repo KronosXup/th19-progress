@@ -1,0 +1,573 @@
+{
+ "module": "wk_dot_tsukasa_native",
+ "report": "wk_dot_tsukasa_native-1",
+ "ordinary": "portable-wk_dot_tsukasa_native",
+ "source_sha256": "fd3a0016d740b0bcece448c05cc1bf3acae0fe2ee59975694572dd2aad3763d5",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 12224,
+  "length": 76,
+  "symbol": 342,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 12224,
+  "length": 76,
+  "symbol": 342,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_tsukasa_suite",
+ "observed": {
+  "cases": 3664,
+  "invocations": 10992,
+  "failures": 0,
+  "roots": 19
+ },
+ "entries": {
+  "0x41d650": {
+   "body": 544,
+   "span": 544,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "a8cb355c4e41612508770c95f1a96b4233fe142d1ca3f473c3c60cdb011c92a3",
+   "body_sha256": "a8cb355c4e41612508770c95f1a96b4233fe142d1ca3f473c3c60cdb011c92a3",
+   "symbol": "?begin@BombTsukasaInf@@UAEHH@Z",
+   "pdb_length": 544,
+   "fields": [
+    [
+     18,
+     "rel32",
+     "0x4ed4a0",
+     "?support_4ed4a0@BombBaseInf@@QAEHH@Z",
+     0
+    ],
+    [
+     27,
+     "abs32",
+     "0x625440",
+     "_notice",
+     0
+    ],
+    [
+     32,
+     "rel32",
+     "0x4bb8d0",
+     "?enqueue@Notice@@QAEXHH@Z",
+     0
+    ],
+    [
+     75,
+     "rel32",
+     "0x4cb960",
+     "?support_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     90,
+     "rel32",
+     "0x4cb3d0",
+     "?support_4cb3d0@Handle@@QAEXXZ",
+     0
+    ],
+    [
+     131,
+     "rel32",
+     "0x4cb960",
+     "?support_4cb960@Bank@@QAEPAUHandle@@PAU2@HHPBUVec@@MHIPAPAUObject@@@Z",
+     0
+    ],
+    [
+     156,
+     "rel32",
+     "0x4ed3d0",
+     "?support_4ed3d0@BombBaseInf@@QAEXHHH@Z",
+     0
+    ],
+    [
+     267,
+     "abs32",
+     "0x5aa48c",
+     "__real@451c4000",
+     0
+    ],
+    [
+     275,
+     "abs32",
+     "0x5aa344",
+     "__real@42200000",
+     0
+    ],
+    [
+     283,
+     "abs32",
+     "0x5aa368",
+     "__real@42800000",
+     0
+    ],
+    [
+     349,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     357,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     419,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     507,
+     "abs32",
+     "0x5aa3d4",
+     "__real@43340000",
+     0
+    ],
+    [
+     520,
+     "abs32",
+     "0x5aa2e4",
+     "__real@40a00000",
+     0
+    ]
+   ],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x10090",
+     "digest": "a6e4a9a1fb6793efff5113063ea06424fba1f688e9b9f2c42ca8b4cee6163e0b",
+     "raw": false
+    },
+    {
+     "rva": "0x103f0",
+     "digest": "586d139f9d49d0d9d659fd0a66d37cb0f2e41a64402b6f3fca3a0e0fc39e2545",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x10090",
+     "digest": "a6e4a9a1fb6793efff5113063ea06424fba1f688e9b9f2c42ca8b4cee6163e0b",
+     "raw": false
+    },
+    {
+     "rva": "0x1e90",
+     "digest": "d2debfe5c69c999b181a02db659e08de7a4cbb385d1b11c66cccce89aeb14c4c",
+     "raw": false
+    }
+   ],
+   "domain": "Original true BombTsukasaInf slot1 PE5A910C; original registered full544/544 mapped15 actual references, ordinary C++ Motion::face/rotate_each_frame, same natural rectangle sweep context. All four true linked profiles and 18 prior original roots and26 scoped helpers kept. Historical eighteen complete original rows3152 cases9456 calls, primary19 roots3664 cases10992 calls; new actual fixed starting angle 487/544 reachable bytes, full544 strict static. True parent192 cases576 calls covers802/802 original with220 real projectile retirements and reserved 2000th slot. Actual factory48 and base36, geometry160 independent. Host OS/heap and traced screen endpoint, no real audio, allocation failure or full device. No duplicate credit."
+  }
+ },
+ "native_entries": {
+  "0x417060": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombReimuInf@@",
+   "linked_vtable": "??_7BombReimuInf@@6B@",
+   "pdb_name": "scalar deleting destructor'",
+   "retail_type": ".?AVBombReimuInf@@",
+   "retail_vtable": "0x5a8b50",
+   "slot": 0,
+   "symbol": "??_GBombReimuInf@@UAEPAXI@Z",
+   "pdb_length": 38,
+   "layout_rva": {
+    "primary": [
+     "0x24480",
+     "0x1cd0"
+    ],
+    "ordinary": [
+     "0x24480",
+     "0x247e0"
+    ]
+   }
+  },
+  "0x417e70": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombMarisaInf@@",
+   "linked_vtable": "??_7BombMarisaInf@@6B@",
+   "pdb_name": "scalar deleting destructor'",
+   "retail_type": ".?AVBombMarisaInf@@",
+   "retail_vtable": "0x5a8c28",
+   "slot": 0,
+   "symbol": "??_GBombMarisaInf@@UAEPAXI@Z",
+   "pdb_length": 38,
+   "layout_rva": {
+    "primary": [
+     "0x119e0",
+     "0x27b0"
+    ],
+    "ordinary": [
+     "0x119e0",
+     "0x11d40"
+    ]
+   }
+  },
+  "0x417f10": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombSanaeInf@@",
+   "linked_vtable": "??_7BombSanaeInf@@6B@",
+   "pdb_name": "BombSanaeInf::begin",
+   "retail_type": ".?AVBombSanaeInf@@",
+   "retail_vtable": "0x5a8ca0",
+   "slot": 1,
+   "symbol": "?begin@BombSanaeInf@@UAEHH@Z",
+   "pdb_length": 626,
+   "layout_rva": {
+    "primary": [
+     "0x10550",
+     "0x17d0"
+    ],
+    "ordinary": [
+     "0x10550",
+     "0x108b0"
+    ]
+   }
+  },
+  "0x418490": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombSanaeInf@@",
+   "linked_vtable": "??_7BombSanaeInf@@6B@",
+   "pdb_name": "BombSanaeInf::stop",
+   "retail_type": ".?AVBombSanaeInf@@",
+   "retail_vtable": "0x5a8ca0",
+   "slot": 5,
+   "symbol": "?stop@BombSanaeInf@@UAEHXZ",
+   "pdb_length": 5,
+   "layout_rva": {
+    "primary": [
+     "0x10540",
+     "0x1590"
+    ],
+    "ordinary": [
+     "0x10540",
+     "0x108a0"
+    ]
+   }
+  },
+  "0x41aa60": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombAunInf@@",
+   "linked_vtable": "??_7BombAunInf@@6B@",
+   "pdb_name": "scalar deleting destructor'",
+   "retail_type": ".?AVBombAunInf@@",
+   "retail_vtable": "0x5a8e68",
+   "slot": 0,
+   "symbol": "??_GBombAunInf@@UAEPAXI@Z",
+   "pdb_length": 38,
+   "layout_rva": {
+    "primary": [
+     "0x12150",
+     "0x1d00"
+    ],
+    "ordinary": [
+     "0x12150",
+     "0x124b0"
+    ]
+   }
+  },
+  "0x41ab30": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombSeiranInf@@",
+   "linked_vtable": "??_7BombSeiranInf@@6B@",
+   "pdb_name": "BombSeiranInf::stop",
+   "retail_type": ".?AVBombSeiranInf@@",
+   "retail_vtable": "0x5a8f90",
+   "slot": 5,
+   "symbol": "?stop@BombSeiranInf@@UAEHXZ",
+   "pdb_length": 108,
+   "layout_rva": {
+    "primary": [
+     "0x10bc0",
+     "0x1d30"
+    ],
+    "ordinary": [
+     "0x10bc0",
+     "0x10f20"
+    ]
+   }
+  },
+  "0x41b5c0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombSeiranInf@@",
+   "linked_vtable": "??_7BombSeiranInf@@6B@",
+   "pdb_name": "BombSeiranInf::begin",
+   "retail_type": ".?AVBombSeiranInf@@",
+   "retail_vtable": "0x5a8f90",
+   "slot": 1,
+   "symbol": "?begin@BombSeiranInf@@UAEHH@Z",
+   "pdb_length": 850,
+   "layout_rva": {
+    "primary": [
+     "0x10c30",
+     "0x20b0"
+    ],
+    "ordinary": [
+     "0x10c30",
+     "0x10f90"
+    ]
+   }
+  },
+  "0x41d650": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombTsukasaInf@@",
+   "linked_vtable": "??_7BombTsukasaInf@@6B@",
+   "pdb_name": "BombTsukasaInf::begin",
+   "retail_type": ".?AVBombTsukasaInf@@",
+   "retail_vtable": "0x5a9108",
+   "slot": 1,
+   "symbol": "?begin@BombTsukasaInf@@UAEHH@Z",
+   "pdb_length": 544,
+   "layout_rva": {
+    "primary": [
+     "0x10090",
+     "0x1e90"
+    ],
+    "ordinary": [
+     "0x10090",
+     "0x103f0"
+    ]
+   }
+  },
+  "0x422c60": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombSakiInf@@",
+   "linked_vtable": "??_7BombSakiInf@@6B@",
+   "pdb_name": "BombSakiInf::update",
+   "retail_type": ".?AVBombSakiInf@@",
+   "retail_vtable": "0x5a9320",
+   "slot": 2,
+   "symbol": "?update@BombSakiInf@@UAEHXZ",
+   "pdb_length": 1412,
+   "layout_rva": {
+    "primary": [
+     "0x12e80",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x12e80",
+     "0x131e0"
+    ]
+   }
+  },
+  "0x4244c0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombSakiInf@@",
+   "linked_vtable": "??_7BombSakiInf@@6B@",
+   "pdb_name": "scalar deleting destructor'",
+   "retail_type": ".?AVBombSakiInf@@",
+   "retail_vtable": "0x5a9320",
+   "slot": 0,
+   "symbol": "??_GBombSakiInf@@UAEPAXI@Z",
+   "pdb_length": 38,
+   "layout_rva": {
+    "primary": [
+     "0x12aa0",
+     "0x2780"
+    ],
+    "ordinary": [
+     "0x12aa0",
+     "0x12e00"
+    ]
+   }
+  },
+  "0x4244f0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombToutetsuInf@@",
+   "linked_vtable": "??_7BombToutetsuInf@@6B@",
+   "pdb_name": "BombToutetsuInf::begin",
+   "retail_type": ".?AVBombToutetsuInf@@",
+   "retail_vtable": "0x5a9428",
+   "slot": 1,
+   "symbol": "?begin@BombToutetsuInf@@UAEHH@Z",
+   "pdb_length": 412,
+   "layout_rva": {
+    "primary": [
+     "0xfe70",
+     "0x1630"
+    ],
+    "ordinary": [
+     "0xfe70",
+     "0x101d0"
+    ]
+   }
+  },
+  "0x53c410": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombReimuInf@@",
+   "linked_vtable": "??_7BombReimuInf@@6B@",
+   "pdb_name": "BombReimuInf::stop",
+   "retail_type": ".?AVBombReimuInf@@",
+   "retail_vtable": "0x5a8b50",
+   "slot": 5,
+   "symbol": "?stop@BombReimuInf@@UAEHXZ",
+   "pdb_length": 108,
+   "layout_rva": {
+    "primary": [
+     "0x107e0",
+     "0x1da0"
+    ],
+    "ordinary": [
+     "0x107e0",
+     "0x10b40"
+    ]
+   }
+  },
+  "0x53c500": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombReimuInf@@",
+   "linked_vtable": "??_7BombReimuInf@@6B@",
+   "pdb_name": "BombReimuInf::draw",
+   "retail_type": ".?AVBombReimuInf@@",
+   "retail_vtable": "0x5a8b50",
+   "slot": 3,
+   "symbol": "?draw@BombReimuInf@@UAEHXZ",
+   "pdb_length": 6,
+   "layout_rva": {
+    "primary": [
+     "0x107d0",
+     "0x1610"
+    ],
+    "ordinary": [
+     "0x107d0",
+     "0x10b30"
+    ]
+   }
+  },
+  "0x53c7d0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombReimuInf@@",
+   "linked_vtable": "??_7BombReimuInf@@6B@",
+   "pdb_name": "BombReimuInf::begin",
+   "retail_type": ".?AVBombReimuInf@@",
+   "retail_vtable": "0x5a8b50",
+   "slot": 1,
+   "symbol": "?begin@BombReimuInf@@UAEHH@Z",
+   "pdb_length": 878,
+   "layout_rva": {
+    "primary": [
+     "0x10850",
+     "0x2410"
+    ],
+    "ordinary": [
+     "0x10850",
+     "0x10bb0"
+    ]
+   }
+  },
+  "0x53d8b0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombMarisaInf@@",
+   "linked_vtable": "??_7BombMarisaInf@@6B@",
+   "pdb_name": "BombMarisaInf::stop",
+   "retail_type": ".?AVBombMarisaInf@@",
+   "retail_vtable": "0x5a8c28",
+   "slot": 5,
+   "symbol": "?stop@BombMarisaInf@@UAEHXZ",
+   "pdb_length": 108,
+   "layout_rva": {
+    "primary": [
+     "0x11970",
+     "0x15a0"
+    ],
+    "ordinary": [
+     "0x11970",
+     "0x11cd0"
+    ]
+   }
+  },
+  "0x53d9a0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombMarisaInf@@",
+   "linked_vtable": "??_7BombMarisaInf@@6B@",
+   "pdb_name": "BombMarisaInf::draw",
+   "retail_type": ".?AVBombMarisaInf@@",
+   "retail_vtable": "0x5a8c28",
+   "slot": 3,
+   "symbol": "?draw@BombMarisaInf@@UAEHXZ",
+   "pdb_length": 6,
+   "layout_rva": {
+    "primary": [
+     "0x118f0",
+     "0x1e80"
+    ],
+    "ordinary": [
+     "0x118f0",
+     "0x11c50"
+    ]
+   }
+  },
+  "0x53dc50": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombMarisaInf@@",
+   "linked_vtable": "??_7BombMarisaInf@@6B@",
+   "pdb_name": "BombMarisaInf::begin",
+   "retail_type": ".?AVBombMarisaInf@@",
+   "retail_vtable": "0x5a8c28",
+   "slot": 1,
+   "symbol": "?begin@BombMarisaInf@@UAEHH@Z",
+   "pdb_length": 634,
+   "layout_rva": {
+    "primary": [
+     "0x11a20",
+     "0x1a50"
+    ],
+    "ordinary": [
+     "0x11a20",
+     "0x11d80"
+    ]
+   }
+  },
+  "0x53f9c0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombAunInf@@",
+   "linked_vtable": "??_7BombAunInf@@6B@",
+   "pdb_name": "BombAunInf::stop",
+   "retail_type": ".?AVBombAunInf@@",
+   "retail_vtable": "0x5a8e68",
+   "slot": 5,
+   "symbol": "?stop@BombAunInf@@UAEHXZ",
+   "pdb_length": 108,
+   "layout_rva": {
+    "primary": [
+     "0x120e0",
+     "0x1e10"
+    ],
+    "ordinary": [
+     "0x120e0",
+     "0x12440"
+    ]
+   }
+  },
+  "0x53fab0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombAunInf@@",
+   "linked_vtable": "??_7BombAunInf@@6B@",
+   "pdb_name": "BombAunInf::draw",
+   "retail_type": ".?AVBombAunInf@@",
+   "retail_vtable": "0x5a8e68",
+   "slot": 3,
+   "symbol": "?draw@BombAunInf@@UAEHXZ",
+   "pdb_length": 6,
+   "layout_rva": {
+    "primary": [
+     "0x12060",
+     "0x1620"
+    ],
+    "ordinary": [
+     "0x12060",
+     "0x123c0"
+    ]
+   }
+  }
+ }
+}

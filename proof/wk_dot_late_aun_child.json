@@ -1,0 +1,87 @@
+{
+ "module": "wk_dot_late_aun_child",
+ "report": "wk_dot_late_aun_child-1",
+ "ordinary": "portable-wk_dot_late_aun_child",
+ "source_sha256": "c8a468b52fc9051c3fc513efe71fd0c2b05c05b6e08f95275b581ce817c2c3cf",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 32,
+  "length": 4,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 32,
+  "length": 4,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_late_role_slots",
+ "observed": {
+  "cases": 240,
+  "invocations": 720,
+  "failures": 0,
+  "roots": 1
+ },
+ "entries": {
+  "0x53f140": {
+   "body": 3,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+   "body_sha256": "4bc724f3b1d0caf4fe369c18cba3102e6c4ea057f63fe1587e3973134a7f755e",
+   "symbol": "?draw@EXAunExtraInf@@UAEHXZ",
+   "pdb_length": 3,
+   "fields": [],
+   "cases": 240,
+   "ordinary": [
+    {
+     "rva": "0x30db0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0x310f0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x30db0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original native child callback or PL18 role slot, direct native RTTI, independently measured original interval and true references, full behavior and true parent factory in original and two actual MSVC layouts. Device and uncredited downstream endpoints explicitly bounded."
+  }
+ },
+ "native_entries": {
+  "0x53f140": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXAunExtraInf@@",
+   "linked_vtable": "??_7EXAunExtraInf@@6B@",
+   "pdb_name": "EXAunExtraInf::draw",
+   "retail_type": ".?AVEXAunExtraInf@@",
+   "retail_vtable": "0x5a8dcc",
+   "slot": 3,
+   "symbol": "?draw@EXAunExtraInf@@UAEHXZ",
+   "pdb_length": 3,
+   "layout_rva": {
+    "primary": [
+     "0x30db0",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x30db0",
+     "0x310f0"
+    ]
+   }
+  }
+ }
+}

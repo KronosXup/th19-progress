@@ -1,0 +1,66 @@
+{
+ "module": "wk_dot_gauge_records",
+ "report": "wk_dot_gauge_records-1",
+ "ordinary": "portable-wk_dot_gauge_records",
+ "source_sha256": "d9e8163d617f6edf2610c1d6803fc4f48ee35c7ad330b45794c228ecba91f9e8",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 39264,
+  "length": 472,
+  "symbol": 1204,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 39264,
+  "length": 472,
+  "symbol": 1204,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_gauge_record_suite",
+ "observed": {
+  "cases": 196128,
+  "invocations": 588384,
+  "failures": 0,
+  "roots": 118
+ },
+ "entries": {
+  "0x537aa0": {
+   "body": 78,
+   "span": 80,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "c7f8f3618c8a0893818b1ea68113c087f309ba644df0b5a870068134631ed0c5",
+   "body_sha256": "9930ff77d4a3eceafe97b0871e0b1eb42747555c85d083b0e7090b41635cc72c",
+   "symbol": "?f_537aa0@DropMeter@@QAEXHH@Z",
+   "pdb_length": 78,
+   "fields": [],
+   "cases": 768,
+   "ordinary": [
+    {
+     "rva": "0xfe20",
+     "digest": "c7f8f3618c8a0893818b1ea68113c087f309ba644df0b5a870068134631ed0c5",
+     "raw": true
+    },
+    {
+     "rva": "0x10160",
+     "digest": "c7f8f3618c8a0893818b1ea68113c087f309ba644df0b5a870068134631ed0c5",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xfe20",
+     "digest": "c7f8f3618c8a0893818b1ea68113c087f309ba644df0b5a870068134631ed0c5",
+     "raw": true
+    },
+    {
+     "rva": "0x3530",
+     "digest": "c7f8f3618c8a0893818b1ea68113c087f309ba644df0b5a870068134631ed0c5",
+     "raw": true
+    }
+   ],
+   "domain": "Real original DropMeter record append at independently measured old original 78/80, actual prior ECL call in 4FECC0 with original receiver and two integers. All 78 instruction bytes observed on valid initial count 0..255, complete object, ordered writes, actual register/stack ABI and zero outside writes; full count=256 is separately executed original/compiled machine observation, not credited as a defined C++ input. Previous 117 original complete roots and 31 full helpers retained; all 153 historical behaviors including 36 uncredited code roots replayed without new claim."
+  }
+ }
+}

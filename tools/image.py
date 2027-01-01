@@ -209,11 +209,74 @@ def compare(image, original, doc, kind, index):
     return hits
 
 
+def stock_image(folder, mode, profile):
+    """Only exact, nonresident MAP records from the independently observed group may be omitted."""
+    sys.path.insert(0, str(ROOT / "reviewer"))
+    try:
+        from vendor_map_image_v1 import VendorMapImage, rows, signature, HANDLER, FUNCINFO, DESTRUCTOR
+    finally:
+        sys.path.pop(0)
+
+    def digest(values):
+        return sha(json.dumps(sorted(values), ensure_ascii=True, separators=(",", ":")).encode("ascii"))
+
+    class ObservedImage(VendorMapImage):
+        def _identify_nonresident_metadata(self, path, evidence_path):
+            raw = (path / "group.dll").read_bytes()
+            check(bytes(self.pe.__data__) == raw and not self.pe.OPTIONAL_HEADER.AddressOfEntryPoint,
+                  "inconsistent test image")
+            positive = []
+            rejected = []
+            for section, offset, name, address, tail in rows((path / "group.map").read_text()):
+                rhs = self.base + self.pe.sections[section - 1].VirtualAddress + offset
+                if rhs == address:
+                    positive.append((section, offset, name, address, tail))
+                    continue
+                check(0x80000000 <= offset <= 0xffffffff and rhs - (1 << 32) == address and
+                      rhs & 0xffffffff == address, "unrecognized section offset")
+                check(address in (self.base, self.base + 4) and not self._resident(address),
+                      "unexpected resident record")
+                rejected.append(signature(section, name, address, tail, self.base))
+            check(len(rejected) == profile["header_records"] and
+                  digest(rejected) == profile["header_sha256"], "unexpected MAP metadata inventory")
+            check(len(self.imports) == profile["imports"] and
+                  digest(self.imports.values()) == profile["imports_sha256"], "import inventory")
+            dump = self._original_pairing(raw, path)
+            claimed = set(self.procs) | set(self.imports)
+            claimed.update(self.base + x.address for x in self.pe.DIRECTORY_ENTRY_EXPORT.symbols)
+            check(not any(self.base + x[2] in claimed for x in rejected), "actual code or import/export")
+            if profile["exception_pair"]:
+                self._live_exception(positive, dump)
+            self.symbols, self.units, self.starts = {}, {}, set()
+            for section, offset, name, address, tail in positive:
+                check(self.base + self.pe.sections[section - 1].VirtualAddress + offset == address,
+                      "MAP address")
+                if name.startswith("$LN"):
+                    continue
+                self.symbols.setdefault(name, address)
+                if self.symbols[name] != address:
+                    self.symbols[name] = None
+                self.units[name] = tail.split()[-1]
+                if section == 1 and tail.startswith("f "):
+                    self.starts.add(address)
+            check(not any(self.base + x[2] in self.starts for x in rejected), "entry metadata")
+            if profile["exception_pair"]:
+                for name in (HANDLER, FUNCINFO, DESTRUCTOR):
+                    check(self.symbols[name] is not None and self._resident(self.symbols[name]) and
+                          self.units[name] == "battle.obj", "live exception owner")
+            self.vendor_map_observation = profile
+
+    img = ObservedImage(folder, "trial", mode)
+    check(img.vendor_map_observation == profile, "missing expected metadata")
+    return img
+
+
 def run(group, builds, kind, original=None):
     doc = json.loads((ROOT / "proof" / (group + ".json")).read_bytes())
     counts = []
     for i, mode in enumerate("AB"):
-        image = Image(builds / mode, "trial", mode)
+        image = (stock_image(builds / mode, mode, doc["stock"]) if "stock" in doc
+                 else Image(builds / mode, "trial", mode))
         counts.append(compare(image, original, doc, kind, i))
     check(counts[0] == counts[1], "different layout counts")
     return counts[0]

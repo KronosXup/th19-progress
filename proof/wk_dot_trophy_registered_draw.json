@@ -1,0 +1,246 @@
+{
+ "module": "wk_dot_trophy_registered_draw",
+ "report": "wk_dot_trophy_registered_draw-1",
+ "ordinary": "portable-wk_dot_trophy_registered_draw",
+ "source_sha256": "1fb27dc1bae4ee2686c797f38aada1eb73891c6e3246a495964eaf640aa7f516",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 1856,
+  "length": 16,
+  "symbol": 36,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 1856,
+  "length": 16,
+  "symbol": 36,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_trophy_draw_full_v3_bound",
+ "observed": {
+  "cases": 1648,
+  "invocations": 4944,
+  "failures": 0,
+  "roots": 4
+ },
+ "entries": {
+  "0x55bf30": {
+   "body": 6,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "c638584af2cb13a6fdd59122f71a82ce9cf6eb20ef3bd07f289a4dcb1cf28fbf",
+   "body_sha256": "2db31f4e09597946e56e859813bfdad7046d457c32332c3a882654d1e3ffdf67",
+   "symbol": "?f_55bf30@@YAHPAX@Z",
+   "pdb_length": 6,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x20100",
+     "digest": "c638584af2cb13a6fdd59122f71a82ce9cf6eb20ef3bd07f289a4dcb1cf28fbf",
+     "raw": true
+    },
+    {
+     "rva": "0x20450",
+     "digest": "c638584af2cb13a6fdd59122f71a82ce9cf6eb20ef3bd07f289a4dcb1cf28fbf",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x20100",
+     "digest": "c638584af2cb13a6fdd59122f71a82ce9cf6eb20ef3bd07f289a4dcb1cf28fbf",
+     "raw": true
+    },
+    {
+     "rva": "0x1430",
+     "digest": "c638584af2cb13a6fdd59122f71a82ce9cf6eb20ef3bd07f289a4dcb1cf28fbf",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original Trophy draw task registration with 55C386 direct store into +8 (PE relocation55C389), same task owner argument to actual 55C39E CALL4D5BB0, independently referenced 55BF40 through genuine55C312 PUSH/55C313 relocation and real creator4D5A60. Original independent v29 two observations of whole6/16 raw window, exact PDB and actual different A/B RVAs. Previously independently verified draw callback now registered as scoring root; true 384 guarded direct no-write return1 scenarios,32 actual real parent scenes using registered draw callback six times each (192 per image) around original update/retirement, complete state and real event/write trace equal; actual known OS/GDI/COM synthetic boundaries as prior. Same stock recipe/metadata, prior three roots physical and original seed kept, prior31 full windows and11 existing real regressions per profile. Only one newly credited original address."
+  }
+ },
+ "stock": {
+  "profile": "vendor-stock-v3",
+  "libraries": [
+   "libcpmt.lib",
+   "libcmt.lib",
+   "libvcruntime.lib",
+   "libucrt.lib",
+   "kernel32.lib"
+  ],
+  "sha256": {
+   "libcpmt.lib": "830460e1a3cd9c0ec31d5c302bf041343eff68b0d842887e14c7e9c26e0f3b70",
+   "libcmt.lib": "e2faa54b5ecde1b6b5ae77fd38997d8a9734d938e4c8655b1a536b7534dfad20",
+   "libvcruntime.lib": "8a9fbbf769dc54a31266ec0dd5576a14485b8e48da15815253995c97e381dcb3",
+   "libucrt.lib": "20b6a9d5e1e2198c8a7868045fae496c6a1b6743f22d1486920335f7c90bc860",
+   "kernel32.lib": "2bfc8d566e1ac333598cb39eaf61d6b4dec4ba9fe4fe8b2cd5f4da7189dd2618",
+   "libcmt.i386.pdb": "cb030fd7294b18c2e183e21dbd0eb8955206973d1b256a09975d93c3a1bc439c",
+   "libcpmt.i386.pdb": "8b0a3914040b5ee36bbb23681e1eacf090620db2c2aee93e0dd9cefe37865a13",
+   "libvcruntime.i386.pdb": "a85cfc2c47270eb69fe52cffbb16a87ad19a5f1e4571fc89d3025ab129306882"
+  },
+  "primary": "20524b3c8bd359b4048e4dbca824ebcec9096f74f3d87cbd90e74017fbc18a8a",
+  "ordinary": "98a2d2b712bcedeb0303fd74afb99d7d981c5174639626c0504829c48b1d507a",
+  "observation": {
+   "evidence_sha256": "f4dd58480a40de07b44e9f21c287dbd446a3f612913b21f917059be53dd0d8e1",
+   "version": "vendor-map-v1"
+  },
+  "header_records": 117,
+  "header_sha256": "76a947e7e4e0c0b2ef1a887a4b1ea1da82e646e6ff3462dfa1855070981bab41",
+  "imports": 145,
+  "imports_sha256": "1492d2a2d05c7b39a827ca819b6640de0e74782795a0b77af1681d035729eced",
+  "exception_pair": true
+ },
+ "native_entries": {
+  "0x40a960": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 112,
+     "pdb_length": 128,
+     "pdb_name": "NetworkCommandQueue::dequeue",
+     "symbol": "?dequeue@NetworkCommandQueue@@QAEHH@Z"
+    }
+   ],
+   "pdb_name": "std::deque<int,std::pmr::polymorphic_allocator<int> >::erase",
+   "retail_chain": [
+    {
+     "address": "0x40a8e0",
+     "length": 128,
+     "offset": 112
+    }
+   ],
+   "symbol": "?erase@?$deque@HV?$polymorphic_allocator@H@pmr@std@@@std@@QAE?AV?$_Deque_iterator@V?$_Deque_val@U?$_Deque_simple_types@H@std@@@std@@@2@V?$_Deque_const_iterator@V?$_Deque_val@U?$_Deque_simple_types@H@std@@@std@@@2@0@Z",
+   "pdb_length": 484,
+   "layout_rva": {
+    "primary": [
+     "0x22c60",
+     "0x1240"
+    ],
+    "ordinary": [
+     "0x22c60",
+     "0x22fb0"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x1fbd0"
+     ],
+     [
+      "0x1ff70"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x1fbd0"
+     ],
+     [
+      "0x1ff20"
+     ]
+    ]
+   }
+  },
+  "0x55be50": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 286,
+     "pdb_length": 480,
+     "pdb_name": "TrophyInf::step",
+     "symbol": "?step@TrophyInf@@QAEHXZ"
+    }
+   ],
+   "pdb_name": "TrophyRecord::decodeName",
+   "retail_chain": [
+    {
+     "address": "0x55bf60",
+     "length": 493,
+     "offset": 300
+    }
+   ],
+   "symbol": "?decodeName@TrophyRecord@@QBEPBDXZ",
+   "pdb_length": 44,
+   "layout_rva": {
+    "primary": [
+     "0x200d0",
+     "0x1440"
+    ],
+    "ordinary": [
+     "0x200d0",
+     "0x20420"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x20120"
+     ],
+     [
+      "0x20480"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x20120"
+     ],
+     [
+      "0x20470"
+     ]
+    ]
+   }
+  },
+  "0x55c2b0": {
+   "kind": "direct",
+   "linked_chain": [
+    {
+     "offset": 452,
+     "pdb_length": 507,
+     "pdb_name": "announce_trophy",
+     "symbol": "?announce_trophy@@YIPAVTrophyInf@@H@Z"
+    }
+   ],
+   "pdb_name": "TrophyInf::initialize",
+   "retail_chain": [
+    {
+     "address": "0x55c820",
+     "length": 511,
+     "offset": 456
+    }
+   ],
+   "symbol": "?initialize@TrophyInf@@QAEHH@Z",
+   "pdb_length": 354,
+   "layout_rva": {
+    "primary": [
+     "0x20300",
+     "0x10d0"
+    ],
+    "ordinary": [
+     "0x20300",
+     "0x20650"
+    ]
+   },
+   "layout_callers": {
+    "primary": [
+     [
+      "0x20470"
+     ],
+     [
+      "0x20660"
+     ]
+    ],
+    "ordinary": [
+     [
+      "0x20470"
+     ],
+     [
+      "0x207c0"
+     ]
+    ]
+   }
+  }
+ }
+}

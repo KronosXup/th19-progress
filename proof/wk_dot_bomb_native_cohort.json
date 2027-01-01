@@ -1,0 +1,253 @@
+{
+ "module": "wk_dot_bomb_native_cohort",
+ "report": "wk_dot_bomb_native_cohort-1",
+ "ordinary": "portable-wk_dot_bomb_native_cohort",
+ "source_sha256": "d3faadf4fe12064fc9153098c0b460fae138a74e0dcbd16284f7cf93c66ab946",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 5280,
+  "length": 28,
+  "symbol": 118,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 5280,
+  "length": 28,
+  "symbol": 118,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_bomb_cohort_suite",
+ "observed": {
+  "cases": 864,
+  "invocations": 2592,
+  "failures": 0,
+  "roots": 7
+ },
+ "entries": {
+  "0x418490": {
+   "body": 5,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "6e1d499d15eaf30f1b4761517597063bc993aee2cf04d409a4a5bc635522eff2",
+   "body_sha256": "2583df412e7df54ae54a5b27baf8262583a3e4de9ed4ddfd2fef4f3209c53670",
+   "symbol": "?stop@BombSanaeInf@@UAEHXZ",
+   "pdb_length": 5,
+   "fields": [],
+   "cases": 96,
+   "ordinary": [
+    {
+     "rva": "0x103c0",
+     "digest": "6e1d499d15eaf30f1b4761517597063bc993aee2cf04d409a4a5bc635522eff2",
+     "raw": true
+    },
+    {
+     "rva": "0x10710",
+     "digest": "6e1d499d15eaf30f1b4761517597063bc993aee2cf04d409a4a5bc635522eff2",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x103c0",
+     "digest": "6e1d499d15eaf30f1b4761517597063bc993aee2cf04d409a4a5bc635522eff2",
+     "raw": true
+    },
+    {
+     "rva": "0x17b0",
+     "digest": "6e1d499d15eaf30f1b4761517597063bc993aee2cf04d409a4a5bc635522eff2",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original Sanae Bomb native slot5 at 5A8CB4 (independent successor5A8C78), 5/16 raw, real tail-call slot4 and actual original cleanup/destructor. Actual independent original v30 whole interval and PDB, four real layouts, 26 old helper windows and five earlier root windows unchanged. Old1792 cases5376 actual calls, same original entire observed rows; seeded seven roots864 cases2592 actual calls; real virtual controller288 frames864 calls with72 true terminal releases per image. Real original three OS primitives and terminal reference free boundaries, no host audio/device or complete unwinding. No prior credit duplicated."
+  },
+  "0x53c500": {
+   "body": 6,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "c638584af2cb13a6fdd59122f71a82ce9cf6eb20ef3bd07f289a4dcb1cf28fbf",
+   "body_sha256": "2db31f4e09597946e56e859813bfdad7046d457c32332c3a882654d1e3ffdf67",
+   "symbol": "?draw@BombReimuInf@@UAEHXZ",
+   "pdb_length": 6,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x10650",
+     "digest": "c638584af2cb13a6fdd59122f71a82ce9cf6eb20ef3bd07f289a4dcb1cf28fbf",
+     "raw": true
+    },
+    {
+     "rva": "0x109a0",
+     "digest": "c638584af2cb13a6fdd59122f71a82ce9cf6eb20ef3bd07f289a4dcb1cf28fbf",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x10650",
+     "digest": "c638584af2cb13a6fdd59122f71a82ce9cf6eb20ef3bd07f289a4dcb1cf28fbf",
+     "raw": true
+    },
+    {
+     "rva": "0x17c0",
+     "digest": "c638584af2cb13a6fdd59122f71a82ce9cf6eb20ef3bd07f289a4dcb1cf28fbf",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original Reimu Bomb native slot3 at 5A8B5C (independent successor5A8B58), 6/16 raw, true display callback returns one and performs no owner writes. Actual independent original v30 whole interval and PDB, four real layouts, 26 old helper windows and five earlier root windows unchanged. Old1792 cases5376 actual calls, same original entire observed rows; seeded seven roots864 cases2592 actual calls; real virtual controller288 frames864 calls with72 true terminal releases per image. Real original three OS primitives and terminal reference free boundaries, no host audio/device or complete unwinding. No prior credit duplicated."
+  }
+ },
+ "native_entries": {
+  "0x417f10": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombSanaeInf@@",
+   "linked_vtable": "??_7BombSanaeInf@@6B@",
+   "pdb_name": "BombSanaeInf::begin",
+   "retail_type": ".?AVBombSanaeInf@@",
+   "retail_vtable": "0x5a8ca0",
+   "slot": 1,
+   "symbol": "?begin@BombSanaeInf@@UAEHH@Z",
+   "pdb_length": 626,
+   "layout_rva": {
+    "primary": [
+     "0x103d0",
+     "0x17d0"
+    ],
+    "ordinary": [
+     "0x103d0",
+     "0x10720"
+    ]
+   }
+  },
+  "0x418490": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombSanaeInf@@",
+   "linked_vtable": "??_7BombSanaeInf@@6B@",
+   "pdb_name": "BombSanaeInf::stop",
+   "retail_type": ".?AVBombSanaeInf@@",
+   "retail_vtable": "0x5a8ca0",
+   "slot": 5,
+   "symbol": "?stop@BombSanaeInf@@UAEHXZ",
+   "pdb_length": 5,
+   "layout_rva": {
+    "primary": [
+     "0x103c0",
+     "0x17b0"
+    ],
+    "ordinary": [
+     "0x103c0",
+     "0x10710"
+    ]
+   }
+  },
+  "0x41ab30": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombSeiranInf@@",
+   "linked_vtable": "??_7BombSeiranInf@@6B@",
+   "pdb_name": "BombSeiranInf::stop",
+   "retail_type": ".?AVBombSeiranInf@@",
+   "retail_vtable": "0x5a8f90",
+   "slot": 5,
+   "symbol": "?stop@BombSeiranInf@@UAEHXZ",
+   "pdb_length": 108,
+   "layout_rva": {
+    "primary": [
+     "0x10a40",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x10a40",
+     "0x10d90"
+    ]
+   }
+  },
+  "0x41b5c0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombSeiranInf@@",
+   "linked_vtable": "??_7BombSeiranInf@@6B@",
+   "pdb_name": "BombSeiranInf::begin",
+   "retail_type": ".?AVBombSeiranInf@@",
+   "retail_vtable": "0x5a8f90",
+   "slot": 1,
+   "symbol": "?begin@BombSeiranInf@@UAEHH@Z",
+   "pdb_length": 850,
+   "layout_rva": {
+    "primary": [
+     "0x10ab0",
+     "0x10e0"
+    ],
+    "ordinary": [
+     "0x10ab0",
+     "0x10e00"
+    ]
+   }
+  },
+  "0x53c410": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombReimuInf@@",
+   "linked_vtable": "??_7BombReimuInf@@6B@",
+   "pdb_name": "BombReimuInf::stop",
+   "retail_type": ".?AVBombReimuInf@@",
+   "retail_vtable": "0x5a8b50",
+   "slot": 5,
+   "symbol": "?stop@BombReimuInf@@UAEHXZ",
+   "pdb_length": 108,
+   "layout_rva": {
+    "primary": [
+     "0x10660",
+     "0x1070"
+    ],
+    "ordinary": [
+     "0x10660",
+     "0x109b0"
+    ]
+   }
+  },
+  "0x53c500": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombReimuInf@@",
+   "linked_vtable": "??_7BombReimuInf@@6B@",
+   "pdb_name": "BombReimuInf::draw",
+   "retail_type": ".?AVBombReimuInf@@",
+   "retail_vtable": "0x5a8b50",
+   "slot": 3,
+   "symbol": "?draw@BombReimuInf@@UAEHXZ",
+   "pdb_length": 6,
+   "layout_rva": {
+    "primary": [
+     "0x10650",
+     "0x17c0"
+    ],
+    "ordinary": [
+     "0x10650",
+     "0x109a0"
+    ]
+   }
+  },
+  "0x53c7d0": {
+   "kind": "virtual",
+   "linked_type": ".?AVBombReimuInf@@",
+   "linked_vtable": "??_7BombReimuInf@@6B@",
+   "pdb_name": "BombReimuInf::begin",
+   "retail_type": ".?AVBombReimuInf@@",
+   "retail_vtable": "0x5a8b50",
+   "slot": 1,
+   "symbol": "?begin@BombReimuInf@@UAEHH@Z",
+   "pdb_length": 878,
+   "layout_rva": {
+    "primary": [
+     "0x106d0",
+     "0x1440"
+    ],
+    "ordinary": [
+     "0x106d0",
+     "0x10a20"
+    ]
+   }
+  }
+ }
+}

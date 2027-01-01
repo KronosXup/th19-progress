@@ -1,0 +1,146 @@
+{
+ "module": "wk_dot_late_zanmu_initialize",
+ "report": "wk_dot_late_zanmu_initialize-1",
+ "ordinary": "portable-wk_dot_late_zanmu_initialize",
+ "source_sha256": "c8a468b52fc9051c3fc513efe71fd0c2b05c05b6e08f95275b581ce817c2c3cf",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 320,
+  "length": 4,
+  "symbol": 16,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 320,
+  "length": 4,
+  "symbol": 16,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_late_role_slots",
+ "observed": {
+  "cases": 192,
+  "invocations": 576,
+  "failures": 0,
+  "roots": 1
+ },
+ "entries": {
+  "0x42e580": {
+   "body": 152,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "ecba0c55a53991443992a60b946971eafa67414146be68561ca04f7431a63576",
+   "body_sha256": "da1552668a31b8fea842f00e8cd43205172c1f99e2d13a4febeceb3e50163e78",
+   "symbol": "?initialize@EXPL18Inf@@UAEHH@Z",
+   "pdb_length": 152,
+   "fields": [
+    [
+     7,
+     "abs32",
+     "0x5c3d80",
+     "___security_cookie",
+     0
+    ],
+    [
+     23,
+     "rel32",
+     "0x417650",
+     "?initialize@ExtraAttackCharaBaseInf@@UAEHH@Z",
+     0
+    ],
+    [
+     36,
+     "abs32",
+     "0x5aa5d0",
+     "__xmm@000000100000000c0000000a00000008",
+     0
+    ],
+    [
+     67,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     73,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     120,
+     "abs32",
+     "0x62b250",
+     "_score",
+     400
+    ],
+    [
+     129,
+     "rel32",
+     "0x4121a0",
+     "?configure_count@ExtraAttackInf@@QAEXHH@Z",
+     0
+    ],
+    [
+     142,
+     "rel32",
+     "0x462f2d",
+     "@__security_check_cookie@4",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x33f80",
+     "digest": "eab5c182090d304f7616cd176b5c359019d7e43c8914db50867b51a8016eb3a3",
+     "raw": false
+    },
+    {
+     "rva": "0x342b0",
+     "digest": "286582ca8767c23eeebd56ca236ec746b2be697e963a8e0a757d02c0a5a502ad",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x33f80",
+     "digest": "61d8ba7548de5827eb6ac345e2d8ae3a9e9847940988acb74a230547c627eec6",
+     "raw": false
+    },
+    {
+     "rva": "0x1000",
+     "digest": "c03307efc4980fb05dd0ae73de204893fb01a83b2c859e2de4c8825813529171",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original native child callback or PL18 role slot, direct native RTTI, independently measured original interval and true references, full behavior and true parent factory in original and two actual MSVC layouts. Device and uncredited downstream endpoints explicitly bounded."
+  }
+ },
+ "native_entries": {
+  "0x42e580": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXPL18Inf@@",
+   "linked_vtable": "??_7EXPL18Inf@@6B@",
+   "pdb_name": "EXPL18Inf::initialize",
+   "retail_type": ".?AVEXPL18Inf@@",
+   "retail_vtable": "0x5a98e0",
+   "slot": 1,
+   "symbol": "?initialize@EXPL18Inf@@UAEHH@Z",
+   "pdb_length": 152,
+   "layout_rva": {
+    "primary": [
+     "0x33f80",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x33f80",
+     "0x342b0"
+    ]
+   }
+  }
+ }
+}

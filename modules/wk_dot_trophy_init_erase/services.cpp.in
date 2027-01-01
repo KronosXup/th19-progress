@@ -1,0 +1,431 @@
+#include "vars.h"
+#include "rng.h"
+#include "checks.h"
+#include "arena.h"
+extern "C" {
+Lock stream_guard;
+int _fltused;
+Rng rng1 = {0, 1, 0, 0x00ffff00, 0, 0}, rng4 = {0, 1, 0, 0x00ffff00, 0, 0};
+const Matrix identity = {{{1, 0, 0, 0}, {0, 1, 0, 0}, {0, 0, 1, 0}, {0, 0, 0, 1}}};
+Manager *animation;
+View view;
+// x86 Win32 thread token and a private interlocked lock word. This is local to
+// these images and is not intended for interchange with a native SRWLOCK.
+unsigned long __readfsdword(unsigned long);
+long _InterlockedCompareExchange(long volatile *, long, long);
+long _InterlockedExchange(long volatile *, long);
+
+}
+// The separate ordinary experimental build links the actual official compiler runtime.
+#include "reward_host.inl"
+#include "queue.inl"
+extern "C" {
+Global game_speed = {1.f};
+float *speed_slots[] = {&game_speed.rate};
+PauseState *pause_state;
+}
+
+extern "C" {
+StorageLock allocation_guard;
+}
+extern "C" {
+void *__cdecl clear_bytes(void *dst, int value, unsigned count) {
+    auto *bytes = static_cast<volatile unsigned char *>(dst);
+    for (unsigned i = 0; i < count; ++i) {
+        bytes[i] = static_cast<unsigned char>(value);
+    }
+    return dst;
+}
+}
+// A single allocation supplied by a private test arena, with ownership checks.
+// Out-of-space and invalid free are unsupported and must stop the test image.
+extern "C" {
+struct Arena {
+    unsigned char *base;
+    u32 capacity, used;
+};
+Arena arena;
+void *__cdecl reserve(u32 n) noexcept {
+    if (!arena.base || arena.used || !n || n > arena.capacity)
+        __fastfail(8);
+    arena.used = n;
+    return arena.base;
+}
+void __cdecl release(void *p) noexcept {
+    if (!arena.used || arena.base != p)
+        __fastfail(8);
+    arena.used = 0;
+}
+}
+
+extern "C" {
+Lock creation_guard;
+float magnification;
+int view_offsets[4];
+}
+
+extern "C" SecondaryResources *secondary_resources;
+extern "C" {
+SecondaryResources *secondary_resources;
+}
+namespace scalar_math {
+struct Bits {
+    unsigned lo, hi;
+};
+inline Bits bits(double a) { return __builtin_bit_cast(Bits, a); }
+inline double value(Bits b) { return __builtin_bit_cast(double, b); }
+constexpr double pi = 3.1415926535897932384626433832795;
+constexpr double halfPi = pi / 2;
+constexpr double quarterPi = pi / 4;
+
+// floor((2/pi) * 2^1152), low limb first. Generated independently by tools/constants.py.
+static const unsigned short reciprocal[72] = {
+    0x5d08, 0x1f8d, 0x5fb1, 0x6bfb, 0x92ea, 0x8a52, 0x39f7, 0x3d07, 0xf17b, 0xebe5, 0xbac7, 0x7527,
+    0xea2d, 0x9e5f, 0x3f66, 0x4f46, 0x09b7, 0x27cb, 0x7ecf, 0x6d36, 0x6d1f, 0x5a0a, 0x118b, 0xef2f,
+    0x980f, 0xde05, 0x97ff, 0x1ff8, 0x283b, 0xbdf9, 0x5f8b, 0x9c84, 0x39f4, 0x8353, 0xd639, 0x3991,
+    0x7e41, 0xb45f, 0x7026, 0xe99c, 0x4484, 0x2ebb, 0x35f5, 0xe882, 0xa73e, 0xb129, 0xeb1c, 0xfe1d,
+    0x921c, 0x09d1, 0x2eea, 0x0649, 0xd2e0, 0x424d, 0x6e3a, 0xb724, 0xc561, 0xdebb, 0x63ab, 0xfe51,
+    0x9041, 0x3c43, 0x9599, 0xdb62, 0xddc0, 0xf534, 0x57d1, 0xfc27, 0x1529, 0x4e44, 0x836e, 0xa2f9,
+};
+
+struct Reduced {
+    int quadrant;
+    double remainder;
+};
+
+// Pay the fixed-point reduction cost only for large arguments. Keep the low two integral
+// bits and enough fractional bits after the binary point to avoid subtracting close doubles.
+static Reduced large_angle(double x) {
+    Bits b = bits(x);
+    const int exponent = int(b.hi >> 20) - 1023;
+    const unsigned m[4] = {b.lo & 65535, b.lo >> 16, b.hi & 65535, 16 | ((b.hi >> 16) & 15)};
+    unsigned short product[76];
+    for (auto &v : product)
+        static_cast<volatile unsigned short &>(v) = 0;
+    for (int j = 0; j < 4; ++j) {
+        unsigned carry = 0;
+        for (int i = 0; i < 72; ++i) {
+            unsigned part = reciprocal[i] * m[j] + product[i + j] + carry;
+            product[i + j] = static_cast<unsigned short>(part);
+            carry = part >> 16;
+        }
+        product[72 + j] = static_cast<unsigned short>(carry);
+    }
+    const int point = 1152 + 52 - exponent;
+    const int word = point >> 4, shift = point & 15;
+    const unsigned cursor = product[word] | (unsigned(product[word + 1]) << 16);
+    const int whole = (cursor >> shift) & 3;
+    const int up = (product[(point - 1) >> 4] >> ((point - 1) & 15)) & 1;
+    double fraction = 0;
+    // Complementing before conversion gives good relative accuracy near a full quadrant.
+    for (int i = word - 10; i <= word; ++i) {
+        unsigned digit = product[i];
+        if (up)
+            digit ^= 65535u;
+        if (i == word)
+            digit &= (1u << shift) - 1;
+        fraction = fraction / 65536.0 + int(digit);
+    }
+    fraction /= int(1u << shift);
+    return {(whole + up) & 3, (up ? -fraction : fraction) * halfPi};
+}
+
+static Reduced reduce(double x) {
+    if (x <= quarterPi)
+        return {0, x};
+    if (x >= 262144.)
+        return large_angle(x);
+    const int n = static_cast<int>(x * (2.0 / pi) + 0.5);
+    const double r =
+        (((x - n * 1.5707963109016418) - n * 1.5893252935939017e-08) - n * 1.8375890629155006e-15) -
+        n * 1.1644211747377496e-22;
+    return {n & 3, r};
+}
+
+// On [-pi/4, pi/4] the two power series converge rapidly. All five wrappers return
+// double; the caller, not the support routine, rounds the result to binary32.
+static double sine_small(double x) {
+    const double z = -x * x;
+    double v = 1.;
+    for (int i = 21; i >= 3; i -= 2)
+        v = 1. + v * z / (i * (i - 1));
+    return x * v;
+}
+static double cosine_small(double x) {
+    const double z = -x * x;
+    double v = 1.;
+    for (int i = 20; i >= 2; i -= 2)
+        v = 1. + v * z / (i * (i - 1));
+    return v;
+}
+static double trig(double v, bool cosine) {
+    Bits b = bits(v);
+    if ((b.hi & 0x7ff00000u) == 0x7ff00000u)
+        return v - v;
+    bool negative = (b.hi >> 31) != 0;
+    Reduced a = reduce(negative ? -v : v);
+    int quadrant = (a.quadrant + int(cosine)) & 3;
+    double r = quadrant & 1 ? cosine_small(a.remainder) : sine_small(a.remainder);
+    return ((quadrant >= 2) != (negative && !cosine)) ? -r : r;
+}
+
+} // namespace scalar_math
+extern "C" double __cdecl runtime_sin(double x) { return scalar_math::trig(x, false); }
+
+extern "C" double __cdecl runtime_cos(double x) { return scalar_math::trig(x, true); }
+
+extern "C" {
+
+int __cdecl idle_action_3(Object *, int) { return 0; }
+int __cdecl idle_action_4(Object *, int) { return 0; }
+int __cdecl idle_action_5(Object *, int) { return 0; }
+Action const actions[6] = {nullptr, support_4dbe90, support_4da890, idle_action_3, idle_action_4, idle_action_5};
+}
+
+extern "C" const int item_patterns[16][2] = {
+    {-1, -1},   {115, 137}, {116, 138}, {117, 139}, {118, 140}, {119, 141}, {120, 142}, {121, 143},
+    {122, 144}, {123, -1},  {124, -1},  {125, -1},  {126, -1},  {127, -1},  {128, -1},  {-1, -1}};
+void Manager::choose_layer(int, int) { __fastfail(7); }
+void Manager::draw_reward(Object *) { __fastfail(7); }
+
+struct ReleaseTicket {
+    void *allocation;
+    unsigned bytes;
+    unsigned released;
+};
+extern "C" {
+
+ReleaseTicket release_ticket;
+__declspec(dllexport) void __cdecl release_sized(void *ptr, unsigned bytes) noexcept {
+    if (!ptr || ptr != release_ticket.allocation || bytes != release_ticket.bytes ||
+        release_ticket.released)
+        __fastfail(8);
+    release_ticket.allocation = nullptr;
+    ++release_ticket.released;
+}
+}
+
+struct EffectHeap {
+    unsigned char *begin;
+    unsigned capacity;
+    unsigned used;
+    unsigned allocations;
+};
+extern "C" {
+EffectHeap factory_heap;
+}
+
+extern "C" {
+
+
+
+}
+#include <typeinfo>
+
+struct Routes;
+extern "C" {
+Routes *route_animations;
+}
+
+#include "trajectory.h"
+extern "C" const TrajectorySpec trajectory_set[48] = {
+    {37, {}},  {38, {}},  {39, {}},  {40, {}},  {41, {}},  {42, {}},  {43, {}},  {44, {}},
+    {45, {}},  {46, {}},  {47, {}},  {48, {}},  {49, {}},  {50, {}},  {51, {}},  {52, {}},
+    {53, {}},  {54, {}},  {74, {}},  {75, {}},  {76, {}},  {77, {}},  {78, {}},  {79, {}},
+    {80, {}},  {110, {}}, {111, {}}, {112, {}}, {113, {}}, {83, {}},  {81, {}},  {84, {}},
+    {82, {}},  {318, {}}, {109, {}}, {55, {}},  {56, {}},  {57, {}},  {161, {}}, {320, {}},
+    {321, {}}, {322, {}}, {323, {}}, {324, {}}, {327, {}}, {328, {}}, {329, {}}, {330, {}}};
+
+
+extern "C" {GraphicsSystem graphics;ScreenSize viewport_size;}
+#include "texture_api.h"
+extern "C" {
+MakeTexture d3dx_create_texture;
+const unsigned animation_format_size[9]={4,4,4,4,4,4,4,4,4};
+const GraphicsFormat animation_d3d_format[9]={GraphicsFormat::unknown,GraphicsFormat::argb8,GraphicsFormat::argb8,GraphicsFormat::argb8,GraphicsFormat::argb8,GraphicsFormat::argb8,GraphicsFormat::argb8,GraphicsFormat::argb8,GraphicsFormat::argb8};
+}
+
+struct TextureLevel; extern "C" {long (__stdcall *d3dx_load_surface_memory)(TextureLevel*,void const*,void const*,void const*,unsigned,void const*,unsigned,unsigned,void*);}
+
+
+extern "C" {void (__cdecl *resource_note)(int,const char*);}
+#include <vadefs.h>
+#include <cstdarg>
+#include <cstdio>
+#include <cstring>
+#include "resource_log.h"
+
+extern "C" {
+extern const char null_resource[]="@ANM_NULL_RESOURCE@",version_mismatch[]="@ANM_VERSION_MISMATCH@",resource_name_format[]="%s",texture_missing[]="@ANM_TEXTURE_MISSING@";
+ResourceLog resource_log;
+Lock logging_guard;
+int __cdecl resource_vformat(char*,unsigned,const char*,_locale_t,va_list);
+void (__cdecl *write_resource_args)(int*,const char*,void*);
+int __cdecl format_resource_path(char*out,const char *fmt,...) { char *ap; __crt_va_start(ap,fmt);int result=resource_vformat(out,260,fmt,nullptr,ap);__crt_va_end(ap);return result; }
+}
+extern "C" int __cdecl resource_vformat(char*,unsigned,const char*,_locale_t,va_list);
+const char *__cdecl report_resource_failure(ResourceLog *channel,const char *fmt,...) {
+    std::lock_guard<Lock> lock(logging_guard);
+    char buffer[1024]={};
+    va_list ap;va_start(ap,fmt);
+    resource_vformat(buffer,sizeof(buffer),fmt,nullptr,ap);
+    va_end(ap);
+    channel->text.append(buffer,std::strlen(buffer));
+    return fmt;
+}
+
+const char *__cdecl note_resource_failure(ResourceLog *channel,const char *fmt,...) {
+    std::lock_guard<Lock> lock(logging_guard);
+    char buffer[1024]={};
+    va_list ap;va_start(ap,fmt);
+    resource_vformat(buffer,sizeof(buffer),fmt,nullptr,ap);
+    va_end(ap);
+    channel->text.append(buffer,std::strlen(buffer));
+    channel->dirty=true;
+    return fmt;
+}
+
+extern "C" {extern const char archive_name_format[]="%s";void *(__cdecl *acquire_resource_array)(unsigned,unsigned,int);}
+extern "C" {extern const char network_animation_key[]="network.anm";Bank *(__cdecl *allocate_bank_record)(unsigned);void (__cdecl *release_bank_record)(Bank*);void (__cdecl *trace_bank_open)(const char*);void (__cdecl *report_bank_full)();}
+
+extern "C" {extern const char bank_open_format[]="::preloadAnim : %s\n";extern const char bank_full_message[]="@RESOURCE_bank_full_message@";void (__cdecl *release_loaded_bank_resources)(Bank*);}
+extern "C" void __cdecl trace_archive_open(const char*,...);
+
+extern "C" void __cdecl discard_table_allocation(void*p) noexcept { ::operator delete(p); }
+extern "C" void __cdecl discard_template_allocation(void*p,unsigned) noexcept { ::operator delete(p); }
+
+Object::~Object() noexcept {
+    release_template_contents();
+}
+
+
+
+#include "lock_ops.h"
+#include <cstring>
+extern "C" __declspec(noreturn) void __cdecl reject_index();
+inline Bank::Bank() {
+    number=0;std::memset(key_name,0,sizeof(key_name));std::memset(key_stem,0,sizeof(key_stem));
+    archive=nullptr;originals=nullptr;texture_count=0;template_count=0;reserved=0;
+    entries=nullptr;scripts=nullptr;targets=nullptr;blocked=0;unknown230=0;material_bytes=0;issued=0;tail23c=0;
+}
+Bank *Manager::open_bank(int slot,const char *name) {
+    trace_archive_open(bank_open_format,name);
+    if(slot>=64) {note_resource_failure(&resource_log,bank_full_message);return nullptr;}
+    Bank *bank;
+    {
+        debug_memory_resource mem;
+        std::pmr::polymorphic_allocator<Bank> owner(&mem); bank=owner.new_object<Bank>();
+    }
+    if(static_cast<unsigned>(slot)>=64)reject_index();
+    resources[slot]=bank;bank->number=slot;
+    if(bank->open_archive(name)!=0) {
+        std::destroy_at(bank);
+        {
+            std::lock_guard<Lock> lock(allocation_guard);
+            ::operator delete(bank);
+        }
+        return nullptr;
+    }
+    return bank;
+}
+
+struct TaskQueue; class NoticeInf; extern "C" { TaskQueue *chain_manager; NoticeInf *notice_panel; Lock chain_lock; }
+
+#include "notice_owner.h"
+#include "record.h"
+int NoticeInf::step(){__fastfail(7);return -1;}
+extern "C" {
+NetworkWorld *network_world; int record_status;
+
+struct ScheduleTag { ScheduleTag(){} };
+void __stdcall schedule_panel(void (__cdecl *)(),ScheduleTag){__fastfail(7);}
+}
+
+extern "C" {
+extern const char preload_already[]="@RESOURCE_preload_already@";
+extern const char preload_finished[]="@RESOURCE_preload_finished@";
+extern const char notice_archive_name[]="@RESOURCE_notice_archive_name@";
+extern const char notice_archive_failure[]="@RESOURCE_notice_archive_failure@";
+Lock capture_guard;
+}
+
+#include <cstdio>
+#include <cstdarg>
+
+
+#include "file_service.inl"
+#include "file_source.h"
+#include "lock_ops.h"
+#include <cstdlib>
+#include <cstring>
+PackedEntry::PackedEntry() noexcept : name(nullptr), offset(0), decoded_size(0), attributes(0) {}
+PackedEntry::~PackedEntry() {
+    auto *owned=name;
+    if (owned) {
+        {
+            std::lock_guard<Lock> lock(allocation_guard);
+            std::free(owned);
+        }
+        name=nullptr;
+    }
+}
+char *__stdcall duplicate_archive_name(const char *source) {
+    auto *copy=static_cast<char*>(allocate_resource_bytes(std::strlen(source)+1,nullptr));
+    if (copy) strcpy_s(copy,std::strlen(source)+1,source);
+    return copy;
+}
+#include "directory_parse.h"
+PackedEntry *__stdcall parse_directory(const char *data,int count,unsigned end) { return parse_archive_entries(data,count,end); }
+
+#include "object_initial.inl"
+
+#include "network_input.h"
+#include <cstring>
+Input* Input::reset() noexcept {
+    prev_raw = 0;
+    mask_a = 0;
+    mask_b = 0;
+    pressed = 0;
+    released = 0;
+    memset(count_a, 0, sizeof(count_a));
+    memset(count_b, 0, sizeof(count_b));
+    memset(low_repeat, 0, sizeof(low_repeat));
+    memset(count_c, 0, sizeof(count_c));
+    memset(low_held, 0, sizeof(low_held));
+    more[0] = 0;
+    more[1] = 0;
+    more[2] = 0;
+    more[3] = 0;
+    more[4] = 0;
+    more[5] = 0;
+    mask_ac = 0;
+    tail[0] = 0;
+    tail[1] = 0;
+    tail[2] = 0;
+    raw = 0;
+    return this;
+}
+
+extern const char trophy_archive_name[]="@RESOURCE_trophy_archive_name@";
+
+extern const char trophy_archive_failure[]="@RESOURCE_trophy_archive_failure@";
+
+extern const char trophy_title_format[]="@RESOURCE_trophy_title_format@";
+
+extern const char trophy_other_format[]="@RESOURCE_trophy_other_format@";
+
+// Actual text rasterizer 4CD2E0 remains an explicit external boundary.
+// No host rendering, data file or sound is accessed from this isolated image.
+#include "caption_bitmap.h"
+extern "C" const float animation_face_sizes[14]={16.5f,16.5f,16.5f,16.5f,20.5f,20.5f,20.5f,20.5f,14.f,12.f,30.f,32.f,32.f,24.f};
+extern "C" {
+BitmapCache glyph_surface;
+FontHandle primary_font, large_font, default_font, family1, family2, family3, family4, family5, family6, family7, family10, family11, family12, family13;
+FontHandle (__stdcall *select_object)(FontHandle,FontHandle);
+unsigned font_baseline;
+int(__stdcall *convert_text)(unsigned,unsigned,const char*,int,wchar_t*,int);
+int(__stdcall *set_background_mode)(FontHandle,int);
+unsigned(__stdcall *set_text_color)(FontHandle,unsigned);
+int(__stdcall *text_out)(FontHandle,int,int,const wchar_t*,int);
+int(__stdcall *upload_font)(FontResource,void*,const FontRect*,const void*,unsigned,unsigned,const void*,const FontRect*,unsigned,unsigned);
+}

@@ -1,0 +1,64 @@
+{
+ "module": "wk_dot_sprite_default_bank",
+ "report": "wk_dot_sprite_default_bank-1",
+ "ordinary": "portable-wk_dot_sprite_default_bank",
+ "source_sha256": "596fa6e0909c20dba63373e58579f3de2ff2950a163fb22d9b9d908481c81c3c",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 32,
+  "length": 4,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 32,
+  "length": 4,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_sprite_bank_probe",
+ "observed": {
+  "cases": 384,
+  "invocations": 1152,
+  "failures": 0,
+  "roots": 1
+ },
+ "entries": {
+  "0x404980": {
+   "body": 7,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "14f8f9047a221d8ceff0284be1f1af48d2ade3e91752d62bbc4d0ba55560b8df",
+   "body_sha256": "6a779492f5c38208ece8317633fc756f8eba5a68af7250100ecb2217f68652e5",
+   "symbol": "?f_404980@SecondaryResources@@QBEPAUBank@@XZ",
+   "pdb_length": 7,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0x2910",
+     "digest": "14f8f9047a221d8ceff0284be1f1af48d2ade3e91752d62bbc4d0ba55560b8df",
+     "raw": true
+    },
+    {
+     "rva": "0x2c60",
+     "digest": "14f8f9047a221d8ceff0284be1f1af48d2ade3e91752d62bbc4d0ba55560b8df",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x2910",
+     "digest": "14f8f9047a221d8ceff0284be1f1af48d2ade3e91752d62bbc4d0ba55560b8df",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "14f8f9047a221d8ceff0284be1f1af48d2ade3e91752d62bbc4d0ba55560b8df",
+     "raw": true
+    }
+   ],
+   "domain": "Actual SecondaryResources original 7/16, genuine member reads +197B8 only and returns actual Bank pointer. Raw complete body/tail/PDB, actual A/B different positions. Independent384 guarded valid receiver cases including null pointer value, entire body and complete state unchanged. True original 1500 script301/319 group, actual default branch and selected resource, latest corrected secondary color field +4C6/4C7 native behavior 336 and opacity192-case actual original parent context. All same-layout existing physical passes preserved, original wrong field counterexamples retained separately. No whole script interpreter or other root credited."
+  }
+ }
+}

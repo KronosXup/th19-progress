@@ -1,0 +1,184 @@
+{
+ "module": "wk_dot_meter_task_pair",
+ "report": "wk_dot_meter_task_pair-1",
+ "ordinary": "portable-wk_dot_meter_task_pair",
+ "source_sha256": "962213786f886e69f4a13964748680932ac4896fbd791921d5685851bbfef77f",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 288,
+  "length": 8,
+  "symbol": 16,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 288,
+  "length": 8,
+  "symbol": 16,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_meter_task_suite",
+ "observed": {
+  "cases": 268,
+  "invocations": 804,
+  "failures": 0,
+  "roots": 2
+ },
+ "entries": {
+  "0x412180": {
+   "body": 22,
+   "span": 32,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "de96abad5aa7d9fcf920b470f345485476ac7c3370943c3425527ca794ddcf7f",
+   "body_sha256": "25bff9786605f91a73e634d159fed94f641e77fdd5814314e4d34447c515feb7",
+   "symbol": "?flag_tasks@ExtraAttackInf@@UAEXXZ",
+   "pdb_length": 22,
+   "fields": [],
+   "cases": 76,
+   "ordinary": [
+    {
+     "rva": "0x37f60",
+     "digest": "de96abad5aa7d9fcf920b470f345485476ac7c3370943c3425527ca794ddcf7f",
+     "raw": true
+    },
+    {
+     "rva": "0x38290",
+     "digest": "de96abad5aa7d9fcf920b470f345485476ac7c3370943c3425527ca794ddcf7f",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x37f60",
+     "digest": "de96abad5aa7d9fcf920b470f345485476ac7c3370943c3425527ca794ddcf7f",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "de96abad5aa7d9fcf920b470f345485476ac7c3370943c3425527ca794ddcf7f",
+     "raw": true
+    }
+   ],
+   "domain": "Actual original ExtraAttackInf slot1 with exact PDB and full32 interval, independently measured native class table. All19 true role factories with three task allocations/registration, real pause flags and complete actual cleanup; raw allocation/free and OS locks observed. No downstream or display claim."
+  },
+  "0x50dd30": {
+   "body": 109,
+   "span": 112,
+   "class": "mapped_only",
+   "condition": "modeled",
+   "sha256": "689f5e38b4fbf61961a5bce2dcf67dd5e5384942df041ce01d20df1baa157c6a",
+   "body_sha256": "0743188273da3e4be49476301d47b2d1809088456127a9202733ec43aa522b12",
+   "symbol": "?f_50dd30@ExtraAttackInf@@SAHPAV1@@Z",
+   "pdb_length": 109,
+   "fields": [
+    [
+     6,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ],
+    [
+     22,
+     "abs32",
+     "0x62bb40",
+     "_role_graphics",
+     0
+    ],
+    [
+     27,
+     "rel32",
+     "0x401ae0",
+     "?support_401ae0@Graphics@role_view@@QAEXH@Z",
+     0
+    ],
+    [
+     32,
+     "abs32",
+     "0x62bb40",
+     "_role_graphics",
+     0
+    ],
+    [
+     37,
+     "rel32",
+     "0x534c70",
+     "?support_534c70@Graphics@role_view@@QAEHXZ",
+     0
+    ],
+    [
+     46,
+     "abs32",
+     "0x62bb40",
+     "_role_graphics",
+     0
+    ],
+    [
+     51,
+     "rel32",
+     "0x534d30",
+     "?support_534d30@Graphics@role_view@@QAEHII@Z",
+     0
+    ],
+    [
+     56,
+     "abs32",
+     "0x5d19bc",
+     "_animation",
+     0
+    ]
+   ],
+   "cases": 192,
+   "ordinary": [
+    {
+     "rva": "0x37640",
+     "digest": "6da1c0eab628f9525b00a7e61d51ed855ded0403f645e749664f79e034b77d9b",
+     "raw": false
+    },
+    {
+     "rva": "0x37970",
+     "digest": "7ae9aed860a52964d0a60bad67571aaf24b37a343e4d7259870df7cff31fc778",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x37640",
+     "digest": "6da1c0eab628f9525b00a7e61d51ed855ded0403f645e749664f79e034b77d9b",
+     "raw": false
+    },
+    {
+     "rva": "0x1020",
+     "digest": "746a95a41387f04531dd4b5453747db024bb7aa4546ca55681dc340e94061e32",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original registered static role overlay callback, original109/112 and true task pointer relocation/registration. Complete 8 references, five exact old graphics helper roots; all 109 executed bytes, controlled mathematical projection and COM device endpoints."
+  }
+ },
+ "native_entries": {
+  "0x412180": {
+   "kind": "virtual",
+   "linked_type": ".?AVExtraAttackInf@@",
+   "linked_vtable": "??_7ExtraAttackInf@@6B@",
+   "pdb_name": "ExtraAttackInf::flag_tasks",
+   "retail_type": ".?AVExtraAttackInf@@",
+   "retail_vtable": "0x5a8558",
+   "slot": 1,
+   "symbol": "?flag_tasks@ExtraAttackInf@@UAEXXZ",
+   "pdb_length": 22,
+   "layout_rva": {
+    "primary": [
+     "0x37f60",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x37f60",
+     "0x38290"
+    ]
+   }
+  }
+ }
+}

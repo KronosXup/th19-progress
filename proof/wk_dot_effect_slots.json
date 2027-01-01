@@ -1,0 +1,254 @@
+{
+ "module": "wk_dot_effect_slots",
+ "report": "wk_dot_effect_slots-1",
+ "ordinary": "portable-wk_dot_effect_slots",
+ "source_sha256": "5ada3531fd0284abd81a7dcd8f1e99bc30f8902f089df83a71b393d1bfd2fcb2",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 192,
+  "length": 24,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 192,
+  "length": 24,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_effect_slots_probe",
+ "observed": {
+  "cases": 2304,
+  "invocations": 6912,
+  "failures": 0,
+  "roots": 6
+ },
+ "entries": {
+  "0x4dafb0": {
+   "body": 3,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+   "body_sha256": "4bc724f3b1d0caf4fe369c18cba3102e6c4ea057f63fe1587e3973134a7f755e",
+   "symbol": "?f_4dafb0@@YAHPAUObject@@@Z",
+   "pdb_length": 3,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xa790",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0xaae0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xa790",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0x1050",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "domain": "Actual independent original PE callback table pointer and independently referenced physical successor, six separate natural ordinary C++ implementations; full3/16 raw each and original PDB exactly3, complete separate table identity, native guarded direct384 scenes per root incl arbitrary valid/null receiver and signed values, all three body bytes executed and exact no writes return0. Whole old403FA0 true mapped 60/64 signal parent independently re-observed and 384 cases with deliberately distinct +600 release/+604 notify, exact native callback then one request write. Additional exact original 96 paired release and96 distinct-field release and96 actual create+signal scenes per linked profile, true scene/handle and free-list traversal with only terminal heap/OS boundaries, compared against original in actual independent four builds and old163 static set preserved. Actual compiled wrong +604 retirement choice rejected both real layouts, previous false example kept; no credit to other callbacks or entire larger retirement/update functions."
+  },
+  "0x4dafc0": {
+   "body": 3,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+   "body_sha256": "4bc724f3b1d0caf4fe369c18cba3102e6c4ea057f63fe1587e3973134a7f755e",
+   "symbol": "?f_4dafc0@@YAHPAUObject@@H@Z",
+   "pdb_length": 3,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xb4a0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0xb7f0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xb4a0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0x1020",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "domain": "Actual independent original PE callback table pointer and independently referenced physical successor, six separate natural ordinary C++ implementations; full3/16 raw each and original PDB exactly3, complete separate table identity, native guarded direct384 scenes per root incl arbitrary valid/null receiver and signed values, all three body bytes executed and exact no writes return0. Whole old403FA0 true mapped 60/64 signal parent independently re-observed and 384 cases with deliberately distinct +600 release/+604 notify, exact native callback then one request write. Additional exact original 96 paired release and96 distinct-field release and96 actual create+signal scenes per linked profile, true scene/handle and free-list traversal with only terminal heap/OS boundaries, compared against original in actual independent four builds and old163 static set preserved. Actual compiled wrong +604 retirement choice rejected both real layouts, previous false example kept; no credit to other callbacks or entire larger retirement/update functions."
+  },
+  "0x4db520": {
+   "body": 3,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+   "body_sha256": "4bc724f3b1d0caf4fe369c18cba3102e6c4ea057f63fe1587e3973134a7f755e",
+   "symbol": "?f_4db520@@YAHPAUObject@@@Z",
+   "pdb_length": 3,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xa7c0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0xab10",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xa7c0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0x1040",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "domain": "Actual independent original PE callback table pointer and independently referenced physical successor, six separate natural ordinary C++ implementations; full3/16 raw each and original PDB exactly3, complete separate table identity, native guarded direct384 scenes per root incl arbitrary valid/null receiver and signed values, all three body bytes executed and exact no writes return0. Whole old403FA0 true mapped 60/64 signal parent independently re-observed and 384 cases with deliberately distinct +600 release/+604 notify, exact native callback then one request write. Additional exact original 96 paired release and96 distinct-field release and96 actual create+signal scenes per linked profile, true scene/handle and free-list traversal with only terminal heap/OS boundaries, compared against original in actual independent four builds and old163 static set preserved. Actual compiled wrong +604 retirement choice rejected both real layouts, previous false example kept; no credit to other callbacks or entire larger retirement/update functions."
+  },
+  "0x4db530": {
+   "body": 3,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+   "body_sha256": "4bc724f3b1d0caf4fe369c18cba3102e6c4ea057f63fe1587e3973134a7f755e",
+   "symbol": "?f_4db530@@YAHPAUObject@@H@Z",
+   "pdb_length": 3,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xb4c0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0xb810",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xb4c0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0x1010",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "domain": "Actual independent original PE callback table pointer and independently referenced physical successor, six separate natural ordinary C++ implementations; full3/16 raw each and original PDB exactly3, complete separate table identity, native guarded direct384 scenes per root incl arbitrary valid/null receiver and signed values, all three body bytes executed and exact no writes return0. Whole old403FA0 true mapped 60/64 signal parent independently re-observed and 384 cases with deliberately distinct +600 release/+604 notify, exact native callback then one request write. Additional exact original 96 paired release and96 distinct-field release and96 actual create+signal scenes per linked profile, true scene/handle and free-list traversal with only terminal heap/OS boundaries, compared against original in actual independent four builds and old163 static set preserved. Actual compiled wrong +604 retirement choice rejected both real layouts, previous false example kept; no credit to other callbacks or entire larger retirement/update functions."
+  },
+  "0x4dc4f0": {
+   "body": 3,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+   "body_sha256": "4bc724f3b1d0caf4fe369c18cba3102e6c4ea057f63fe1587e3973134a7f755e",
+   "symbol": "?f_4dc4f0@@YAHPAUObject@@@Z",
+   "pdb_length": 3,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xa7a0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0xaaf0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xa7a0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0x1030",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "domain": "Actual independent original PE callback table pointer and independently referenced physical successor, six separate natural ordinary C++ implementations; full3/16 raw each and original PDB exactly3, complete separate table identity, native guarded direct384 scenes per root incl arbitrary valid/null receiver and signed values, all three body bytes executed and exact no writes return0. Whole old403FA0 true mapped 60/64 signal parent independently re-observed and 384 cases with deliberately distinct +600 release/+604 notify, exact native callback then one request write. Additional exact original 96 paired release and96 distinct-field release and96 actual create+signal scenes per linked profile, true scene/handle and free-list traversal with only terminal heap/OS boundaries, compared against original in actual independent four builds and old163 static set preserved. Actual compiled wrong +604 retirement choice rejected both real layouts, previous false example kept; no credit to other callbacks or entire larger retirement/update functions."
+  },
+  "0x4dc500": {
+   "body": 3,
+   "span": 16,
+   "class": "raw",
+   "condition": "no_service_observed",
+   "sha256": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+   "body_sha256": "4bc724f3b1d0caf4fe369c18cba3102e6c4ea057f63fe1587e3973134a7f755e",
+   "symbol": "?f_4dc500@@YAHPAUObject@@H@Z",
+   "pdb_length": 3,
+   "fields": [],
+   "cases": 384,
+   "ordinary": [
+    {
+     "rva": "0xb4b0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0xb800",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0xb4b0",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "cf9ae8e9942a49021391e56c8a14e5d757f8b59de77264dfe6b8c8899d1e5a4d",
+     "raw": true
+    }
+   ],
+   "domain": "Actual independent original PE callback table pointer and independently referenced physical successor, six separate natural ordinary C++ implementations; full3/16 raw each and original PDB exactly3, complete separate table identity, native guarded direct384 scenes per root incl arbitrary valid/null receiver and signed values, all three body bytes executed and exact no writes return0. Whole old403FA0 true mapped 60/64 signal parent independently re-observed and 384 cases with deliberately distinct +600 release/+604 notify, exact native callback then one request write. Additional exact original 96 paired release and96 distinct-field release and96 actual create+signal scenes per linked profile, true scene/handle and free-list traversal with only terminal heap/OS boundaries, compared against original in actual independent four builds and old163 static set preserved. Actual compiled wrong +604 retirement choice rejected both real layouts, previous false example kept; no credit to other callbacks or entire larger retirement/update functions."
+  }
+ }
+}

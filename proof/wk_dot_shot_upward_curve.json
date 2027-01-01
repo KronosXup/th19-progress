@@ -1,0 +1,102 @@
+{
+ "module": "wk_dot_shot_upward_curve",
+ "report": "wk_dot_shot_upward_curve-1",
+ "ordinary": "portable-wk_dot_shot_upward_curve",
+ "source_sha256": "cccc1899982a3de47aa7e8b5ccc1ed96d0ba2f1524b10c48bc1c24ccea4a21a8",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 2848,
+  "length": 64,
+  "symbol": 104,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 2848,
+  "length": 64,
+  "symbol": 104,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_curve_suite",
+ "observed": {
+  "cases": 11200,
+  "invocations": 33600,
+  "failures": 0,
+  "roots": 16
+ },
+ "entries": {
+  "0x54a960": {
+   "body": 160,
+   "span": 160,
+   "class": "mapped_only",
+   "condition": "no_service_observed",
+   "sha256": "0bdc57554184fd9757ef6eed5a7a663aae760a9c7dcea849f9bf8cadaab2cad1",
+   "body_sha256": "0bdc57554184fd9757ef6eed5a7a663aae760a9c7dcea849f9bf8cadaab2cad1",
+   "symbol": "?f_54a960@AttackSlot@@QAEHXZ",
+   "pdb_length": 160,
+   "fields": [
+    [
+     19,
+     "abs32",
+     "0x5aa4d4",
+     "__real@c0490fdb",
+     0
+    ],
+    [
+     27,
+     "abs32",
+     "0x5aa280",
+     "__real@40000000",
+     0
+    ],
+    [
+     43,
+     "abs32",
+     "0x5aa1ec",
+     "__real@3dcccccd",
+     0
+    ],
+    [
+     55,
+     "abs32",
+     "0x5aa2bc",
+     "__real@40490fdb",
+     0
+    ],
+    [
+     73,
+     "abs32",
+     "0x5aa1e4",
+     "__real@3d4ccccd",
+     0
+    ]
+   ],
+   "cases": 2304,
+   "ordinary": [
+    {
+     "rva": "0x14df0",
+     "digest": "8c431df38bdfb7dbc161f3d705d807d081284be4c66548a420d36019568cd073",
+     "raw": false
+    },
+    {
+     "rva": "0x15140",
+     "digest": "f81c96e1543bf718d1ae12c87c60c681d61d17e70e9b0931bb0311d3520efefe",
+     "raw": false
+    }
+   ],
+   "ordinary_class": "mapped_only",
+   "primary": [
+    {
+     "rva": "0x14df0",
+     "digest": "8c431df38bdfb7dbc161f3d705d807d081284be4c66548a420d36019568cd073",
+     "raw": false
+    },
+    {
+     "rva": "0x14f0",
+     "digest": "f81c96e1543bf718d1ae12c87c60c681d61d17e70e9b0931bb0311d3520efefe",
+     "raw": false
+    }
+   ],
+   "domain": "Actual original 54A960 player shot update slot14 (5A0438 relocation), independent source-free original successor 54AA00 from 5A0498 initializer dispatch table. Complete original160 bytes, 5 true referenced values; ordinary existing Motion::accelerate and Math::wrap on original role route. 2304 guarded direct cases including finite/exceptions and active values, all160 instruction bytes and per-write order. Actual three game parent routes 288 scenes, each genuine selected update nine trajectory steps, 2592 actual callback entries, all original body covered; complete state/write calls/ownership observed. Previous15 roots and30 full helper windows, old nested direct and both parent original seeds exact and whole history retained; wider same-layout prior complete context preserved. Natural wrong-rate isolated counterpart rejected both layouts."
+  }
+ }
+}

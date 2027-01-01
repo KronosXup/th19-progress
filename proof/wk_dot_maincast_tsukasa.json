@@ -1,0 +1,87 @@
+{
+ "module": "wk_dot_maincast_tsukasa",
+ "report": "wk_dot_maincast_tsukasa-1",
+ "ordinary": "portable-wk_dot_maincast_tsukasa",
+ "source_sha256": "9ddadc66d1e0c5fb199d5245a9653ef56879a939a1844f9434c15045c4c4f706",
+ "client_float": false,
+ "primary_checks": {
+  "byte": 32,
+  "length": 4,
+  "wrong_pdb": 1
+ },
+ "ordinary_checks": {
+  "byte": 32,
+  "length": 4,
+  "wrong_pdb": 1
+ },
+ "test": "wk_dot_maincast_tsukasa_suite",
+ "observed": {
+  "cases": 320,
+  "invocations": 960,
+  "failures": 0,
+  "roots": 1
+ },
+ "entries": {
+  "0x41e540": {
+   "body": 11,
+   "span": 16,
+   "class": "raw",
+   "condition": "modeled",
+   "sha256": "d4943eaf7adc73144f4f986135aa5df63f971a9b02a3bab8b9cb27b9ee7117cc",
+   "body_sha256": "088a5ea81bc868b042853cec09765cd42ce58a40a622cfab988ca524ac5400cb",
+   "symbol": "?special@EXTsukasaInf@@UBE_NXZ",
+   "pdb_length": 11,
+   "fields": [],
+   "cases": 320,
+   "ordinary": [
+    {
+     "rva": "0x1a6b0",
+     "digest": "d4943eaf7adc73144f4f986135aa5df63f971a9b02a3bab8b9cb27b9ee7117cc",
+     "raw": true
+    },
+    {
+     "rva": "0x1aa00",
+     "digest": "d4943eaf7adc73144f4f986135aa5df63f971a9b02a3bab8b9cb27b9ee7117cc",
+     "raw": true
+    }
+   ],
+   "ordinary_class": "raw",
+   "primary": [
+    {
+     "rva": "0x1a6b0",
+     "digest": "d4943eaf7adc73144f4f986135aa5df63f971a9b02a3bab8b9cb27b9ee7117cc",
+     "raw": true
+    },
+    {
+     "rva": "0x1000",
+     "digest": "d4943eaf7adc73144f4f986135aa5df63f971a9b02a3bab8b9cb27b9ee7117cc",
+     "raw": true
+    }
+   ],
+   "domain": "Original verified native role slot and independent original 11 body/16 interval; actual complete direct RTTI ownership, full byte, true references, original and two MSVC images execution coverage. Actual clock, RNG and role state with named generation/player refresh/shot/VM/device boundaries where used. No downstream or GPU completeness credit."
+  }
+ },
+ "native_entries": {
+  "0x41e540": {
+   "kind": "virtual",
+   "linked_type": ".?AVEXTsukasaInf@@",
+   "linked_vtable": "??_7EXTsukasaInf@@6B@",
+   "pdb_name": "EXTsukasaInf::special",
+   "retail_type": ".?AVEXTsukasaInf@@",
+   "retail_vtable": "0x5a9128",
+   "slot": 8,
+   "symbol": "?special@EXTsukasaInf@@UBE_NXZ",
+   "pdb_length": 11,
+   "layout_rva": {
+    "primary": [
+     "0x1a6b0",
+     "0x1000"
+    ],
+    "ordinary": [
+     "0x1a6b0",
+     "0x1aa00"
+    ]
+   }
+  }
+ }
+}

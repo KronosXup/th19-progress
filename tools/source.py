@@ -111,6 +111,30 @@ def stage_input(ref, template):
     return template
 
 
+TROPHY_MESSAGES = (
+    ("bank_full_message", 0x596604, 31, "9f09479a4f5c3f50ad0085fe2c858039e3fecb164402c2e4836908f40a034d4c"),
+    ("preload_already", 0x59666c, 28, "57190526f879111380b7522932ee3cc090392beb09163f74345b9d43dd9d2061"),
+    ("preload_finished", 0x596688, 23, "7cbc4bc0b4a9ea40923c18d736a5d2ca82ce7c40d698d0d10ee69987e48cc5b5"),
+    ("notice_archive_name", 0x59cdac, 11, "7ba147a68b96f16d78f37ec3355d1f868c5343fadece1a54b289bbe404fd8810"),
+    ("notice_archive_failure", 0x598534, 55, "8eca8744f4778158b2dc760d60e39bd6754a0bae6f6e45d746a198c69081a35a"),
+    ("trophy_archive_name", 0x598528, 11, "2ce7dacc2dda43a1c15682a0d047b42716f77153ff8b6b75d847b81208c0fdef"),
+    ("trophy_archive_failure", 0x598534, 55, "8eca8744f4778158b2dc760d60e39bd6754a0bae6f6e45d746a198c69081a35a"),
+    ("trophy_title_format", 0x598614, 7, "e802c80041e32cec563d7f1f844b14697b6b0eab459ed9ccf0e3672dff792191"),
+    ("trophy_other_format", 0x5a203c, 19, "9044dff9c6afb6131dd829b06e5c5aced0cbf1d71d6f86e39e410bbb058bbc8c"),
+)
+
+
+def trophy_input(ref, template):
+    for key, address, size, expected in TROPHY_MESSAGES:
+        raw = ref.read(address, size)
+        require(raw.endswith(b"\0") and sha(raw) == expected, "resource diagnostic identity")
+        marker = ("@RESOURCE_" + key + "@").encode("ascii")
+        require(template.count(marker) == 1, "resource diagnostic template")
+        value = b"".join(f"\\x{x:02x}".encode("ascii") for x in raw[:-1])
+        template = template.replace(marker, value)
+    return template
+
+
 def gather(doc, ref=None):
     root = ROOT / doc["source"] if "source" in doc else ROOT / "modules" / doc["module"]
     data = {p.name: p.read_bytes() for p in root.iterdir() if p.is_file()}
@@ -127,7 +151,9 @@ def gather(doc, ref=None):
         if doc["module"] == "wk_dot_fog_interpolation":
             template = stage_input(ref, template)
         data["services.cpp"] = template
-    if "services.cpp.in" in data and doc["module"] == "wk_dot_field_boundary":
+    if "services.cpp.in" in data and b"@RESOURCE_bank_full_message@" in data["services.cpp.in"]:
+        data["services.cpp"] = trophy_input(ref, anm_input(ref, data.pop("services.cpp.in")))
+    if "services.cpp.in" in data and b"@DESC0@" in data["services.cpp.in"]:
         data["services.cpp"] = field_desc_input(ref, data.pop("services.cpp.in"))
     if "services.cpp.in" in data:
         msg = ref.read(0x5987c4, 18)
